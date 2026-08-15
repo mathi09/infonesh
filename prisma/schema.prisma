@@ -1,0 +1,724 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "sqlite"
+  url      = env("DATABASE_URL")
+}
+
+// ============================================================
+// ORGANISATION STRUCTURE
+// ============================================================
+
+model Institution {
+  id        String    @id @default(cuid())
+  name      String
+  country   String?
+  createdAt DateTime  @default(now())
+  faculties Faculty[]
+  users     User[]
+}
+
+model Faculty {
+  id            String       @id @default(cuid())
+  name          String
+  institutionId String
+  institution   Institution  @relation(fields: [institutionId], references: [id])
+  departments   Department[]
+  users         User[]
+  createdAt     DateTime     @default(now())
+}
+
+model Department {
+  id              String           @id @default(cuid())
+  name            String
+  facultyId       String
+  faculty         Faculty          @relation(fields: [facultyId], references: [id])
+  users           User[]
+  researchCentres ResearchCentre[]
+  createdAt       DateTime         @default(now())
+}
+
+model ResearchCentre {
+  id           String      @id @default(cuid())
+  name         String
+  departmentId String?
+  department   Department? @relation(fields: [departmentId], references: [id])
+  users        User[]
+  createdAt    DateTime    @default(now())
+}
+
+// ============================================================
+// USERS / PROFILE
+// ============================================================
+
+// role: SYSTEM_ADMIN | UNIVERSITY_ADMIN | FACULTY_ADMIN | SUPERVISOR | RESEARCHER | STUDENT
+model User {
+  id           String @id @default(cuid())
+  email        String @unique
+  passwordHash String
+  role         String @default("RESEARCHER")
+  status       String @default("ACTIVE") // ACTIVE | SUSPENDED
+
+  institutionId String?
+  institution   Institution?    @relation(fields: [institutionId], references: [id])
+  facultyId     String?
+  faculty       Faculty?        @relation(fields: [facultyId], references: [id])
+  departmentId  String?
+  department    Department?     @relation(fields: [departmentId], references: [id])
+  centreId      String?
+  centre        ResearchCentre? @relation(fields: [centreId], references: [id])
+
+  createdAt   DateTime  @default(now())
+  updatedAt   DateTime  @updatedAt
+  lastLoginAt DateTime?
+
+  profile                       Profile?
+  projectMemberships            ProjectMember[]
+  ledProjects                   ResearchProject[]      @relation("ProjectLeader")
+  manuscripts                   Manuscript[]           @relation("CorrespondingAuthor")
+  publications                  PublicationAuthor[]
+  grants                        GrantMember[]
+  ledGrants                     Grant[]                @relation("GrantPI")
+  supervisorLinks               Supervision[]          @relation("SupervisorLink")
+  studentLinks                  Supervision[]          @relation("StudentLink")
+  watchlistItems                JournalWatchlist[]
+  literatureItems               LiteratureItem[]
+  theoriesAdded                 Theory[]
+  frameworks                    Framework[]
+  impactRecords                 ImpactRecord[]
+  ipRecords                     IntellectualProperty[]
+  consultancies                 Consultancy[]
+  tasks                         TaskItem[]
+  notifications                 Notification[]
+  aiInteractions                AiInteraction[]
+  systemLogs                    SystemLog[]
+  calendarEvents                CalendarEvent[]
+  collaborationRequestsSent     Collaboration[]        @relation("CollabRequester")
+  collaborationRequestsReceived Collaboration[]        @relation("CollabRecipient")
+  writingDocuments              WritingDocument[]
+  aiIdeas                       AiIdea[]
+}
+
+model Profile {
+  id     String @id @default(cuid())
+  userId String @unique
+  user   User   @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  fullName      String
+  academicTitle String?
+  position      String? // Professor, Assoc Prof, Senior Lecturer, Lecturer, Postdoc, PhD Student ...
+  avatarColor   String? @default("#1e3a5f")
+
+  researchInterests String? // comma separated
+  expertiseAreas    String?
+  keywords          String?
+
+  orcid            String?
+  scopusAuthorId   String?
+  googleScholarUrl String?
+  wosResearcherId  String?
+  researchGateUrl  String?
+  linkedinUrl      String?
+
+  qualifications String? // JSON string
+  bio            String?
+
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+}
+
+// ============================================================
+// RESEARCH PROJECTS
+// ============================================================
+
+// status: IDEA | PROPOSAL | ACTIVE | DATA_COLLECTION | ANALYSIS | WRITING | COMPLETED | ON_HOLD
+model ResearchProject {
+  id          String    @id @default(cuid())
+  title       String
+  description String?
+  status      String    @default("IDEA")
+  discipline  String?
+  keywords    String?
+  startDate   DateTime?
+  endDate     DateTime?
+  budget      Float?
+  funding     String?
+  completion  Int       @default(0) // 0-100
+
+  leaderId String
+  leader   User   @relation("ProjectLeader", fields: [leaderId], references: [id])
+
+  members            ProjectMember[]
+  milestones         Milestone[]
+  manuscripts        Manuscript[]
+  grants             Grant[]
+  literatureItems    LiteratureItem[]
+  gapAnalyses        GapAnalysis[]
+  frameworks         Framework[]
+  problemStatements  ProblemStatement[]
+  sdgLinks           SdgLink[]
+  impactRecords      ImpactRecord[]
+  dataCollection     DataCollectionTracker?
+  analysisRecords    AnalysisRecord[]
+  ethicsApproval     EthicsApproval?
+  questionnaireItems QuestionnaireItem[]
+
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+}
+
+model DataCollectionTracker {
+  id                String          @id @default(cuid())
+  projectId         String          @unique
+  project           ResearchProject @relation(fields: [projectId], references: [id], onDelete: Cascade)
+  population        String?
+  targetSample      Int             @default(0)
+  invitationsSent   Int             @default(0)
+  responses         Int             @default(0)
+  validResponses    Int             @default(0)
+  rejectedResponses Int             @default(0)
+  updatedAt         DateTime        @updatedAt
+}
+
+model AnalysisRecord {
+  id                 String          @id @default(cuid())
+  projectId          String
+  project            ResearchProject @relation(fields: [projectId], references: [id], onDelete: Cascade)
+  userId             String
+  analysisType       String // Descriptive, Reliability, Regression, ANOVA, Mediation, Moderation, CFA, SEM, PLS-SEM, Thematic
+  resultSummary      String
+  interpretationNote String?
+  createdAt          DateTime        @default(now())
+}
+
+model EthicsApproval {
+  id                         String          @id @default(cuid())
+  projectId                  String          @unique
+  project                    ResearchProject @relation(fields: [projectId], references: [id], onDelete: Cascade)
+  approvalNumber             String?
+  approvalDate               DateTime?
+  expiryDate                 DateTime?
+  consentFormOnFile          Boolean         @default(false)
+  participantInfoSheetOnFile Boolean         @default(false)
+  notes                      String?
+  updatedAt                  DateTime        @updatedAt
+}
+
+model QuestionnaireItem {
+  id         String          @id @default(cuid())
+  projectId  String
+  project    ResearchProject @relation(fields: [projectId], references: [id], onDelete: Cascade)
+  construct  String
+  definition String?
+  item       String
+  source     String?
+  scale      String          @default("5-point Likert")
+  createdAt  DateTime        @default(now())
+}
+
+model ProjectMember {
+  id        String          @id @default(cuid())
+  projectId String
+  project   ResearchProject @relation(fields: [projectId], references: [id], onDelete: Cascade)
+  userId    String
+  user      User            @relation(fields: [userId], references: [id])
+  role      String          @default("Researcher") // Co-Researcher, Research Assistant, Student
+  createdAt DateTime        @default(now())
+
+  @@unique([projectId, userId])
+}
+
+model Milestone {
+  id          String          @id @default(cuid())
+  projectId   String
+  project     ResearchProject @relation(fields: [projectId], references: [id], onDelete: Cascade)
+  title       String
+  stage       String? // maps to student milestone stages
+  dueDate     DateTime?
+  completed   Boolean         @default(false)
+  completedAt DateTime?
+  notes       String?
+  createdAt   DateTime        @default(now())
+}
+
+// ============================================================
+// LITERATURE / RESEARCH DESIGN
+// ============================================================
+
+model LiteratureItem {
+  id        String           @id @default(cuid())
+  projectId String?
+  project   ResearchProject? @relation(fields: [projectId], references: [id])
+  userId    String
+  user      User             @relation(fields: [userId], references: [id])
+
+  articleTitle String
+  authors      String?
+  year         Int?
+  journal      String?
+  doi          String?
+  objective    String?
+  theory       String?
+  variables    String?
+  method       String?
+  sample       String?
+  country      String?
+  findings     String?
+  limitations  String?
+  gaps         String?
+
+  createdAt DateTime @default(now())
+}
+
+model ProblemStatement {
+  id                 String          @id @default(cuid())
+  projectId          String
+  project            ResearchProject @relation(fields: [projectId], references: [id], onDelete: Cascade)
+  idealSituation     String?
+  currentSituation   String?
+  evidence           String?
+  knowledgeGap       String?
+  consequence        String?
+  researchResponse   String?
+  generatedStatement String?
+  createdAt          DateTime        @default(now())
+  updatedAt          DateTime        @updatedAt
+}
+
+model GapAnalysis {
+  id         String          @id @default(cuid())
+  projectId  String
+  project    ResearchProject @relation(fields: [projectId], references: [id], onDelete: Cascade)
+  sourceText String // pasted literature text
+  gapMatrix  String // JSON string of rows
+  createdAt  DateTime        @default(now())
+}
+
+model Theory {
+  id           String   @id @default(cuid())
+  name         String
+  author       String?
+  year         Int?
+  field        String? // Management, Marketing, IS, etc
+  constructs   String?
+  explanation  String?
+  applications String?
+  strengths    String?
+  limitations  String?
+  contexts     String?
+  isCustom     Boolean  @default(false)
+  addedById    String?
+  addedBy      User?    @relation(fields: [addedById], references: [id])
+  createdAt    DateTime @default(now())
+}
+
+model Framework {
+  id          String          @id @default(cuid())
+  projectId   String
+  project     ResearchProject @relation(fields: [projectId], references: [id], onDelete: Cascade)
+  userId      String
+  user        User            @relation(fields: [userId], references: [id])
+  name        String          @default("Conceptual Framework")
+  constructs  String // JSON: [{id,name,type: IV|DV|Mediator|Moderator|Control,...}]
+  connections String // JSON: [{from,to,type}]
+  theoryBasis String?
+  hypotheses  Hypothesis[]
+  createdAt   DateTime        @default(now())
+  updatedAt   DateTime        @updatedAt
+}
+
+model Hypothesis {
+  id          String    @id @default(cuid())
+  frameworkId String
+  framework   Framework @relation(fields: [frameworkId], references: [id], onDelete: Cascade)
+  code        String // H1, H2...
+  statement   String
+  type        String // direct | mediation | moderation
+  reasoning   String?
+  createdAt   DateTime  @default(now())
+}
+
+model WritingDocument {
+  id                 String   @id @default(cuid())
+  userId             String
+  user               User     @relation(fields: [userId], references: [id])
+  projectId          String?
+  title              String
+  section            String // Abstract, Introduction, ProblemStatement, LiteratureReview, Methodology, Results, Discussion, Conclusion...
+  content            String   @default("")
+  qualityScore       Int?
+  integrityChecklist String? // JSON of booleans
+  createdAt          DateTime @default(now())
+  updatedAt          DateTime @updatedAt
+}
+
+model AiIdea {
+  id         String   @id @default(cuid())
+  userId     String
+  user       User     @relation(fields: [userId], references: [id])
+  discipline String?
+  topic      String?
+  country    String?
+  population String?
+  method     String?
+  sdg        String?
+  generated  String // JSON of generated ideas
+  createdAt  DateTime @default(now())
+}
+
+// ============================================================
+// SCOPUS JOURNAL DATABASE
+// ============================================================
+
+model Journal {
+  id               String    @id @default(cuid())
+  sourceId         String?   @unique
+  title            String
+  titleLower       String // for search
+  issn             String?
+  eissn            String?
+  status           String // Active | Inactive | Newly Accepted
+  coverage         String?
+  discontinuedNote String?
+  oaStatus         String?
+  sourceType       String? // Journal | Book Series | Trade Journal | Conference Proceedings
+  titleHistory     String?
+  relatedTitle     String?
+  publisher        String?
+  asjcCodes        String? // semicolon separated codes
+  acceptedDate     DateTime?
+  finalYear        String?
+  finalVolume      String?
+  finalIssue       String?
+  finalPages       String?
+  indexationChange String?
+
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+
+  statusHistory  JournalStatusHistory[]
+  watchlistItems JournalWatchlist[]
+
+  @@index([titleLower])
+  @@index([issn])
+  @@index([eissn])
+  @@index([status])
+  @@index([publisher])
+}
+
+model JournalStatusHistory {
+  id             String   @id @default(cuid())
+  journalId      String
+  journal        Journal  @relation(fields: [journalId], references: [id], onDelete: Cascade)
+  previousStatus String?
+  newStatus      String
+  changeNote     String?
+  datasetLabel   String // e.g. "Scopus source list imported July 2026"
+  changedAt      DateTime @default(now())
+}
+
+model AsjcCategory {
+  id          String  @id @default(cuid())
+  code        Int     @unique
+  description String
+  prefix      String?
+  supergroup  String?
+}
+
+model DatasetImport {
+  id               String   @id @default(cuid())
+  fileName         String
+  label            String
+  importedById     String?
+  totalSources     Int      @default(0)
+  added            Int      @default(0)
+  removed          Int      @default(0)
+  statusChanged    Int      @default(0)
+  publisherChanged Int      @default(0)
+  createdAt        DateTime @default(now())
+}
+
+model JournalWatchlist {
+  id        String   @id @default(cuid())
+  userId    String
+  user      User     @relation(fields: [userId], references: [id])
+  journalId String
+  journal   Journal  @relation(fields: [journalId], references: [id])
+  category  String? // AI Research, Entrepreneurship...
+  notes     String?
+  createdAt DateTime @default(now())
+
+  @@unique([userId, journalId])
+}
+
+// ============================================================
+// MANUSCRIPTS / PUBLICATIONS
+// ============================================================
+
+// status: DRAFT | INTERNAL_REVIEW | READY_TO_SUBMIT | SUBMITTED | EDITOR_REVIEW | PEER_REVIEW | MAJOR_REVISION | MINOR_REVISION | ACCEPTED | PUBLISHED | REJECTED
+model Manuscript {
+  id                    String           @id @default(cuid())
+  title                 String
+  projectId             String?
+  project               ResearchProject? @relation(fields: [projectId], references: [id])
+  correspondingAuthorId String
+  correspondingAuthor   User             @relation("CorrespondingAuthor", fields: [correspondingAuthorId], references: [id])
+  targetJournalId       String?
+  status                String           @default("DRAFT")
+  manuscriptRef         String?
+  submissionDate        DateTime?
+  revisionDeadline      DateTime?
+  acceptanceDate        DateTime?
+  publicationDate       DateTime?
+  doi                   String?
+  abstract              String?
+
+  reviews   ReviewerComment[]
+  createdAt DateTime          @default(now())
+  updatedAt DateTime          @updatedAt
+}
+
+model ReviewerComment {
+  id             String     @id @default(cuid())
+  manuscriptId   String
+  manuscript     Manuscript @relation(fields: [manuscriptId], references: [id], onDelete: Cascade)
+  reviewerNo     Int
+  comment        String
+  authorResponse String?
+  revisionMade   String?
+  pageNumber     String?
+  status         String     @default("Open") // Open | Addressed
+  createdAt      DateTime   @default(now())
+}
+
+// type: JOURNAL_ARTICLE | CONFERENCE_PAPER | BOOK | BOOK_CHAPTER | POLICY_PAPER | TECHNICAL_REPORT | TEACHING_CASE
+// indexing: SCOPUS | WOS | OTHER_INDEXED | NON_INDEXED
+model Publication {
+  id          String              @id @default(cuid())
+  title       String
+  type        String
+  indexing    String
+  journalName String?
+  year        Int?
+  doi         String?
+  citations   Int                 @default(0)
+  authors     PublicationAuthor[]
+  sdgLinks    SdgLink[]
+  createdAt   DateTime            @default(now())
+}
+
+model PublicationAuthor {
+  id            String      @id @default(cuid())
+  publicationId String
+  publication   Publication @relation(fields: [publicationId], references: [id], onDelete: Cascade)
+  userId        String
+  user          User        @relation(fields: [userId], references: [id])
+  authorOrder   Int         @default(1)
+
+  @@unique([publicationId, userId])
+}
+
+// ============================================================
+// GRANTS
+// ============================================================
+
+// status: IDEA | DRAFT | SUBMITTED | UNDER_EVALUATION | APPROVED | REJECTED | ACTIVE | COMPLETED
+model Grant {
+  id              String           @id @default(cuid())
+  title           String
+  fundingAgency   String
+  category        String?
+  amountRequested Float?
+  amountReceived  Float?
+  applicationDate DateTime?
+  status          String           @default("IDEA")
+  projectId       String?
+  project         ResearchProject? @relation(fields: [projectId], references: [id])
+  piId            String
+  pi              User             @relation("GrantPI", fields: [piId], references: [id])
+  durationMonths  Int?
+  deliverables    String?
+
+  members   GrantMember[]
+  createdAt DateTime      @default(now())
+  updatedAt DateTime      @updatedAt
+}
+
+model GrantMember {
+  id      String @id @default(cuid())
+  grantId String
+  grant   Grant  @relation(fields: [grantId], references: [id], onDelete: Cascade)
+  userId  String
+  user    User   @relation(fields: [userId], references: [id])
+  role    String @default("Co-Researcher")
+
+  @@unique([grantId, userId])
+}
+
+model GrantOpportunity {
+  id          String    @id @default(cuid())
+  title       String
+  agency      String
+  category    String?
+  keywords    String?
+  amount      Float?
+  deadline    DateTime?
+  description String?
+  createdAt   DateTime  @default(now())
+}
+
+// ============================================================
+// SUPERVISION
+// ============================================================
+
+// stage: RESEARCH_IDEA | PROPOSAL | LITERATURE_REVIEW | FRAMEWORK | METHODOLOGY | PROPOSAL_DEFENCE | ETHICS | DATA_COLLECTION | ANALYSIS | THESIS_DRAFT | PUBLICATION | VIVA | GRADUATION
+model Supervision {
+  id           String               @id @default(cuid())
+  supervisorId String
+  supervisor   User                 @relation("SupervisorLink", fields: [supervisorId], references: [id])
+  studentId    String
+  student      User                 @relation("StudentLink", fields: [studentId], references: [id])
+  programme    String? // PhD | Master
+  thesisTitle  String?
+  stage        String               @default("RESEARCH_IDEA")
+  comments     SupervisionComment[]
+  createdAt    DateTime             @default(now())
+  updatedAt    DateTime             @updatedAt
+
+  @@unique([supervisorId, studentId])
+}
+
+model SupervisionComment {
+  id            String      @id @default(cuid())
+  supervisionId String
+  supervision   Supervision @relation(fields: [supervisionId], references: [id], onDelete: Cascade)
+  comment       String
+  createdAt     DateTime    @default(now())
+}
+
+// ============================================================
+// COLLABORATION
+// ============================================================
+
+// status: PENDING | ACCEPTED | DECLINED
+model Collaboration {
+  id          String   @id @default(cuid())
+  requesterId String
+  requester   User     @relation("CollabRequester", fields: [requesterId], references: [id])
+  recipientId String
+  recipient   User     @relation("CollabRecipient", fields: [recipientId], references: [id])
+  topic       String?
+  message     String?
+  status      String   @default("PENDING")
+  createdAt   DateTime @default(now())
+}
+
+// ============================================================
+// IMPACT / SDG / IP / CONSULTANCY
+// ============================================================
+
+model ImpactRecord {
+  id          String           @id @default(cuid())
+  userId      String
+  user        User             @relation(fields: [userId], references: [id])
+  projectId   String?
+  project     ResearchProject? @relation(fields: [projectId], references: [id])
+  type        String // Citation, Policy, Industry Adoption, Community, Consultancy, Commercialisation, Patent, Media, Award
+  title       String
+  description String?
+  year        Int?
+  createdAt   DateTime         @default(now())
+}
+
+model SdgLink {
+  id            String           @id @default(cuid())
+  projectId     String?
+  project       ResearchProject? @relation(fields: [projectId], references: [id])
+  publicationId String?
+  publication   Publication?     @relation(fields: [publicationId], references: [id])
+  sdgNumber     Int // 1-17
+}
+
+model IntellectualProperty {
+  id         String    @id @default(cuid())
+  userId     String
+  user       User      @relation(fields: [userId], references: [id])
+  type       String // Patent, Copyright, Trademark, Industrial Design, Software
+  title      String
+  status     String    @default("IDEA") // IDEA | APPLICATION | PENDING | REGISTERED | COMMERCIALISED
+  filingDate DateTime?
+  regNumber  String?
+  createdAt  DateTime  @default(now())
+}
+
+model Consultancy {
+  id             String   @id @default(cuid())
+  userId         String
+  user           User     @relation(fields: [userId], references: [id])
+  projectTitle   String
+  organisation   String
+  industry       String?
+  value          Float?
+  durationMonths Int?
+  outcomes       String?
+  createdAt      DateTime @default(now())
+}
+
+// ============================================================
+// TASKS / NOTIFICATIONS / CALENDAR / AI / LOGS
+// ============================================================
+
+model TaskItem {
+  id        String    @id @default(cuid())
+  userId    String
+  user      User      @relation(fields: [userId], references: [id])
+  title     String
+  priority  Int       @default(2) // 1 highest
+  dueDate   DateTime?
+  completed Boolean   @default(false)
+  source    String? // module that generated it
+  createdAt DateTime  @default(now())
+}
+
+model Notification {
+  id        String   @id @default(cuid())
+  userId    String
+  user      User     @relation(fields: [userId], references: [id])
+  title     String
+  message   String
+  type      String   @default("INFO") // INFO | DEADLINE | JOURNAL_ALERT | MILESTONE
+  read      Boolean  @default(false)
+  createdAt DateTime @default(now())
+}
+
+model CalendarEvent {
+  id        String   @id @default(cuid())
+  userId    String
+  user      User     @relation(fields: [userId], references: [id])
+  title     String
+  type      String // Submission | Revision | Grant | Conference | Milestone | Meeting | DataCollection
+  eventDate DateTime
+  notes     String?
+  createdAt DateTime @default(now())
+}
+
+model AiInteraction {
+  id        String   @id @default(cuid())
+  userId    String
+  user      User     @relation(fields: [userId], references: [id])
+  module    String // IdeaLab, GapAnalyzer, JournalMatcher, ResearchMentor...
+  input     String
+  output    String
+  createdAt DateTime @default(now())
+}
+
+model SystemLog {
+  id        String   @id @default(cuid())
+  userId    String?
+  user      User?    @relation(fields: [userId], references: [id])
+  action    String
+  details   String?
+  createdAt DateTime @default(now())
+}
