@@ -42,7 +42,12 @@ const COUNT_FLAGS = [
   "counts_declarations",
 ];
 
-const norm = (s: string) => s.trim().toLowerCase().replace(/[^a-z0-9]+/g, "_").replace(/^_|_$/g, "");
+const norm = (s: string) =>
+  s
+    .trim()
+    .toLowerCase()
+    .replace(/[^a-z0-9]+/g, "_")
+    .replace(/^_|_$/g, "");
 
 /** Manual entry of a journal profile. Empty fields stay empty (null) so the report shows "Not provided". */
 export function ProfileForm({
@@ -76,7 +81,12 @@ export function ProfileForm({
   const text = (path: string, label: string, type = "text") => (
     <label>
       <span className="label">{label}</span>
-      <input className="input" type={type} value={get(path) ?? ""} onChange={(e) => set(path, e.target.value.trim() === "" ? null : e.target.value)} />
+      <input
+        className="input"
+        type={type}
+        value={get(path) ?? ""}
+        onChange={(e) => set(path, e.target.value.trim() === "" ? null : e.target.value)}
+      />
     </label>
   );
   const num = (path: string, label: string) => (
@@ -125,14 +135,26 @@ export function ProfileForm({
       <textarea
         className="input h-24"
         value={(get(path) ?? []).join("\n")}
-        onChange={(e) => set(path, e.target.value.split("\n").map((s) => s.trim()).filter(Boolean))}
+        onChange={(e) =>
+          set(
+            path,
+            e.target.value
+              .split("\n")
+              .map((s) => s.trim())
+              .filter(Boolean),
+          )
+        }
       />
     </label>
   );
   const longText = (path: string, label: string) => (
     <label className="md:col-span-2">
       <span className="label">{label}</span>
-      <textarea className="input h-28" value={get(path) ?? ""} onChange={(e) => set(path, e.target.value.trim() === "" ? null : e.target.value)} />
+      <textarea
+        className="input h-28"
+        value={get(path) ?? ""}
+        onChange={(e) => set(path, e.target.value.trim() === "" ? null : e.target.value)}
+      />
     </label>
   );
 

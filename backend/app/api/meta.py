@@ -7,7 +7,7 @@ from typing import Any
 from fastapi import APIRouter
 
 from app.ai.providers import ai_status
-from app.checks.registry import LATER_MODULES, REFERENCE_STEPS, RULE_MODULES
+from app.checks.registry import AI_STEPS, LATER_MODULES, REFERENCE_STEPS, RULE_MODULES
 from app.core.config import get_settings
 from app.core.i18n import available_locales, t
 from app.core.yaml_config import load_config
@@ -58,6 +58,7 @@ def meta(lang: str = "en") -> dict[str, Any]:
         ],
         "modules": [{"code": m.code, "name": t(f"modules.{m.code}", lang), "phase": 1} for m in RULE_MODULES]
         + [{"code": c, "name": t(f"modules.{c}", lang), "phase": 3} for c in REFERENCE_STEPS]
+        + [{"code": c, "name": t(f"modules.{c}", lang), "phase": 4} for c in AI_STEPS]
         + [{"code": c, "name": t(f"modules.{c}", lang), "phase": ph} for c, ph in LATER_MODULES],
         "max_journals_per_run": settings.max_journals_per_run,
         "max_upload_mb": settings.max_upload_mb,

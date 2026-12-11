@@ -132,9 +132,7 @@ export function ReferenceVerificationPanel({ data }: { data: ReferenceVerificati
   }
   const serious = (data.retractions.retracted ?? 0) + (data.retractions.expression_of_concern ?? 0);
   const withNotices = data.rows.filter((r) => r.retraction).length;
-  const rows = data.rows.filter((r) =>
-    filter === "all" ? true : filter === "notices" ? r.retraction !== null : r.status === filter,
-  );
+  const rows = data.rows.filter((r) => (filter === "all" ? true : filter === "notices" ? r.retraction !== null : r.status === filter));
   const button = (key: Filter, label: string, count: number) => (
     <button
       key={key}

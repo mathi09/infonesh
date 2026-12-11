@@ -29,6 +29,9 @@ CONFIG_FILES = [
     "indexing_lists.yaml",
     "comparison.yaml",
     "references.yaml",
+    "ai_review.yaml",
+    "rubrics.yaml",
+    "method_checklists.yaml",
 ]
 
 

@@ -14,16 +14,22 @@ weights:
 deductions: {Critical: 25, Major: 10, Minor: 3, Suggestion: 0}
 certainty_factor: {Confirmed: 1.0, Check: 0.5, Unverified: 0.0}
 max_counted_per_rule_code: 3
-# scored = included in overall; partial = shown but not in overall yet; not_available = later phase
+# scored = included in overall; partial = shown but not in overall; not_available = not built
 category_status:
   journal_compliance: scored
   structure_formatting: scored
   references_citations: scored
   writing_quality: scored
   integrity_ethics: scored
-  methodology_analysis: partial
-  theory_argument: not_available
-  journal_fit: not_available
+  methodology_analysis: scored
+  theory_argument: scored
+  journal_fit: scored
+# A category that depends on AI modules. When none of the listed modules ran (no AI provider, a failure, the
+# module does not apply), the category takes the status given in `if_not_run` and is left out of the overall score.
+category_requires:
+  theory_argument: {modules: [C2, C3, C4, C7, C8, C9, C11], if_not_run: not_checked}
+  methodology_analysis: {modules: [C5, C6], if_not_run: partial}
+  journal_fit: {modules: [C10], if_not_run: not_checked}
 
 # Category of each rule code (longest matching prefix wins)
 rule_categories:
@@ -49,6 +55,19 @@ rule_categories:
   A14: integrity_ethics
   B2: references_citations
   B3: integrity_ethics
+  # Phase 4: AI modules (evidence type AI). C13 (simulated review) gives reports, not issues.
+  C1: writing_quality
+  C2: theory_argument
+  C3: theory_argument
+  C4: theory_argument
+  C5: methodology_analysis
+  C6: methodology_analysis
+  C7: theory_argument
+  C8: theory_argument
+  C9: theory_argument
+  C10: journal_fit
+  C11: theory_argument
+  C12: writing_quality
 
 # Severity of each rule code (longest matching prefix wins). Critical items appear in "Fix before submitting".
 severities:
@@ -58,6 +77,7 @@ severities:
   A01.expected_section_missing: Minor
   A01.low_confidence: Minor
   A01.no_heading_styles: Suggestion
+  A01.ai_headings: Suggestion
   A02.total_over_max: Critical
   A02.total_under_min: Major
   A02.abstract_over_max: Major
@@ -130,3 +150,5 @@ severities:
   B2.doi_missing: Minor
   B3.retracted: Major
   B3.expression_of_concern: Minor
+  # AI findings (C1 to C12) carry the severity the model gave (Major, Minor or Suggestion), capped by
+  # severity_ceiling in ai_review.yaml, so they have no entry here.

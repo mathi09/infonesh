@@ -12,7 +12,7 @@ from sqlalchemy.orm import Session
 
 from app.analysis.compliance import evaluate_compliance
 from app.api.deps import api_error, current_user
-from app.checks.registry import LATER_MODULES, REFERENCE_STEPS, RULE_MODULES
+from app.checks.registry import AI_STEPS, LATER_MODULES, REFERENCE_STEPS, RULE_MODULES
 from app.core.config import get_settings
 from app.core.i18n import available_locales, t
 from app.core.yaml_config import load_config
@@ -152,6 +152,8 @@ def _create_run(
     for m in RULE_MODULES:
         db.add(ModuleProgress(run_id=run.id, module_code=m.code, status="queued"))
     for code in REFERENCE_STEPS:
+        db.add(ModuleProgress(run_id=run.id, module_code=code, status="queued"))
+    for code in AI_STEPS:
         db.add(ModuleProgress(run_id=run.id, module_code=code, status="queued"))
     for code, _phase in LATER_MODULES:
         db.add(ModuleProgress(run_id=run.id, module_code=code, status="not_available"))

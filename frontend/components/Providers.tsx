@@ -11,7 +11,10 @@ function MetaProvider({ children }: { children: ReactNode }) {
   const { locale } = useI18n();
   const [meta, setMeta] = useState<Meta | null>(null);
   useEffect(() => {
-    api.get<Meta>(`/api/meta?lang=${locale}`).then(setMeta).catch(() => setMeta(null));
+    api
+      .get<Meta>(`/api/meta?lang=${locale}`)
+      .then(setMeta)
+      .catch(() => setMeta(null));
   }, [locale]);
   return <MetaCtx.Provider value={meta}>{children}</MetaCtx.Provider>;
 }

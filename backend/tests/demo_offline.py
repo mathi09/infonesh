@@ -6,7 +6,8 @@ For screenshots and walkthroughs without touching live websites or an AI service
 
 Every page the connector "fetches" is a saved copy from tests/fixtures/connector (see SOURCES.md there), and every
 Crossref and OpenAlex answer is a saved copy from tests/fixtures/refs. The AI answers come from simple rules that copy
-sentences from those pages. Nothing is sent over the network. The contact email is a reserved example.org address and
+sentences from those pages; the content review answers come from tests/ai_fakes.py, which copies sentences from the
+manuscript. Nothing is sent over the network. The contact email is a reserved example.org address and
 never leaves the process. Do not use this for real reviews.
 """
 
@@ -123,6 +124,22 @@ def main() -> None:
 
     refs_web = FakeBibliographicWeb()  # saved Crossref and OpenAlex answers (tests/fixtures/refs)
     reference_stage.PoliteClient = lambda config=None, **_k: make_refs_client(refs_web, config or load_config())  # type: ignore[assignment,misc]
+    # The content review (C1 to C13) and the A1 heading fallback use the scripted stand-in from tests/ai_fakes.py.
+    import app.api.meta as meta_api
+    import app.workers.ai_stage as ai_stage
+    import app.workers.structure_stage as structure_stage
+    from tests.ai_fakes import FakeAIProvider
+
+    review_ai = FakeAIProvider(name="demo", model="scripted stand-in (offline demo)",
+                               label="Offline demo finding (not a real review)")  # fmt: skip
+    ai_stage.get_provider = lambda: review_ai  # type: ignore[assignment]
+    structure_stage.get_provider = lambda: review_ai  # type: ignore[assignment]
+    meta_api.ai_status = lambda _s=None: {  # type: ignore[assignment]
+        "available": True,
+        "provider": "demo",
+        "model": "scripted stand-in (offline demo)",
+        "reason": None,
+    }
     journals_api.ai_status = lambda _s=None: {  # type: ignore[assignment]
         "available": True,
         "provider": "demo",

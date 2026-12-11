@@ -89,7 +89,9 @@ def detect_structure(ms: Manuscript, cfg: dict[str, Any], overrides: list[dict[s
     hd = HeadingDictionary(cfg)
     body = [p for p in ms.paragraphs if p.part in ("body", "table")]
     body_end = (max(p.index for p in body) + 1) if body else 0
-    forced = {int(o["par_index"]): o["kind"] for o in (overrides or []) if "par_index" in o}
+    # A user's correction wins over an AI label (A1 fallback) for the same paragraph.
+    ordered = sorted((o for o in overrides or [] if "par_index" in o), key=lambda o: o.get("by", "user") == "user")
+    forced = {int(o["par_index"]): (o["kind"], o.get("by", "user")) for o in ordered}
 
     cands: list[_Candidate] = []
     title_par: int | None = None
@@ -98,9 +100,9 @@ def detect_structure(ms: Manuscript, cfg: dict[str, Any], overrides: list[dict[s
             continue
         text = p.text.strip()
         if p.index in forced:
-            kind = forced[p.index]
+            kind, by = forced[p.index]
             if kind != "none":
-                cands.append(_Candidate(p.index, 1, kind, text, 1.0, "user"))
+                cands.append(_Candidate(p.index, 1, kind, text, 1.0 if by == "user" else 0.75, by))
             continue
         if p.heading_level == 0:
             title_par = title_par if title_par is not None else p.index

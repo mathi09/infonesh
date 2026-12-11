@@ -1,0 +1,320 @@
+# Rubrics for the AI review modules C1 to C13 (Section 5 C). Editable by the Master Admin.
+#
+# For each module:
+#   name        label in English (en) and Bahasa Melayu (ms)
+#   applies_to  article types the module runs for ("all", or a list)
+#   text        what the model receives: "full" (whole manuscript, references left out) or a list of section kinds
+#   criteria    id, weight and the guiding question in both languages. `article_types` limits a criterion.
+#               A finding's score deduction is multiplied by its criterion's weight.
+#
+# Article types: quantitative, qualitative, mixed_methods, conceptual, systematic_review, bibliometric, case_study
+
+C1:
+  name: {en: Title, ms: Tajuk}
+  applies_to: all
+  text: [title, abstract, keywords]
+  criteria:
+    - id: accuracy
+      weight: 1.0
+      en: Does the title describe what the study actually did and found, without claiming more?
+      ms: Adakah tajuk menggambarkan apa yang sebenarnya dikaji dan ditemui, tanpa mendakwa lebih daripada itu?
+    - id: specificity
+      weight: 1.0
+      en: Is the title specific rather than generic, so a reader can tell this study apart from similar ones?
+      ms: Adakah tajuk khusus dan bukan umum, supaya pembaca dapat membezakan kajian ini daripada kajian lain yang serupa?
+    - id: constructs_context
+      weight: 1.0
+      en: Does the title name the key constructs (or phenomenon) and the context, such as country, sector or population?
+      ms: Adakah tajuk menyebut konstruk utama (atau fenomena) dan konteks kajian, seperti negara, sektor atau populasi?
+    - id: length
+      weight: 0.5
+      en: Is the title of a reasonable length, without filler words or abbreviations a reader may not know?
+      ms: Adakah panjang tajuk munasabah, tanpa perkataan pengisi atau singkatan yang mungkin tidak difahami pembaca?
+
+C2:
+  name: {en: Abstract, ms: Abstrak}
+  applies_to: all
+  text: [abstract, results, discussion, conclusion]
+  criteria:
+    - id: purpose
+      weight: 1.0
+      en: Does the abstract state the purpose or research question?
+      ms: Adakah abstrak menyatakan tujuan atau persoalan kajian?
+    - id: method_sample
+      weight: 1.0
+      en: Does it state the design, method, sample and context?
+      ms: Adakah abstrak menyatakan reka bentuk, kaedah, sampel dan konteks kajian?
+    - id: findings
+      weight: 1.0
+      en: Does it report the key findings specifically, not only that "results are discussed"?
+      ms: Adakah abstrak melaporkan dapatan utama secara khusus, bukan sekadar menyatakan bahawa "dapatan dibincangkan"?
+    - id: originality_implications
+      weight: 1.0
+      en: Does it state the originality and the implications?
+      ms: Adakah abstrak menyatakan keaslian dan implikasi kajian?
+    - id: no_citations
+      weight: 0.5
+      en: Is the abstract free of citations?
+      ms: Adakah abstrak bebas daripada sitasi?
+    - id: supported_claims
+      weight: 1.5
+      en: Is every claim in the abstract supported by the results, discussion or conclusion of the paper?
+      ms: Adakah setiap dakwaan dalam abstrak disokong oleh dapatan, perbincangan atau kesimpulan kertas ini?
+
+C3:
+  name: {en: Introduction, ms: Pengenalan}
+  applies_to: all
+  text: [introduction]
+  criteria:
+    - id: background
+      weight: 0.5
+      en: Does the introduction give enough background to place the study?
+      ms: Adakah pengenalan memberikan latar belakang yang mencukupi untuk meletakkan kajian ini dalam konteksnya?
+    - id: problem_statement
+      weight: 1.0
+      en: Is there a clear problem statement, supported by evidence rather than assertion?
+      ms: Adakah terdapat penyataan masalah yang jelas, disokong oleh bukti dan bukan sekadar dakwaan?
+    - id: research_gap
+      weight: 1.5
+      en: Is the research gap clear, and of which kind (empirical, theoretical, contextual or methodological)? Is it shown with reference to prior studies?
+      ms: Adakah jurang kajian jelas, dan apakah jenisnya (empirikal, teoretikal, kontekstual atau metodologi)? Adakah ia ditunjukkan dengan merujuk kajian lepas?
+    - id: questions_objectives
+      weight: 1.0
+      en: Are the research questions or objectives stated explicitly?
+      ms: Adakah persoalan atau objektif kajian dinyatakan dengan jelas?
+    - id: contribution_statement
+      weight: 1.0
+      en: Is there a contribution statement?
+      ms: Adakah terdapat penyataan sumbangan kajian?
+    - id: outline
+      weight: 0.3
+      en: Does the introduction end with an outline of the paper (if the journal or field expects one)?
+      ms: Adakah pengenalan diakhiri dengan gambaran keseluruhan struktur kertas (jika dijangka oleh jurnal atau bidang)?
+
+C4:
+  name: {en: Literature review and theory, ms: Sorotan literatur dan teori}
+  applies_to: all
+  text: [introduction, literature_review]
+  criteria:
+    - id: synthesis
+      weight: 1.0
+      en: Does the review synthesise studies around themes or arguments, rather than listing them one by one?
+      ms: Adakah sorotan mensintesis kajian mengikut tema atau hujah, dan bukan menyenaraikannya satu demi satu?
+    - id: theory_explained
+      weight: 1.0
+      en: Is the underpinning theory (for example TAM, UTAUT/UTAUT2, TOE, DOI, TPB, RBV or institutional theory) explained?
+      ms: Adakah teori asas (contohnya TAM, UTAUT/UTAUT2, TOE, DOI, TPB, RBV atau teori institusi) diterangkan?
+    - id: theory_used
+      weight: 1.5
+      en: Is the theory actually used to derive the constructs and relationships, not only named?
+      ms: Adakah teori tersebut benar-benar digunakan untuk menerbitkan konstruk dan hubungan, bukan sekadar disebut?
+    - id: hypothesis_support
+      weight: 1.5
+      en: Is each hypothesis or proposition supported by an argument and by citations?
+      ms: Adakah setiap hipotesis atau proposisi disokong oleh hujah dan sitasi?
+    - id: model_matches_hypotheses
+      weight: 1.0
+      en: Does the research model (or framework) match the hypotheses or propositions?
+      ms: Adakah model kajian (atau kerangka) sepadan dengan hipotesis atau proposisi?
+      article_types: [quantitative, mixed_methods, conceptual]
+
+C5:
+  name: {en: Methodology, ms: Metodologi}
+  applies_to: [quantitative, qualitative, mixed_methods, systematic_review, bibliometric, case_study]
+  text: [methodology, results]
+  criteria:
+    - id: alignment
+      weight: 1.5
+      en: Do the research questions, the design and the analysis fit each other?
+      ms: Adakah persoalan kajian, reka bentuk dan analisis selari antara satu sama lain?
+    - id: population_sampling
+      weight: 1.0
+      en: Are the population, the sampling technique and the sample size justification (for example G*Power or Krejcie and Morgan) given?
+      ms: Adakah populasi, teknik persampelan dan justifikasi saiz sampel (contohnya G*Power atau Krejcie dan Morgan) dinyatakan?
+      article_types: [quantitative, mixed_methods]
+    - id: participants
+      weight: 1.0
+      en: Is it clear who the participants are, how they were chosen and why that number is enough?
+      ms: Adakah jelas siapa peserta kajian, bagaimana mereka dipilih dan mengapa bilangan itu mencukupi?
+      article_types: [qualitative, case_study]
+    - id: instrument
+      weight: 1.0
+      en: Are the instrument sources and any adaptation described, with a pilot test?
+      ms: Adakah sumber instrumen dan sebarang adaptasi diterangkan, berserta ujian rintis?
+      article_types: [quantitative, mixed_methods]
+    - id: data_collection
+      weight: 1.0
+      en: Is the data collection procedure described (when, how, response handling)?
+      ms: Adakah prosedur pengumpulan data diterangkan (bila, bagaimana, pengendalian respons)?
+    - id: ethics
+      weight: 1.0
+      en: Is ethics approval or informed consent described when people took part?
+      ms: Adakah kelulusan etika atau persetujuan termaklum diterangkan apabila manusia terlibat?
+      article_types: [quantitative, qualitative, mixed_methods, case_study]
+    - id: common_method_bias
+      weight: 1.0
+      en: Is common method bias treated (procedural and statistical remedies)?
+      ms: Adakah bias kaedah biasa ditangani (langkah prosedur dan statistik)?
+      article_types: [quantitative, mixed_methods]
+    - id: method_checklist
+      weight: 1.0
+      en: Is every item of the method checklist below reported, with values that meet the thresholds?
+      ms: Adakah setiap item dalam senarai semak kaedah di bawah dilaporkan, dengan nilai yang memenuhi ambang?
+
+C6:
+  name: {en: Results, ms: Dapatan}
+  applies_to: [quantitative, qualitative, mixed_methods, systematic_review, bibliometric, case_study]
+  text: [results, methodology]
+  criteria:
+    - id: complete_reporting
+      weight: 1.5
+      en: Is the reporting complete for the method used (see the method checklist below)?
+      ms: Adakah pelaporan lengkap bagi kaedah yang digunakan (rujuk senarai semak kaedah di bawah)?
+    - id: hypothesis_decisions
+      weight: 1.0
+      en: Is there a decision (supported or not supported) for every hypothesis, with the statistics behind it?
+      ms: Adakah terdapat keputusan (disokong atau tidak disokong) bagi setiap hipotesis, berserta statistik yang menyokongnya?
+      article_types: [quantitative, mixed_methods]
+    - id: themes_evidence
+      weight: 1.0
+      en: Is each theme supported with participant quotations or other evidence?
+      ms: Adakah setiap tema disokong dengan petikan peserta atau bukti lain?
+      article_types: [qualitative, mixed_methods, case_study]
+    - id: tables_text_agree
+      weight: 1.0
+      en: Do the tables and the text agree?
+      ms: Adakah jadual dan teks selari?
+
+C7:
+  name: {en: Discussion, ms: Perbincangan}
+  applies_to: all
+  text: [discussion, implications, limitations, results]
+  criteria:
+    - id: interpretation_prior
+      weight: 1.5
+      en: Is each finding interpreted against prior studies (agreeing or disagreeing)?
+      ms: Adakah setiap dapatan ditafsirkan berbanding kajian lepas (selari atau bercanggah)?
+    - id: unexpected_results
+      weight: 1.0
+      en: Are unexpected or non-significant results explained?
+      ms: Adakah dapatan yang tidak dijangka atau tidak signifikan diterangkan?
+    - id: not_repetition
+      weight: 1.0
+      en: Does the discussion interpret rather than repeat the results?
+      ms: Adakah perbincangan mentafsir dapatan dan bukan mengulanginya?
+    - id: theoretical_implications
+      weight: 1.0
+      en: Are the theoretical implications stated?
+      ms: Adakah implikasi teori dinyatakan?
+    - id: practical_implications
+      weight: 1.0
+      en: Are practical or policy implications stated, including the Malaysian context where relevant?
+      ms: Adakah implikasi praktikal atau dasar dinyatakan, termasuk konteks Malaysia jika berkaitan?
+    - id: limitations
+      weight: 0.7
+      en: Are the limitations stated honestly?
+      ms: Adakah batasan kajian dinyatakan secara jujur?
+    - id: future_research
+      weight: 0.5
+      en: Are directions for future research given?
+      ms: Adakah cadangan kajian masa depan diberikan?
+
+C8:
+  name: {en: Conclusion, ms: Kesimpulan}
+  applies_to: all
+  text: [conclusion, introduction]
+  criteria:
+    - id: answers_questions
+      weight: 1.5
+      en: Does the conclusion answer the research questions or meet the objectives stated in the introduction?
+      ms: Adakah kesimpulan menjawab persoalan kajian atau mencapai objektif yang dinyatakan dalam pengenalan?
+    - id: no_new_findings
+      weight: 1.0
+      en: Does the conclusion avoid introducing findings or claims not reported earlier?
+      ms: Adakah kesimpulan mengelak daripada memperkenalkan dapatan atau dakwaan yang tidak dilaporkan sebelum ini?
+
+C9:
+  name: {en: Golden Thread alignment, ms: Penjajaran Benang Emas}
+  applies_to: all
+  text: full
+  criteria:
+    - id: broken_link
+      weight: 1.5
+      en: Is every link in the chain problem, gap, research question, objective, hypothesis or proposition, method, result, discussion and conclusion present and consistent?
+      ms: Adakah setiap pautan dalam rantaian masalah, jurang, persoalan kajian, objektif, hipotesis atau proposisi, kaedah, dapatan, perbincangan dan kesimpulan wujud dan konsisten?
+    - id: missing_element
+      weight: 1.0
+      en: Is any element of the chain missing for a research question or objective?
+      ms: Adakah mana-mana elemen rantaian tiada bagi sesuatu persoalan atau objektif kajian?
+
+C10:
+  name: {en: Journal fit, ms: Kesesuaian jurnal}
+  applies_to: all
+  text: [title, abstract, keywords, introduction, conclusion]
+  criteria:
+    - id: scope_fit
+      weight: 1.0
+      en: How well does the manuscript match the journal's aims and scope? Which scope phrases does it match, and where does it fall outside?
+      ms: Sejauh mana manuskrip sepadan dengan matlamat dan skop jurnal? Frasa skop manakah yang sepadan, dan di manakah ia terkeluar?
+
+C11:
+  name: {en: Contribution clarity, ms: Kejelasan sumbangan}
+  applies_to: all
+  text: full
+  criteria:
+    - id: explicit_contribution
+      weight: 1.5
+      en: Is the contribution stated explicitly (what is new, for whom)?
+      ms: Adakah sumbangan dinyatakan secara jelas (apa yang baharu, dan untuk siapa)?
+    - id: beyond_context
+      weight: 1.5
+      en: Does the contribution go beyond "the study is set in Malaysia" (or another new context), for example by extending or testing theory?
+      ms: Adakah sumbangan melangkaui "kajian ini dijalankan di Malaysia" (atau konteks baharu lain), contohnya dengan memperluas atau menguji teori?
+
+C12:
+  name: {en: Language and academic writing, ms: Bahasa dan penulisan akademik}
+  applies_to: all
+  text: full
+  criteria:
+    - id: clarity
+      weight: 0.7
+      en: Are sentences clear and unambiguous?
+      ms: Adakah ayat jelas dan tidak mengelirukan?
+    - id: grammar
+      weight: 0.7
+      en: Are there grammar errors?
+      ms: Adakah terdapat kesalahan tatabahasa?
+    - id: tense
+      weight: 0.5
+      en: Is tense used consistently (for example past tense for what was done)?
+      ms: Adakah kala digunakan secara konsisten (contohnya kala lampau untuk perkara yang telah dilakukan)?
+    - id: hedging
+      weight: 0.5
+      en: Are claims hedged appropriately, neither overstated nor overly tentative?
+      ms: Adakah dakwaan dinyatakan dengan berhati-hati secara wajar, tidak berlebihan dan tidak terlalu ragu-ragu?
+    - id: coherence
+      weight: 0.5
+      en: Do paragraphs hold together, with clear links between sentences?
+      ms: Adakah perenggan padu, dengan kaitan yang jelas antara ayat?
+    - id: informal
+      weight: 0.3
+      en: Is any wording informal for an academic journal?
+      ms: Adakah terdapat perkataan yang tidak formal untuk jurnal akademik?
+
+C13:
+  name: {en: Simulated peer review, ms: Simulasi penilaian rakan sebaya}
+  applies_to: all
+  text: full
+  criteria:
+    - id: editor
+      weight: 0
+      en: Editor desk screen. Desk-reject risk (Low, Medium or High) with reasons.
+      ms: Saringan awal editor. Risiko penolakan awal (Rendah, Sederhana atau Tinggi) berserta sebab.
+    - id: reviewer_1
+      weight: 0
+      en: Reviewer 1, theory and contribution. Major and minor comments.
+      ms: Penilai 1, teori dan sumbangan. Komen utama dan komen kecil.
+    - id: reviewer_2
+      weight: 0
+      en: Reviewer 2, method and analysis. Major and minor comments.
+      ms: Penilai 2, kaedah dan analisis. Komen utama dan komen kecil.

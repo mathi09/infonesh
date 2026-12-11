@@ -2,12 +2,13 @@
 
 A web system that reviews an unpublished journal manuscript before the author submits it. The author picks one or more target journals and gets a separate Readiness Report for each one.
 
-**Status: Phase 3 of 7.**
+**Status: Phase 4 of 7.**
 - Phase 1: rule-based checks A1 to A14, manual journal profiles, scoring for the rule-based categories, a report page and JSON export. See [docs/phase-1.md](docs/phase-1.md).
 - Phase 2: the Journal Connector. Journal search by title or ISSN, guideline retrieval from DOAJ, publisher adapters and a crawler, a manual route for sites that block automated access, requirement extraction with source sentence and confidence, indexing and legitimacy checks, change tracking, and a comparison table across journals. See [docs/phase-2.md](docs/phase-2.md).
 - Phase 3: reference verification. Reference parsing, lookups in Crossref and OpenAlex with a local cache, the retraction check, reference statistics with charts, and basic PDF input. See [docs/phase-3.md](docs/phase-3.md).
+- Phase 4: AI review. Modules C1 to C13 with quote verification, the Golden Thread alignment matrix, journal fit in the comparison, simulated peer review, token and cost logging, and monthly AI limits per user. See [docs/phase-4.md](docs/phase-4.md).
 
-AI review, Word exports, sign-in and production deployment come in later phases.
+Word exports, version comparison, sign-in and production deployment come in later phases.
 
 This system is not a plagiarism checker and not an AI-text detector. Similarity checking requires iThenticate or Turnitin.
 
@@ -97,13 +98,24 @@ Then set `GROBID_URL=http://localhost:8070`.
 
 Thresholds, cache days and the retraction notice types are in `backend/config/references.yaml`.
 
+## AI review settings
+
+In `backend/.env`:
+
+- `AI_PROVIDER` (`anthropic`; `openai` and `gemini` are stubs that report "Not available yet"), `AI_MODEL` and `ANTHROPIC_API_KEY`.
+- `AI_MAX_TOKENS`, `AI_TIMEOUT_SECONDS` and `AI_EFFORT`. `AI_TEMPERATURE` is kept for providers that accept it. Current Claude models do not accept it, so it is not sent to them.
+- `AI_FALLBACKS=default` lets Anthropic retry a declined request on another model. Leave it empty to switch this off.
+- `AI_PRICE_INPUT_PER_MTOK_USD`, `AI_PRICE_OUTPUT_PER_MTOK_USD` and the two cache prices. Without them, token counts are logged but the cost shows as not available, and monthly limits cannot be measured.
+
+Without a key the review still runs: rule checks and reference checks are reported, and the AI modules show "Not checked". Quote matching, severity and text limits are in `backend/config/ai_review.yaml`; rubrics in `rubrics.yaml`; method checklists in `method_checklists.yaml`.
+
 ## Offline demo
 
 ```bash
 make demo
 ```
 
-starts the API on port 8000 with saved copies of journal pages, saved Crossref and OpenAlex answers, and a rule-based stand-in for the AI. Nothing is sent over the network. Start `make web` in a second terminal. Use it to try the screens, not for real reviews.
+starts the API on port 8000 with saved copies of journal pages, saved Crossref and OpenAlex answers, and a scripted stand-in for the AI (its findings are placeholders, not a real review). Nothing is sent over the network. Start `make web` in a second terminal. Use it to try the screens, not for real reviews.
 
 ## With PostgreSQL and a background worker
 
@@ -148,7 +160,8 @@ backend/
   app/workers      review pipeline, Celery tasks, retention purge
   config/          YAML: headings, phrase lists, declarations, scoring, thresholds, publishers,
                    connector limits, indexing list columns, publisher templates, comparison effort
-  prompts/         AI prompt templates, one versioned file each (requirement_extraction/v1.md, reference_parsing/v1.md)
+  prompts/         AI prompt templates, one versioned folder per prompt (c01_title/v1.md ... c13_simulated_review/v1.md,
+                   ai_common/v1.md, a01_structure/v1.md, requirement_extraction/v1.md, reference_parsing/v1.md)
   alembic/         database migrations
   tests/           pytest suite, fixture builder, journal profiles, detection report
 frontend/          Next.js (TypeScript, Tailwind) web interface
@@ -173,7 +186,9 @@ No code changes are needed. A test checks that every language file has the same 
 
 ## Confidentiality
 
-Uploaded manuscripts, parsed text, issue quotes and file names are encrypted at rest (AES-256-GCM). Manuscripts are deleted automatically after `RETENTION_DAYS` (default 30), and **My manuscripts** has a **Delete now** button for each one. Up to Phase 3 the manuscript's main text never leaves the server. What is sent:
+Uploaded manuscripts, parsed text, issue quotes and file names are encrypted at rest (AES-256-GCM). Manuscripts are deleted automatically after `RETENTION_DAYS` (default 30), and **My manuscripts** has a **Delete now** button for each one. What is sent:
+
+- The AI provider receives the manuscript text (without the reference list) for the AI review, when a provider is set. The New Review page says so before each run.
 
 - Crossref and OpenAlex receive only reference metadata (author, year, title, source, DOI).
 - The AI provider receives the text of public journal guideline pages and, when the rules cannot read a reference entry well, that entry.

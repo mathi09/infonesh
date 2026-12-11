@@ -4,6 +4,7 @@ from __future__ import annotations
 
 from datetime import date
 from enum import Enum
+from typing import Any
 
 from pydantic import BaseModel, ConfigDict, Field
 
@@ -42,4 +43,6 @@ class CheckSettings(BaseModel):
     prior_papers: list[PriorPaperText] = Field(default_factory=list)
     # B2 to B4 results, computed once per run before the checks. None: verification was not run for this review.
     reference_verification: ReferenceVerification | None = None
+    # Phase 4: the AI provider for the C modules' run() interface; None when AI is not configured.
+    ai_provider: Any = None
     config: ConfigBundle

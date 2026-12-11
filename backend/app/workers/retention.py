@@ -43,6 +43,15 @@ def purge_manuscript(db: Session, rec: ManuscriptRecord) -> None:
             .where(ReviewRun.id.in_(run_ids))
             .values(author_names=None, reference_checks=None, content_purged=True)
         )
+        # AI output quotes and paraphrases the manuscript: keep only labels that carry no manuscript text.
+        for run in db.scalars(select(ReviewRun).where(ReviewRun.id.in_(run_ids))):
+            if run.ai_review:
+                keep = ("available", "reason", "provider", "model", "modules", "unlocated_quote_mode")
+                run.ai_review = {k: run.ai_review.get(k) for k in keep if k in run.ai_review}
+        for tg in db.scalars(select(RunTarget).where(RunTarget.run_id.in_(run_ids))):
+            if tg.journal_fit:
+                keep = ("status", "reason", "fit", "journal_name", "scope_phrases_matched", "scope_source")
+                tg.journal_fit = {k: tg.journal_fit.get(k) for k in keep if k in tg.journal_fit}
     db.commit()
 
 

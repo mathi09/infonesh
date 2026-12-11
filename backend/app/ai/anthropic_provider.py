@@ -6,6 +6,8 @@
 - Sampling temperature is not sent: current Claude models and the API version this SDK sends reject it.
 - A server-side refusal fallback is requested unless AI_FALLBACKS is empty.
 - The key and base URL are passed explicitly, so the SDK never picks up other credentials on the machine.
+- A `cached_prefix` (shared rules and manuscript text, the same for several modules of one run) is sent as the first
+  system block with `cache_control`, so later modules read it from Anthropic's prompt cache.
 """
 
 from __future__ import annotations
@@ -46,11 +48,17 @@ class AnthropicProvider:
         self.settings = settings
         self.model = settings.ai_model
 
-    def _request(self, system: str, user: str, schema: type[T]) -> Any:
+    def _request(self, system: str, user: str, schema: type[T], cached_prefix: str | None = None) -> Any:
+        system_param: Any = system
+        if cached_prefix:
+            system_param = [
+                {"type": "text", "text": cached_prefix, "cache_control": {"type": "ephemeral"}},
+                {"type": "text", "text": system},
+            ]
         kwargs: dict[str, Any] = {
             "model": self.model,
             "max_tokens": self.settings.ai_max_tokens,
-            "system": system,
+            "system": system_param,
             "messages": [{"role": "user", "content": user}],
             "output_format": schema,
         }
@@ -60,13 +68,13 @@ class AnthropicProvider:
             return self.client.beta.messages.parse(betas=[FALLBACK_BETA], fallbacks=self.settings.ai_fallbacks, **kwargs)
         return self.client.messages.parse(**kwargs)
 
-    def complete_json(self, system: str, user: str, schema: type[T]) -> AIResult[T]:
+    def complete_json(self, system: str, user: str, schema: type[T], cached_prefix: str | None = None) -> AIResult[T]:
         import anthropic
 
-        tokens_in = tokens_out = 0
+        tokens_in = tokens_out = cache_read = cache_write = 0
         for attempt in (1, 2):
             try:
-                response = self._request(system, user, schema)
+                response = self._request(system, user, schema, cached_prefix)
             except anthropic.AuthenticationError as exc:
                 raise AIUnavailable("ai.auth_failed", str(exc)) from exc
             except anthropic.PermissionDeniedError as exc:
@@ -90,6 +98,8 @@ class AnthropicProvider:
             usage = getattr(response, "usage", None)
             tokens_in += int(getattr(usage, "input_tokens", 0) or 0)
             tokens_out += int(getattr(usage, "output_tokens", 0) or 0)
+            cache_read += int(getattr(usage, "cache_read_input_tokens", 0) or 0)
+            cache_write += int(getattr(usage, "cache_creation_input_tokens", 0) or 0)
             if response.stop_reason == "refusal":
                 raise AIRefused("ai.refused")
             if response.stop_reason == "max_tokens":
@@ -108,5 +118,7 @@ class AnthropicProvider:
                 if attempt == 2:
                     raise AIInvalidOutput("ai.invalid_output") from None
                 continue
-            return AIResult(data, str(getattr(response, "model", self.model)), tokens_in, tokens_out, attempt)
+            return AIResult(
+                data, str(getattr(response, "model", self.model)), tokens_in, tokens_out, attempt, cache_read, cache_write
+            )
         raise AIInvalidOutput("ai.invalid_output")

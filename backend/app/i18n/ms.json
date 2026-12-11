@@ -118,7 +118,8 @@
   "category_status": {
     "scored": "Diberi skor",
     "partial": "Disemak sebahagian, belum diberi skor",
-    "not_available": "Belum tersedia"
+    "not_available": "Belum tersedia",
+    "not_checked": "Tidak disemak (memerlukan semakan AI)"
   },
   "severity": {
     "Critical": "Kritikal",
@@ -203,7 +204,8 @@
     "done": "Selesai",
     "failed": "Gagal",
     "not_available": "Belum tersedia",
-    "not_checked": "Tidak disemak"
+    "not_checked": "Tidak disemak",
+    "not_applicable": "Tidak berkenaan"
   },
   "article_types": {
     "quantitative": "Empirikal kuantitatif",
@@ -239,11 +241,11 @@
       "manual": "Dimasukkan secara manual oleh pengguna",
       "mixed": "Sumber bercampur: lihat setiap medan"
     },
-    "score_explanation": "Setiap kategori bermula dengan 100. Setiap isu terbuka menolak mata mengikut tahap keterukan (Kritikal 25, Utama 10, Kecil 3, Cadangan 0). Isu bertanda Semak menolak separuh; isu Tidak disahkan tidak menolak apa-apa. Paling banyak tiga isu bagi peraturan yang sama dikira dalam setiap kategori. Skor keseluruhan ialah purata berpemberat bagi kategori yang boleh diberi skor dalam fasa ini. Pemberat dan potongan ditetapkan dalam config/scoring.yaml.",
+    "score_explanation": "Setiap kategori bermula dengan 100. Setiap isu terbuka menolak mata mengikut tahap keterukan (Kritikal 25, Utama 10, Kecil 3, Cadangan 0). Isu bertanda Semak menolak separuh; isu Tidak disahkan tidak menolak apa-apa. Dapatan AI dikira mengikut pemberat kriteria rubriknya. Paling banyak tiga isu bagi peraturan yang sama dikira dalam setiap kategori. Skor keseluruhan ialah purata berpemberat bagi kategori yang disemak dalam semakan ini; kategori yang memerlukan semakan AI tidak dikira jika semakan AI tidak dijalankan. Pemberat dan potongan ditetapkan dalam config/scoring.yaml.",
     "heuristic_notice": "Skor kesediaan ialah heuristik untuk persediaan. Ia bukan kebarangkalian penerimaan.",
     "notice_similarity": "Sistem ini bukan penyemak plagiarisme dan bukan pengesan teks AI. Semakan persamaan memerlukan iThenticate atau Turnitin.",
     "notice_style": "Semakan A12 ialah semakan gaya sahaja (frasa yang terlalu kerap digunakan). Ia tidak menunjukkan siapa atau apa yang menulis teks.",
-    "notice_rules_only": "Pengesahan rujukan menggunakan Crossref dan OpenAlex. Semakan kandungan AI (Fasa 4) belum disertakan.",
+    "notice_rules_only": "Pengesahan rujukan menggunakan Crossref dan OpenAlex. Dapatan AI ialah pertimbangan model: setiap satu memetik manuskrip, dan dapatan yang petikannya tidak ditemui ditanda Tidak disahkan dan tidak mengubah skor.",
     "notice_suggestions": "Cadangan terhad kepada ayat atau perenggan yang dipetik. Terima atau abaikan setiap cadangan mengikut pertimbangan anda.",
     "content_purged_issue": "Manuskrip telah dipadam, jadi petikan teks dan butiran dapatan ini tidak lagi tersedia.",
     "pre_run_notice": "Manuskrip anda disimpan secara tersulit dan hanya anda boleh membukanya. Ia dipadam secara automatik selepas {days} hari, atau serta-merta apabila anda menekan Padam sekarang.",
@@ -251,7 +253,7 @@
     "field_check_label": "Semak: {field}",
     "pre_run_refs_on": "Untuk mengesahkan rujukan anda, butirannya (pengarang, tahun, tajuk, jurnal dan DOI) dihantar kepada Crossref dan OpenAlex. Tiada teks manuskrip lain dihantar kepada mereka.",
     "pre_run_refs_off": "Pengesahan rujukan belum disediakan pada pelayan ini, jadi tiada butiran rujukan dihantar ke mana-mana.",
-    "pre_run_ai_on": "Entri rujukan yang tidak dapat dibaca oleh peraturan dihantar kepada penyedia AI ({provider}, model {model}) untuk dipecahkan kepada medan. Tiada teks manuskrip lain dihantar kepada penyedia AI dalam fasa ini.",
+    "pre_run_ai_on": "Teks manuskrip, tanpa senarai rujukan, dihantar kepada penyedia AI ({provider}, model {model}) untuk semakan kandungan (C1 hingga C13). Entri rujukan yang tidak dapat dibaca oleh peraturan juga dihantar untuk dipecahkan kepada medan.",
     "pre_run_ai_off": "Tiada teks manuskrip dihantar kepada penyedia AI."
   },
   "issues": {
@@ -290,7 +292,13 @@
         "title": "Pengesanan struktur tidak pasti",
         "problem": "Struktur dikesan dengan keyakinan rendah ({confidence}%). Sesetengah semakan mungkin menggunakan bahagian yang salah.",
         "why": "Semakan berasaskan bahagian (abstrak, pengisytiharan, ketekalan angka) bergantung pada sempadan bahagian yang betul.",
-        "fix": "Semak bahagian yang dikesan pada halaman manuskrip dan betulkan tajuk yang dilabel salah. Pengesanan berbantukan AI belum tersedia."
+        "fix": "Semak bahagian yang dikesan pada halaman manuskrip dan betulkan mana-mana tajuk yang dilabel salah. Jika penyedia AI dikonfigurasi, tajuk dilabel dengan bantuan AI dalam keadaan ini."
+      },
+      "ai_headings": {
+        "title": "Tajuk dilabel dengan bantuan AI",
+        "problem": "Pengesanan struktur berasaskan peraturan mempunyai keyakinan rendah, jadi penyedia AI melabel {count} tajuk untuk semakan ini.",
+        "why": "Semakan berasaskan bahagian (abstrak, akuan, ketekalan nombor) bergantung pada sempadan bahagian yang betul.",
+        "fix": "Semak bahagian yang dikesan pada halaman manuskrip dan sahkan atau betulkan label. Gaya tajuk Word (Heading 1, Heading 2) menjadikan pengesanan tepat tanpa AI."
       }
     },
     "A02": {
@@ -826,10 +834,18 @@
         "why": "Kenyataan kebimbangan bermaksud penerbit meragui kebolehpercayaan karya tersebut.",
         "fix": "Baca notis itu dan putuskan sama ada masih mahu bergantung pada karya ini. Jika dikekalkan, pertimbangkan untuk menyebut kebimbangan itu dalam teks."
       }
+    },
+    "ai": {
+      "finding": {
+        "title": "{criterion_label}",
+        "problem": "{problem}",
+        "why": "{why}",
+        "fix": "{fix}"
+      }
     }
   },
   "ai": {
-    "not_configured": "Penyedia AI belum dikonfigurasi (model atau kunci API tiada), jadi keperluan tidak diekstrak secara automatik.",
+    "not_configured": "Penyedia AI belum dikonfigurasi (model atau kunci API tiada), jadi langkah ini tidak dijalankan.",
     "auth_failed": "Penyedia AI tidak menerima kunci API.",
     "model_not_found": "Model AI yang dinyatakan dalam tetapan tidak ditemui.",
     "rate_limited": "Penyedia AI sedang sibuk. Cuba lagi dalam beberapa minit.",
@@ -839,7 +855,10 @@
     "output_truncated": "Jawapan AI terputus sebelum selesai.",
     "invalid_output": "Jawapan AI tidak mempunyai struktur yang dijangka.",
     "provider_not_available": "Penyedia AI ini belum tersedia.",
-    "error": "Langkah AI gagal."
+    "error": "Langkah AI gagal.",
+    "quota_exceeded": "Had AI bulanan anda telah dicapai, jadi semakan kandungan AI tidak dijalankan. Master Admin boleh menaikkan had ini.",
+    "no_scope_text": "Profil jurnal tiada teks matlamat dan skop, jadi kesesuaian jurnal tidak dinilai. Tambah teks itu pada profil dan jalankan semakan sekali lagi.",
+    "not_applicable_article_type": "Semakan ini tidak berkenaan dengan jenis artikel yang dipilih."
   },
   "connector": {
     "no_contact_email": "Penyambung jurnal belum disediakan: e-mel hubungan (CONTACT_EMAIL) tiada dalam tetapan pelayan.",
@@ -915,7 +934,8 @@
       "change_spelling": "Gunakan ejaan {to} secara konsisten",
       "anonymise": "Buang identiti pengarang untuk semakan buta berganda",
       "fix_requirement": "Penuhi keperluan ini: {requirement}"
-    }
+    },
+    "scope_fit": "Kesesuaian skop"
   },
   "profile_fields": {
     "word_limit": {
@@ -1018,6 +1038,93 @@
     "unavailable": {
       "purged": "Manuskrip telah dipadam, jadi keputusan semakan rujukan turut dipadam.",
       "not_run": "Semakan ini dijalankan sebelum pengesahan rujukan ditambah. Jalankan semakan semula untuk menyemak rujukan."
+    }
+  },
+  "ai_report": {
+    "title": "Semakan kandungan AI",
+    "notice": "Dapatan ini ialah pertimbangan model (jenis bukti AI). Setiap dapatan memetik manuskrip. Dapatan yang petikannya tidak ditemui dalam manuskrip ditanda Tidak disahkan dan tidak mengubah skor.",
+    "not_run": "Semakan kandungan AI tidak dijalankan: {reason}",
+    "unlocated_unverified": "{n} dapatan AI ditanda Tidak disahkan kerana petikannya tidak ditemui dalam manuskrip.",
+    "unlocated_discard": "{n} dapatan AI tidak dimasukkan kerana petikannya tidak ditemui dalam manuskrip.",
+    "usage": "Penggunaan AI untuk semakan ini: {calls} permintaan, {tokens_in} token input, {tokens_out} token output. Anggaran kos: {cost}.",
+    "cost_not_configured": "tidak tersedia kerana harga AI belum ditetapkan",
+    "suggested_rewrite": "Cadangan ayat (terima atau abaikan)",
+    "other_criterion": "Lain-lain",
+    "prompt_version": "Prompt {version}",
+    "unverified_quote": "Petikan tidak ditemui dalam manuskrip",
+    "checklists": "Senarai semak kaedah yang digunakan",
+    "provider": "Penyedia AI",
+    "golden_thread": {
+      "title": "Matriks penjajaran Benang Emas (Golden Thread)",
+      "intro": "Setiap baris menjejak satu aliran hujah dari masalah hingga kesimpulan. Merah menandakan langkah yang tiada atau pautan yang terputus antara dua langkah.",
+      "summary": "Aliran hujah dijejak: {rows}. Langkah tiada: {missing}. Pautan terputus: {broken}.",
+      "empty": "Model tidak mengembalikan matriks.",
+      "legend_clear": "Langkah jelas, berpaut dengan langkah seterusnya",
+      "legend_weak": "Langkah lemah atau pautan lemah",
+      "legend_missing": "Langkah tiada atau pautan terputus",
+      "stage": {
+        "problem": "Masalah",
+        "gap": "Jurang",
+        "research_question": "Persoalan kajian",
+        "objective": "Objektif",
+        "hypothesis": "Hipotesis atau proposisi",
+        "method": "Kaedah",
+        "result": "Dapatan",
+        "discussion": "Perbincangan",
+        "conclusion": "Kesimpulan"
+      },
+      "status": {
+        "clear": "Jelas",
+        "weak": "Lemah",
+        "missing": "Tiada",
+        "not_applicable": "Tidak berkenaan",
+        "not_assessed": "Tidak dinilai"
+      },
+      "link": {
+        "linked": "Berpaut",
+        "weak": "Pautan lemah",
+        "broken": "Pautan terputus",
+        "none": ""
+      }
+    },
+    "fit": {
+      "title": "Kesesuaian jurnal",
+      "level": {
+        "Strong": "Kesesuaian kuat",
+        "Moderate": "Kesesuaian sederhana",
+        "Weak": "Kesesuaian lemah"
+      },
+      "reasons": "Sebab",
+      "matched": "Frasa skop yang sepadan",
+      "none_matched": "Tiada frasa daripada matlamat dan skop yang sepadan.",
+      "dropped": "Frasa yang tidak dimasukkan kerana tiada dalam teks matlamat dan skop jurnal: {n}.",
+      "source": "Matlamat dan skop daripada {url}, diambil pada {date}",
+      "source_manual": "Matlamat dan skop dimasukkan secara manual dalam profil jurnal",
+      "notice": "Kesesuaian membandingkan manuskrip dengan matlamat dan skop yang dinyatakan oleh jurnal. Ia bukan ramalan penerimaan."
+    },
+    "contribution": {
+      "title": "Kejelasan sumbangan",
+      "stated_yes": "Sumbangan dinyatakan secara jelas.",
+      "stated_no": "Sumbangan tidak dinyatakan secara jelas.",
+      "beyond_yes": "Sumbangan melangkaui latar kajian.",
+      "beyond_no": "Sumbangan bergantung terutamanya pada latar kajian (contohnya, kajian dijalankan di Malaysia).",
+      "where": "Di mana ia dinyatakan"
+    },
+    "simulated": {
+      "title": "Semakan rakan sebaya simulasi",
+      "editor": "Saringan awal editor",
+      "reviewer_1": "Penilai 1: teori dan sumbangan",
+      "reviewer_2": "Penilai 2: kaedah dan analisis",
+      "risk": "Risiko ditolak oleh editor tanpa penilaian",
+      "risk_level": {
+        "Low": "Rendah",
+        "Medium": "Sederhana",
+        "High": "Tinggi"
+      },
+      "reasons": "Sebab",
+      "summary": "Ringkasan",
+      "major": "Komen utama",
+      "minor": "Komen kecil"
     }
   }
 }

@@ -17,12 +17,21 @@ def test_no_issues_scores_100(config: ConfigBundle) -> None:
     assert all(c["score"] == 100.0 for c in result["categories"] if c["status"] == "scored")
 
 
-def test_ai_and_database_categories_are_not_scored_yet(config: ConfigBundle) -> None:
-    """Phase 1 scores only the rule-based categories; the others are shown as not available."""
+def test_ai_categories_are_not_scored_when_the_ai_review_did_not_run(config: ConfigBundle) -> None:
+    """Categories that need the AI review are left out of the overall score when none of their modules ran."""
     result = score_issues([], config)
     status = {c["category"]: c["status"] for c in result["categories"]}
-    assert status["theory_argument"] == "not_available" and status["journal_fit"] == "not_available"
+    assert status["theory_argument"] == "not_checked" and status["journal_fit"] == "not_checked"
+    assert status["methodology_analysis"] == "partial"
+    assert "theory_argument" not in result["included_categories"]
     assert result["included_categories"]
+
+
+def test_ai_categories_are_scored_once_their_modules_ran(config: ConfigBundle) -> None:
+    result = score_issues([], config, {"C4", "C5", "C10"})
+    status = {c["category"]: c["status"] for c in result["categories"]}
+    assert status["theory_argument"] == status["methodology_analysis"] == status["journal_fit"] == "scored"
+    assert {"theory_argument", "journal_fit"} <= set(result["included_categories"])
 
 
 def test_weights_match_the_scoring_file(config: ConfigBundle) -> None:

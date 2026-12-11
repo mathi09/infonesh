@@ -64,7 +64,7 @@ class Section(BaseModel):
     end_par: int
     level: int = 1
     confidence: float = 1.0
-    detected_by: Literal["style", "dictionary", "inline", "position", "user"] = "style"
+    detected_by: Literal["style", "dictionary", "inline", "position", "user", "ai"] = "style"
 
 
 class Citation(BaseModel):

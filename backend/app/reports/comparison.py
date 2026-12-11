@@ -1,6 +1,7 @@
 """Multi-journal comparison (Section 8): one row per journal, sorted by fewest changes needed.
 
-This ranks preparation effort and scope fit, not the chance of acceptance. Scope fit arrives in Phase 4.
+This ranks preparation effort and scope fit, not the chance of acceptance. Scope fit comes from AI module C10;
+it breaks ties between journals that need the same number of changes.
 Changes come from the rule-based compliance results; requirements of Medium or Low confidence give
 "check" changes, which count for less effort and are labelled as needing confirmation.
 """
@@ -18,6 +19,7 @@ from app.core.i18n import has_key, t
 from app.core.yaml_config import ConfigBundle, load_config
 from app.models.orm import IssueRecord, JournalProfileVersion, ReviewRun, RunTarget
 from app.models.profile import JournalProfile
+from app.reports.ai_section import scope_fit_cell
 from app.reports.builder import render_indexing
 from app.workers.pipeline import record_to_issue
 
@@ -149,7 +151,7 @@ def build_comparison(db: Session, run: ReviewRun, lang: str, config: ConfigBundl
                 "metrics": [m.model_dump(mode="json") for m in profile.metrics],
                 "warnings": indexing["warnings"],
                 "open_access": profile.open_access.model_dump(mode="json"),
-                "scope_fit": {"status": "not_available", "label": t("report.not_available_yet", lang), "phase": 4},
+                "scope_fit": scope_fit_cell(tg.journal_fit, lang),
                 "compliance_counts": compliance_counts(tg.compliance or []),
                 "changes": changes,
                 "changes_required": sum(1 for c in changes if c["certainty"] == "required"),
@@ -160,7 +162,7 @@ def build_comparison(db: Session, run: ReviewRun, lang: str, config: ConfigBundl
                 "last_verified_date": profile.last_verified_date.isoformat() if profile.last_verified_date else None,
             }
         )
-    rows.sort(key=lambda r: (len(r["changes"]), r["effort_points"], r["journal_name"].lower()))
+    rows.sort(key=lambda r: (len(r["changes"]), r["effort_points"], r["scope_fit"]["rank"], r["journal_name"].lower()))
     for i, r in enumerate(rows, start=1):
         r["rank"] = i
     return {

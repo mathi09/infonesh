@@ -7,7 +7,7 @@
     "admin": "Pentadbir",
     "settings": "Tetapan",
     "language": "Bahasa",
-    "phase_banner": "Binaan Fasa 2: semakan berasaskan peraturan dan penyambung jurnal. Log masuk, pengesahan rujukan dan semakan AI terhadap manuskrip akan datang dalam fasa seterusnya.",
+    "phase_banner": "Binaan Fasa 4: semakan peraturan, penyambung jurnal, pengesahan rujukan dan semakan AI. Komen Word, eksport laporan dan log masuk akan datang dalam fasa berikutnya.",
     "login": "Log masuk"
   },
   "common": {
@@ -140,7 +140,8 @@
     "word_counts": "Bilangan perkataan",
     "confidence": "keyakinan {c}",
     "not_available": "Akan datang dalam fasa seterusnya",
-    "notices": "Sila ambil perhatian"
+    "notices": "Sila ambil perhatian",
+    "prompt_version": "Prompt {version}"
   },
   "profiles": {
     "title": "Profil jurnal",
@@ -552,7 +553,7 @@
     "pass": "Lulus",
     "check": "Semak",
     "fail": "Gagal",
-    "not_provided_n": "{n} keperluan tidak diberikan",
+    "not_provided_n": "Keperluan tidak diberikan: {n}",
     "no_changes": "Tiada perubahan dijumpai oleh semakan peraturan.",
     "check_label": "semak"
   },

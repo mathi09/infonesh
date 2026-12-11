@@ -44,22 +44,12 @@ ALL_MODULES: list[CheckModule] = RULE_MODULES + REFERENCE_MODULES
 # fallback lookup inside the verification step.
 REFERENCE_STEPS = ["B1", "B2", "B3", "B4"]
 
-# Modules from later phases, shown in progress as "Not available yet".
-LATER_MODULES: list[tuple[str, int]] = [
-    ("C1", 4),
-    ("C2", 4),
-    ("C3", 4),
-    ("C4", 4),
-    ("C5", 4),
-    ("C6", 4),
-    ("C7", 4),
-    ("C8", 4),
-    ("C9", 4),
-    ("C10", 4),
-    ("C11", 4),
-    ("C12", 4),
-    ("C13", 4),
-]
+# AI-assisted modules (Phase 4). They run in their own stage after the rule and database checks, because they need
+# a provider and may run in parallel; see app/workers/ai_stage.py.
+AI_STEPS: list[str] = [f"C{i}" for i in range(1, 14)]
+
+# Modules from later phases, shown in progress as "Not available yet". Empty since Phase 4.
+LATER_MODULES: list[tuple[str, int]] = []
 
 
 def module_by_code(code: str) -> CheckModule:

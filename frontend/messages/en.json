@@ -7,7 +7,7 @@
     "admin": "Admin",
     "settings": "Settings",
     "language": "Language",
-    "phase_banner": "Phase 2 build: rule-based checks and the journal connector. Sign-in, reference verification and AI review of the manuscript come in later phases.",
+    "phase_banner": "Phase 4 build: rule checks, journal connector, reference verification and AI review. Word comments, report exports and sign-in come in later phases.",
     "login": "Sign in"
   },
   "common": {
@@ -140,7 +140,8 @@
     "word_counts": "Word counts",
     "confidence": "confidence {c}",
     "not_available": "Coming in later phases",
-    "notices": "Please note"
+    "notices": "Please note",
+    "prompt_version": "Prompt {version}"
   },
   "profiles": {
     "title": "Journal profiles",
@@ -552,7 +553,7 @@
     "pass": "Pass",
     "check": "Check",
     "fail": "Fail",
-    "not_provided_n": "{n} requirements not provided",
+    "not_provided_n": "Requirements not provided: {n}",
     "no_changes": "No changes found by the rule checks.",
     "check_label": "check"
   },

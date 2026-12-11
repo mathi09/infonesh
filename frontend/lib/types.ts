@@ -129,6 +129,93 @@ export interface Issue {
   problem: string;
   why_it_matters: string;
   suggested_fix: string;
+  prompt_version?: string | null;
+  suggested_rewrite?: string;
+  suggested_rewrite_label?: string;
+}
+
+export interface QuotedComment {
+  text: string;
+  quote: string;
+  quote_unverified: boolean;
+  par_index: number | null;
+}
+
+export interface ThreadCell {
+  stage: string;
+  stage_label: string;
+  status: "clear" | "weak" | "missing" | "not_applicable" | "not_assessed";
+  status_label: string;
+  summary: string;
+  quote: string;
+  quote_unverified: boolean;
+  link_to_next: "linked" | "weak" | "broken" | "none";
+  link_label: string;
+  note: string;
+}
+
+export interface GoldenThread {
+  stages: { key: string; label: string }[];
+  rows: { label: string; cells: ThreadCell[]; problems: number }[];
+  missing: number;
+  broken: number;
+  weak: number;
+  summary: string;
+  legend: { legend_clear: string; legend_weak: string; legend_missing: string };
+}
+
+export interface JournalFit {
+  status: string;
+  status_label: string;
+  reason?: string | null;
+  reason_label: string | null;
+  fit?: "Strong" | "Moderate" | "Weak";
+  fit_label?: string;
+  reasons?: QuotedComment[];
+  scope_phrases_matched?: string[];
+  dropped_label?: string | null;
+  source_label?: string;
+  notice?: string;
+  journal_name?: string;
+}
+
+export interface ReviewerReport {
+  title: string;
+  summary: string;
+  major: QuotedComment[];
+  minor: QuotedComment[];
+}
+
+export interface AIReview {
+  available: boolean;
+  reason?: string | null;
+  reason_label?: string | null;
+  not_run?: string;
+  provider?: string;
+  model?: string;
+  notice?: string;
+  modules?: Record<string, string>;
+  golden_thread?: GoldenThread | null;
+  contribution?: {
+    contribution_stated: boolean;
+    contribution_quote: string;
+    quote_unverified: boolean;
+    beyond_context_only: boolean;
+    stated_label: string;
+    beyond_label: string;
+  } | null;
+  simulated_review?: {
+    label: string;
+    editor: { title: string; desk_reject_risk: "Low" | "Medium" | "High"; risk_label: string | null; reasons: QuotedComment[] };
+    reviewer_1: ReviewerReport;
+    reviewer_2: ReviewerReport;
+  } | null;
+  journal_fit: JournalFit;
+  method_checklists?: string[];
+  unlocated?: { count: number; mode: string; label: string | null };
+  usage: { calls: number; tokens_in: number; tokens_out: number; cost_usd: number | null; line: string | null };
+  labels: Record<string, string>;
+  content_purged?: boolean;
 }
 
 export interface Category {
@@ -164,6 +251,7 @@ export interface Report {
     manuscript: { id: string; version_no: number; deleted: boolean; file_type: "docx" | "pdf" };
   };
   target_id: string;
+  ai_review?: AIReview;
   journal: {
     journal_name: string;
     publisher: string | null;
@@ -389,7 +477,7 @@ export interface ComparisonRow {
   metrics: Metric[];
   warnings: LegitimacyWarning[];
   open_access: { is_oa: boolean | null; in_doaj: boolean | null; apc_note: string | null };
-  scope_fit: { status: string; label: string; phase: number };
+  scope_fit: { status: string; label: string; fit?: string; rank?: number; reason_label?: string | null; phrases?: string[] };
   compliance_counts: Record<string, number>;
   changes: ComparisonChange[];
   changes_required: number;

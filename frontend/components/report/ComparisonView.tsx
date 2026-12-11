@@ -73,7 +73,19 @@ export function ComparisonView({ data, onOpen }: { data: Comparison; onOpen: (ta
                     </p>
                   ))}
                 </td>
-                <td className="py-3 pr-3 text-xs text-stone-500">{j.scope_fit.label}</td>
+                <td className="py-3 pr-3 text-xs">
+                  {j.scope_fit.status === "done" ? (
+                    <span
+                      className={`chip whitespace-nowrap ${j.scope_fit.fit === "Strong" ? "bg-emerald-100 text-emerald-900" : j.scope_fit.fit === "Moderate" ? "bg-amber-100 text-amber-900" : "bg-red-100 text-red-900"}`}
+                    >
+                      {j.scope_fit.label}
+                    </span>
+                  ) : (
+                    <span className="text-stone-500" title={j.scope_fit.reason_label ?? undefined}>
+                      {j.scope_fit.label}
+                    </span>
+                  )}
+                </td>
                 <td className="py-3 pr-3 text-xs">
                   <span className="text-emerald-800">
                     {t("comparison.pass")} {j.compliance_counts.pass ?? 0}

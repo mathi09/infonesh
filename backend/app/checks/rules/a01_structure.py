@@ -42,8 +42,22 @@ class StructureCheck(CheckModule):
         main_sections = [s for s in ms.sections if s.kind not in ("title", "front_matter")]
         if main_sections and not any(p.heading_level and p.heading_level >= 1 for p in body):
             issues.append(make_issue(self.code, "A01.no_heading_styles", ms, settings))
+        ai_labelled = [s for s in ms.sections if s.detected_by == "ai"]
+        if ai_labelled:
+            first = min((s.heading_par for s in ai_labelled if s.heading_par is not None), default=None)
+            issues.append(
+                make_issue(
+                    self.code,
+                    "A01.ai_headings",
+                    ms,
+                    settings,
+                    certainty=Certainty.CHECK,
+                    params={"count": len({s.heading_par for s in ai_labelled})},
+                    par_index=first,
+                )
+            )
         low = float(cfg.get_path("thresholds:structure.low_confidence", 0.6))
-        if ms.structure_confidence < low:
+        if ms.structure_confidence < low and not ai_labelled:
             issues.append(
                 make_issue(
                     self.code,

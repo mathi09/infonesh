@@ -50,6 +50,8 @@ class AIResult(Generic[T]):
     tokens_in: int
     tokens_out: int
     attempts: int = 1
+    cache_read_tokens: int = 0
+    cache_write_tokens: int = 0
 
 
 class AIProvider(Protocol):
@@ -58,6 +60,11 @@ class AIProvider(Protocol):
     name: str
     model: str
 
-    def complete_json(self, system: str, user: str, schema: type[T]) -> AIResult[T]:
-        """Send one request and return the response parsed into `schema`."""
+    def complete_json(self, system: str, user: str, schema: type[T], cached_prefix: str | None = None) -> AIResult[T]:
+        """Send one request and return the response parsed into `schema`.
+
+        `cached_prefix` is text sent before `system` that is identical across several requests of one run (the
+        shared review rules and the manuscript). Providers that support prompt caching mark it for caching;
+        others simply put it in front of the system text.
+        """
         ...

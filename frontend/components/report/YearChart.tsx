@@ -167,15 +167,7 @@ export function YearChart({
             ) : null,
           )}
           {bins.map((b, i) => (
-            <rect
-              key={b.key}
-              x={xBand(i)}
-              y={M.top}
-              width={band}
-              height={PLOT_H}
-              fill="transparent"
-              onPointerEnter={() => setActive(i)}
-            />
+            <rect key={b.key} x={xBand(i)} y={M.top} width={band} height={PLOT_H} fill="transparent" onPointerEnter={() => setActive(i)} />
           ))}
         </svg>
         {shown && active !== null && (

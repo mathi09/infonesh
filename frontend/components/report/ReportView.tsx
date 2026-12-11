@@ -3,7 +3,9 @@
 import { useI18n } from "@/lib/i18n";
 import type { Report } from "@/lib/types";
 import { SeverityChip } from "@/components/Chips";
+import { AIOverview, ContributionPanel, JournalFitPanel, SimulatedReviewPanel } from "./AIReviewPanels";
 import { CompliancePanel } from "./CompliancePanel";
+import { GoldenThreadMatrix } from "./GoldenThreadMatrix";
 import { IssueList } from "./IssueList";
 import { JournalPanel } from "./JournalPanel";
 import { ProgressList } from "./ProgressList";
@@ -14,6 +16,7 @@ import { StructurePanel } from "./StructurePanel";
 
 export function ReportView({ report, runId, onChange }: { report: Report; runId: string; onChange: () => void }) {
   const { t } = useI18n();
+  const ai = report.ai_review;
   return (
     <div className="space-y-5">
       <section className="card border-red-200">
@@ -40,7 +43,26 @@ export function ReportView({ report, runId, onChange }: { report: Report; runId:
       </div>
 
       <CompliancePanel rows={report.compliance} />
+
+      {ai && <AIOverview ai={ai} />}
+      {ai?.golden_thread && (
+        <GoldenThreadMatrix
+          data={ai.golden_thread}
+          title={ai.labels.golden_thread_title}
+          intro={ai.labels.golden_thread_intro}
+          unverifiedLabel={ai.labels.unverified_quote}
+        />
+      )}
+      {ai && (
+        <div className="grid gap-5 lg:grid-cols-2">
+          <JournalFitPanel fit={ai.journal_fit} labels={ai.labels} />
+          <ContributionPanel ai={ai} />
+        </div>
+      )}
+
       <IssueList issues={report.issues} runId={runId} onChange={onChange} />
+
+      {ai && <SimulatedReviewPanel ai={ai} />}
 
       {report.reference_verification && <ReferenceVerificationPanel data={report.reference_verification} />}
       {report.reference_stats && <ReferenceStats stats={report.reference_stats} />}
@@ -53,16 +75,18 @@ export function ReportView({ report, runId, onChange }: { report: Report; runId:
         </section>
       </div>
 
-      <section className="card text-sm">
-        <h2 className="mb-2 text-lg font-semibold">{t("report.not_available")}</h2>
-        <ul className="grid gap-1 sm:grid-cols-2">
-          {report.not_available.map((f) => (
-            <li key={f.feature} className="text-stone-600">
-              {f.label} <span className="text-xs text-stone-400">({t("common.planned_phase", { phase: f.phase })})</span>
-            </li>
-          ))}
-        </ul>
-      </section>
+      {report.not_available.length > 0 && (
+        <section className="card text-sm">
+          <h2 className="mb-2 text-lg font-semibold">{t("report.not_available")}</h2>
+          <ul className="grid gap-1 sm:grid-cols-2">
+            {report.not_available.map((f) => (
+              <li key={f.feature} className="text-stone-600">
+                {f.label} <span className="text-xs text-stone-400">({t("common.planned_phase", { phase: f.phase })})</span>
+              </li>
+            ))}
+          </ul>
+        </section>
+      )}
 
       <section className="rounded-lg bg-stone-100 p-4 text-xs text-stone-600">
         <h2 className="mb-1 font-sans text-sm font-semibold">{t("report.notices")}</h2>

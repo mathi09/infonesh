@@ -416,7 +416,7 @@ def test_multi_journal_comparison(client: TestClient) -> None:
     assert "not estimate the chance of acceptance" in comp["notice"]
     for x in rows:
         assert x["effort"] in ("Low", "Medium", "High")
-        assert x["scope_fit"]["status"] == "not_available"
+        assert x["scope_fit"]["status"] == "not_checked"  # no AI provider in the tests
         assert set(x["compliance_counts"]) >= {"pass", "check", "fail"}
         for ch in x["changes"]:
             assert ch["label"] and "{" not in ch["label"] and ch["certainty"] in ("required", "check")

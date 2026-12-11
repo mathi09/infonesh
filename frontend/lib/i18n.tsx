@@ -43,9 +43,7 @@ export function I18nProvider({ children }: { children: ReactNode }) {
 
   useEffect(() => {
     let alive = true;
-    import(`@/messages/${locale}.json`)
-      .then((m) => alive && setMessages(m.default as Messages))
-      .catch(() => alive && setMessages(en));
+    import(`@/messages/${locale}.json`).then((m) => alive && setMessages(m.default as Messages)).catch(() => alive && setMessages(en));
     document.documentElement.lang = locale;
     return () => {
       alive = false;
@@ -58,8 +56,7 @@ export function I18nProvider({ children }: { children: ReactNode }) {
   }, []);
 
   const t = useCallback(
-    (key: string, params?: Record<string, string | number>) =>
-      format(lookup(messages, key) ?? lookup(en, key) ?? key, params),
+    (key: string, params?: Record<string, string | number>) => format(lookup(messages, key) ?? lookup(en, key) ?? key, params),
     [messages],
   );
 

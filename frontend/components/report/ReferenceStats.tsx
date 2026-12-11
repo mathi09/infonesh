@@ -55,9 +55,7 @@ export function ReferenceStats({ stats }: { stats: ReferenceStatsData }) {
 
       <h3 className="mt-5 mb-1 font-sans text-sm font-semibold text-stone-700">{t("refs.types_title")}</h3>
       <p className="mb-2 text-xs text-stone-600">
-        {source && source.database > 0
-          ? t("refs.type_source", { db: source.database, total: stats.total })
-          : t("refs.type_source_text")}
+        {source && source.database > 0 ? t("refs.type_source", { db: source.database, total: stats.total }) : t("refs.type_source_text")}
       </p>
       <TypeBars types={stats.types} />
     </section>

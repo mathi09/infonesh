@@ -9,14 +9,30 @@ from app.core.yaml_config import ConfigBundle
 from app.models.issue import Issue, IssueStatus
 
 
-def score_issues(issues: list[Issue], config: ConfigBundle) -> dict[str, Any]:
-    """Category scores and the overall score. Ignored and Fixed issues do not deduct."""
+def category_statuses(config: ConfigBundle, modules_done: set[str] | None) -> dict[str, str]:
+    """Status of each category for this run: a category that needs AI modules which did not run is not scored."""
+    sc = config["scoring"]
+    status: dict[str, str] = dict(sc["category_status"])
+    done = modules_done or set()
+    for cat, req in (sc.get("category_requires") or {}).items():
+        if status.get(cat) == "scored" and not done.intersection(req.get("modules") or []):
+            status[cat] = str(req.get("if_not_run", "not_checked"))
+    return status
+
+
+def score_issues(issues: list[Issue], config: ConfigBundle, modules_done: set[str] | None = None) -> dict[str, Any]:
+    """Category scores and the overall score. Ignored and Fixed issues do not deduct.
+
+    `modules_done` lists the AI modules that completed for this journal; categories that depend only on AI modules
+    are left out of the overall score when none of their modules ran (see category_requires in scoring.yaml).
+    An AI finding's deduction is multiplied by its rubric criterion's weight.
+    """
     sc = config["scoring"]
     weights: dict[str, float] = sc["weights"]
     deductions: dict[str, float] = sc["deductions"]
     factors: dict[str, float] = sc["certainty_factor"]
     cap = int(sc.get("max_counted_per_rule_code", 3))
-    status: dict[str, str] = sc["category_status"]
+    status = category_statuses(config, modules_done)
 
     remaining = {c: 100.0 for c in weights}
     counted: Counter[tuple[str, str]] = Counter()
@@ -29,7 +45,8 @@ def score_issues(issues: list[Issue], config: ConfigBundle) -> dict[str, Any]:
         if counted[key] >= cap:
             continue
         counted[key] += 1
-        remaining[i.category] -= deductions[i.severity.value] * factors[i.certainty.value]
+        weight = float(i.params.get("criterion_weight", 1.0) or 0.0) if "criterion_weight" in i.params else 1.0
+        remaining[i.category] -= deductions[i.severity.value] * factors[i.certainty.value] * weight
 
     categories = []
     for cat, weight in weights.items():

@@ -86,6 +86,8 @@ class Settings(BaseSettings):
     # Prices per million tokens, from the provider's current price list. Empty: tokens are logged, cost is "Not provided".
     ai_price_input_per_mtok_usd: float | None = None
     ai_price_output_per_mtok_usd: float | None = None
+    ai_price_cache_read_per_mtok_usd: float | None = None
+    ai_price_cache_write_per_mtok_usd: float | None = None
 
     @property
     def is_production(self) -> bool:

@@ -20,7 +20,7 @@ from tests.fixtures.build_fixtures import SPEC_MODULES, Planted, Spec, apply_ops
 from tests.fixtures.run_fixture import load_profile
 from tests.refs_fakes import fake_verification
 
-CURRENT_PHASE = 3  # planted errors for modules built up to this phase are expected to be detected
+CURRENT_PHASE = 4  # planted errors for modules built up to this phase are expected to be detected
 REPORT = Path(__file__).resolve().parent / "reports" / "detection_summary.md"
 
 
@@ -128,6 +128,15 @@ def write_detection_summary(path: Path = REPORT) -> None:
         "The one finding on the clean m1_quant_en is expected: Hair et al. (2022), a book, is in neither Crossref nor",
         "OpenAlex in the form cited, so B2 reports it as a Suggestion to check (B2.not_found_other). Books are often",
         "missing from both databases, which is why this code is not a Major finding.",
+        "",
+        "## AI modules (C1 to C13)",
+        "",
+        "AI findings are model judgement, so their detection rate cannot be measured offline. The tests replace the AI",
+        "provider with a scripted stand-in (tests/ai_fakes.py) and check prompt rendering, schema validity, quote",
+        "verification (exact, fuzzy, not found), the Unverified and discard modes, the severity ceiling, per-module",
+        "failure, the monthly limit, cost logging and the report output (tests/test_ai_review.py). The rule-based part",
+        'of "a hypothesis without supporting argument" is counted above (A01 and the hypothesis checks); whether the',
+        "argument is strong enough is C4's judgement and needs a live model to evaluate.",
     ]
     lines += ["", "## By error type", "", "| Error type | Detected | Rate |", "|---|---|---|"]
     by_type: dict[str, list[Detection]] = {}

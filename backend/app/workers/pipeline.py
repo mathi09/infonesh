@@ -37,7 +37,9 @@ from app.models.profile import JournalProfile
 from app.models.refcheck import RefSnapshot
 from app.models.settings import ArticleType, CheckSettings, PriorPaperText
 from app.scoring.scorer import score_issues
+from app.workers.ai_stage import mark_unfinished_failed, run_ai_stage
 from app.workers.reference_stage import mark_not_checked, parse_step, verify_run_references
+from app.workers.structure_stage import ai_structure_fallback
 
 log = get_logger(__name__)
 REFRESH_STEP = "journal_refresh"
@@ -221,6 +223,11 @@ def execute_run(run_id: str, db: Session | None = None) -> None:
         profiles = {
             t.id: JournalProfile.model_validate(db.get(JournalProfileVersion, t.profile_version_id).data) for t in targets
         }
+        try:
+            ms = ai_structure_fallback(db, run, ms_rec, ms, config)
+        except Exception:  # noqa: BLE001 - keep the rule-based structure
+            db.rollback()
+            log.error("AI structure fallback failed: %s", traceback.format_exc(limit=3).splitlines()[-1])
         parse_step(db, run_id, run.owner_id, ms, config)
         verification = verify_run_references(db, run_id, ms, config)
         verification.entries = [RefSnapshot(index=r.index, raw=r.raw, parsed_by=r.parsed_by) for r in ms.references]
@@ -249,11 +256,21 @@ def execute_run(run_id: str, db: Session | None = None) -> None:
                 prog.status, prog.error_key = "failed", "module.failed"
             prog.finished_at = utcnow()
             db.commit()
+        modules_done: dict[str, set[str]] = {t.id: set() for t in targets}
+        try:
+            ai = run_ai_stage(db, run, ms, targets, profiles, settings)
+            for t in targets:
+                found[t.id].extend(ai.issues[t.id])
+                modules_done[t.id] = ai.modules_done[t.id]
+        except Exception:  # noqa: BLE001 - the AI step must never stop the report
+            db.rollback()
+            log.error("AI stage failed: %s", traceback.format_exc(limit=3).splitlines()[-1])
+            mark_unfinished_failed(db, run.id)
         for t in targets:
             issues = found[t.id]
             for issue in issues:
                 db.add(issue_to_record(issue, run_id, t.id))
-            scored = score_issues(issues, config)
+            scored = score_issues(issues, config, modules_done[t.id])
             t.overall_score = scored["overall"]
             t.category_scores = scored
             t.compliance = evaluate_compliance(profiles[t.id], issues, config)

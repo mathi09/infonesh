@@ -19,6 +19,8 @@ const STATUS: Record<string, string> = {
   done: "bg-emerald-100 text-emerald-800",
   failed: "bg-red-100 text-red-800",
   not_available: "bg-stone-100 text-stone-500",
+  not_checked: "bg-stone-100 text-stone-600",
+  not_applicable: "bg-stone-100 text-stone-500",
 };
 
 export function SeverityChip({ severity, label }: { severity: string; label?: string }) {

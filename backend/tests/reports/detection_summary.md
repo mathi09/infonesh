@@ -5,7 +5,7 @@ Generated 2026-12-11 by the pytest run. Synthetic manuscripts only.
 Each planted error is applied on its own to the clean manuscript. Reference lookups use saved Crossref and
 OpenAlex answers (tests/fixtures/refs), so no test calls the live APIs.
 
-**Modules built in Phases 1 to 3 (rule checks A1 to A14, reference checks B2 and B3): 45 of 45 planted errors detected (100%).** Planted errors for modules scheduled in later phases: 0.
+**Modules built in Phases 1 to 4 (rule checks A1 to A14, reference checks B2 and B3): 45 of 45 planted errors detected (100%).** Planted errors for modules scheduled in later phases: 0.
 
 ## Clean versions
 
@@ -19,6 +19,15 @@ OpenAlex answers (tests/fixtures/refs), so no test calls the live APIs.
 The one finding on the clean m1_quant_en is expected: Hair et al. (2022), a book, is in neither Crossref nor
 OpenAlex in the form cited, so B2 reports it as a Suggestion to check (B2.not_found_other). Books are often
 missing from both databases, which is why this code is not a Major finding.
+
+## AI modules (C1 to C13)
+
+AI findings are model judgement, so their detection rate cannot be measured offline. The tests replace the AI
+provider with a scripted stand-in (tests/ai_fakes.py) and check prompt rendering, schema validity, quote
+verification (exact, fuzzy, not found), the Unverified and discard modes, the severity ceiling, per-module
+failure, the monthly limit, cost logging and the report output (tests/test_ai_review.py). The rule-based part
+of "a hypothesis without supporting argument" is counted above (A01 and the hypothesis checks); whether the
+argument is strong enough is C4's judgement and needs a live model to evaluate.
 
 ## By error type
 

@@ -95,8 +95,10 @@ def test_full_review_flow(client: TestClient) -> None:
     statuses = {p["module"]: p["status"] for p in run["progress"]}
     assert all(statuses[f"A{n:02d}"] == "done" for n in range(1, 15))
     # No contact email in the test settings: reference lookups are shown as "Not checked", never as done.
-    assert statuses["B1"] == "done" and statuses["C9"] == "not_available"
+    assert statuses["B1"] == "done"
     assert statuses["B2"] == statuses["B3"] == statuses["B4"] == "not_checked"
+    # No AI provider in the test settings: every AI module is "Not checked" and the report is still produced.
+    assert all(statuses[f"C{n}"] == "not_checked" for n in range(1, 14))
 
     reports = []
     for j in run["journals"]:
@@ -105,6 +107,9 @@ def test_full_review_flow(client: TestClient) -> None:
         assert 0 <= rep["score"]["overall"] <= 100
         assert "acceptance" in rep["score"]["heuristic_notice"].lower()
         assert rep["journal"]["indexing"]
+        assert rep["ai_review"]["available"] is False and rep["ai_review"]["reason"] == "ai.not_configured"
+        cats = {c["category"]: c["status"] for c in rep["score"]["categories"]}
+        assert cats["theory_argument"] == cats["journal_fit"] == "not_checked"
         for issue in rep["issues"]:
             assert issue["evidence_type"] == "Rule"
             assert issue["title"] and issue["problem"]

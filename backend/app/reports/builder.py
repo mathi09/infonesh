@@ -20,6 +20,7 @@ from app.models.orm import (
     RunTarget,
 )
 from app.models.profile import JournalProfile
+from app.reports.ai_section import ai_section, criterion_label
 from app.reports.references import reference_section
 from app.workers.pipeline import record_to_issue
 
@@ -35,10 +36,6 @@ PARAM_NAMESPACES = {
 }
 SEVERITY_RANK = {Severity.CRITICAL: 0, Severity.MAJOR: 1, Severity.MINOR: 2, Severity.SUGGESTION: 3}
 NOT_AVAILABLE = [
-    ("ai_review", 4),
-    ("golden_thread", 4),
-    ("journal_fit", 4),
-    ("simulated_reviews", 4),
     ("annotated_docx", 5),
     ("report_docx_pdf", 5),
     ("version_comparison", 5),
@@ -93,6 +90,9 @@ def _params(issue: Issue, lang: str) -> dict[str, Any]:
         ns = PARAM_NAMESPACES.get(k)
         if v is None:
             out[k] = t("report.not_provided", lang)
+        elif isinstance(v, dict) and ("en" in v or "ms" in v):
+            # Bilingual labels from the YAML config (AI rubric criteria): the report language, else English.
+            out[k] = v.get(lang) or v.get("en") or ""
         elif k == "differences" and isinstance(v, list):
             out[k] = "; ".join(
                 t("refcheck.difference", lang, field=t(f"refcheck.field.{d.get('field')}", lang),
@@ -105,6 +105,8 @@ def _params(issue: Issue, lang: str) -> dict[str, Any]:
             out[k] = ", ".join(map(str, v))
         else:
             out[k] = v
+    if issue.evidence_type.value == "AI":
+        out["criterion_label"] = criterion_label(issue.rule_code, lang) or t("ai_report.other_criterion", lang)
     if "count_low" in out and "count_high" in out:
         lo, hi = out["count_low"], out["count_high"]
         out["count_range"] = f"{lo:,}" if lo == hi else t("report.range", lang, low=f"{lo:,}", high=f"{hi:,}")
@@ -113,13 +115,14 @@ def _params(issue: Issue, lang: str) -> dict[str, Any]:
 
 def progress_rows(db: Session, run_id: str, lang: str) -> list[dict[str, Any]]:
     """Per-module progress in pipeline order, with item counts for long steps (references looked up so far)."""
-    from app.checks.registry import LATER_MODULES, REFERENCE_STEPS, RULE_MODULES
+    from app.checks.registry import AI_STEPS, LATER_MODULES, REFERENCE_STEPS, RULE_MODULES
 
     order = (
         {"journal_refresh": -1}
         | {m.code: i for i, m in enumerate(RULE_MODULES)}
         | {c: 50 + i for i, c in enumerate(REFERENCE_STEPS)}
-        | {c: 100 + i for i, (c, _) in enumerate(LATER_MODULES)}
+        | {c: 100 + i for i, c in enumerate(AI_STEPS)}
+        | {c: 200 + i for i, (c, _) in enumerate(LATER_MODULES)}
     )
     rows = [
         {
@@ -160,6 +163,9 @@ def render_issue(issue: Issue, lang: str, purged: bool = False) -> dict[str, Any
         "evidence_label": t(f"evidence.{issue.evidence_type.value}", lang),
         "category_label": t(f"categories.{issue.category}", lang) if issue.category else None,
         "status_label": t(f"status.{issue.status.value}", lang),
+        # AI findings: a short rewrite in the manuscript language, offered as a suggestion only (rule 6).
+        "suggested_rewrite": "" if purged else str(issue.params.get("suggested_rewrite") or ""),
+        "suggested_rewrite_label": t("ai_report.suggested_rewrite", lang),
     }
 
 
@@ -273,6 +279,7 @@ def build_report(db: Session, run: ReviewRun, target: RunTarget, lang: str | Non
         "compliance": compliance,
         "reference_stats": target.reference_stats,
         "reference_verification": reference_section(run, lang),
+        "ai_review": ai_section(db, run, target, lang),
         "structure": target.structure_summary,
         "progress": progress,
         "notices": [

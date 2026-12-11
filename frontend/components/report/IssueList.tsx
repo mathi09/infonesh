@@ -62,6 +62,13 @@ function IssueCard({ issue, runId, onChange }: { issue: Issue; runId: string; on
           {issue.suggested_fix}
         </p>
       )}
+      {issue.suggested_rewrite && (
+        <div className="rounded border border-dashed border-accent/40 bg-white p-2 text-sm">
+          <p className="text-xs text-stone-500">{issue.suggested_rewrite_label}</p>
+          <p className="text-stone-800">{issue.suggested_rewrite}</p>
+        </div>
+      )}
+      {issue.prompt_version && <p className="text-xs text-stone-400">{t("report.prompt_version", { version: issue.prompt_version })}</p>}
       {prov?.method && (
         <p className="text-xs text-stone-400">
           {t("report.requirement_source")}: {t(`method.${prov.method}`)}
@@ -138,7 +145,11 @@ export function IssueList({ issues, runId, onChange }: { issues: Issue[]; runId:
   const select = (label: string, value: string, set: (v: string) => void, opts: [string, string][]) => (
     <label className="flex max-w-full min-w-0 items-center gap-1 text-sm">
       <span className="text-stone-500">{label}</span>
-      <select className="min-w-0 max-w-[14rem] rounded border border-stone-300 px-2 py-1" value={value} onChange={(e) => set(e.target.value)}>
+      <select
+        className="min-w-0 max-w-[14rem] rounded border border-stone-300 px-2 py-1"
+        value={value}
+        onChange={(e) => set(e.target.value)}
+      >
         <option value="">{t("report.all")}</option>
         {opts.map(([v, l]) => (
           <option key={v} value={v}>

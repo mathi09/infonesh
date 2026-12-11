@@ -31,6 +31,8 @@ class User(Base):
     email: Mapped[str] = mapped_column(String(320), unique=True)
     role: Mapped[str] = mapped_column(String(20), default="user")  # user | master_admin
     created_at: Mapped[datetime] = mapped_column(DateTime(timezone=True), default=utcnow)
+    # Phase 4: monthly AI spending limit set by the Master Admin (USD, from the configured prices). None: no limit.
+    monthly_ai_limit_usd: Mapped[float | None] = mapped_column(Float, nullable=True)
 
 
 class ManuscriptRecord(Base):
@@ -126,6 +128,9 @@ class ReviewRun(Base):
     content_purged: Mapped[bool] = mapped_column(Boolean, default=False)
     # Phase 3: reference verification results (ReferenceVerification), encrypted: they describe the manuscript.
     reference_checks: Mapped[Any] = mapped_column(EncryptedJSON, nullable=True)
+    # Phase 4: AI review output that is not an issue (Golden Thread, contribution, simulated reviews, discarded
+    # findings, module statuses), encrypted.
+    ai_review: Mapped[Any] = mapped_column(EncryptedJSON, nullable=True)
 
 
 class RunTarget(Base):
@@ -139,6 +144,7 @@ class RunTarget(Base):
     compliance: Mapped[Any] = mapped_column(JSON, nullable=True)
     reference_stats: Mapped[Any] = mapped_column(EncryptedJSON, nullable=True)
     structure_summary: Mapped[Any] = mapped_column(EncryptedJSON, nullable=True)
+    journal_fit: Mapped[Any] = mapped_column(EncryptedJSON, nullable=True)  # Phase 4: C10 for this journal
 
 
 class ModuleProgress(Base):
@@ -196,6 +202,7 @@ class UsageEvent(Base):
     prompt_version: Mapped[str | None] = mapped_column(String(60))
     tokens_in: Mapped[int | None] = mapped_column(Integer)
     tokens_out: Mapped[int | None] = mapped_column(Integer)
+    error_key: Mapped[str | None] = mapped_column(String(60))
     created_at: Mapped[datetime] = mapped_column(DateTime(timezone=True), default=utcnow)
 
 

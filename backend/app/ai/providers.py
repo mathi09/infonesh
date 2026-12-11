@@ -25,7 +25,7 @@ class NotImplementedProvider:
         self.name = name
         self.model = settings.ai_model
 
-    def complete_json(self, system: str, user: str, schema: type[T]) -> AIResult[T]:
+    def complete_json(self, system: str, user: str, schema: type[T], cached_prefix: str | None = None) -> AIResult[T]:
         raise AIUnavailable("ai.provider_not_available", f"The {self.name} provider is not available yet")
 
 
@@ -90,13 +90,21 @@ def load_prompt(name: str, version: str) -> Prompt:
     return Prompt(name, version, sections["system"], sections["user"])
 
 
-def estimated_cost(settings: Settings, tokens_in: int, tokens_out: int) -> float | None:
-    """Cost in USD from the configured prices; None when prices are not set (never a guess)."""
-    if settings.ai_price_input_per_mtok_usd is None or settings.ai_price_output_per_mtok_usd is None:
+def estimated_cost(
+    settings: Settings, tokens_in: int, tokens_out: int, cache_read: int = 0, cache_write: int = 0
+) -> float | None:
+    """Cost in USD from the configured prices; None when prices are not set (never a guess).
+
+    Cached input is priced with AI_PRICE_CACHE_READ_PER_MTOK_USD and AI_PRICE_CACHE_WRITE_PER_MTOK_USD; when those
+    are not set it is priced as ordinary input, which overstates the cost rather than understating it.
+    """
+    pin, pout = settings.ai_price_input_per_mtok_usd, settings.ai_price_output_per_mtok_usd
+    if pin is None or pout is None:
         return None
-    return round(
-        tokens_in / 1e6 * settings.ai_price_input_per_mtok_usd + tokens_out / 1e6 * settings.ai_price_output_per_mtok_usd, 6
-    )
+    p_read = settings.ai_price_cache_read_per_mtok_usd if settings.ai_price_cache_read_per_mtok_usd is not None else pin
+    p_write = settings.ai_price_cache_write_per_mtok_usd if settings.ai_price_cache_write_per_mtok_usd is not None else pin
+    total = tokens_in * pin + tokens_out * pout + cache_read * p_read + cache_write * p_write
+    return round(total / 1e6, 6)
 
 
 def record_usage(
@@ -113,6 +121,8 @@ def record_usage(
     settings = settings or get_settings()
     tin = result.tokens_in if result else 0
     tout = result.tokens_out if result else 0
+    cread = result.cache_read_tokens if result else 0
+    cwrite = result.cache_write_tokens if result else 0
     ev = UsageEvent(
         user_id=user_id,
         run_id=run_id,
@@ -120,9 +130,9 @@ def record_usage(
         module=module,
         model=result.model if result else settings.ai_model,
         prompt_version=prompt.id,
-        tokens_in=tin,
+        tokens_in=tin + cread + cwrite,
         tokens_out=tout,
-        ai_cost_usd=estimated_cost(settings, tin, tout),
+        ai_cost_usd=estimated_cost(settings, tin, tout, cread, cwrite),
     )
     db.add(ev)
     return ev
