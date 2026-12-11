@@ -2,18 +2,23 @@
 
 Generated 2026-12-11 by the pytest run. Synthetic manuscripts only.
 
-Each planted error is applied on its own to the clean manuscript, which itself produces no issues.
+Each planted error is applied on its own to the clean manuscript. Reference lookups use saved Crossref and
+OpenAlex answers (tests/fixtures/refs), so no test calls the live APIs.
 
-**Phase 1 rule modules: 44 of 44 planted errors detected (100%).** Planted errors for modules scheduled in later phases: 1.
+**Modules built in Phases 1 to 3 (rule checks A1 to A14, reference checks B2 and B3): 45 of 45 planted errors detected (100%).** Planted errors for modules scheduled in later phases: 0.
 
 ## Clean versions
 
-| Fixture | Issues on the clean version |
-|---|---|
-| m1_quant_en | 0 |
-| m2_conceptual_en | 0 |
-| m3_quant_ms | 0 |
-| m4_slr_en | 0 |
+| Fixture | Issues on the clean version | Codes |
+|---|---|---|
+| m1_quant_en | 1 | B2.not_found_other |
+| m2_conceptual_en | 0 | - |
+| m3_quant_ms | 0 | - |
+| m4_slr_en | 0 | - |
+
+The one finding on the clean m1_quant_en is expected: Hair et al. (2022), a book, is in neither Crossref nor
+OpenAlex in the form cited, so B2 reports it as a Suggestion to check (B2.not_found_other). Books are often
+missing from both databases, which is why this code is not a Major finding.
 
 ## By error type
 
@@ -41,6 +46,7 @@ Each planted error is applied on its own to the clean manuscript, which itself p
 | missing_figure | 1 / 1 | 100% |
 | missing_section | 1 / 1 | 100% |
 | n_mismatch | 2 / 2 | 100% |
+| nonexistent_reference | 1 / 1 | 100% |
 | reference_order | 1 / 1 | 100% |
 | self_identifying_phrase | 2 / 2 | 100% |
 | spelling_mixed | 1 / 1 | 100% |
@@ -52,7 +58,7 @@ Each planted error is applied on its own to the clean manuscript, which itself p
 | undefined_acronym | 3 / 3 | 100% |
 | year_mismatch | 1 / 1 | 100% |
 
-## By rule module
+## By module
 
 | Module | Planted errors | Detected |
 |---|---|---|
@@ -70,26 +76,28 @@ Each planted error is applied on its own to the clean manuscript, which itself p
 | A12 | 4 | 4 |
 | A13 | 5 | 5 |
 | A14 | 2 | 2 |
+| B2 | 1 | 1 |
+| B3 | 0 (no planted error; covered by unit tests) | 0 |
 
 ## Every planted error
 
 | Fixture | Id | Error type | Expected | Result | Other codes raised |
 |---|---|---|---|---|---|
-| m1_quant_en | m1-p01 | missing_cited_reference | A05.citation_without_reference | Detected | - |
-| m1_quant_en | m1-p02 | uncited_reference | A05.reference_not_cited | Detected | - |
-| m1_quant_en | m1-p03 | abstract_over_limit | A02.abstract_over_max | Detected | - |
-| m1_quant_en | m1-p04 | structured_heading_missing | A03.heading_missing | Detected | - |
-| m1_quant_en | m1-p05 | figure_not_cited | A08.not_cited | Detected | - |
-| m1_quant_en | m1-p06 | undefined_acronym | A09.undefined | Detected | - |
-| m1_quant_en | m1-p07 | n_mismatch | A10.sample_size_mismatch | Detected | - |
-| m1_quant_en | m1-p08 | hypothesis_without_argument | A10.hypothesis_label_mismatch | Detected | - |
-| m1_quant_en | m1-p09 | author_name_double_blind | A13.author_name_in_text | Detected | - |
-| m1_quant_en | m1-p10 | docx_metadata_author | A13.metadata_identity | Detected | - |
-| m1_quant_en | m1-p11 | nonexistent_reference | B2.not_found | Scheduled (Phase 3) | A06.doi_missing |
-| m1_quant_en | m1-p12 | stock_phrase | A12.stock_phrase | Detected | - |
-| m1_quant_en | m1-p13 | spelling_variant | A11.variant_against_preference | Detected | - |
-| m1_quant_en | m1-p14 | et_al_misuse | A05.et_al_misuse | Detected | - |
-| m1_quant_en | m1-p15 | duplicate_sentence | A14.duplicate_sentence | Detected | - |
+| m1_quant_en | m1-p01 | missing_cited_reference | A05.citation_without_reference | Detected | B2.not_found_other |
+| m1_quant_en | m1-p02 | uncited_reference | A05.reference_not_cited | Detected | B2.not_found_other |
+| m1_quant_en | m1-p03 | abstract_over_limit | A02.abstract_over_max | Detected | B2.not_found_other |
+| m1_quant_en | m1-p04 | structured_heading_missing | A03.heading_missing | Detected | B2.not_found_other |
+| m1_quant_en | m1-p05 | figure_not_cited | A08.not_cited | Detected | B2.not_found_other |
+| m1_quant_en | m1-p06 | undefined_acronym | A09.undefined | Detected | B2.not_found_other |
+| m1_quant_en | m1-p07 | n_mismatch | A10.sample_size_mismatch | Detected | B2.not_found_other |
+| m1_quant_en | m1-p08 | hypothesis_without_argument | A10.hypothesis_label_mismatch | Detected | B2.not_found_other |
+| m1_quant_en | m1-p09 | author_name_double_blind | A13.author_name_in_text | Detected | B2.not_found_other |
+| m1_quant_en | m1-p10 | docx_metadata_author | A13.metadata_identity | Detected | B2.not_found_other |
+| m1_quant_en | m1-p11 | nonexistent_reference | B2.not_found | Detected | A06.doi_missing |
+| m1_quant_en | m1-p12 | stock_phrase | A12.stock_phrase | Detected | B2.not_found_other |
+| m1_quant_en | m1-p13 | spelling_variant | A11.variant_against_preference | Detected | B2.not_found_other |
+| m1_quant_en | m1-p14 | et_al_misuse | A05.et_al_misuse | Detected | B2.not_found_other |
+| m1_quant_en | m1-p15 | duplicate_sentence | A14.duplicate_sentence | Detected | B2.not_found_other |
 | m2_conceptual_en | m2-p01 | missing_declaration | A04.declaration_missing.data_availability | Detected | - |
 | m2_conceptual_en | m2-p02 | missing_section | A01.expected_section_missing | Detected | - |
 | m2_conceptual_en | m2-p03 | self_identifying_phrase | A13.self_identifying_phrase | Detected | - |

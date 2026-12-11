@@ -6,7 +6,8 @@ from typing import Any
 
 from fastapi import APIRouter
 
-from app.checks.registry import LATER_MODULES, RULE_MODULES
+from app.ai.providers import ai_status
+from app.checks.registry import LATER_MODULES, REFERENCE_STEPS, RULE_MODULES
 from app.core.config import get_settings
 from app.core.i18n import available_locales, t
 from app.core.yaml_config import load_config
@@ -14,6 +15,20 @@ from app.models.settings import ArticleType
 from app.parsing.structure import relabel_kinds
 
 router = APIRouter(prefix="/api", tags=["meta"])
+
+
+def pre_run_notice(lang: str) -> str:
+    """Section 4.7: what leaves the server during a run, as this server is configured right now."""
+    settings = get_settings()
+    ai = ai_status(settings)
+    parts = [
+        t("report.pre_run_notice", lang, days=settings.retention_days),
+        t("report.pre_run_refs_on" if settings.contact_email.strip() else "report.pre_run_refs_off", lang),
+        t("report.pre_run_ai_on", lang, provider=ai["provider"], model=ai["model"])
+        if ai["available"]
+        else t("report.pre_run_ai_off", lang),
+    ]
+    return " ".join(parts)
 
 
 @router.get("/health")
@@ -42,13 +57,14 @@ def meta(lang: str = "en") -> dict[str, Any]:
             {"value": k, "label": t(f"sections.{k}", lang)} for k in config["headings"].get("declaration_kinds") or []
         ],
         "modules": [{"code": m.code, "name": t(f"modules.{m.code}", lang), "phase": 1} for m in RULE_MODULES]
+        + [{"code": c, "name": t(f"modules.{c}", lang), "phase": 3} for c in REFERENCE_STEPS]
         + [{"code": c, "name": t(f"modules.{c}", lang), "phase": ph} for c, ph in LATER_MODULES],
         "max_journals_per_run": settings.max_journals_per_run,
         "max_upload_mb": settings.max_upload_mb,
         "retention_days": settings.retention_days,
         "config_hash": config.config_hash,
         "notices": {
-            "pre_run": t("report.pre_run_notice", lang, days=settings.retention_days),
+            "pre_run": pre_run_notice(lang),
             "similarity": t("report.notice_similarity", lang),
             "style": t("report.notice_style", lang),
             "heuristic": t("report.heuristic_notice", lang),

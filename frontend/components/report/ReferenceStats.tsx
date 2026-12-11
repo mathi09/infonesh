@@ -1,55 +1,65 @@
 "use client";
 
 import { useI18n } from "@/lib/i18n";
-import type { Report } from "@/lib/types";
+import type { ReferenceStatsData } from "@/lib/types";
+import { TypeBars } from "./TypeBars";
+import { YearChart } from "./YearChart";
 
-export function ReferenceStats({ stats }: { stats: NonNullable<Report["reference_stats"]> }) {
-  const { t } = useI18n();
-  const years = Object.entries(stats.year_histogram);
-  const maxCount = Math.max(1, ...years.map(([, n]) => n));
-  const pct = (v: number | null) => (v === null ? t("common.not_provided") : `${v}%`);
+function Tile({ label, value, note }: { label: string; value: string; note?: string }) {
   return (
-    <section className="card text-sm">
-      <h2 className="mb-3 text-lg font-semibold">{t("report.references")}</h2>
-      <dl className="grid grid-cols-[1fr_auto] gap-x-4 gap-y-1">
-        <dt>{t("report.ref_total")}</dt>
-        <dd className="font-semibold">{stats.total}</dd>
-        {Object.entries(stats.recent).map(([n, r]) => (
-          <div key={n} className="contents">
-            <dt>{t("report.ref_recent", { from: r.from_year, to: r.to_year })}</dt>
-            <dd>
-              {r.count} ({pct(r.pct)})
-            </dd>
-          </div>
+    <div className="rounded-md border border-stone-200 px-3 py-2">
+      <p className="text-xs text-stone-600">{label}</p>
+      <p className="text-xl font-semibold text-ink">{value}</p>
+      {note && <p className="text-xs text-stone-500">{note}</p>}
+    </div>
+  );
+}
+
+/** A7 reference statistics: headline figures, publication years and reference types. */
+export function ReferenceStats({ stats }: { stats: ReferenceStatsData }) {
+  const { t } = useI18n();
+  const windows = Object.entries(stats.recent)
+    .map(([n, w]) => ({ years: Number(n), ...w }))
+    .sort((a, b) => b.years - a.years);
+  const currentYear = stats.current_year ?? windows[0]?.to_year ?? new Date().getFullYear();
+  const pct = (v: number | null) => (v === null ? t("common.not_provided") : `${v}%`);
+  const source = stats.type_source;
+  return (
+    <section className="card">
+      <h2 className="mb-3 text-lg font-semibold">{t("refs.stats_title")}</h2>
+      <div className="grid grid-cols-2 gap-2 sm:grid-cols-3 lg:grid-cols-5">
+        <Tile label={t("refs.total")} value={String(stats.total)} />
+        {[...windows].reverse().map((w) => (
+          <Tile
+            key={w.years}
+            label={t("refs.last_n_years_range", { n: w.years, from: w.from_year, to: w.to_year })}
+            value={pct(w.pct)}
+            note={t("refs.of_with_year", { count: w.count, n: stats.with_year })}
+          />
         ))}
-        <dt>{t("report.ref_self")}</dt>
-        <dd>{stats.self_citations ? `${stats.self_citations.count} (${pct(stats.self_citations.pct)})` : t("common.not_provided")}</dd>
-        <dt>{t("report.ref_target")}</dt>
-        <dd>{stats.target_journal_references ?? t("common.not_provided")}</dd>
-      </dl>
-      <h3 className="mt-4 mb-1 font-sans text-sm font-semibold text-stone-600">{t("report.ref_types")}</h3>
-      <ul className="space-y-0.5">
-        {Object.entries(stats.types).map(([k, v]) => (
-          <li key={k} className="flex justify-between">
-            <span>{t(`ref_types.${k}`)}</span>
-            <span>
-              {v.count} ({pct(v.pct)})
-            </span>
-          </li>
-        ))}
-      </ul>
-      <h3 className="mt-4 mb-1 font-sans text-sm font-semibold text-stone-600">{t("report.ref_years")}</h3>
-      <div className="flex h-24 items-end gap-0.5" role="img" aria-label={t("report.ref_years")}>
-        {years.map(([y, n]) => (
-          <div key={y} className="flex flex-1 flex-col items-center" title={`${y}: ${n}`}>
-            <div className="w-full rounded-t bg-accent/70" style={{ height: `${(n / maxCount) * 80}px` }} />
-          </div>
-        ))}
+        <Tile
+          label={t("refs.self")}
+          value={stats.self_citations ? pct(stats.self_citations.pct) : t("common.not_provided")}
+          note={stats.self_citations ? t("refs.of_all", { count: stats.self_citations.count }) : t("refs.self_hint")}
+        />
+        <Tile
+          label={t("refs.target")}
+          value={stats.target_journal_references === null ? t("common.not_provided") : String(stats.target_journal_references)}
+          note={t("refs.target_note")}
+        />
       </div>
-      <div className="flex justify-between text-xs text-stone-400">
-        <span>{years[0]?.[0]}</span>
-        <span>{years[years.length - 1]?.[0]}</span>
-      </div>
+
+      <h3 className="mt-5 mb-1 font-sans text-sm font-semibold text-stone-700">{t("refs.years_title")}</h3>
+      <p className="mb-2 text-xs text-stone-600">{t("refs.years_desc")}</p>
+      <YearChart histogram={stats.year_histogram} currentYear={currentYear} windows={windows} />
+
+      <h3 className="mt-5 mb-1 font-sans text-sm font-semibold text-stone-700">{t("refs.types_title")}</h3>
+      <p className="mb-2 text-xs text-stone-600">
+        {source && source.database > 0
+          ? t("refs.type_source", { db: source.database, total: stats.total })
+          : t("refs.type_source_text")}
+      </p>
+      <TypeBars types={stats.types} />
     </section>
   );
 }

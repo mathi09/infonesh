@@ -79,6 +79,8 @@ export interface Progress {
   status: string;
   status_label: string;
   issues: number | null;
+  done?: number | null;
+  total?: number | null;
   error: string | null;
 }
 
@@ -94,6 +96,7 @@ export interface RunSummary {
   journals: { target_id: string; journal_name: string; profile_id: string; profile_version: number; overall_score: number | null }[];
   progress: Progress[];
   content_purged: boolean;
+  manuscript_file_type: "docx" | "pdf";
 }
 
 export interface Issue {
@@ -158,7 +161,7 @@ export interface Report {
     article_type_label: string;
     content_purged: boolean;
     config_hash: string;
-    manuscript: { id: string; version_no: number; deleted: boolean };
+    manuscript: { id: string; version_no: number; deleted: boolean; file_type: "docx" | "pdf" };
   };
   target_id: string;
   journal: {
@@ -198,14 +201,8 @@ export interface Report {
   fix_before_submitting: Issue[];
   issues: Issue[];
   compliance: ComplianceRow[];
-  reference_stats: {
-    total: number;
-    recent: Record<string, { from_year: number; to_year: number; count: number; pct: number | null }>;
-    types: Record<string, { count: number; pct: number | null }>;
-    self_citations: { count: number; pct: number | null } | null;
-    target_journal_references: number | null;
-    year_histogram: Record<string, number>;
-  } | null;
+  reference_stats: ReferenceStatsData | null;
+  reference_verification: ReferenceVerification;
   structure: Structure | null;
   progress: Progress[];
   notices: string[];
@@ -408,4 +405,79 @@ export interface Comparison {
   journals: ComparisonRow[];
   notice: string;
   effort_explanation: string;
+}
+
+// ---------------------------------------------------------------- Phase 3: references
+
+export interface ReferenceStatsData {
+  total: number;
+  with_year: number;
+  current_year?: number;
+  recent: Record<string, { from_year: number; to_year: number; count: number; pct: number | null }>;
+  types: Record<string, { count: number; pct: number | null }>;
+  type_source?: { database: number; reference_text: number };
+  self_citations: { count: number; pct: number | null } | null;
+  target_journal_references: number | null;
+  year_histogram: Record<string, number>;
+}
+
+export type RefStatus = "verified" | "minor_mismatch" | "doi_missing" | "not_found" | "not_checked";
+
+export interface RefRecord {
+  source: string;
+  source_label: string | null;
+  title: string | null;
+  authors: string[];
+  more_authors: boolean;
+  year: number | null;
+  container: string | null;
+  doi: string | null;
+  doi_url: string | null;
+  record_url: string | null;
+  retrieved_at: string | null;
+}
+
+export interface RefRow {
+  ref_index: number;
+  number: number;
+  reference: string | null;
+  status: RefStatus;
+  status_label: string;
+  summary: string;
+  found_in: string | null;
+  record: RefRecord | null;
+  closest: RefRecord | null;
+  differences: { field: string; field_label: string; reference: string | null; database: string | null }[];
+  doi_problem: string | null;
+  doi_problem_label: string | null;
+  suggested_doi: string | null;
+  suggested_doi_url: string | null;
+  retraction: {
+    status: "retracted" | "expression_of_concern" | "corrected";
+    status_label: string;
+    source_label: string | null;
+    notices: {
+      type: string;
+      label: string;
+      date: string | null;
+      notice_doi: string | null;
+      notice_url: string | null;
+      source_label: string | null;
+    }[];
+  } | null;
+  checked_at: string;
+}
+
+export interface ReferenceVerification {
+  title: string;
+  intro: string;
+  not_found_label: string;
+  status_labels: Record<RefStatus, string>;
+  retraction_labels: Record<string, string>;
+  available: boolean;
+  reason: string | null;
+  checked_at?: string;
+  counts: Partial<Record<RefStatus, number>>;
+  retractions: Record<string, number>;
+  rows: RefRow[];
 }

@@ -6,7 +6,7 @@ from abc import ABC, abstractmethod
 from typing import Any
 
 from app.core.yaml_config import ConfigBundle
-from app.models.issue import Certainty, Issue, Location, Severity
+from app.models.issue import Certainty, EvidenceType, Issue, Location, Severity
 from app.models.manuscript import Manuscript
 from app.models.profile import JournalProfile
 from app.models.settings import CheckSettings
@@ -68,6 +68,7 @@ def make_issue(
     profile: JournalProfile | None = None,
     profile_field: str | None = None,
     section: str | None = None,
+    evidence: EvidenceType = EvidenceType.RULE,
 ) -> Issue:
     """Build an Issue with severity and category taken from configuration."""
     loc = Location(section=section)
@@ -100,6 +101,7 @@ def make_issue(
     return Issue(
         module=module,
         rule_code=rule_code,
+        evidence_type=evidence,
         severity=severity_for(settings.config, rule_code),
         certainty=certainty,
         category=category_for(settings.config, rule_code),

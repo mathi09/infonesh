@@ -8,6 +8,7 @@ import { IssueList } from "./IssueList";
 import { JournalPanel } from "./JournalPanel";
 import { ProgressList } from "./ProgressList";
 import { ReferenceStats } from "./ReferenceStats";
+import { ReferenceVerificationPanel } from "./ReferenceVerificationPanel";
 import { ScorePanel } from "./ScorePanel";
 import { StructurePanel } from "./StructurePanel";
 
@@ -41,15 +42,16 @@ export function ReportView({ report, runId, onChange }: { report: Report; runId:
       <CompliancePanel rows={report.compliance} />
       <IssueList issues={report.issues} runId={runId} onChange={onChange} />
 
-      <div className="grid gap-5 lg:grid-cols-2">
-        {report.reference_stats && <ReferenceStats stats={report.reference_stats} />}
-        {report.structure && <StructurePanel structure={report.structure} />}
-      </div>
+      {report.reference_verification && <ReferenceVerificationPanel data={report.reference_verification} />}
+      {report.reference_stats && <ReferenceStats stats={report.reference_stats} />}
 
-      <section className="card">
-        <h2 className="mb-2 text-lg font-semibold">{t("run.progress")}</h2>
-        <ProgressList progress={report.progress} />
-      </section>
+      <div className="grid gap-5 lg:grid-cols-2">
+        {report.structure && <StructurePanel structure={report.structure} />}
+        <section className="card">
+          <h2 className="mb-2 text-lg font-semibold">{t("run.progress")}</h2>
+          <ProgressList progress={report.progress} />
+        </section>
+      </div>
 
       <section className="card text-sm">
         <h2 className="mb-2 text-lg font-semibold">{t("report.not_available")}</h2>

@@ -18,6 +18,7 @@ import urllib.robotparser
 from collections.abc import Callable
 from dataclasses import dataclass, field
 from datetime import UTC, datetime
+from email.utils import parsedate_to_datetime
 from enum import Enum
 from html import unescape
 from typing import Any, Protocol
@@ -79,6 +80,7 @@ class FetchResult:
     body: bytes = b""
     reason: str | None = None
     retrieved_at: datetime = field(default_factory=lambda: datetime.now(UTC))
+    retry_after: float | None = None  # seconds, from a Retry-After header on 429 or 503
 
     @property
     def ok(self) -> bool:
@@ -204,6 +206,22 @@ def classify_response(
     return AccessStatus.OK, None
 
 
+def parse_retry_after(value: str | None) -> float | None:
+    """Seconds to wait from a Retry-After header (delta-seconds or HTTP date); None when absent or unreadable."""
+    if not value:
+        return None
+    value = value.strip()
+    if value.isdigit():
+        return float(value)
+    try:
+        when = parsedate_to_datetime(value)
+    except (TypeError, ValueError):
+        return None
+    if when.tzinfo is None:
+        when = when.replace(tzinfo=UTC)
+    return max(0.0, (when - datetime.now(UTC)).total_seconds())
+
+
 def _host(url: str) -> str:
     return (urlparse(url).hostname or "").lower()
 
@@ -302,7 +320,10 @@ class PoliteClient:
             if not retryable or attempt >= retries:
                 return res
             attempt += 1
-            self.sleep(min(30.0, 2.0**attempt))
+            wait = 2.0**attempt
+            if res.retry_after is not None:
+                wait = max(wait, res.retry_after)
+            self.sleep(min(60.0, wait))
 
     def _get(
         self, url: str, is_api: bool, accept: str, params: dict[str, str] | None, headers: dict[str, str] | None
@@ -340,6 +361,7 @@ class PoliteClient:
                         ctype,
                         body if status == AccessStatus.OK else b"",
                         reason,
+                        retry_after=parse_retry_after(r.headers.get("retry-after")),
                     )
             except httpx.TimeoutException:
                 return FetchResult(url, current, AccessStatus.TIMEOUT, reason="timeout")

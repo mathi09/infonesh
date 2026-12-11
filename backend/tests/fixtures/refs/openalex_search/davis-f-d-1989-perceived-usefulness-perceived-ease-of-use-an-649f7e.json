@@ -1,0 +1,257 @@
+{
+ "request": {
+  "url": "https://api.openalex.org/works",
+  "params": {
+   "filter": "title.search:Perceived usefulness perceived ease of use and user acceptance of information technology",
+   "per_page": "5",
+   "select": "id,doi,title,publication_year,authorships,primary_location,type,biblio,is_retracted"
+  },
+  "retrieved_at": "2026-12-11T00:44:49+00:00"
+ },
+ "status": 200,
+ "body": {
+  "meta": {
+   "count": 2,
+   "db_response_time_ms": 45,
+   "page": 1,
+   "per_page": 5,
+   "groups_count": null,
+   "x_query": {
+    "oql": "get works with (Perceived usefulness perceived ease of use \"and\" user acceptance of information technology) in the title",
+    "x_new_oql": "get works with (Perceived usefulness perceived ease of use \"and\" user acceptance of information technology) in the title",
+    "oqo": {
+     "get_rows": "works",
+     "filter_rows": [
+      {
+       "column_id": "display_name.search",
+       "value": "Perceived usefulness perceived ease of use and user acceptance of information technology",
+       "operator": "has"
+      }
+     ]
+    },
+    "url": "/works?filter=display_name.search:Perceived usefulness perceived ease of use and user acceptance of information technology&per_page=5",
+    "order": "best matches first",
+    "order_default": true
+   },
+   "cost_usd": 0.001
+  },
+  "results": [
+   {
+    "id": "https://openalex.org/W1791587663",
+    "doi": "https://doi.org/10.2307/249008",
+    "title": "Perceived Usefulness, Perceived Ease of Use, and User Acceptance of Information Technology",
+    "publication_year": 1989,
+    "authorships": [
+     {
+      "author_position": "first",
+      "author": {
+       "id": "https://openalex.org/A5103061328",
+       "display_name": "Fred D. Davis",
+       "type": null,
+       "orcid": "https://orcid.org/0000-0002-7774-2016",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-7774-2016"
+       ]
+      },
+      "acted_on_behalf_of": [],
+      "institutions": [
+       {
+        "id": "https://openalex.org/I27837315",
+        "display_name": "University of Michigan",
+        "ror": "https://ror.org/00jmfr291",
+        "country_code": "US",
+        "type": "education",
+        "lineage": [
+         "https://openalex.org/I27837315"
+        ]
+       }
+      ],
+      "countries": [
+       "US"
+      ],
+      "is_corresponding": true,
+      "contributor_roles": [],
+      "raw_author_name": "Fred D. Davis",
+      "raw_affiliation_strings": [
+       "Computer and Information Systems, Graduate School of Business Administration, University of Michigan, Ann Arbor, Michigan 48109",
+       "Computer and Information Systems, Graduate School of Business Administration, University of Michigan, Ann Arbor, Michigan"
+      ],
+      "raw_orcid": null,
+      "affiliations": [
+       {
+        "raw_affiliation_string": "Computer and Information Systems, Graduate School of Business Administration, University of Michigan, Ann Arbor, Michigan 48109",
+        "institution_ids": [
+         "https://openalex.org/I27837315"
+        ]
+       },
+       {
+        "raw_affiliation_string": "Computer and Information Systems, Graduate School of Business Administration, University of Michigan, Ann Arbor, Michigan",
+        "institution_ids": [
+         "https://openalex.org/I27837315"
+        ]
+       }
+      ]
+     }
+    ],
+    "primary_location": {
+     "id": "doi:10.2307/249008",
+     "doi": "https://doi.org/10.2307/249008",
+     "is_oa": false,
+     "landing_page_url": "https://doi.org/10.2307/249008",
+     "pdf_url": null,
+     "source": {
+      "id": "https://openalex.org/S57293258",
+      "display_name": "MIS Quarterly",
+      "issn_l": "0276-7783",
+      "issn": [
+       "0276-7783",
+       "2162-9730"
+      ],
+      "is_oa": false,
+      "is_in_doaj": false,
+      "is_core": true,
+      "is_suspected_hijacked": false,
+      "listed_in": [
+       "abdc-a-star",
+       "anvur-class-a",
+       "anvur-scientific",
+       "cwts-core",
+       "fnege-1-star",
+       "ft50",
+       "jufo-3",
+       "norway-2",
+       "poland-200",
+       "russia-white-list-1",
+       "utd24",
+       "vabb-shw"
+      ],
+      "host_organization": "https://openalex.org/P4327875293",
+      "host_organization_name": "MIS Quarterly",
+      "host_organization_lineage": [
+       "https://openalex.org/P4327875293"
+      ],
+      "host_organization_lineage_names": [
+       "MIS Quarterly"
+      ],
+      "type": "journal"
+     },
+     "license": null,
+     "license_id": null,
+     "version": "publishedVersion",
+     "is_accepted": true,
+     "is_published": true,
+     "raw_source_name": "MIS Quarterly",
+     "raw_type": "journal-article"
+    },
+    "type": "article",
+    "biblio": {
+     "volume": "13",
+     "issue": "3",
+     "first_page": "319",
+     "last_page": "340"
+    },
+    "is_retracted": false
+   },
+   {
+    "id": "https://openalex.org/W2902171268",
+    "doi": "https://doi.org/10.25126/jitecs.20183270",
+    "title": "Analysis of Brawijaya University Academic Information Systems Acceptance on the User Characteristic, System Quality, Support of Top Management and Information Technology, Perceived Usefulness, and Perceived Ease of Use",
+    "publication_year": 2018,
+    "authorships": [
+     {
+      "author_position": "first",
+      "author": {
+       "id": "https://openalex.org/A5038400283",
+       "display_name": "Yusi Tyroni Mursityo",
+       "type": null,
+       "orcid": "https://orcid.org/0000-0002-9270-0885",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-9270-0885"
+       ]
+      },
+      "acted_on_behalf_of": [],
+      "institutions": [
+       {
+        "id": "https://openalex.org/I177055848",
+        "display_name": "University of Brawijaya",
+        "ror": "https://ror.org/01wk3d929",
+        "country_code": "ID",
+        "type": "education",
+        "lineage": [
+         "https://openalex.org/I177055848"
+        ]
+       }
+      ],
+      "countries": [
+       "ID"
+      ],
+      "is_corresponding": true,
+      "contributor_roles": [],
+      "raw_author_name": "Yusi Tyroni Mursityo",
+      "raw_affiliation_strings": [
+       "Brawijaya University"
+      ],
+      "raw_orcid": null,
+      "affiliations": [
+       {
+        "raw_affiliation_string": "Brawijaya University",
+        "institution_ids": [
+         "https://openalex.org/I177055848"
+        ]
+       }
+      ]
+     }
+    ],
+    "primary_location": {
+     "id": "doi:10.25126/jitecs.20183270",
+     "doi": "https://doi.org/10.25126/jitecs.20183270",
+     "is_oa": true,
+     "landing_page_url": "https://doi.org/10.25126/jitecs.20183270",
+     "pdf_url": "https://jitecs.ub.ac.id/index.php/jitecs/article/download/70/51",
+     "source": {
+      "id": "https://openalex.org/S4210236836",
+      "display_name": "Journal of Information Technology and Computer Science",
+      "issn_l": "2540-9433",
+      "issn": [
+       "2540-9433",
+       "2540-9824"
+      ],
+      "is_oa": true,
+      "is_in_doaj": true,
+      "is_core": false,
+      "is_suspected_hijacked": false,
+      "listed_in": [
+       "doaj",
+       "sinta-s2"
+      ],
+      "host_organization": "https://openalex.org/P4310314997",
+      "host_organization_name": "Brawijaya University",
+      "host_organization_lineage": [
+       "https://openalex.org/P4310314997"
+      ],
+      "host_organization_lineage_names": [
+       "Brawijaya University"
+      ],
+      "type": "journal"
+     },
+     "license": "cc-by-sa",
+     "license_id": "https://openalex.org/licenses/cc-by-sa",
+     "version": "publishedVersion",
+     "is_accepted": true,
+     "is_published": true,
+     "raw_source_name": "Journal of Information Technology and Computer Science",
+     "raw_type": "journal-article"
+    },
+    "type": "article",
+    "biblio": {
+     "volume": "3",
+     "issue": "2",
+     "first_page": "202",
+     "last_page": "213"
+    },
+    "is_retracted": false
+   }
+  ],
+  "group_by": []
+ }
+}

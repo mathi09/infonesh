@@ -28,6 +28,7 @@ CONFIG_FILES = [
     "publisher_templates.yaml",
     "indexing_lists.yaml",
     "comparison.yaml",
+    "references.yaml",
 ]
 
 

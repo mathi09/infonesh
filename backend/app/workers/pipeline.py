@@ -14,7 +14,7 @@ from sqlalchemy.orm import Session
 from app.analysis.compliance import evaluate_compliance
 from app.analysis.reference_stats import compute_reference_stats
 from app.checks.base import CheckModule
-from app.checks.registry import RULE_MODULES
+from app.checks.registry import ALL_MODULES
 from app.core.logging import get_logger, run_id_var
 from app.core.yaml_config import ConfigBundle, load_config
 from app.models.db import new_session
@@ -34,8 +34,10 @@ from app.models.orm import (
     utcnow,
 )
 from app.models.profile import JournalProfile
+from app.models.refcheck import RefSnapshot
 from app.models.settings import ArticleType, CheckSettings, PriorPaperText
 from app.scoring.scorer import score_issues
+from app.workers.reference_stage import mark_not_checked, parse_step, verify_run_references
 
 log = get_logger(__name__)
 REFRESH_STEP = "journal_refresh"
@@ -86,7 +88,7 @@ def review_manuscript(
 ) -> list[Issue]:
     """Run all rule modules on one manuscript for one journal (pure function, used by tests too)."""
     out: list[Issue] = []
-    for module in modules or RULE_MODULES:
+    for module in modules or ALL_MODULES:
         out.extend(module.run(ms, profile, settings))
     return out
 
@@ -219,8 +221,18 @@ def execute_run(run_id: str, db: Session | None = None) -> None:
         profiles = {
             t.id: JournalProfile.model_validate(db.get(JournalProfileVersion, t.profile_version_id).data) for t in targets
         }
+        parse_step(db, run_id, run.owner_id, ms, config)
+        verification = verify_run_references(db, run_id, ms, config)
+        verification.entries = [RefSnapshot(index=r.index, raw=r.raw, parsed_by=r.parsed_by) for r in ms.references]
+        run.reference_checks = verification.model_dump(mode="json")
+        settings.reference_verification = verification
+        db.commit()
         found: dict[str, list[Issue]] = {t.id: [] for t in targets}
-        for module in RULE_MODULES:
+        for module in ALL_MODULES:
+            if module.code in ("B2", "B3") and not verification.available:
+                if module.code == "B3":
+                    mark_not_checked(db, run_id, ["B3"], verification.reason or "failed")
+                continue
             prog = db.get(ModuleProgress, (run_id, module.code))
             if prog is None:
                 prog = ModuleProgress(run_id=run_id, module_code=module.code)

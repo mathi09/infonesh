@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 from app.checks.base import CheckModule
+from app.checks.refs.modules import ReferenceVerificationCheck, RetractionCheck
 from app.checks.rules.a01_structure import StructureCheck
 from app.checks.rules.a02_length import LengthCheck
 from app.checks.rules.a03_abstract_structure import AbstractStructureCheck
@@ -35,12 +36,16 @@ RULE_MODULES: list[CheckModule] = [
     DuplicationCheck(),
 ]
 
+# Database checks (Phase 3). They read the reference verification done once per run, before the checks.
+REFERENCE_MODULES: list[CheckModule] = [ReferenceVerificationCheck(), RetractionCheck()]
+ALL_MODULES: list[CheckModule] = RULE_MODULES + REFERENCE_MODULES
+
+# Pipeline steps shown in run progress that are not check modules: B1 parses the references, B4 is the OpenAlex
+# fallback lookup inside the verification step.
+REFERENCE_STEPS = ["B1", "B2", "B3", "B4"]
+
 # Modules from later phases, shown in progress as "Not available yet".
 LATER_MODULES: list[tuple[str, int]] = [
-    ("B1", 3),
-    ("B2", 3),
-    ("B3", 3),
-    ("B4", 3),
     ("C1", 4),
     ("C2", 4),
     ("C3", 4),
@@ -59,7 +64,7 @@ LATER_MODULES: list[tuple[str, int]] = [
 
 def module_by_code(code: str) -> CheckModule:
     """Look up a module by its code (e.g. 'A05')."""
-    for m in RULE_MODULES:
+    for m in ALL_MODULES:
         if m.code == code:
             return m
     raise KeyError(code)

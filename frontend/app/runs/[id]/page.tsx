@@ -108,7 +108,10 @@ export default function RunPage({ params }: { params: Promise<{ id: string }> })
             <a className="btn-quiet" href={`/api/runs/${id}/export.json?lang=${lang}`}>
               {t("run.export_json")}
             </a>
-            {!run.content_purged && (
+            {!run.content_purged && run.manuscript_file_type === "pdf" && (
+              <span className="text-sm text-stone-500">{t("run.cleaned_copy_pdf")}</span>
+            )}
+            {!run.content_purged && run.manuscript_file_type !== "pdf" && (
               <a className="btn-quiet" href={`/api/manuscripts/${run.manuscript_id}/cleaned`}>
                 {t("run.cleaned_copy")}
               </a>

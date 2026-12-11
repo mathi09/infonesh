@@ -47,6 +47,8 @@ rule_categories:
   A12: writing_quality
   A13: integrity_ethics
   A14: integrity_ethics
+  B2: references_citations
+  B3: integrity_ethics
 
 # Severity of each rule code (longest matching prefix wins). Critical items appear in "Fix before submitting".
 severities:
@@ -118,3 +120,13 @@ severities:
   A13.grant_number: Major
   A13.self_identifying_phrase: Major
   A14: Minor
+  # Phase 3: reference verification (Database evidence). A missing journal article is a strong signal, because
+  # Crossref and OpenAlex cover nearly all journal articles. Books, chapters and reports are often not indexed, so a
+  # missing one is listed for the author to check without lowering the score.
+  B2.not_found: Major
+  B2.not_found_other: Suggestion
+  B2.doi_incorrect: Major
+  B2.minor_mismatch: Minor
+  B2.doi_missing: Minor
+  B3.retracted: Major
+  B3.expression_of_concern: Minor

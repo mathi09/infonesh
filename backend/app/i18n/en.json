@@ -8,17 +8,21 @@
   "upload": {
     "too_large": "The file is larger than {max_mb} MB.",
     "macro_rejected": "Macro-enabled Word files (.docm, .dotm or files containing macros) are not accepted. Save the manuscript as a normal .docx file.",
-    "pdf_not_available": "PDF input is not available yet (Phase 3). Upload the .docx version.",
-    "tex_not_available": "LaTeX input is not available yet. Upload a .docx version.",
-    "wrong_type": "Only .docx files are accepted at this stage.",
+    "tex_not_available": "LaTeX input is not available yet. Upload a .docx or PDF version.",
+    "wrong_type": "Only .docx and .pdf files are accepted.",
     "not_a_docx": "This file is not a valid .docx document.",
     "archive_too_large": "The .docx file expands to an unusually large size and was refused for safety.",
-    "parse_failed": "The document could not be read. Open it in Word, save it again as .docx and retry."
+    "parse_failed": "The document could not be read. Open it in Word, save it again as .docx or PDF, and retry.",
+    "not_a_pdf": "This file is not a valid PDF document.",
+    "pdf_encrypted": "This PDF is protected with a password. Remove the password and upload it again.",
+    "pdf_no_text": "This PDF has no text layer (it may be a scanned image). Text recognition (OCR) is not available. Upload the .docx version, or a PDF saved from your word processor.",
+    "pdf_too_many_pages": "The PDF has more than {max_pages} pages."
   },
   "manuscript": {
     "not_found": "Manuscript not found.",
     "deleted": "This manuscript has been deleted. Its content is no longer available.",
-    "unknown_section_kind": "Unknown section type: {kind}."
+    "unknown_section_kind": "Unknown section type: {kind}.",
+    "cleaned_pdf_not_available": "A cleaned copy is not available yet for PDF files. Remove personal information in the original document and save the PDF again."
   },
   "profile": {
     "not_found": "Journal profile not found.",
@@ -198,7 +202,8 @@
     "running": "Running",
     "done": "Done",
     "failed": "Failed",
-    "not_available": "Not available yet"
+    "not_available": "Not available yet",
+    "not_checked": "Not checked"
   },
   "article_types": {
     "quantitative": "Quantitative empirical",
@@ -238,12 +243,16 @@
     "heuristic_notice": "The readiness score is a heuristic for preparation. It is not a probability of acceptance.",
     "notice_similarity": "This system is not a plagiarism checker and not an AI-text detector. Similarity checking requires iThenticate or Turnitin.",
     "notice_style": "The A12 check is a style check only (overused phrasing). It says nothing about who or what wrote the text.",
-    "notice_rules_only": "This report contains rule-based checks only. Reference verification and AI content review arrive in later phases.",
+    "notice_rules_only": "Reference verification uses Crossref and OpenAlex. AI content review (Phase 4) is not included yet.",
     "notice_suggestions": "Suggestions are limited to the sentence or paragraph quoted. Accept or ignore each one as you see fit.",
     "content_purged_issue": "The manuscript was deleted, so the quoted text and details of this finding are no longer available.",
-    "pre_run_notice": "Your manuscript is stored encrypted and only you can open it. It is deleted automatically after {days} days, or immediately when you press Delete now. In this phase every check runs on this server: no manuscript text is sent to an AI provider or any outside service.",
+    "pre_run_notice": "Your manuscript is stored encrypted and only you can open it. It is deleted automatically after {days} days, or immediately when you press Delete now.",
     "simulated_review_label": "Simulated review for self-assessment. Not a prediction of the editor's decision.",
-    "field_check_label": "Check: {field}"
+    "field_check_label": "Check: {field}",
+    "pre_run_refs_on": "To verify your references, their details (authors, year, title, journal and DOI) are sent to Crossref and OpenAlex. No other manuscript text is sent to them.",
+    "pre_run_refs_off": "Reference verification is not set up on this server, so no reference details are sent anywhere.",
+    "pre_run_ai_on": "Reference entries that the rules cannot read are sent to the AI provider ({provider}, model {model}) to split them into fields. No other manuscript text is sent to the AI provider in this phase.",
+    "pre_run_ai_off": "No manuscript text is sent to an AI provider."
   },
   "issues": {
     "A01": {
@@ -494,7 +503,7 @@
       "doi_missing": {
         "title": "Journal article without a DOI",
         "problem": "This reference looks like a journal article but has no DOI: \"{reference}\".",
-        "why": "Many styles require a DOI when one exists. DOI lookup through Crossref arrives in Phase 3.",
+        "why": "Many styles require a DOI when one exists.",
         "fix": "Check whether the article has a DOI and add it if it does."
       },
       "year_format_mixed": {
@@ -720,6 +729,18 @@
         "problem": "The file contains {kind} by: {names}.",
         "why": "Comments and tracked changes show the reviewer who edited the file.",
         "fix": "Accept or reject all tracked changes and delete all comments before submission, or use the cleaned copy."
+      },
+      "metadata_identity_pdf": {
+        "title": "Author identity in the PDF's document information",
+        "problem": "The PDF document information field \"{field}\" contains \"{value}\".",
+        "why": "Anyone who opens the PDF can see its document properties. They reveal identity in double-blind review.",
+        "fix": "Remove personal information before making the PDF (in Word: File, Info, Check for Issues, Inspect Document), then save the PDF again. A cleaned copy of a PDF is not available yet."
+      },
+      "comment_or_revision_author_pdf": {
+        "title": "Names in PDF comments",
+        "problem": "The PDF contains {kind} by: {names}.",
+        "why": "The author of each comment is shown to anyone who opens the PDF.",
+        "fix": "Delete the comments, or make the PDF again from a version without comments."
       }
     },
     "A14": {
@@ -740,6 +761,70 @@
         "problem": "{count} passage(s) overlap with your uploaded paper \"{paper}\". This passage is one of them.",
         "why": "Reusing your own published wording (text recycling) can raise questions from editors. This is not a plagiarism check.",
         "fix": "Rewrite the overlapping passage in new words, or quote and cite the earlier paper."
+      }
+    },
+    "B2": {
+      "not_found": {
+        "title": "Not found in Crossref or OpenAlex",
+        "problem": "Not found in Crossref or OpenAlex: please check this reference.",
+        "why": "A reference that cannot be traced may have an error in the title, authors or year, or may not exist in the form cited. Editors and reviewers do check references.",
+        "fix": "Compare this reference with the original source and correct any details. If the work is genuine but not indexed (for example a book, report or local journal), no change is needed."
+      },
+      "not_found_doi_unregistered": {
+        "title": "Not found in Crossref or OpenAlex",
+        "problem": "Not found in Crossref or OpenAlex: please check this reference. The DOI given ({doi}) is not registered in either database.",
+        "why": "A reference that cannot be traced, with a DOI that does not resolve, is very likely to contain an error.",
+        "fix": "Find the original publication and copy its details and DOI from the publisher's page."
+      },
+      "not_found_doi_other_work": {
+        "title": "Not found in Crossref or OpenAlex",
+        "problem": "Not found in Crossref or OpenAlex: please check this reference. The DOI given ({doi}) belongs to a different work.",
+        "why": "A DOI that leads to another paper sends readers to the wrong source.",
+        "fix": "Find the original publication and copy its details and DOI from the publisher's page."
+      },
+      "doi_incorrect": {
+        "title": "DOI belongs to a different work",
+        "problem": "The DOI in this reference ({doi}) belongs to a different work. {source} lists this reference under DOI {found_doi}.",
+        "why": "A wrong DOI sends readers and reviewers to the wrong paper.",
+        "fix": "Confirm the DOI on the publisher's page and correct it."
+      },
+      "doi_incorrect_unregistered": {
+        "title": "DOI not registered",
+        "problem": "The DOI in this reference ({doi}) is not registered in Crossref or OpenAlex. {source} lists this reference under DOI {found_doi}.",
+        "why": "A DOI that does not resolve leaves readers and reviewers without a working link.",
+        "fix": "Confirm the DOI on the publisher's page and correct it."
+      },
+      "minor_mismatch": {
+        "title": "Reference details differ from {source}",
+        "problem": "This reference matches a record in {source}, but some details differ: {differences}.",
+        "why": "Small errors in the year, volume, pages or author names make a reference harder to trace.",
+        "fix": "Compare the reference with the original publication and correct what is wrong. Databases can also be wrong: keep your version if it matches the published work."
+      },
+      "doi_missing": {
+        "title": "DOI found for this reference",
+        "problem": "This reference has no DOI. {source} lists the DOI {found_doi} for it.",
+        "why": "Most journals ask for DOIs where they exist, and a DOI makes the reference easy to trace.",
+        "fix": "Confirm that the DOI belongs to the work you cited, then add it in the format your journal's style requires."
+      }
+    },
+    "B3": {
+      "retracted": {
+        "title": "Cited work has been retracted",
+        "problem": "{via} records a retraction for this work ({notice}, {date}; notice DOI {notice_doi}).",
+        "why": "Citing retracted work as valid evidence weakens the manuscript and is a common reviewer concern.",
+        "fix": "Remove the citation or replace it with sound work. If you cite it on purpose, for example to discuss the retraction, say so in the text and cite the retraction notice as well."
+      },
+      "retracted_no_notice": {
+        "title": "Cited work has been retracted",
+        "problem": "{via} marks this work as retracted.",
+        "why": "Citing retracted work as valid evidence weakens the manuscript and is a common reviewer concern.",
+        "fix": "Check the publisher's page for the retraction notice. Remove the citation or replace it with sound work, or explain in the text why you cite it."
+      },
+      "expression_of_concern": {
+        "title": "Expression of concern on a cited work",
+        "problem": "{via} records an expression of concern for this work ({notice}, {date}; notice DOI {notice_doi}).",
+        "why": "An expression of concern means the publisher has doubts about the work's reliability.",
+        "fix": "Read the notice and decide whether to keep relying on this work. If you keep it, consider acknowledging the concern in the text."
       }
     }
   },
@@ -874,5 +959,65 @@
     "ai_use_policy_text": "Policy on generative AI use",
     "aims_and_scope_text": "Aims and scope",
     "other_rules": "Other rules"
+  },
+  "refcheck": {
+    "title": "Reference verification",
+    "intro": "Each reference was looked up in Crossref and, when not found there, in OpenAlex. Only reference details (authors, year, title, source, DOI) were sent, never manuscript text.",
+    "not_found_label": "Not found in Crossref or OpenAlex: please check this reference",
+    "difference": "{field}: reference \"{reference}\", database \"{database}\"",
+    "status": {
+      "verified": "Verified",
+      "minor_mismatch": "Minor mismatch",
+      "doi_missing": "DOI missing",
+      "not_found": "Not found",
+      "not_checked": "Not checked"
+    },
+    "field": {
+      "title": "Title",
+      "year": "Year",
+      "first_author": "First author",
+      "source": "Journal or source",
+      "volume": "Volume",
+      "issue": "Issue",
+      "first_page": "Pages",
+      "doi": "DOI"
+    },
+    "reason": {
+      "no_contact_email": "Not checked: no contact email is set for this system (CONTACT_EMAIL), so Crossref and OpenAlex were not queried.",
+      "unparsed": "Not checked: the reference could not be split into author, year and title.",
+      "over_limit": "Not checked: the reference list is longer than the configured maximum.",
+      "crossref_rate_limited": "Not checked: Crossref asked the system to slow down. Run the review again later.",
+      "crossref_unreachable": "Not checked: Crossref could not be reached.",
+      "crossref_error": "Not checked: Crossref returned an error.",
+      "openalex_rate_limited": "Not checked: OpenAlex asked the system to slow down. Run the review again later.",
+      "openalex_unreachable": "Not checked: OpenAlex could not be reached.",
+      "openalex_error": "Not checked: OpenAlex returned an error.",
+      "failed": "Not checked: the verification step failed. The rest of the report is complete."
+    },
+    "some_not_checked": "Some references could not be checked. Run the review again later.",
+    "found_in": "Found in",
+    "method": {
+      "doi": "by DOI",
+      "search": "by title and author"
+    },
+    "closest": "Closest record (for information)",
+    "retraction": {
+      "retracted": "Retracted",
+      "expression_of_concern": "Expression of concern",
+      "corrected": "Correction published"
+    },
+    "record_retrieved": "Retrieved {date}",
+    "ai_not_configured": "Some references could not be fully read by the rules. No AI provider is configured, so they were looked up with the fields the rules could read.",
+    "grobid_unreachable": "The GROBID service set in GROBID_URL could not be reached, so it did not help read the reference list. The rules (and the AI, if configured) were used.",
+    "grobid_error": "The GROBID service gave an answer that could not be used, so it did not help read the reference list. The rules (and the AI, if configured) were used.",
+    "found_in_source": "Found in {source}",
+    "doi_problem": {
+      "not_registered": "The DOI in this reference is not registered with Crossref or OpenAlex.",
+      "different_work": "The DOI in this reference belongs to a different work."
+    },
+    "unavailable": {
+      "purged": "The manuscript was deleted, so the reference results were deleted with it.",
+      "not_run": "This review was run before reference verification was added. Run the review again to check the references."
+    }
   }
 }

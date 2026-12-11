@@ -39,6 +39,10 @@ class Settings(BaseSettings):
 
     retention_days: int = 30
     max_upload_mb: int = 20
+    max_pdf_pages: int = 300
+    # Optional GROBID service for PDF reference parsing (your own container, e.g. http://localhost:8070). Empty: off.
+    grobid_url: str = ""
+    grobid_timeout_seconds: float = 60.0
     max_journals_per_run: int = 5
     cors_origins: list[str] = ["http://localhost:3000"]
 

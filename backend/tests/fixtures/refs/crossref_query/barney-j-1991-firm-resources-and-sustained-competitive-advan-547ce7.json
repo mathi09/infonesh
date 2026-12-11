@@ -1,0 +1,278 @@
+{
+ "request": {
+  "url": "https://api.crossref.org/works",
+  "params": {
+   "query.bibliographic": "Barney 1991 Firm resources and sustained competitive advantage Journal of Management",
+   "rows": "5",
+   "select": "DOI,title,author,issued,published-print,published-online,container-title,type,volume,issue,page,publisher,updated-by,score"
+  },
+  "retrieved_at": "2026-12-11T00:41:36+00:00"
+ },
+ "status": 200,
+ "body": {
+  "status": "ok",
+  "message-type": "work-list",
+  "message-version": "1.0.0",
+  "message": {
+   "facets": {},
+   "total-results": 6447781,
+   "items": [
+    {
+     "publisher": "SAGE Publications",
+     "issue": "1",
+     "published-print": {
+      "date-parts": [
+       [
+        1991,
+        3
+       ]
+      ]
+     },
+     "DOI": "10.1177/014920639101700108",
+     "type": "journal-article",
+     "page": "99-120",
+     "title": [
+      "Firm Resources and Sustained Competitive Advantage"
+     ],
+     "volume": "17",
+     "author": [
+      {
+       "given": "Jay",
+       "family": "Barney",
+       "sequence": "first",
+       "affiliation": [
+        {
+         "name": "Texas A&M University"
+        }
+       ],
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "published-online": {
+      "date-parts": [
+       [
+        1991,
+        3,
+        1
+       ]
+      ]
+     },
+     "container-title": [
+      "Journal of Management"
+     ],
+     "score": 65.18439,
+     "issued": {
+      "date-parts": [
+       [
+        1991,
+        3
+       ]
+      ]
+     }
+    },
+    {
+     "publisher": "Emerald (MCB UP )",
+     "DOI": "10.1016/s0742-3322(00)17018-4",
+     "type": "book-chapter",
+     "page": "203-227",
+     "title": [
+      "Firm resources and sustained competitive advantage"
+     ],
+     "author": [
+      {
+       "given": "Jay B.",
+       "family": "Barney",
+       "sequence": "first",
+       "affiliation": [],
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "container-title": [
+      "Advances in Strategic Management",
+      "Economics Meets Sociology in Strategic Management"
+     ],
+     "score": 57.633698,
+     "issued": {
+      "date-parts": [
+       [
+        null
+       ]
+      ]
+     }
+    },
+    {
+     "publisher": "Oxford University PressOxford",
+     "published-print": {
+      "date-parts": [
+       [
+        2007,
+        4,
+        26
+       ]
+      ]
+     },
+     "DOI": "10.1093/oso/9780199277681.003.0003",
+     "type": "book-chapter",
+     "page": "49-75",
+     "title": [
+      "Firm resources and sustained competitive advantage*"
+     ],
+     "author": [
+      {
+       "given": "Jay B",
+       "family": "Barney",
+       "sequence": "first",
+       "affiliation": [],
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Delwyn N",
+       "family": "Clark",
+       "sequence": "additional",
+       "affiliation": [],
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "container-title": [
+      "Resource-Based Theory"
+     ],
+     "score": 57.24297,
+     "issued": {
+      "date-parts": [
+       [
+        2007,
+        4,
+        26
+       ]
+      ]
+     }
+    },
+    {
+     "publisher": "IMR Press",
+     "issue": "1",
+     "published-print": {
+      "date-parts": [
+       [
+        2004
+       ]
+      ]
+     },
+     "DOI": "10.5771/0935-9915-2004-1-53",
+     "type": "journal-article",
+     "page": "53-73",
+     "title": [
+      "Inter-Firm Resources and Sustained Competitive Advantage"
+     ],
+     "volume": "15",
+     "author": [
+      {
+       "given": "Stephan",
+       "family": "Duschek",
+       "sequence": "first",
+       "affiliation": [],
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "container-title": [
+      "management revu"
+     ],
+     "score": 47.877243,
+     "issued": {
+      "date-parts": [
+       [
+        2004
+       ]
+      ]
+     }
+    },
+    {
+     "publisher": "Oxford University PressOxford",
+     "published-print": {
+      "date-parts": [
+       [
+        2007,
+        4,
+        26
+       ]
+      ]
+     },
+     "DOI": "10.1093/oso/9780199277681.003.0006",
+     "type": "book-chapter",
+     "page": "121-141",
+     "title": [
+      "Human resources as a source of sustained competitive advantage*"
+     ],
+     "author": [
+      {
+       "given": "Jay B",
+       "family": "Barney",
+       "sequence": "first",
+       "affiliation": [],
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Delwyn N",
+       "family": "Clark",
+       "sequence": "additional",
+       "affiliation": [],
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "container-title": [
+      "Resource-Based Theory"
+     ],
+     "score": 47.23545,
+     "issued": {
+      "date-parts": [
+       [
+        2007,
+        4,
+        26
+       ]
+      ]
+     }
+    }
+   ],
+   "items-per-page": 5,
+   "query": {
+    "start-index": 0,
+    "search-terms": null
+   }
+  }
+ }
+}

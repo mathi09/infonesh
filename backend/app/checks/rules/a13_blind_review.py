@@ -149,6 +149,7 @@ class BlindReviewCheck(CheckModule):
                         settings,
                         section="metadata",
                         params={"field": field, "value": value},
+                        message_key="A13.metadata_identity_pdf" if ms.source_format == "pdf" else None,
                         **common,
                     )
                 )
@@ -163,6 +164,7 @@ class BlindReviewCheck(CheckModule):
                         settings,
                         section="metadata",
                         params={"kind": kind, "names": real},
+                        message_key="A13.comment_or_revision_author_pdf" if ms.source_format == "pdf" else None,
                         **common,
                     )
                 )

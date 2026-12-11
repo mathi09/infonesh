@@ -2,11 +2,12 @@
 
 A web system that reviews an unpublished journal manuscript before the author submits it. The author picks one or more target journals and gets a separate Readiness Report for each one.
 
-**Status: Phase 2 of 7.**
+**Status: Phase 3 of 7.**
 - Phase 1: rule-based checks A1 to A14, manual journal profiles, scoring for the rule-based categories, a report page and JSON export. See [docs/phase-1.md](docs/phase-1.md).
 - Phase 2: the Journal Connector. Journal search by title or ISSN, guideline retrieval from DOAJ, publisher adapters and a crawler, a manual route for sites that block automated access, requirement extraction with source sentence and confidence, indexing and legitimacy checks, change tracking, and a comparison table across journals. See [docs/phase-2.md](docs/phase-2.md).
+- Phase 3: reference verification. Reference parsing, lookups in Crossref and OpenAlex with a local cache, the retraction check, reference statistics with charts, and basic PDF input. See [docs/phase-3.md](docs/phase-3.md).
 
-Reference verification, AI review, Word exports, sign-in and production deployment come in later phases.
+AI review, Word exports, sign-in and production deployment come in later phases.
 
 This system is not a plagiarism checker and not an AI-text detector. Similarity checking requires iThenticate or Turnitin.
 
@@ -78,13 +79,31 @@ make refresh-profiles
 
 refreshes connected profiles older than `PROFILE_REFRESH_DAYS`. With Celery, `make beat` runs this daily and the shared-profile refresh monthly; without Celery, run it from cron.
 
+## Reference verification settings
+
+Each reference is looked up in Crossref, then OpenAlex. In `backend/.env`:
+
+- `CONTACT_EMAIL` is needed here too. Without it no lookup is made and the report shows "Not checked" for every reference.
+- `OPENALEX_API_KEY` (optional, free). Without a key OpenAlex allows only a small number of requests a day from one address.
+- `ANTHROPIC_API_KEY` (optional). Reference entries that the rules cannot read well are sent to the AI. Only those entries are sent.
+- `MAX_PDF_PAGES` (default 300) limits the size of PDF uploads.
+- `GROBID_URL` (optional) points to a GROBID service, used only for PDF uploads. To start one:
+
+```bash
+docker compose -f docker/docker-compose.dev.yml --profile grobid up -d
+```
+
+Then set `GROBID_URL=http://localhost:8070`.
+
+Thresholds, cache days and the retraction notice types are in `backend/config/references.yaml`.
+
 ## Offline demo
 
 ```bash
 make demo
 ```
 
-starts the API on port 8000 with saved copies of journal pages and a rule-based stand-in for the AI. Nothing is sent over the network. Start `make web` in a second terminal. Use it to try the screens, not for real reviews.
+starts the API on port 8000 with saved copies of journal pages, saved Crossref and OpenAlex answers, and a rule-based stand-in for the AI. Nothing is sent over the network. Start `make web` in a second terminal. Use it to try the screens, not for real reviews.
 
 ## With PostgreSQL and a background worker
 
@@ -108,7 +127,7 @@ Then run `make migrate`, `make api`, `make worker`, `make beat` (scheduled jobs)
 make test
 ```
 
-The run writes `backend/tests/reports/detection_summary.md`, which lists every planted error in the four synthetic manuscripts and whether it was caught. The connector tests use saved pages and API answers (see `backend/tests/fixtures/connector/SOURCES.md`) and never call live websites. `make lint` runs the Python linter and the TypeScript type check.
+The run writes `backend/tests/reports/detection_summary.md`, which lists every planted error in the four synthetic manuscripts and whether it was caught. The connector and reference tests use saved pages and API answers (see `SOURCES.md` in `backend/tests/fixtures/connector/` and `backend/tests/fixtures/refs/`) and never call live websites. `make lint` runs the Python linter and the TypeScript type check.
 
 ## Layout
 
@@ -117,9 +136,9 @@ backend/
   app/api          routes
   app/core         settings, encryption, storage, upload validation, i18n loader, config loader
   app/i18n         message catalogues (en.json, ms.json) for issues and reports
-  app/parsing      .docx reading, structure detection, citations, basic reference parsing
+  app/parsing      .docx and .pdf reading, structure detection, citations, reference parsing (rules, AI, GROBID)
   app/analysis     reference statistics and the journal compliance table
-  app/checks       check interface, registry, rules/a01 ... a14
+  app/checks       check interface, registry, rules/a01 ... a14, refs/ (Crossref and OpenAlex lookup, B2, B3)
   app/connectors   journal search, Crossref/OpenAlex/DOAJ/Scopus clients, publisher adapters, crawler,
                    page fetching and cache, requirement extraction, indexing lists, refresh jobs, check-adapters
   app/ai           AI provider interface; Claude implementation, OpenAI and Gemini stubs
@@ -129,7 +148,7 @@ backend/
   app/workers      review pipeline, Celery tasks, retention purge
   config/          YAML: headings, phrase lists, declarations, scoring, thresholds, publishers,
                    connector limits, indexing list columns, publisher templates, comparison effort
-  prompts/         AI prompt templates, one versioned file each (requirement_extraction/v1.md)
+  prompts/         AI prompt templates, one versioned file each (requirement_extraction/v1.md, reference_parsing/v1.md)
   alembic/         database migrations
   tests/           pytest suite, fixture builder, journal profiles, detection report
 frontend/          Next.js (TypeScript, Tailwind) web interface
@@ -154,4 +173,10 @@ No code changes are needed. A test checks that every language file has the same 
 
 ## Confidentiality
 
-Uploaded manuscripts, parsed text, issue quotes and file names are encrypted at rest (AES-256-GCM). Manuscripts are deleted automatically after `RETENTION_DAYS` (default 30), and **My manuscripts** has a **Delete now** button for each one. In Phases 1 and 2 no manuscript text leaves the server. Phase 2 sends only the text of public journal guideline pages to the AI provider.
+Uploaded manuscripts, parsed text, issue quotes and file names are encrypted at rest (AES-256-GCM). Manuscripts are deleted automatically after `RETENTION_DAYS` (default 30), and **My manuscripts** has a **Delete now** button for each one. Up to Phase 3 the manuscript's main text never leaves the server. What is sent:
+
+- Crossref and OpenAlex receive only reference metadata (author, year, title, source, DOI).
+- The AI provider receives the text of public journal guideline pages and, when the rules cannot read a reference entry well, that entry.
+- GROBID, if configured, receives the reference entries from PDF uploads.
+
+Reference results are stored encrypted with the run and are deleted with the manuscript.

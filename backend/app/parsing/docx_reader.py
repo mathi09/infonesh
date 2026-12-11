@@ -13,6 +13,7 @@ from docx import Document
 from lxml import etree
 
 from app.models.manuscript import DocProperties, Paragraph, TableBlock, TextRun
+from app.parsing.content import DocumentContent
 
 W = "http://schemas.openxmlformats.org/wordprocessingml/2006/main"
 NS = {
@@ -204,15 +205,6 @@ class _ParagraphBuilder:
         return None
 
 
-@dataclass
-class DocxContent:
-    """Raw content read from a .docx package."""
-
-    paragraphs: list[Paragraph]
-    tables: list[TableBlock]
-    properties: DocProperties
-
-
 def _part_xml(doc: object, partname: str) -> etree._Element | None:
     package = doc.part.package  # type: ignore[attr-defined]
     for part in package.iter_parts():
@@ -224,7 +216,7 @@ def _part_xml(doc: object, partname: str) -> etree._Element | None:
     return None
 
 
-def read_docx(data: bytes) -> DocxContent:
+def read_docx(data: bytes) -> DocumentContent:
     """Read paragraphs, tables and metadata from .docx bytes."""
     doc = Document(io.BytesIO(data))
     styles = _read_styles(doc)
@@ -272,7 +264,7 @@ def read_docx(data: bytes) -> DocxContent:
     for p in textbox_ps:
         paragraphs.append(builder.build(p, len(paragraphs), "textbox", None))
 
-    return DocxContent(paragraphs=paragraphs, tables=tables, properties=_read_properties(doc))
+    return DocumentContent(paragraphs=paragraphs, tables=tables, properties=_read_properties(doc))
 
 
 def _read_properties(doc: object) -> DocProperties:

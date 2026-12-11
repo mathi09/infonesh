@@ -1,0 +1,347 @@
+{
+ "request": {
+  "url": "https://api.crossref.org/works",
+  "params": {
+   "query.bibliographic": "Davis 1989 Perceived usefulness, perceived ease of use, and user acceptance of information technology MIS Quarterly",
+   "rows": "5",
+   "select": "DOI,title,author,issued,published-print,published-online,container-title,type,volume,issue,page,publisher,updated-by,score"
+  },
+  "retrieved_at": "2026-12-11T00:44:00+00:00"
+ },
+ "status": 200,
+ "body": {
+  "status": "ok",
+  "message-type": "work-list",
+  "message-version": "1.0.0",
+  "message": {
+   "facets": {},
+   "total-results": 940925,
+   "items": [
+    {
+     "publisher": "MIS Quarterly",
+     "issue": "3",
+     "published-print": {
+      "date-parts": [
+       [
+        1989,
+        9,
+        1
+       ]
+      ]
+     },
+     "DOI": "10.2307/249008",
+     "type": "journal-article",
+     "page": "319-340",
+     "title": [
+      "Perceived Usefulness, Perceived Ease of Use, and User Acceptance of Information Technology"
+     ],
+     "volume": "13",
+     "author": [
+      {
+       "given": "Fred D.",
+       "family": "Davis",
+       "sequence": "first",
+       "affiliation": [
+        {
+         "name": "Computer and Information Systems, Graduate School of Business Administration, University of Michigan, Ann Arbor, Michigan 48109"
+        }
+       ],
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "published-online": {
+      "date-parts": [
+       [
+        1989,
+        9,
+        1
+       ]
+      ]
+     },
+     "container-title": [
+      "MIS Quarterly"
+     ],
+     "score": 98.03107,
+     "issued": {
+      "date-parts": [
+       [
+        1989,
+        9,
+        1
+       ]
+      ]
+     }
+    },
+    {
+     "publisher": "MIS Quarterly",
+     "issue": "2",
+     "published-print": {
+      "date-parts": [
+       [
+        1992,
+        6,
+        1
+       ]
+      ]
+     },
+     "DOI": "10.2307/249577",
+     "type": "journal-article",
+     "page": "227-247",
+     "title": [
+      "Perceived Usefulness, Ease of Use, and Usage of Information Technology: A Replication"
+     ],
+     "volume": "16",
+     "author": [
+      {
+       "given": "Dennis A.",
+       "family": "Adams",
+       "sequence": "first",
+       "affiliation": [
+        {
+         "name": "College of Business, University of Houston, Houston, Texas 77204-6282, U.S.A."
+        }
+       ],
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "R. Ryan",
+       "family": "Nelson",
+       "sequence": "additional",
+       "affiliation": [
+        {
+         "name": "McIntire School of Commerce, University of Virginia, Monroe Hall, Charlottesville, Virginia 22903, U.S.A."
+        }
+       ],
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Peter A.",
+       "family": "Todd",
+       "sequence": "additional",
+       "affiliation": [
+        {
+         "name": "School of Business, Queen’s University, Kingston, Ontario K7L 4N6, Canada"
+        }
+       ],
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "published-online": {
+      "date-parts": [
+       [
+        1992,
+        6,
+        1
+       ]
+      ]
+     },
+     "container-title": [
+      "MIS Quarterly"
+     ],
+     "score": 58.53083,
+     "issued": {
+      "date-parts": [
+       [
+        1992,
+        6,
+        1
+       ]
+      ]
+     }
+    },
+    {
+     "publisher": "Fakultas Ilmu Komputer Universitas Brawijaya",
+     "issue": "2",
+     "DOI": "10.25126/jitecs.20183270",
+     "type": "journal-article",
+     "page": "202-213",
+     "title": [
+      "Analysis of Brawijaya University Academic Information Systems Acceptance on the User Characteristic, System Quality, Support of Top Management and Information Technology, Perceived Usefulness, and  Perceived Ease of Use"
+     ],
+     "volume": "3",
+     "author": [
+      {
+       "given": "Yusi Tyroni",
+       "family": "Mursityo",
+       "sequence": "first",
+       "affiliation": [],
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      }
+     ],
+     "published-online": {
+      "date-parts": [
+       [
+        2018,
+        12,
+        4
+       ]
+      ]
+     },
+     "container-title": [
+      "Journal of Information Technology and Computer Science"
+     ],
+     "score": 58.37577,
+     "issued": {
+      "date-parts": [
+       [
+        2018,
+        12,
+        4
+       ]
+      ]
+     }
+    },
+    {
+     "publisher": "Author(s)",
+     "published-print": {
+      "date-parts": [
+       [
+        2016
+       ]
+      ]
+     },
+     "DOI": "10.1063/1.4960891",
+     "type": "proceedings-article",
+     "page": "020051",
+     "title": [
+      "Perceived usefulness, perceived ease of use, and perceived enjoyment as drivers for the user acceptance of interactive mobile maps"
+     ],
+     "volume": "1761",
+     "author": [
+      {
+       "given": "Azham",
+       "family": "Hussain",
+       "sequence": "first",
+       "affiliation": [],
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Emmanuel O. C.",
+       "family": "Mkpojiogu",
+       "sequence": "additional",
+       "affiliation": [],
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Muhammad Mat",
+       "family": "Yusof",
+       "sequence": "additional",
+       "affiliation": [],
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "container-title": [
+      "AIP Conference Proceedings"
+     ],
+     "score": 57.65992,
+     "issued": {
+      "date-parts": [
+       [
+        2016
+       ]
+      ]
+     }
+    },
+    {
+     "publisher": "American Psychological Association (APA)",
+     "published-print": {
+      "date-parts": [
+       [
+        2014,
+        1,
+        13
+       ]
+      ]
+     },
+     "DOI": "10.1037/t25986-000",
+     "type": "dataset",
+     "title": [
+      "Perceived Ease of Use and Perceived Usefulness of Word Processing Questionnaires"
+     ],
+     "author": [
+      {
+       "given": "Susan",
+       "family": "Wiedenbeck",
+       "sequence": "first",
+       "affiliation": [],
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      },
+      {
+       "given": "Sid",
+       "family": "Davis",
+       "sequence": "additional",
+       "affiliation": [],
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      }
+     ],
+     "container-title": [
+      "PsycTESTS Dataset"
+     ],
+     "score": 57.542892,
+     "issued": {
+      "date-parts": [
+       [
+        1997
+       ]
+      ]
+     }
+    }
+   ],
+   "items-per-page": 5,
+   "query": {
+    "start-index": 0,
+    "search-terms": null
+   }
+  }
+ }
+}

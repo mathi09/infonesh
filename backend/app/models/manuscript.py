@@ -84,7 +84,7 @@ class Citation(BaseModel):
 
 
 class ReferenceEntry(BaseModel):
-    """One entry in the reference list, parsed by rules (Phase 3 adds a full parser)."""
+    """One entry in the reference list: rules first, then GROBID (PDF) or AI for entries the rules cannot read."""
 
     index: int
     raw: str
@@ -103,6 +103,14 @@ class ReferenceEntry(BaseModel):
     type_guess: Literal["journal", "book", "chapter", "web", "preprint", "report", "thesis", "conference", "other"] = "other"
     par_index: int
     parse_confidence: float = 0.5
+    # Phase 3 fields
+    volume: str | None = None
+    issue: str | None = None
+    pages: str | None = None  # first-last, abbreviated ranges expanded (319-40 -> 319-340)
+    publisher: str | None = None
+    edition: str | None = None
+    parsed_by: Literal["rules", "ai", "grobid"] = "rules"
+    prompt_version: str | None = None  # when parsed_by == "ai"
 
 
 class FigTab(BaseModel):
@@ -152,6 +160,7 @@ class Manuscript(BaseModel):
     keywords: list[str] = Field(default_factory=list)
     highlights: list[str] = Field(default_factory=list)
     parser_version: str = "1"
+    source_format: Literal["docx", "pdf"] = "docx"
 
     # ---- helpers -------------------------------------------------------
     def section_of(self, par_index: int) -> Section | None:

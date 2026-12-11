@@ -8,17 +8,21 @@
   "upload": {
     "too_large": "Saiz fail melebihi {max_mb} MB.",
     "macro_rejected": "Fail Word yang mengandungi makro (.docm, .dotm atau fail bermakro) tidak diterima. Simpan manuskrip sebagai fail .docx biasa.",
-    "pdf_not_available": "Input PDF belum tersedia (Fasa 3). Muat naik versi .docx.",
-    "tex_not_available": "Input LaTeX belum tersedia. Muat naik versi .docx.",
-    "wrong_type": "Hanya fail .docx diterima pada peringkat ini.",
+    "tex_not_available": "Input LaTeX belum tersedia. Muat naik versi .docx atau PDF.",
+    "wrong_type": "Hanya fail .docx dan .pdf diterima.",
     "not_a_docx": "Fail ini bukan dokumen .docx yang sah.",
     "archive_too_large": "Fail .docx ini mengembang kepada saiz yang luar biasa besar dan ditolak demi keselamatan.",
-    "parse_failed": "Dokumen tidak dapat dibaca. Buka dalam Word, simpan semula sebagai .docx dan cuba lagi."
+    "parse_failed": "Dokumen tidak dapat dibaca. Buka dalam Word, simpan semula sebagai .docx atau PDF, dan cuba lagi.",
+    "not_a_pdf": "Fail ini bukan dokumen PDF yang sah.",
+    "pdf_encrypted": "PDF ini dilindungi kata laluan. Buang kata laluan dan muat naik semula.",
+    "pdf_no_text": "PDF ini tiada lapisan teks (mungkin imej imbasan). Pengecaman teks (OCR) tidak tersedia. Muat naik versi .docx, atau PDF yang disimpan daripada pemproses perkataan anda.",
+    "pdf_too_many_pages": "PDF ini mempunyai lebih daripada {max_pages} halaman."
   },
   "manuscript": {
     "not_found": "Manuskrip tidak ditemui.",
     "deleted": "Manuskrip ini telah dipadam. Kandungannya tidak lagi tersedia.",
-    "unknown_section_kind": "Jenis bahagian tidak dikenali: {kind}."
+    "unknown_section_kind": "Jenis bahagian tidak dikenali: {kind}.",
+    "cleaned_pdf_not_available": "Salinan yang telah dibersihkan belum tersedia untuk fail PDF. Buang maklumat peribadi dalam dokumen asal dan simpan semula PDF."
   },
   "profile": {
     "not_found": "Profil jurnal tidak ditemui.",
@@ -198,7 +202,8 @@
     "running": "Sedang berjalan",
     "done": "Selesai",
     "failed": "Gagal",
-    "not_available": "Belum tersedia"
+    "not_available": "Belum tersedia",
+    "not_checked": "Tidak disemak"
   },
   "article_types": {
     "quantitative": "Empirikal kuantitatif",
@@ -238,12 +243,16 @@
     "heuristic_notice": "Skor kesediaan ialah heuristik untuk persediaan. Ia bukan kebarangkalian penerimaan.",
     "notice_similarity": "Sistem ini bukan penyemak plagiarisme dan bukan pengesan teks AI. Semakan persamaan memerlukan iThenticate atau Turnitin.",
     "notice_style": "Semakan A12 ialah semakan gaya sahaja (frasa yang terlalu kerap digunakan). Ia tidak menunjukkan siapa atau apa yang menulis teks.",
-    "notice_rules_only": "Laporan ini mengandungi semakan berasaskan peraturan sahaja. Pengesahan rujukan dan semakan kandungan AI akan tersedia dalam fasa berikutnya.",
+    "notice_rules_only": "Pengesahan rujukan menggunakan Crossref dan OpenAlex. Semakan kandungan AI (Fasa 4) belum disertakan.",
     "notice_suggestions": "Cadangan terhad kepada ayat atau perenggan yang dipetik. Terima atau abaikan setiap cadangan mengikut pertimbangan anda.",
     "content_purged_issue": "Manuskrip telah dipadam, jadi petikan teks dan butiran dapatan ini tidak lagi tersedia.",
-    "pre_run_notice": "Manuskrip anda disimpan secara tersulit dan hanya anda boleh membukanya. Ia dipadam secara automatik selepas {days} hari, atau serta-merta apabila anda menekan Padam sekarang. Dalam fasa ini semua semakan dijalankan pada pelayan ini: tiada teks manuskrip dihantar kepada penyedia AI atau mana-mana perkhidmatan luar.",
+    "pre_run_notice": "Manuskrip anda disimpan secara tersulit dan hanya anda boleh membukanya. Ia dipadam secara automatik selepas {days} hari, atau serta-merta apabila anda menekan Padam sekarang.",
     "simulated_review_label": "Semakan simulasi untuk penilaian kendiri. Bukan ramalan keputusan editor.",
-    "field_check_label": "Semak: {field}"
+    "field_check_label": "Semak: {field}",
+    "pre_run_refs_on": "Untuk mengesahkan rujukan anda, butirannya (pengarang, tahun, tajuk, jurnal dan DOI) dihantar kepada Crossref dan OpenAlex. Tiada teks manuskrip lain dihantar kepada mereka.",
+    "pre_run_refs_off": "Pengesahan rujukan belum disediakan pada pelayan ini, jadi tiada butiran rujukan dihantar ke mana-mana.",
+    "pre_run_ai_on": "Entri rujukan yang tidak dapat dibaca oleh peraturan dihantar kepada penyedia AI ({provider}, model {model}) untuk dipecahkan kepada medan. Tiada teks manuskrip lain dihantar kepada penyedia AI dalam fasa ini.",
+    "pre_run_ai_off": "Tiada teks manuskrip dihantar kepada penyedia AI."
   },
   "issues": {
     "A01": {
@@ -494,7 +503,7 @@
       "doi_missing": {
         "title": "Artikel jurnal tanpa DOI",
         "problem": "Rujukan ini kelihatan seperti artikel jurnal tetapi tiada DOI: \"{reference}\".",
-        "why": "Banyak gaya mewajibkan DOI jika ada. Carian DOI melalui Crossref akan tersedia dalam Fasa 3.",
+        "why": "Banyak gaya mewajibkan DOI jika ada.",
         "fix": "Semak sama ada artikel ini mempunyai DOI dan tambahkannya jika ada."
       },
       "year_format_mixed": {
@@ -720,6 +729,18 @@
         "problem": "Fail mengandungi {kind} oleh: {names}.",
         "why": "Komen dan perubahan terjejak menunjukkan kepada penilai siapa yang menyunting fail.",
         "fix": "Terima atau tolak semua perubahan terjejak dan padam semua komen sebelum penyerahan, atau gunakan salinan yang telah dibersihkan."
+      },
+      "metadata_identity_pdf": {
+        "title": "Identiti pengarang dalam maklumat dokumen PDF",
+        "problem": "Medan maklumat dokumen PDF \"{field}\" mengandungi \"{value}\".",
+        "why": "Sesiapa yang membuka PDF boleh melihat sifat dokumennya. Ia mendedahkan identiti dalam semakan buta berganda.",
+        "fix": "Buang maklumat peribadi sebelum membuat PDF (dalam Word: File, Info, Check for Issues, Inspect Document), kemudian simpan semula PDF. Salinan PDF yang telah dibersihkan belum tersedia."
+      },
+      "comment_or_revision_author_pdf": {
+        "title": "Nama dalam komen PDF",
+        "problem": "PDF mengandungi {kind} oleh: {names}.",
+        "why": "Nama penulis setiap komen dipaparkan kepada sesiapa yang membuka PDF.",
+        "fix": "Padam komen tersebut, atau buat semula PDF daripada versi tanpa komen."
       }
     },
     "A14": {
@@ -740,6 +761,70 @@
         "problem": "{count} petikan bertindih dengan kertas anda \"{paper}\". Petikan ini salah satu daripadanya.",
         "why": "Penggunaan semula perkataan daripada karya terbitan anda sendiri (kitar semula teks) boleh menimbulkan persoalan editor. Ini bukan semakan plagiarisme.",
         "fix": "Tulis semula petikan yang bertindih dengan perkataan baharu, atau petik dan sitasi kertas terdahulu."
+      }
+    },
+    "B2": {
+      "not_found": {
+        "title": "Tidak ditemui dalam Crossref atau OpenAlex",
+        "problem": "Tidak ditemui dalam Crossref atau OpenAlex: sila semak rujukan ini.",
+        "why": "Rujukan yang tidak dapat dikesan mungkin mengandungi kesilapan pada tajuk, pengarang atau tahun, atau mungkin tidak wujud dalam bentuk yang dipetik. Editor dan penilai memang menyemak rujukan.",
+        "fix": "Bandingkan rujukan ini dengan sumber asal dan betulkan butirannya. Jika karya itu sahih tetapi tidak diindeks (contohnya buku, laporan atau jurnal tempatan), tiada perubahan diperlukan."
+      },
+      "not_found_doi_unregistered": {
+        "title": "Tidak ditemui dalam Crossref atau OpenAlex",
+        "problem": "Tidak ditemui dalam Crossref atau OpenAlex: sila semak rujukan ini. DOI yang diberi ({doi}) tidak berdaftar dalam kedua-dua pangkalan data.",
+        "why": "Rujukan yang tidak dapat dikesan, dengan DOI yang tidak berfungsi, besar kemungkinan mengandungi kesilapan.",
+        "fix": "Cari penerbitan asal dan salin butiran serta DOI daripada laman penerbit."
+      },
+      "not_found_doi_other_work": {
+        "title": "Tidak ditemui dalam Crossref atau OpenAlex",
+        "problem": "Tidak ditemui dalam Crossref atau OpenAlex: sila semak rujukan ini. DOI yang diberi ({doi}) milik karya lain.",
+        "why": "DOI yang membawa kepada makalah lain menghantar pembaca ke sumber yang salah.",
+        "fix": "Cari penerbitan asal dan salin butiran serta DOI daripada laman penerbit."
+      },
+      "doi_incorrect": {
+        "title": "DOI milik karya lain",
+        "problem": "DOI dalam rujukan ini ({doi}) milik karya lain. {source} menyenaraikan rujukan ini dengan DOI {found_doi}.",
+        "why": "DOI yang salah menghantar pembaca dan penilai ke makalah yang salah.",
+        "fix": "Sahkan DOI pada laman penerbit dan betulkannya."
+      },
+      "doi_incorrect_unregistered": {
+        "title": "DOI tidak berdaftar",
+        "problem": "DOI dalam rujukan ini ({doi}) tidak berdaftar dalam Crossref atau OpenAlex. {source} menyenaraikan rujukan ini dengan DOI {found_doi}.",
+        "why": "DOI yang tidak berfungsi menyebabkan pembaca dan penilai tiada pautan yang sah.",
+        "fix": "Sahkan DOI pada laman penerbit dan betulkannya."
+      },
+      "minor_mismatch": {
+        "title": "Butiran rujukan berbeza daripada {source}",
+        "problem": "Rujukan ini sepadan dengan satu rekod dalam {source}, tetapi beberapa butiran berbeza: {differences}.",
+        "why": "Kesilapan kecil pada tahun, jilid, halaman atau nama pengarang menyukarkan rujukan dikesan.",
+        "fix": "Bandingkan rujukan dengan penerbitan asal dan betulkan yang salah. Pangkalan data juga boleh tersilap: kekalkan versi anda jika ia sepadan dengan karya yang diterbitkan."
+      },
+      "doi_missing": {
+        "title": "DOI ditemui untuk rujukan ini",
+        "problem": "Rujukan ini tiada DOI. {source} menyenaraikan DOI {found_doi} untuknya.",
+        "why": "Kebanyakan jurnal meminta DOI jika ada, dan DOI memudahkan rujukan dikesan.",
+        "fix": "Sahkan bahawa DOI itu milik karya yang anda petik, kemudian tambahkannya mengikut format gaya jurnal anda."
+      }
+    },
+    "B3": {
+      "retracted": {
+        "title": "Karya yang dipetik telah ditarik balik",
+        "problem": "{via} merekodkan penarikan balik bagi karya ini ({notice}, {date}; DOI notis {notice_doi}).",
+        "why": "Memetik karya yang ditarik balik sebagai bukti yang sah melemahkan manuskrip dan sering dibangkitkan oleh penilai.",
+        "fix": "Buang petikan itu atau gantikan dengan karya yang kukuh. Jika anda memetiknya dengan sengaja, contohnya untuk membincangkan penarikan balik itu, nyatakannya dalam teks dan petik juga notis penarikan balik."
+      },
+      "retracted_no_notice": {
+        "title": "Karya yang dipetik telah ditarik balik",
+        "problem": "{via} menandakan karya ini sebagai telah ditarik balik.",
+        "why": "Memetik karya yang ditarik balik sebagai bukti yang sah melemahkan manuskrip dan sering dibangkitkan oleh penilai.",
+        "fix": "Semak notis penarikan balik pada laman penerbit. Buang petikan itu atau gantikan dengan karya yang kukuh, atau jelaskan dalam teks mengapa anda memetiknya."
+      },
+      "expression_of_concern": {
+        "title": "Kenyataan kebimbangan terhadap karya yang dipetik",
+        "problem": "{via} merekodkan kenyataan kebimbangan bagi karya ini ({notice}, {date}; DOI notis {notice_doi}).",
+        "why": "Kenyataan kebimbangan bermaksud penerbit meragui kebolehpercayaan karya tersebut.",
+        "fix": "Baca notis itu dan putuskan sama ada masih mahu bergantung pada karya ini. Jika dikekalkan, pertimbangkan untuk menyebut kebimbangan itu dalam teks."
       }
     }
   },
@@ -874,5 +959,65 @@
     "ai_use_policy_text": "Polisi penggunaan AI generatif",
     "aims_and_scope_text": "Matlamat dan skop",
     "other_rules": "Peraturan lain"
+  },
+  "refcheck": {
+    "title": "Pengesahan rujukan",
+    "intro": "Setiap rujukan dicari dalam Crossref dan, jika tidak ditemui di sana, dalam OpenAlex. Hanya butiran rujukan (pengarang, tahun, tajuk, sumber, DOI) dihantar, tidak sekali-kali teks manuskrip.",
+    "not_found_label": "Tidak ditemui dalam Crossref atau OpenAlex: sila semak rujukan ini",
+    "difference": "{field}: rujukan \"{reference}\", pangkalan data \"{database}\"",
+    "status": {
+      "verified": "Disahkan",
+      "minor_mismatch": "Perbezaan kecil",
+      "doi_missing": "DOI tiada",
+      "not_found": "Tidak ditemui",
+      "not_checked": "Tidak disemak"
+    },
+    "field": {
+      "title": "Tajuk",
+      "year": "Tahun",
+      "first_author": "Pengarang pertama",
+      "source": "Jurnal atau sumber",
+      "volume": "Jilid",
+      "issue": "Bilangan",
+      "first_page": "Halaman",
+      "doi": "DOI"
+    },
+    "reason": {
+      "no_contact_email": "Tidak disemak: e-mel hubungan sistem (CONTACT_EMAIL) belum ditetapkan, jadi Crossref dan OpenAlex tidak dihubungi.",
+      "unparsed": "Tidak disemak: rujukan ini tidak dapat dipecahkan kepada pengarang, tahun dan tajuk.",
+      "over_limit": "Tidak disemak: senarai rujukan melebihi had maksimum yang ditetapkan.",
+      "crossref_rate_limited": "Tidak disemak: Crossref meminta sistem memperlahankan permintaan. Jalankan semakan semula kemudian.",
+      "crossref_unreachable": "Tidak disemak: Crossref tidak dapat dihubungi.",
+      "crossref_error": "Tidak disemak: Crossref memulangkan ralat.",
+      "openalex_rate_limited": "Tidak disemak: OpenAlex meminta sistem memperlahankan permintaan. Jalankan semakan semula kemudian.",
+      "openalex_unreachable": "Tidak disemak: OpenAlex tidak dapat dihubungi.",
+      "openalex_error": "Tidak disemak: OpenAlex memulangkan ralat.",
+      "failed": "Tidak disemak: langkah pengesahan gagal. Bahagian lain laporan adalah lengkap."
+    },
+    "some_not_checked": "Sebahagian rujukan tidak dapat disemak. Jalankan semakan semula kemudian.",
+    "found_in": "Ditemui dalam",
+    "method": {
+      "doi": "melalui DOI",
+      "search": "melalui tajuk dan pengarang"
+    },
+    "closest": "Rekod paling hampir (untuk makluman)",
+    "retraction": {
+      "retracted": "Ditarik balik",
+      "expression_of_concern": "Kenyataan kebimbangan",
+      "corrected": "Pembetulan diterbitkan"
+    },
+    "record_retrieved": "Diambil {date}",
+    "ai_not_configured": "Sebahagian rujukan tidak dapat dibaca sepenuhnya oleh peraturan. Tiada penyedia AI ditetapkan, jadi rujukan itu dicari dengan medan yang dapat dibaca oleh peraturan.",
+    "grobid_unreachable": "Perkhidmatan GROBID yang ditetapkan dalam GROBID_URL tidak dapat dihubungi, jadi ia tidak membantu membaca senarai rujukan. Peraturan (dan AI, jika dikonfigurasi) telah digunakan.",
+    "grobid_error": "Perkhidmatan GROBID memberikan jawapan yang tidak dapat digunakan, jadi ia tidak membantu membaca senarai rujukan. Peraturan (dan AI, jika dikonfigurasi) telah digunakan.",
+    "found_in_source": "Ditemui dalam {source}",
+    "doi_problem": {
+      "not_registered": "DOI dalam rujukan ini tidak berdaftar dengan Crossref atau OpenAlex.",
+      "different_work": "DOI dalam rujukan ini milik karya lain."
+    },
+    "unavailable": {
+      "purged": "Manuskrip telah dipadam, jadi keputusan semakan rujukan turut dipadam.",
+      "not_run": "Semakan ini dijalankan sebelum pengesahan rujukan ditambah. Jalankan semakan semula untuk menyemak rujukan."
+    }
   }
 }

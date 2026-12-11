@@ -9,6 +9,7 @@ from __future__ import annotations
 import gzip
 import hashlib
 import json
+from collections.abc import Callable
 from datetime import UTC, datetime, timedelta
 from pathlib import Path
 from typing import Any
@@ -111,10 +112,12 @@ def cached_api_get(
     params: dict[str, str] | None = None,
     headers: dict[str, str] | None = None,
     max_age: timedelta = timedelta(days=7),
+    transform: Callable[[Any], Any] | None = None,
 ) -> tuple[int | None, Any, datetime]:
     """GET a JSON API with a local cache. Returns (http status, parsed JSON or None, retrieval time).
 
     The cache key leaves out the contact email and API keys, which the client adds itself.
+    `transform` trims the answer before it is stored and returned (keep only the fields that are used).
     """
     key_src = url + "?" + json.dumps(sorted((params or {}).items()))
     key = hashlib.sha256(key_src.encode()).hexdigest()
@@ -132,6 +135,8 @@ def cached_api_get(
             body = res.json()
         except ValueError:
             body = None
+        if body is not None and transform is not None:
+            body = transform(body)
     if db is not None and res.http_status is not None and (res.ok or res.http_status == 404):
         row = db.get(ApiCacheEntry, key)
         if row is None:
@@ -140,3 +145,13 @@ def cached_api_get(
         row.http_status, row.body, row.retrieved_at = res.http_status, body, res.retrieved_at
         db.flush()
     return res.http_status, body, res.retrieved_at
+
+
+def purge_api_cache(db: Session, older_than: timedelta) -> int:
+    """Delete cached API answers retrieved before now - older_than. Returns how many rows were deleted."""
+    from sqlalchemy import delete
+
+    cutoff = datetime.now(UTC) - older_than
+    n = db.execute(delete(ApiCacheEntry).where(ApiCacheEntry.retrieved_at < cutoff)).rowcount or 0
+    db.commit()
+    return int(n)

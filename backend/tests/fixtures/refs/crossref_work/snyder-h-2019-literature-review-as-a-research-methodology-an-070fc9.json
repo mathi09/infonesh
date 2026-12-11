@@ -1,0 +1,588 @@
+{
+ "request": {
+  "url": "https://api.crossref.org/works/10.1016/j.jbusres.2019.07.039",
+  "params": {},
+  "retrieved_at": "2026-12-11T00:35:46+00:00"
+ },
+ "status": 200,
+ "body": {
+  "status": "ok",
+  "message-type": "work",
+  "message-version": "1.0.0",
+  "message": {
+   "indexed": {
+    "date-parts": [
+     [
+      2026,
+      12,
+      10
+     ]
+    ],
+    "date-time": "2026-12-10T12:02:34Z",
+    "timestamp": 1796904154949,
+    "version": "4.11.3"
+   },
+   "reference-count": 32,
+   "publisher": "Elsevier BV",
+   "license": [
+    {
+     "start": {
+      "date-parts": [
+       [
+        2019,
+        11,
+        1
+       ]
+      ],
+      "date-time": "2019-11-01T00:00:00Z",
+      "timestamp": 1572566400000
+     },
+     "content-version": "tdm",
+     "delay-in-days": 0,
+     "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+    },
+    {
+     "start": {
+      "date-parts": [
+       [
+        2019,
+        11,
+        1
+       ]
+      ],
+      "date-time": "2019-11-01T00:00:00Z",
+      "timestamp": 1572566400000
+     },
+     "content-version": "tdm",
+     "delay-in-days": 0,
+     "URL": "https://www.elsevier.com/legal/tdmrep-license"
+    },
+    {
+     "start": {
+      "date-parts": [
+       [
+        2019,
+        7,
+        27
+       ]
+      ],
+      "date-time": "2019-07-27T00:00:00Z",
+      "timestamp": 1564185600000
+     },
+     "content-version": "vor",
+     "delay-in-days": 0,
+     "URL": "http://creativecommons.org/licenses/by-nc-nd/4.0/"
+    }
+   ],
+   "content-domain": {
+    "domain": [
+     "elsevier.com",
+     "sciencedirect.com"
+    ],
+    "crossmark-restriction": true
+   },
+   "short-container-title": [
+    "Journal of Business Research"
+   ],
+   "published-print": {
+    "date-parts": [
+     [
+      2019,
+      11
+     ]
+    ]
+   },
+   "DOI": "10.1016/j.jbusres.2019.07.039",
+   "type": "journal-article",
+   "created": {
+    "date-parts": [
+     [
+      2019,
+      8,
+      1
+     ]
+    ],
+    "date-time": "2019-08-01T12:45:09Z",
+    "timestamp": 1564663509000
+   },
+   "page": "333-339",
+   "update-policy": "https://doi.org/10.1016/elsevier_cm_policy",
+   "source": "Crossref",
+   "is-referenced-by-count": 10156,
+   "special_numbering": "C",
+   "title": [
+    "Literature review as a research methodology: An overview and guidelines"
+   ],
+   "prefix": "10.1016",
+   "volume": "104",
+   "author": [
+    {
+     "ORCID": "https://orcid.org/0000-0002-6604-2727",
+     "authenticated-orcid": false,
+     "given": "Hannah",
+     "family": "Snyder",
+     "sequence": "first",
+     "affiliation": [],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    }
+   ],
+   "member": "78",
+   "reference": [
+    {
+     "key": "10.1016/j.jbusres.2019.07.039_bb0005",
+     "doi-asserted-by": "crossref",
+     "first-page": "17",
+     "DOI": "10.1177/1094670517738373",
+     "article-title": "Big data, big insights? Advancing service innovation and design with machine learning",
+     "volume": "21",
+     "author": "Antons",
+     "year": "2018",
+     "journal-title": "Journal of Service Research"
+    },
+    {
+     "key": "10.1016/j.jbusres.2019.07.039_bb0010",
+     "doi-asserted-by": "crossref",
+     "first-page": "311",
+     "DOI": "10.1037/1089-2680.1.3.311",
+     "article-title": "Writing narrative literature reviews",
+     "volume": "1",
+     "author": "Baumeister",
+     "year": "1997",
+     "journal-title": "Review of General Psychology"
+    },
+    {
+     "key": "10.1016/j.jbusres.2019.07.039_bb0015",
+     "doi-asserted-by": "crossref",
+     "first-page": "367",
+     "DOI": "10.3102/0034654308321455",
+     "article-title": "Teacher attrition and retention: A meta-analytic and narrative review of the research",
+     "volume": "78",
+     "author": "Borman",
+     "year": "2008",
+     "journal-title": "Review of Educational Research"
+    },
+    {
+     "key": "10.1016/j.jbusres.2019.07.039_bb0020",
+     "doi-asserted-by": "crossref",
+     "first-page": "1282",
+     "DOI": "10.1177/0149206316633746",
+     "article-title": "Ownership of corporations: A review, synthesis, and research agenda",
+     "volume": "42",
+     "author": "Boyd",
+     "year": "2016",
+     "journal-title": "Journal of Management"
+    },
+    {
+     "key": "10.1016/j.jbusres.2019.07.039_bb0025",
+     "doi-asserted-by": "crossref",
+     "first-page": "77",
+     "DOI": "10.1191/1478088706qp063oa",
+     "article-title": "Using thematic analysis in psychology",
+     "volume": "3",
+     "author": "Braun",
+     "year": "2006",
+     "journal-title": "Qualitative Research in Psychology"
+    },
+    {
+     "issue": "5",
+     "key": "10.1016/j.jbusres.2019.07.039_bb0030",
+     "doi-asserted-by": "crossref",
+     "first-page": "373",
+     "DOI": "10.1080/02642069.2013.780044",
+     "article-title": "The evolution of service innovation research: A critical review and synthesis",
+     "volume": "34",
+     "author": "Carlborg",
+     "year": "2014",
+     "journal-title": "The Service Industries Journal"
+    },
+    {
+     "key": "10.1016/j.jbusres.2019.07.039_bb0035",
+     "doi-asserted-by": "crossref",
+     "first-page": "273",
+     "DOI": "10.1007/s11747-017-0561-6",
+     "article-title": "Debates and assumptions about motion picture performance: A meta-analysis",
+     "volume": "46",
+     "author": "Carrillat",
+     "year": "2018",
+     "journal-title": "Journal of the Academy of Marketing Science"
+    },
+    {
+     "key": "10.1016/j.jbusres.2019.07.039_bb0040",
+     "doi-asserted-by": "crossref",
+     "first-page": "47",
+     "DOI": "10.1509/jm.14.0057",
+     "article-title": "The effectiveness of customer participation in new product development: A meta-analysis",
+     "volume": "80",
+     "author": "Chang",
+     "year": "2016",
+     "journal-title": "Journal of Marketing"
+    },
+    {
+     "key": "10.1016/j.jbusres.2019.07.039_bb0045",
+     "doi-asserted-by": "crossref",
+     "first-page": "171",
+     "DOI": "10.1146/annurev.psych.51.1.171",
+     "article-title": "Goal theory, motivation, and school achievement: An integrative review",
+     "volume": "51",
+     "author": "Covington",
+     "year": "2000",
+     "journal-title": "Annual Review of Psychology"
+    },
+    {
+     "key": "10.1016/j.jbusres.2019.07.039_bb0050",
+     "doi-asserted-by": "crossref",
+     "first-page": "511",
+     "DOI": "10.1186/2193-1801-3-511",
+     "article-title": "Viewing systematic reviews and meta-analysis in social research through different lenses",
+     "volume": "3",
+     "author": "Davis",
+     "year": "2014",
+     "journal-title": "SpringerPlus"
+    },
+    {
+     "key": "10.1016/j.jbusres.2019.07.039_bb0055",
+     "doi-asserted-by": "crossref",
+     "first-page": "177",
+     "DOI": "10.1016/0197-2456(86)90046-2",
+     "article-title": "Meta-analysis in clinical trials",
+     "volume": "7",
+     "author": "DerSimonian",
+     "year": "1986",
+     "journal-title": "Controlled Clinical Trials"
+    },
+    {
+     "key": "10.1016/j.jbusres.2019.07.039_bb0060",
+     "doi-asserted-by": "crossref",
+     "first-page": "1",
+     "DOI": "10.1509/jm.16.0250",
+     "article-title": "When does market share matter? New empirical generalizations from a meta-analysis of the market share–performance relationship",
+     "volume": "82",
+     "author": "Edeling",
+     "year": "2018",
+     "journal-title": "Journal of Marketing"
+    },
+    {
+     "key": "10.1016/j.jbusres.2019.07.039_bb0065",
+     "doi-asserted-by": "crossref",
+     "first-page": "3",
+     "DOI": "10.3102/0013189X005010003",
+     "article-title": "Primary, secondary, and meta-analysis of research",
+     "volume": "5",
+     "author": "Glass",
+     "year": "1976",
+     "journal-title": "Educational Researcher"
+    },
+    {
+     "key": "10.1016/j.jbusres.2019.07.039_bb0070",
+     "doi-asserted-by": "crossref",
+     "first-page": "91",
+     "DOI": "10.1111/j.1471-1842.2009.00848.x",
+     "article-title": "A typology of reviews: An analysis of 14 review types and associated methodologies",
+     "volume": "26",
+     "author": "Grant",
+     "year": "2009",
+     "journal-title": "Health Information & Libraries Journal"
+    },
+    {
+     "key": "10.1016/j.jbusres.2019.07.039_bb0075",
+     "doi-asserted-by": "crossref",
+     "first-page": "581",
+     "DOI": "10.1111/j.0887-378X.2004.00325.x",
+     "article-title": "Diffusion of innovations in service organizations: Systematic review and recommendations",
+     "volume": "82",
+     "author": "Greenhalgh",
+     "year": "2004",
+     "journal-title": "Milbank Quarterly"
+    },
+    {
+     "key": "10.1016/j.jbusres.2019.07.039_bb0080",
+     "doi-asserted-by": "crossref",
+     "first-page": "271",
+     "DOI": "10.1037/1089-2680.2.3.271",
+     "article-title": "The emerging field of emotion regulation: An integrative review",
+     "volume": "2",
+     "author": "Gross",
+     "year": "1998",
+     "journal-title": "Review of General Psychology"
+    },
+    {
+     "key": "10.1016/j.jbusres.2019.07.039_bb0085",
+     "doi-asserted-by": "crossref",
+     "first-page": "W",
+     "DOI": "10.7326/0003-4819-151-4-200908180-00136",
+     "article-title": "The PRISMA statement for reporting systematic reviews and meta-analyses of studies that evaluate health care interventions: Explanation and elaboration",
+     "volume": "151",
+     "author": "Liberati",
+     "year": "2009",
+     "journal-title": "Annals of Internal Medicine"
+    },
+    {
+     "key": "10.1016/j.jbusres.2019.07.039_bb0090",
+     "doi-asserted-by": "crossref",
+     "first-page": "136",
+     "DOI": "10.1509/jmkg.75.4.136",
+     "article-title": "A framework for conceptual contributions in marketing",
+     "volume": "75",
+     "author": "MacInnis",
+     "year": "2011",
+     "journal-title": "Journal of Marketing"
+    },
+    {
+     "key": "10.1016/j.jbusres.2019.07.039_bb0095",
+     "doi-asserted-by": "crossref",
+     "first-page": "84",
+     "DOI": "10.1509/jmkg.2005.69.4.84",
+     "article-title": "Reference price research: Review and propositions",
+     "volume": "69",
+     "author": "Mazumdar",
+     "year": "2005",
+     "journal-title": "Journal of Marketing"
+    },
+    {
+     "key": "10.1016/j.jbusres.2019.07.039_bb0100",
+     "doi-asserted-by": "crossref",
+     "DOI": "10.1108/JOSM-01-2016-0018",
+     "article-title": "The changing role of the health care customer: Review, synthesis and research agenda",
+     "volume": "28",
+     "author": "McColl-Kennedy",
+     "year": "2017",
+     "journal-title": "Journal of Service Management"
+    },
+    {
+     "key": "10.1016/j.jbusres.2019.07.039_bb0105",
+     "doi-asserted-by": "crossref",
+     "first-page": "264",
+     "DOI": "10.7326/0003-4819-151-4-200908180-00135",
+     "article-title": "Preferred reporting items for systematic reviews and meta-analyses: The PRISMA statement",
+     "volume": "151",
+     "author": "Moher",
+     "year": "2009",
+     "journal-title": "Annals of Internal Medicine"
+    },
+    {
+     "key": "10.1016/j.jbusres.2019.07.039_bb0110",
+     "doi-asserted-by": "crossref",
+     "first-page": "1",
+     "DOI": "10.1007/s11747-017-0563-4",
+     "article-title": "Review articles: Purpose, process, and structure",
+     "volume": "46",
+     "author": "Palmatier",
+     "year": "2018",
+     "journal-title": "Journal of the Academy of Marketing Science"
+    },
+    {
+     "key": "10.1016/j.jbusres.2019.07.039_bb0115",
+     "doi-asserted-by": "crossref",
+     "first-page": "55",
+     "DOI": "10.1177/0149206315614374",
+     "article-title": "Employee volunteering: A review and framework for future research",
+     "volume": "42",
+     "author": "Rodell",
+     "year": "2016",
+     "journal-title": "Journal of Management"
+    },
+    {
+     "key": "10.1016/j.jbusres.2019.07.039_bb0120",
+     "doi-asserted-by": "crossref",
+     "first-page": "2401",
+     "DOI": "10.1016/j.jbusres.2016.01.009",
+     "article-title": "Identifying categories of service innovation: A review and synthesis of the literature",
+     "volume": "69",
+     "author": "Snyder",
+     "year": "2016",
+     "journal-title": "Journal of Business Research"
+    },
+    {
+     "key": "10.1016/j.jbusres.2019.07.039_bb0125",
+     "doi-asserted-by": "crossref",
+     "first-page": "356",
+     "DOI": "10.1177/1534484305278283",
+     "article-title": "Writing integrative literature reviews: Guidelines and examples",
+     "volume": "4",
+     "author": "Torraco",
+     "year": "2005",
+     "journal-title": "Human Resource Development Review"
+    },
+    {
+     "key": "10.1016/j.jbusres.2019.07.039_bb0130",
+     "doi-asserted-by": "crossref",
+     "first-page": "207",
+     "DOI": "10.1111/1467-8551.00375",
+     "article-title": "Towards a methodology for developing evidence-informed management knowledge by means of systematic review",
+     "volume": "14",
+     "author": "Tranfield",
+     "year": "2003",
+     "journal-title": "British Journal of Management"
+    },
+    {
+     "key": "10.1016/j.jbusres.2019.07.039_bb0135",
+     "doi-asserted-by": "crossref",
+     "first-page": "521",
+     "DOI": "10.1016/S0167-4870(99)00023-9",
+     "article-title": "A review and meta-analysis of country-of-origin research",
+     "volume": "20",
+     "author": "Verlegh",
+     "year": "1999",
+     "journal-title": "Journal of Economic Psychology"
+    },
+    {
+     "key": "10.1016/j.jbusres.2019.07.039_bb0140",
+     "doi-asserted-by": "crossref",
+     "first-page": "156",
+     "DOI": "10.1258/jhsrp.2009.008120",
+     "article-title": "Developing a framework for transferring knowledge into action: A thematic analysis of the literature",
+     "volume": "14",
+     "author": "Ward",
+     "year": "2009",
+     "journal-title": "Journal of Health Services Research and Policy"
+    },
+    {
+     "key": "10.1016/j.jbusres.2019.07.039_bb0145",
+     "first-page": "3",
+     "article-title": "Analyzing the past to prepare for the future: Writing a literature review",
+     "volume": "26",
+     "author": "Webster",
+     "year": "2002",
+     "journal-title": "Management Information Systems Quarterly"
+    },
+    {
+     "key": "10.1016/j.jbusres.2019.07.039_bb0150",
+     "doi-asserted-by": "crossref",
+     "first-page": "546",
+     "DOI": "10.1111/j.1365-2648.2005.03621.x",
+     "article-title": "The integrative review: Updated methodology",
+     "volume": "52",
+     "author": "Whittemore",
+     "year": "2005",
+     "journal-title": "Journal of Advanced Nursing"
+    },
+    {
+     "key": "10.1016/j.jbusres.2019.07.039_bb0155",
+     "doi-asserted-by": "crossref",
+     "first-page": "2863",
+     "DOI": "10.1016/j.jbusres.2015.12.055",
+     "article-title": "Defining service innovation: A review and synthesis",
+     "volume": "69",
+     "author": "Witell",
+     "year": "2016",
+     "journal-title": "Journal of Business Research"
+    },
+    {
+     "key": "10.1016/j.jbusres.2019.07.039_bb0160",
+     "article-title": "RAMESES publication standards: Meta-narrative reviews",
+     "volume": "11",
+     "author": "Wong",
+     "year": "2013",
+     "journal-title": "BMC Medicine"
+    }
+   ],
+   "container-title": [
+    "Journal of Business Research"
+   ],
+   "original-title": [],
+   "language": "en",
+   "link": [
+    {
+     "URL": "https://api.elsevier.com/content/article/PII:S0148296319304564?httpAccept=text/xml",
+     "content-type": "text/xml",
+     "content-version": "vor",
+     "intended-application": "text-mining"
+    },
+    {
+     "URL": "https://api.elsevier.com/content/article/PII:S0148296319304564?httpAccept=text/plain",
+     "content-type": "text/plain",
+     "content-version": "vor",
+     "intended-application": "text-mining"
+    }
+   ],
+   "deposited": {
+    "date-parts": [
+     [
+      2025,
+      9,
+      27
+     ]
+    ],
+    "date-time": "2025-09-27T07:01:31Z",
+    "timestamp": 1758956491000
+   },
+   "score": 1,
+   "resource": {
+    "primary": {
+     "URL": "https://linkinghub.elsevier.com/retrieve/pii/S0148296319304564"
+    }
+   },
+   "subtitle": [],
+   "short-title": [],
+   "issued": {
+    "date-parts": [
+     [
+      2019,
+      11
+     ]
+    ]
+   },
+   "references-count": 32,
+   "alternative-id": [
+    "S0148296319304564"
+   ],
+   "URL": "https://doi.org/10.1016/j.jbusres.2019.07.039",
+   "relation": {},
+   "ISSN": [
+    "0148-2963"
+   ],
+   "issn-type": [
+    {
+     "value": "0148-2963",
+     "type": "print"
+    }
+   ],
+   "subject": [],
+   "published": {
+    "date-parts": [
+     [
+      2019,
+      11
+     ]
+    ]
+   },
+   "assertion": [
+    {
+     "value": "Elsevier",
+     "name": "publisher",
+     "label": "This article is maintained by"
+    },
+    {
+     "value": "Literature review as a research methodology: An overview and guidelines",
+     "name": "articletitle",
+     "label": "Article Title"
+    },
+    {
+     "value": "Journal of Business Research",
+     "name": "journaltitle",
+     "label": "Journal Title"
+    },
+    {
+     "value": "https://doi.org/10.1016/j.jbusres.2019.07.039",
+     "name": "articlelink",
+     "label": "CrossRef DOI link to publisher maintained version"
+    },
+    {
+     "value": "article",
+     "name": "content_type",
+     "label": "Content Type"
+    },
+    {
+     "value": "© 2019 The Author. Published by Elsevier Inc.",
+     "name": "copyright",
+     "label": "Copyright"
+    }
+   ]
+  }
+ }
+}

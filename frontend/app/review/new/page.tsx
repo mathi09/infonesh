@@ -190,7 +190,7 @@ function NewReview() {
         <p className="text-sm text-stone-600">{t("review.upload_hint", { mb: meta?.max_upload_mb ?? 20 })}</p>
         <label className="btn-quiet cursor-pointer">
           {t("review.choose_file")}
-          <input type="file" accept=".docx" className="hidden" onChange={(e) => onFile(e.target.files?.[0])} />
+          <input type="file" accept=".docx,.pdf" className="hidden" onChange={(e) => onFile(e.target.files?.[0])} />
         </label>
         {uploading && <p className="text-sm text-stone-500">{t("review.uploading")}</p>}
         {ms?.structure && (

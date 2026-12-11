@@ -1,0 +1,1132 @@
+{
+ "request": {
+  "url": "https://api.crossref.org/works/10.1007/s11747-014-0403-8",
+  "params": {},
+  "retrieved_at": "2026-12-11T00:33:03+00:00"
+ },
+ "status": 200,
+ "body": {
+  "status": "ok",
+  "message-type": "work",
+  "message-version": "1.0.0",
+  "message": {
+   "indexed": {
+    "date-parts": [
+     [
+      2026,
+      12,
+      10
+     ]
+    ],
+    "date-time": "2026-12-10T12:47:55Z",
+    "timestamp": 1796906875253,
+    "version": "4.11.3"
+   },
+   "reference-count": 93,
+   "publisher": "Springer Science and Business Media LLC",
+   "issue": "1",
+   "license": [
+    {
+     "start": {
+      "date-parts": [
+       [
+        2014,
+        8,
+        22
+       ]
+      ],
+      "date-time": "2014-08-22T00:00:00Z",
+      "timestamp": 1408665600000
+     },
+     "content-version": "unspecified",
+     "delay-in-days": 0,
+     "URL": "http://creativecommons.org/licenses/by/4.0"
+    }
+   ],
+   "content-domain": {
+    "domain": [
+     "link.springer.com"
+    ],
+    "crossmark-restriction": false
+   },
+   "short-container-title": [
+    "J. of the Acad. Mark. Sci."
+   ],
+   "published-print": {
+    "date-parts": [
+     [
+      2015,
+      1
+     ]
+    ]
+   },
+   "DOI": "10.1007/s11747-014-0403-8",
+   "type": "journal-article",
+   "created": {
+    "date-parts": [
+     [
+      2014,
+      8,
+      21
+     ]
+    ],
+    "date-time": "2014-08-21T05:56:47Z",
+    "timestamp": 1408600607000
+   },
+   "page": "115-135",
+   "update-policy": "https://doi.org/10.1007/springer_crossmark_policy",
+   "source": "Crossref",
+   "is-referenced-by-count": 36334,
+   "title": [
+    "A new criterion for assessing discriminant validity in variance-based structural equation modeling"
+   ],
+   "prefix": "10.1007",
+   "volume": "43",
+   "author": [
+    {
+     "given": "Jörg",
+     "family": "Henseler",
+     "sequence": "first",
+     "affiliation": [],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "given": "Christian M.",
+     "family": "Ringle",
+     "sequence": "additional",
+     "affiliation": [],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "given": "Marko",
+     "family": "Sarstedt",
+     "sequence": "additional",
+     "affiliation": [],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    }
+   ],
+   "member": "297",
+   "published-online": {
+    "date-parts": [
+     [
+      2014,
+      8,
+      22
+     ]
+    ]
+   },
+   "reference": [
+    {
+     "issue": "4",
+     "key": "403_CR1",
+     "doi-asserted-by": "crossref",
+     "first-page": "11",
+     "DOI": "10.1145/2544415.2544417",
+     "volume": "44",
+     "author": "MI Aguirre-Urreta",
+     "year": "2013",
+     "unstructured": "Aguirre-Urreta, M. I., Marakas, G. M., & Ellis, M. E. (2013). Measurement of composite reliability in research using partial least squares: some issues and an alternative approach. SIGMIS Database, 44(4), 11–43.",
+     "journal-title": "SIGMIS Database"
+    },
+    {
+     "issue": "7",
+     "key": "403_CR2",
+     "doi-asserted-by": "crossref",
+     "first-page": "869",
+     "DOI": "10.1080/09544120050135425",
+     "volume": "11",
+     "author": "EW Anderson",
+     "year": "2000",
+     "unstructured": "Anderson, E. W., & Fornell, C. G. (2000). Foundations of the American customer satisfaction index. Total Quality Management, 11(7), 869–882.",
+     "journal-title": "Total Quality Management"
+    },
+    {
+     "issue": "3",
+     "key": "403_CR3",
+     "doi-asserted-by": "crossref",
+     "first-page": "411",
+     "DOI": "10.1037/0033-2909.103.3.411",
+     "volume": "103",
+     "author": "JC Anderson",
+     "year": "1988",
+     "unstructured": "Anderson, J. C., & Gerbing, D. W. (1988). Structural equation modeling in practice: a review and recommended two-step approach. Psychological Bulletin, 103(3), 411–423.",
+     "journal-title": "Psychological Bulletin"
+    },
+    {
+     "key": "403_CR4",
+     "doi-asserted-by": "crossref",
+     "unstructured": "Bagozzi, R. P. (1984). A prospectus for theory construction in marketing. Journal of Marketing, 48(1), 11–29.",
+     "DOI": "10.2307/1251307"
+    },
+    {
+     "issue": "3",
+     "key": "403_CR5",
+     "doi-asserted-by": "crossref",
+     "first-page": "459",
+     "DOI": "10.2307/2392322",
+     "volume": "27",
+     "author": "RP Bagozzi",
+     "year": "1982",
+     "unstructured": "Bagozzi, R. P., & Phillips, L. W. (1982). Representing and testing organizational theories: a holistic construal. Administrative Science Quarterly, 27(3), 459–489.",
+     "journal-title": "Administrative Science Quarterly"
+    },
+    {
+     "issue": "2",
+     "key": "403_CR6",
+     "first-page": "285",
+     "volume": "2",
+     "author": "DW Barclay",
+     "year": "1995",
+     "unstructured": "Barclay, D. W., Higgins, C. A., & Thompson, R. (1995). The partial least squares approach to causal modeling: personal computer adoption and use as illustration. Technology Studies, 2(2), 285–309.",
+     "journal-title": "Technology Studies"
+    },
+    {
+     "key": "403_CR7",
+     "doi-asserted-by": "crossref",
+     "unstructured": "Bollen, K. A. (1989). Structural equations with latent variables. New York, NY: Wiley.",
+     "DOI": "10.1002/9781118619179"
+    },
+    {
+     "issue": "2",
+     "key": "403_CR8",
+     "doi-asserted-by": "crossref",
+     "first-page": "305",
+     "DOI": "10.1037/0033-2909.110.2.305",
+     "volume": "110",
+     "author": "KA Bollen",
+     "year": "1991",
+     "unstructured": "Bollen, K. A., & Lennox, R. (1991). Conventional wisdom on measurement: a structural equation perspective. Psychological Bulletin, 110(2), 305–314.",
+     "journal-title": "Psychological Bulletin"
+    },
+    {
+     "issue": "8",
+     "key": "403_CR9",
+     "doi-asserted-by": "crossref",
+     "first-page": "546",
+     "DOI": "10.1037/h0048255",
+     "volume": "15",
+     "author": "DT Campbell",
+     "year": "1960",
+     "unstructured": "Campbell, D. T. (1960). Recommendations for APA test standards regarding construct, trait, or discriminant validity. American Psychologist, 15(8), 546–553.",
+     "journal-title": "American Psychologist"
+    },
+    {
+     "issue": "2",
+     "key": "403_CR10",
+     "doi-asserted-by": "crossref",
+     "first-page": "81",
+     "DOI": "10.1037/h0046016",
+     "volume": "56",
+     "author": "DT Campbell",
+     "year": "1959",
+     "unstructured": "Campbell, D. T., & Fiske, D. W. (1959). Convergent and discriminant validation by the multitrait-multimethod matrix. Psychological Bulletin, 56(2), 81–105.",
+     "journal-title": "Psychological Bulletin"
+    },
+    {
+     "key": "403_CR11",
+     "first-page": "295",
+     "volume-title": "Modern methods for business research",
+     "author": "WW Chin",
+     "year": "1998",
+     "unstructured": "Chin, W. W. (1998). The partial least squares approach to structural equation modeling. In G. A. Marcoulides (Ed.), Modern methods for business research (pp. 295–358). Mahwah: Lawrence Erlbaum."
+    },
+    {
+     "key": "403_CR12",
+     "doi-asserted-by": "crossref",
+     "first-page": "655",
+     "DOI": "10.1007/978-3-540-32827-8_29",
+     "volume-title": "Handbook of partial least squares: concepts, methods and applications in marketing and related fields",
+     "author": "WW Chin",
+     "year": "2010",
+     "unstructured": "Chin, W. W. (2010). How to write up and report PLS analyses. In V. Esposito Vinzi, W. W. Chin, J. Henseler, & H. Wang (Eds.), Handbook of partial least squares: concepts, methods and applications in marketing and related fields (pp. 655–690). Berlin: Springer."
+    },
+    {
+     "issue": "3",
+     "key": "403_CR13",
+     "doi-asserted-by": "crossref",
+     "first-page": "309",
+     "DOI": "10.1037/1040-3590.7.3.309",
+     "volume": "7",
+     "author": "LA Clark",
+     "year": "1995",
+     "unstructured": "Clark, L. A., & Watson, D. (1995). Constructing validity: basic issues in objective scale development. Psychological Assessment, 7(3), 309–319.",
+     "journal-title": "Psychological Assessment"
+    },
+    {
+     "issue": "4",
+     "key": "403_CR14",
+     "first-page": "744",
+     "volume": "51",
+     "author": "M Cording",
+     "year": "2008",
+     "unstructured": "Cording, M., Christmann, P., & King, D. R. (2008). Reducing causal ambiguity in acquisition integration: intermediate goals as mediators of integration decisions and acquisition performance. Academy of Management Journal, 51(4), 744–767.",
+     "journal-title": "Academy of Management Journal"
+    },
+    {
+     "issue": "3",
+     "key": "403_CR15",
+     "doi-asserted-by": "crossref",
+     "first-page": "319",
+     "DOI": "10.2307/249008",
+     "volume": "13",
+     "author": "FD Davis",
+     "year": "1989",
+     "unstructured": "Davis, F. D. (1989). Perceived usefulness, perceived ease of use, and user acceptance of information technology. MIS Quarterly, 13(3), 319–340.",
+     "journal-title": "MIS Quarterly"
+    },
+    {
+     "key": "403_CR16",
+     "doi-asserted-by": "crossref",
+     "unstructured": "Diamantopoulos, A., & Winklhofer, H. M. (2001). Index construction with formative indicators: an alternative to scale development. Journal of Marketing Research, 38(2), 269–277.",
+     "DOI": "10.1509/jmkr.38.2.269.18845"
+    },
+    {
+     "key": "403_CR17",
+     "doi-asserted-by": "crossref",
+     "unstructured": "Diamantopoulos, A., Sarstedt, M., Fuchs, C.,Wilczynski, P., & Kaiser, S. (2012). Guidelines for choosing between multi-item and single-item scales for construct measurement: a predictive validity perspective. Journal of the Academy of Marketing Science, 40(3), 434–449.",
+     "DOI": "10.1007/s11747-011-0300-3"
+    },
+    {
+     "key": "403_CR18",
+     "doi-asserted-by": "crossref",
+     "unstructured": "Dijkstra, T. K. (2014). PLS’ Janus face – response to professor Rigdon’s ‘rethinking partial least squares modeling: in praise of simple methods’. Long Range Planning, 47(3), 146–153.",
+     "DOI": "10.1016/j.lrp.2014.02.004"
+    },
+    {
+     "issue": "6",
+     "key": "403_CR19",
+     "doi-asserted-by": "crossref",
+     "first-page": "1505",
+     "DOI": "10.1007/s11135-010-9359-z",
+     "volume": "45",
+     "author": "TK Dijkstra",
+     "year": "2011",
+     "unstructured": "Dijkstra, T. K., & Henseler, J. (2011). Linear indices in nonlinear structural equation models: best fitting proper indices and other composites. Quality and Quantity, 45(6), 1505–1518.",
+     "journal-title": "Quality and Quantity"
+    },
+    {
+     "key": "403_CR20",
+     "doi-asserted-by": "crossref",
+     "unstructured": "Dijkstra, T. K. and Henseler, J. (2014a). Consistent partial least squares path modeling. MIS Quarterly, forthcoming.",
+     "DOI": "10.25300/MISQ/2015/39.2.02"
+    },
+    {
+     "key": "403_CR21",
+     "doi-asserted-by": "crossref",
+     "unstructured": "Dijkstra, T. K. and Henseler, J. (2014b). Consistent and asymptotically normal PLS estimators for linear structural equations. Computational Statistics & Data Analysis, forthcoming.",
+     "DOI": "10.1016/j.csda.2014.07.008"
+    },
+    {
+     "key": "403_CR22",
+     "volume-title": "A primer for soft modeling",
+     "author": "RF Falk",
+     "year": "1992",
+     "unstructured": "Falk, R. F., & Miller, N. B. (1992). A primer for soft modeling. Akron: University of Akron Press."
+    },
+    {
+     "issue": "3",
+     "key": "403_CR23",
+     "doi-asserted-by": "crossref",
+     "first-page": "324",
+     "DOI": "10.1016/j.jbusres.2009.05.003",
+     "volume": "63",
+     "author": "AM Farrell",
+     "year": "2010",
+     "unstructured": "Farrell, A. M. (2010). Insufficient discriminant validity: a comment on Bove, Pervan, Beatty, and Shiu (2009). Journal of Business Research, 63(3), 324–327.",
+     "journal-title": "Journal of Business Research"
+    },
+    {
+     "issue": "4",
+     "key": "403_CR24",
+     "doi-asserted-by": "crossref",
+     "first-page": "440",
+     "DOI": "10.2307/3151718",
+     "volume": "19",
+     "author": "CG Fornell",
+     "year": "1982",
+     "unstructured": "Fornell, C. G., & Bookstein, F. L. (1982). Two structural equation models: LISREL and PLS applied to consumer exit-voice theory. Journal of Marketing Research, 19(4), 440–452.",
+     "journal-title": "Journal of Marketing Research"
+    },
+    {
+     "key": "403_CR25",
+     "first-page": "52",
+     "volume-title": "Advanced methods of marketing research",
+     "author": "CG Fornell",
+     "year": "1994",
+     "unstructured": "Fornell, C. G., & Cha, J. (1994). Partial least squares. In R. P. Bagozzi (Ed.), Advanced methods of marketing research (pp. 52–78). Oxford: Blackwell."
+    },
+    {
+     "issue": "1",
+     "key": "403_CR26",
+     "doi-asserted-by": "crossref",
+     "first-page": "39",
+     "DOI": "10.2307/3151312",
+     "volume": "18",
+     "author": "CG Fornell",
+     "year": "1981",
+     "unstructured": "Fornell, C. G., & Larcker, D. F. (1981). Evaluating structural equation models with unobservable variables and measurement error. Journal of Marketing Research, 18(1), 39–50.",
+     "journal-title": "Journal of Marketing Research"
+    },
+    {
+     "key": "403_CR27",
+     "doi-asserted-by": "crossref",
+     "unstructured": "Fornell, C. G., Johnson, M. D., Anderson, E. W., Cha, J., & Bryant, B. E. (1996). The American Customer Satisfaction Index: nature, purpose, and findings. Journal of Marketing, 60(4), 7–18.",
+     "DOI": "10.2307/1251898"
+    },
+    {
+     "key": "403_CR28",
+     "first-page": "91",
+     "volume": "16",
+     "author": "D Gefen",
+     "year": "2005",
+     "unstructured": "Gefen, D., & Straub, D. W. (2005). A practical guide to factorial validity using PLS-Graph: tutorial and annotated example. Communications of the AIS, 16, 91–109.",
+     "journal-title": "Communications of the AIS"
+    },
+    {
+     "key": "403_CR29",
+     "first-page": "1",
+     "volume": "4",
+     "author": "D Gefen",
+     "year": "2000",
+     "unstructured": "Gefen, D., Straub, D. W., & Boudreau, M.-C. (2000). Structural equation modeling techniques and regression: guidelines for research practice. Communications of the AIS, 4, 1–78.",
+     "journal-title": "Communications of the AIS"
+    },
+    {
+     "issue": "1",
+     "key": "403_CR30",
+     "doi-asserted-by": "crossref",
+     "first-page": "185",
+     "DOI": "10.1080/07421222.2001.11045669",
+     "volume": "18",
+     "author": "AH Gold",
+     "year": "2001",
+     "unstructured": "Gold, A. H., Malhotra, A., & Segars, A. H. (2001). Knowledge management: an organizational capabilities perspective. Journal of Management Information Systems, 18(1), 185–214.",
+     "journal-title": "Journal of Management Information Systems"
+    },
+    {
+     "issue": "3",
+     "key": "403_CR31",
+     "first-page": "891",
+     "volume": "36",
+     "author": "DL Goodhue",
+     "year": "2012",
+     "unstructured": "Goodhue, D. L., Lewis, W., & Thompson, R. (2012). Does PLS have advantages for small sample size or non-normal data? MIS Quarterly, 36(3), 891–1001.",
+     "journal-title": "MIS Quarterly"
+    },
+    {
+     "key": "403_CR32",
+     "unstructured": "Götz, O., Liehr-Gobbers, K., & Krafft, M. (2010). Evaluation of structural equation models using the partial least squares (PLS) approach. In V. Esposito Vinzi, W. W. Chin, J. Henseler, & H. Wang (Eds.), Handbook of partial least squares: concepts, methods and applications (pp. 691–711). Berlin: Springer."
+    },
+    {
+     "issue": "12",
+     "key": "403_CR33",
+     "doi-asserted-by": "crossref",
+     "first-page": "1238",
+     "DOI": "10.1016/j.jbusres.2008.01.012",
+     "volume": "61",
+     "author": "SP Gudergan",
+     "year": "2008",
+     "unstructured": "Gudergan, S. P., Ringle, C. M., Wende, S., & Will, S. (2008). Confirmatory tetrad analysis in PLS path modeling. Journal of Business Research, 61(12), 1238–1249.",
+     "journal-title": "Journal of Business Research"
+    },
+    {
+     "issue": "4",
+     "key": "403_CR34",
+     "doi-asserted-by": "crossref",
+     "first-page": "283",
+     "DOI": "10.1207/s15328031us0304_4",
+     "volume": "3",
+     "author": "M Haenlein",
+     "year": "2004",
+     "unstructured": "Haenlein, M., & Kaplan, A. M. (2004). A beginner’s guide to partial least squares analysis. Understanding Statistics, 3(4), 283–297.",
+     "journal-title": "Understanding Statistics"
+    },
+    {
+     "key": "403_CR35",
+     "volume-title": "Multivariate data analysis",
+     "author": "JF Hair",
+     "year": "2010",
+     "unstructured": "Hair, J. F., Black, W. C., Babin, B. J., & Anderson, R. E. (2010). Multivariate data analysis (7th ed.). Englewood Cliffs: Prentice Hall.",
+     "edition": "7"
+    },
+    {
+     "issue": "2",
+     "key": "403_CR36",
+     "doi-asserted-by": "crossref",
+     "first-page": "139",
+     "DOI": "10.2753/MTP1069-6679190202",
+     "volume": "19",
+     "author": "JF Hair",
+     "year": "2011",
+     "unstructured": "Hair, J. F., Ringle, C. M., & Sarstedt, M. (2011). PLS-SEM: indeed a silver bullet. Journal of Marketing Theory and Practice, 19(2), 139–151.",
+     "journal-title": "Journal of Marketing Theory and Practice"
+    },
+    {
+     "issue": "3",
+     "key": "403_CR37",
+     "doi-asserted-by": "crossref",
+     "first-page": "414",
+     "DOI": "10.1007/s11747-011-0261-6",
+     "volume": "40",
+     "author": "JF Hair",
+     "year": "2012",
+     "unstructured": "Hair, J. F., Sarstedt, M., Ringle, C. M., & Mena, J. A. (2012a). An assessment of the use of partial least squares structural equation modeling in marketing research. Journal of the Academy of Marketing Science, 40(3), 414–433.",
+     "journal-title": "Journal of the Academy of Marketing Science"
+    },
+    {
+     "issue": "5–6",
+     "key": "403_CR38",
+     "doi-asserted-by": "crossref",
+     "first-page": "320",
+     "DOI": "10.1016/j.lrp.2012.09.008",
+     "volume": "45",
+     "author": "JF Hair",
+     "year": "2012",
+     "unstructured": "Hair, J. F., Sarstedt, M., Pieper, T. M., & Ringle, C. M. (2012b). The use of partial least squares structural equation modeling in strategic management research: a review of past practices and recommendations for future applications. Long Range Planning, 45(5–6), 320–340.",
+     "journal-title": "Long Range Planning"
+    },
+    {
+     "key": "403_CR39",
+     "volume-title": "A primer on partial least squares structural equation modeling (PLS-SEM)",
+     "author": "JF Hair",
+     "year": "2014",
+     "unstructured": "Hair, J. F., Hult, G. T. M., Ringle, C. M., & Sarstedt, M. (2014). A primer on partial least squares structural equation modeling (PLS-SEM). Thousand Oaks: Sage."
+    },
+    {
+     "issue": "3",
+     "key": "403_CR40",
+     "doi-asserted-by": "crossref",
+     "first-page": "402",
+     "DOI": "10.1007/s11747-011-0298-6",
+     "volume": "40",
+     "author": "J Henseler",
+     "year": "2012",
+     "unstructured": "Henseler, J. (2012). Why generalized structured component analysis is not universally preferable to structural equation modeling. Journal of the Academy of Marketing Science, 40(3), 402–413.",
+     "journal-title": "Journal of the Academy of Marketing Science"
+    },
+    {
+     "key": "403_CR41",
+     "doi-asserted-by": "crossref",
+     "unstructured": "Henseler, J., & Sarstedt, M. (2013). Goodness-of-fit indices for partial least squares path modeling. Computational Statistics, 28(2), 565–580.",
+     "DOI": "10.1007/s00180-012-0317-1"
+    },
+    {
+     "key": "403_CR42",
+     "doi-asserted-by": "crossref",
+     "first-page": "277",
+     "DOI": "10.1108/S1474-7979(2009)0000020014",
+     "volume": "20",
+     "author": "J Henseler",
+     "year": "2009",
+     "unstructured": "Henseler, J., Ringle, C. M., & Sinkovics, R. R. (2009). The use of partial least squares path modeling in international marketing. Advances in International Marketing, 20, 277–320.",
+     "journal-title": "Advances in International Marketing"
+    },
+    {
+     "issue": "2",
+     "key": "403_CR43",
+     "doi-asserted-by": "crossref",
+     "first-page": "182",
+     "DOI": "10.1177/1094428114526928",
+     "volume": "17",
+     "author": "J Henseler",
+     "year": "2014",
+     "unstructured": "Henseler, J., Dijkstra, T. K., Sarstedt, M., Ringle, C. M., Diamantopoulos, A., Straub, D. W., Ketchen, D. J., Hair, J. F., Hult, G. T. M., & Calantone, R. J. (2014). Common beliefs and reality about partial least squares: comments on Rönkkö & Evermann (2013). Organizational Research Methods, 17(2), 182–209.",
+     "journal-title": "Organizational Research Methods"
+    },
+    {
+     "issue": "4",
+     "key": "403_CR44",
+     "doi-asserted-by": "crossref",
+     "first-page": "800",
+     "DOI": "10.1093/biomet/75.4.800",
+     "volume": "75",
+     "author": "Y Hochberg",
+     "year": "1988",
+     "unstructured": "Hochberg, Y. (1988). A sharper Bonferroni procedure for multiple significance testing. Biometrika, 75(4), 800–802.",
+     "journal-title": "Biometrika"
+    },
+    {
+     "issue": "1",
+     "key": "403_CR45",
+     "first-page": "65",
+     "volume": "6",
+     "author": "S Holm",
+     "year": "1979",
+     "unstructured": "Holm, S. (1979). A simple sequentially rejective Bonferroni test procedure. Scandinavian Journal of Statistics, 6(1), 65–70.",
+     "journal-title": "Scandinavian Journal of Statistics"
+    },
+    {
+     "key": "403_CR46",
+     "unstructured": "Hui, B. S., & Wold, H. (1982). Consistency and consistency at large of partial least squares estimates. In K. G. Jöreskog, & H. Wold (Eds.), Systems under indirect observation, part II (pp. 119–130). Amsterdam: North Holland."
+    },
+    {
+     "issue": "2",
+     "key": "403_CR47",
+     "doi-asserted-by": "crossref",
+     "first-page": "195",
+     "DOI": "10.1002/(SICI)1097-0266(199902)20:2<195::AID-SMJ13>3.0.CO;2-7",
+     "volume": "20",
+     "author": "J Hulland",
+     "year": "1999",
+     "unstructured": "Hulland, J. (1999). Use of partial least squares (PLS) in strategic management research: a review of four recent studies. Strategic Management Journal, 20(2), 195–204.",
+     "journal-title": "Strategic Management Journal"
+    },
+    {
+     "issue": "1",
+     "key": "403_CR48",
+     "doi-asserted-by": "crossref",
+     "first-page": "81",
+     "DOI": "10.1007/BF02295841",
+     "volume": "69",
+     "author": "H Hwang",
+     "year": "2004",
+     "unstructured": "Hwang, H., & Takane, Y. (2004). Generalized structured component analysis. Psychometrika, 69(1), 81–99.",
+     "journal-title": "Psychometrika"
+    },
+    {
+     "issue": "4",
+     "key": "403_CR49",
+     "doi-asserted-by": "crossref",
+     "first-page": "699",
+     "DOI": "10.1509/jmkr.47.4.699",
+     "volume": "47",
+     "author": "H Hwang",
+     "year": "2010",
+     "unstructured": "Hwang, H., Malhotra, N. K., Kim, Y., Tomiuk, M. A., & Hong, S. (2010). A comparative study on parameter recovery of three approaches to structural equation modeling. Journal of Marketing Research, 47(4), 699–712.",
+     "journal-title": "Journal of Marketing Research"
+    },
+    {
+     "key": "403_CR50",
+     "first-page": "339",
+     "volume-title": "Handbook of research methods in social and personality psychology",
+     "author": "OP John",
+     "year": "2000",
+     "unstructured": "John, O. P., & Benet-Martínez, V. (2000). Measurement: reliability, construct validation, and scale construction. In H. T. Reis & C. M. Judd (Eds.), Handbook of research methods in social and personality psychology (pp. 339–369). Cambridge: Cambridge University Press."
+    },
+    {
+     "key": "403_CR51",
+     "doi-asserted-by": "crossref",
+     "unstructured": "Klein, R., & Rai, A. (2009). Interfirm strategic information flows in logistics supply chain relationships. MIS Quarterly, 33(4), 735–762.",
+     "DOI": "10.2307/20650325"
+    },
+    {
+     "key": "403_CR52",
+     "unstructured": "Kline, R. B. (2011). Principles and practice of structural equation modeling. New York: Guilford Press."
+    },
+    {
+     "issue": "4",
+     "key": "403_CR53",
+     "doi-asserted-by": "crossref",
+     "first-page": "305",
+     "DOI": "10.1016/j.accinf.2011.05.002",
+     "volume": "12",
+     "author": "L Lee",
+     "year": "2011",
+     "unstructured": "Lee, L., Petter, S., Fayard, D., & Robinson, S. (2011). On the use of partial least squares path modeling in accounting research. International Journal of Accounting Information Systems, 12(4), 305–328.",
+     "journal-title": "International Journal of Accounting Information Systems"
+    },
+    {
+     "issue": "1",
+     "key": "403_CR54",
+     "doi-asserted-by": "crossref",
+     "first-page": "45",
+     "DOI": "10.1109/TEM.2002.808257",
+     "volume": "50",
+     "author": "KD Loch",
+     "year": "2003",
+     "unstructured": "Loch, K. D., Straub, D. W., & Kamel, S. (2003). Diffusing the Internet in the Arab world: The role of social norms and technological culturation. IEEE Transactions on Engineering Management, 50(1), 45–63.",
+     "journal-title": "IEEE Transactions on Engineering Management"
+    },
+    {
+     "key": "403_CR55",
+     "doi-asserted-by": "crossref",
+     "DOI": "10.1007/978-3-642-52512-4",
+     "volume-title": "Latent variable path modeling with partial least squares",
+     "author": "J-B Lohmöller",
+     "year": "1989",
+     "unstructured": "Lohmöller, J.-B. (1989). Latent variable path modeling with partial least squares. Heidelberg: Physica."
+    },
+    {
+     "issue": "3",
+     "key": "403_CR56",
+     "doi-asserted-by": "crossref",
+     "first-page": "258",
+     "DOI": "10.1016/j.ijresmar.2011.03.006",
+     "volume": "28",
+     "author": "IRR Lu",
+     "year": "2011",
+     "unstructured": "Lu, I. R. R., Kwan, E., Thomas, D. R., & Cedzynski, M. (2011). Two new methods for estimating structural equation models: an illustration and a comparison with two established methods. International Journal of Research in Marketing, 28(3), 258–268.",
+     "journal-title": "International Journal of Research in Marketing"
+    },
+    {
+     "key": "403_CR57",
+     "doi-asserted-by": "crossref",
+     "DOI": "10.4324/9781410611147",
+     "volume-title": "Detection theory: a user’s guide",
+     "author": "NA Macmillan",
+     "year": "2004",
+     "unstructured": "Macmillan, N. A., & Creelman, C. D. (2004). Detection theory: a user’s guide. Mahwah: Lawrence Erlbaum."
+    },
+    {
+     "key": "403_CR58",
+     "doi-asserted-by": "crossref",
+     "unstructured": "Marcoulides, G. A., Chin, W. W., & Saunders, C. (2012). When imprecise statistical statements become problematic: a response to Goodhue, Lewis, and Thompson. MIS Quarterly, 36(3), 717-728.",
+     "DOI": "10.2307/41703477"
+    },
+    {
+     "issue": "2",
+     "key": "403_CR59",
+     "doi-asserted-by": "crossref",
+     "first-page": "239",
+     "DOI": "10.1207/s15327906mbr3102_5",
+     "volume": "31",
+     "author": "RP McDonald",
+     "year": "1996",
+     "unstructured": "McDonald, R. P. (1996). Path analysis with composite variables. Multivariate Behavioral Research, 31(2), 239–270.",
+     "journal-title": "Multivariate Behavioral Research"
+    },
+    {
+     "issue": "1",
+     "key": "403_CR60",
+     "doi-asserted-by": "crossref",
+     "first-page": "35",
+     "DOI": "10.1287/orsc.11.1.35.12567",
+     "volume": "11",
+     "author": "SJ Milberg",
+     "year": "2000",
+     "unstructured": "Milberg, S. J., Smith, H. J., & Burke, S. J. (2000). Information privacy: corporate management and national regulation. Organization Science, 11(1), 35–57.",
+     "journal-title": "Organization Science"
+    },
+    {
+     "key": "403_CR61",
+     "doi-asserted-by": "crossref",
+     "DOI": "10.1007/978-1-4613-8122-8",
+     "volume-title": "Simultaneous statistical inference",
+     "author": "RG Miller",
+     "year": "1981",
+     "unstructured": "Miller, R. G. (1981). Simultaneous statistical inference. New York: Wiley."
+    },
+    {
+     "issue": "3",
+     "key": "403_CR62",
+     "doi-asserted-by": "crossref",
+     "first-page": "1",
+     "DOI": "10.18637/jss.v048.i03",
+     "volume": "48",
+     "author": "A Monecke",
+     "year": "2012",
+     "unstructured": "Monecke, A., & Leisch, F. (2012). semPLS: structural equation modeling using partial least squares. Journal of Statistical Software, 48(3), 1–32.",
+     "journal-title": "Journal of Statistical Software"
+    },
+    {
+     "key": "403_CR63",
+     "doi-asserted-by": "crossref",
+     "DOI": "10.1201/b15851",
+     "volume-title": "Foundations of factor analysis",
+     "author": "SA Mulaik",
+     "year": "2009",
+     "unstructured": "Mulaik, S. A. (2009). Foundations of factor analysis. New York: Chapman & Hall/CRC."
+    },
+    {
+     "key": "403_CR64",
+     "doi-asserted-by": "crossref",
+     "DOI": "10.4135/9781412985772",
+     "volume-title": "Scaling procedures: issues and applications",
+     "author": "RG Netemeyer",
+     "year": "2003",
+     "unstructured": "Netemeyer, R. G., Bearden, W. O., & Sharma, S. (2003). Scaling procedures: issues and applications. Thousand Oaks: Sage."
+    },
+    {
+     "key": "403_CR65",
+     "volume-title": "Psychometric theory",
+     "author": "J Nunnally",
+     "year": "1978",
+     "unstructured": "Nunnally, J. (1978). Psychometric theory (2nd ed.). New York: McGraw-Hill.",
+     "edition": "2"
+    },
+    {
+     "issue": "1",
+     "key": "403_CR66",
+     "doi-asserted-by": "crossref",
+     "first-page": "105",
+     "DOI": "10.2307/25148783",
+     "volume": "31",
+     "author": "PA Pavlou",
+     "year": "2007",
+     "unstructured": "Pavlou, P. A., Liang, H., & Xue, Y. (2007). Understanding and mitigating uncertainty in online exchange relationships: a principal-agent perspective. MIS Quarterly, 31(1), 105–136.",
+     "journal-title": "MIS Quarterly"
+    },
+    {
+     "key": "403_CR67",
+     "doi-asserted-by": "crossref",
+     "unstructured": "Paxton, P., Curran, P. J., Bollen, K. A., Kirby, J., & Chen, F. (2001). Monte Carlo experiments: design and implementation. Structural Equation Modeling, 8(2), 287–312.",
+     "DOI": "10.1207/S15328007SEM0802_7"
+    },
+    {
+     "issue": "6",
+     "key": "403_CR68",
+     "doi-asserted-by": "crossref",
+     "first-page": "467",
+     "DOI": "10.1016/j.jom.2012.06.002",
+     "volume": "30",
+     "author": "DX Peng",
+     "year": "2012",
+     "unstructured": "Peng, D. X., & Lai, F. (2012). Using partial least squares in operations management research: a practical guideline and summary of past research. Journal of Operations Management, 30(6), 467–480.",
+     "journal-title": "Journal of Operations Management"
+    },
+    {
+     "issue": "1",
+     "key": "403_CR69",
+     "doi-asserted-by": "crossref",
+     "first-page": "1",
+     "DOI": "10.2307/3151771",
+     "volume": "23",
+     "author": "JP Peter",
+     "year": "1986",
+     "unstructured": "Peter, J. P., & Churchill, G. A. (1986). Relationships among research design choices and psychometric properties of rating scales: a meta-analysis. Journal of Marketing Research, 23(1), 1–10.",
+     "journal-title": "Journal of Marketing Research"
+    },
+    {
+     "key": "403_CR70",
+     "unstructured": "R Core Team (2014). R: a language and environment for statistical computing. Vienna: R Foundation for Statistical Computing."
+    },
+    {
+     "issue": "3",
+     "key": "403_CR71",
+     "doi-asserted-by": "crossref",
+     "first-page": "381",
+     "DOI": "10.2307/3250967",
+     "volume": "24",
+     "author": "T Ravichandran",
+     "year": "2000",
+     "unstructured": "Ravichandran, T., & Rai, A. (2000). Quality management in systems development: an organizational system perspective. MIS Quarterly, 24(3), 381–415.",
+     "journal-title": "MIS Quarterly"
+    },
+    {
+     "issue": "4",
+     "key": "403_CR72",
+     "doi-asserted-by": "crossref",
+     "first-page": "332",
+     "DOI": "10.1016/j.ijresmar.2009.08.001",
+     "volume": "26",
+     "author": "WJ Reinartz",
+     "year": "2009",
+     "unstructured": "Reinartz, W. J., Haenlein, M., & Henseler, J. (2009). An empirical comparison of the efficacy of covariance-based and variance-based SEM. International Journal of Research in Marketing, 26(4), 332–344.",
+     "journal-title": "International Journal of Research in Marketing"
+    },
+    {
+     "issue": "5–6",
+     "key": "403_CR73",
+     "doi-asserted-by": "crossref",
+     "first-page": "341",
+     "DOI": "10.1016/j.lrp.2012.09.010",
+     "volume": "45",
+     "author": "EE Rigdon",
+     "year": "2012",
+     "unstructured": "Rigdon, E. E. (2012). Rethinking partial least squares path modeling: In praise of simple methods. Long Range Planning, 45(5–6), 341–358.",
+     "journal-title": "Long Range Planning"
+    },
+    {
+     "issue": "3",
+     "key": "403_CR74",
+     "doi-asserted-by": "crossref",
+     "first-page": "161",
+     "DOI": "10.1016/j.lrp.2014.02.003",
+     "volume": "47",
+     "author": "EE Rigdon",
+     "year": "2014",
+     "unstructured": "Rigdon, E. E. (2014). Rethinking partial least squares path modeling: breaking chains and forging ahead. Long Range Planning, 47(3), 161–167.",
+     "journal-title": "Long Range Planning"
+    },
+    {
+     "key": "403_CR75",
+     "doi-asserted-by": "crossref",
+     "unstructured": "Ringle, C. M., Sarstedt, M., & Mooi, E. A. (2010). Response-based segmentation using finite mixture partial least squares: theoretical foundations and an application to American Customer Satisfaction Index data. Annals of Information Systems, 8, 19–49.",
+     "DOI": "10.1007/978-1-4419-1280-0_2"
+    },
+    {
+     "key": "403_CR76",
+     "unstructured": "Ringle, C. M., Sarstedt, M., & Straub, D. W. (2012). A critical look at the use of PLS-SEM in MIS Quarterly. MIS Quarterly, 36(1), iii–xiv."
+    },
+    {
+     "issue": "1",
+     "key": "403_CR77",
+     "doi-asserted-by": "crossref",
+     "first-page": "251",
+     "DOI": "10.1007/s00291-013-0320-0",
+     "volume": "36",
+     "author": "CM Ringle",
+     "year": "2014",
+     "unstructured": "Ringle, C. M., Sarstedt, M., & Schlittgen, R. (2014). Genetic algorithm segmentation in partial least squares structural equation modeling. OR Spectrum, 36(1), 251–276.",
+     "journal-title": "OR Spectrum"
+    },
+    {
+     "key": "403_CR78",
+     "doi-asserted-by": "crossref",
+     "first-page": "193",
+     "DOI": "10.4018/978-1-4666-0179-6.ch010",
+     "volume-title": "Research methodologies, innovations and philosophies in software systems engineering and information systems",
+     "author": "JL Roldán",
+     "year": "2012",
+     "unstructured": "Roldán, J. L., & Sánchez-Franco, M. J. (2012). Variance-based structural equation modeling: guidelines for using partial least squares in information systems research. In M. Mora, O. Gelman, A. Steenkamp, & M. Raisinghani (Eds.), Research methodologies, innovations and philosophies in software systems engineering and information systems (pp. 193–221). Hershey: IGI Global."
+    },
+    {
+     "key": "403_CR79",
+     "doi-asserted-by": "crossref",
+     "unstructured": "Rönkkö, M., & Evermann, J. (2013). A critical examination of common beliefs about partial least squares path modeling. Organizational Research Methods, 16(3), 425–448.Sarstedt, M. & Mooi, E. A. (2014). A concise guide to market research. The process, data, and methods using IBM SPSS Statistics. Berlin: Springer.",
+     "DOI": "10.1177/1094428112474693"
+    },
+    {
+     "key": "403_CR80",
+     "doi-asserted-by": "crossref",
+     "unstructured": "Sarstedt, M. & Mooi, E. A. (2014). A concise guide to market research. The process, data, and methods using IBM SPSS Statistics. Berlin: Springer.",
+     "DOI": "10.1007/978-3-642-53965-7"
+    },
+    {
+     "issue": "2",
+     "key": "403_CR81",
+     "doi-asserted-by": "crossref",
+     "first-page": "157",
+     "DOI": "10.1177/014662167800200201",
+     "volume": "2",
+     "author": "N Schmitt",
+     "year": "1978",
+     "unstructured": "Schmitt, N. (1978). Path analysis of multitrait-multimethod matrices. Applied Psychological Measurement, 2(2), 157–173.",
+     "journal-title": "Applied Psychological Measurement"
+    },
+    {
+     "issue": "1",
+     "key": "403_CR82",
+     "doi-asserted-by": "crossref",
+     "first-page": "1",
+     "DOI": "10.1177/014662168601000101",
+     "volume": "10",
+     "author": "N Schmitt",
+     "year": "1986",
+     "unstructured": "Schmitt, N., & Stults, D. M. (1986). Methodology review: analysis of multitrait-multimethod matrices. Applied Psychological Measurement, 10(1), 1–22.",
+     "journal-title": "Applied Psychological Measurement"
+    },
+    {
+     "key": "403_CR83",
+     "doi-asserted-by": "crossref",
+     "first-page": "561",
+     "DOI": "10.1146/annurev.ps.46.020195.003021",
+     "volume": "46",
+     "author": "JP Shaffer",
+     "year": "1995",
+     "unstructured": "Shaffer, J. P. (1995). Multiple hypothesis testing. Annual Review of Psychology, 46, 561–584.",
+     "journal-title": "Annual Review of Psychology"
+    },
+    {
+     "issue": "2",
+     "key": "403_CR84",
+     "doi-asserted-by": "crossref",
+     "first-page": "148",
+     "DOI": "10.1016/j.jom.2005.05.001",
+     "volume": "24",
+     "author": "R Shah",
+     "year": "2006",
+     "unstructured": "Shah, R., & Goldstein, S. M. (2006). Use of structural equation modeling in operations management research: looking back and forward. Journal of Operations Management, 24(2), 148–169.",
+     "journal-title": "Journal of Operations Management"
+    },
+    {
+     "issue": "4",
+     "key": "403_CR85",
+     "doi-asserted-by": "crossref",
+     "first-page": "397",
+     "DOI": "10.1002/smj.385",
+     "volume": "25",
+     "author": "CL Shook",
+     "year": "2004",
+     "unstructured": "Shook, C. L., Ketchen, D. J., Hult, G. T. M., & Kacmar, K. M. (2004). An assessment of the use of structural equation modeling in strategic management research. Strategic Management Journal, 25(4), 397–404.",
+     "journal-title": "Strategic Management Journal"
+    },
+    {
+     "issue": "1",
+     "key": "403_CR86",
+     "doi-asserted-by": "crossref",
+     "first-page": "5",
+     "DOI": "10.1177/1059601108329198",
+     "volume": "34",
+     "author": "JJ Sosik",
+     "year": "2009",
+     "unstructured": "Sosik, J. J., Kahai, S. S., & Piovoso, M. J. (2009). Silver bullet or voodoo statistics? A primer for using the partial least squares data analytic technique in group and organization research. Group Organization Management, 34(1), 5–36.",
+     "journal-title": "Group Organization Management"
+    },
+    {
+     "issue": "2",
+     "key": "403_CR87",
+     "doi-asserted-by": "crossref",
+     "first-page": "257",
+     "DOI": "10.1007/s11336-011-9206-8",
+     "volume": "76",
+     "author": "A Tenenhaus",
+     "year": "2011",
+     "unstructured": "Tenenhaus, A., & Tenenhaus, M. (2011). Regularized generalized canonical correlation analysis. Psychometrika, 76(2), 257–284.",
+     "journal-title": "Psychometrika"
+    },
+    {
+     "issue": "1",
+     "key": "403_CR88",
+     "doi-asserted-by": "crossref",
+     "first-page": "159",
+     "DOI": "10.1016/j.csda.2004.03.005",
+     "volume": "48",
+     "author": "M Tenenhaus",
+     "year": "2005",
+     "unstructured": "Tenenhaus, M., Esposito Vinzi, V., Chatelin, Y.-M., & Lauro, C. (2005). PLS path modeling. Computational Statistics & Data Analysis, 48(1), 159–205.",
+     "journal-title": "Computational Statistics & Data Analysis"
+    },
+    {
+     "issue": "3",
+     "key": "403_CR89",
+     "doi-asserted-by": "crossref",
+     "first-page": "99",
+     "DOI": "10.2753/MIS0742-1222250303",
+     "volume": "25",
+     "author": "TSH Teo",
+     "year": "2008",
+     "unstructured": "Teo, T. S. H., Srivastava, S. C., & Jiang, L. (2008). Trust and electronic government success: an empirical study. Journal of Management Information Systems, 25(3), 99–132.",
+     "journal-title": "Journal of Management Information Systems"
+    },
+    {
+     "issue": "3",
+     "key": "403_CR90",
+     "doi-asserted-by": "crossref",
+     "first-page": "425",
+     "DOI": "10.2307/30036540",
+     "volume": "27",
+     "author": "V Venkatesh",
+     "year": "2003",
+     "unstructured": "Venkatesh, V., Morris, M. G., Davis, G. B., & Davis, F. D. (2003). User acceptance of information technology: toward a unified view. MIS Quarterly, 27(3), 425–478.",
+     "journal-title": "MIS Quarterly"
+    },
+    {
+     "key": "403_CR91",
+     "unstructured": "Vilares, M. J., & Coelho, P. S. (2013). Likelihood and PLS estimators for structural equation modeling: an assessment of sample size, skewness and model misspecification effects. In J. Lita da Dilva, F. Caeiro, I. Natário, & C. A. Braumann (Eds.), Advances in regression, survival analysis, extreme values, Markov processes and other statistical applications (pp. 11–33). Berlin: Springer."
+    },
+    {
+     "key": "403_CR92",
+     "unstructured": "Vilares, M. J., Almeida, M. H., & Coelho, P. S. (2010). Comparison of likelihood and PLS estimators for structural equation modeling: a simulation with customer satisfaction data. In V. Esposito Vinzi, W. W. Chin, J. Henseler, & H. Wang (Eds.), Handbook of partial least squares: concepts, methods and applications (pp. 289–305). Berlin: Springer."
+    },
+    {
+     "key": "403_CR93",
+     "first-page": "1",
+     "volume-title": "Systems under indirect observations: part II",
+     "author": "H Wold",
+     "year": "1982",
+     "unstructured": "Wold, H. (1982). Soft modeling: the basic design and some extensions. In K. G. Jöreskog & H. Wold (Eds.), Systems under indirect observations: part II (pp. 1–54). Amsterdam: North-Holland."
+    }
+   ],
+   "container-title": [
+    "Journal of the Academy of Marketing Science"
+   ],
+   "original-title": [],
+   "language": "en",
+   "link": [
+    {
+     "URL": "http://link.springer.com/content/pdf/10.1007/s11747-014-0403-8.pdf",
+     "content-type": "application/pdf",
+     "content-version": "vor",
+     "intended-application": "text-mining"
+    },
+    {
+     "URL": "http://link.springer.com/article/10.1007/s11747-014-0403-8/fulltext.html",
+     "content-type": "text/html",
+     "content-version": "vor",
+     "intended-application": "text-mining"
+    },
+    {
+     "URL": "http://link.springer.com/content/pdf/10.1007/s11747-014-0403-8",
+     "content-type": "unspecified",
+     "content-version": "vor",
+     "intended-application": "similarity-checking"
+    }
+   ],
+   "deposited": {
+    "date-parts": [
+     [
+      2020,
+      8,
+      23
+     ]
+    ],
+    "date-time": "2020-08-23T10:58:47Z",
+    "timestamp": 1598180327000
+   },
+   "score": 1,
+   "resource": {
+    "primary": {
+     "URL": "http://link.springer.com/10.1007/s11747-014-0403-8"
+    }
+   },
+   "subtitle": [],
+   "short-title": [],
+   "issued": {
+    "date-parts": [
+     [
+      2014,
+      8,
+      22
+     ]
+    ]
+   },
+   "references-count": 93,
+   "journal-issue": {
+    "issue": "1",
+    "published-print": {
+     "date-parts": [
+      [
+       2015,
+       1
+      ]
+     ]
+    }
+   },
+   "alternative-id": [
+    "403"
+   ],
+   "URL": "https://doi.org/10.1007/s11747-014-0403-8",
+   "relation": {},
+   "ISSN": [
+    "0092-0703",
+    "1552-7824"
+   ],
+   "issn-type": [
+    {
+     "value": "0092-0703",
+     "type": "print"
+    },
+    {
+     "value": "1552-7824",
+     "type": "electronic"
+    }
+   ],
+   "subject": [],
+   "published": {
+    "date-parts": [
+     [
+      2014,
+      8,
+      22
+     ]
+    ]
+   }
+  }
+ }
+}

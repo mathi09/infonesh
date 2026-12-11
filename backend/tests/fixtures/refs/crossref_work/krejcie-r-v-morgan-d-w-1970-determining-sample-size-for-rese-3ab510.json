@@ -1,0 +1,220 @@
+{
+ "request": {
+  "url": "https://api.crossref.org/works/10.1177/001316447003000308",
+  "params": {},
+  "retrieved_at": "2026-12-11T00:33:14+00:00"
+ },
+ "status": 200,
+ "body": {
+  "status": "ok",
+  "message-type": "work",
+  "message-version": "1.0.0",
+  "message": {
+   "indexed": {
+    "date-parts": [
+     [
+      2026,
+      12,
+      10
+     ]
+    ],
+    "date-time": "2026-12-10T12:35:08Z",
+    "timestamp": 1796906108910,
+    "version": "4.11.3"
+   },
+   "reference-count": 1,
+   "publisher": "SAGE Publications",
+   "issue": "3",
+   "license": [
+    {
+     "start": {
+      "date-parts": [
+       [
+        1970,
+        9,
+        1
+       ]
+      ],
+      "date-time": "1970-09-01T00:00:00Z",
+      "timestamp": 20995200000
+     },
+     "content-version": "tdm",
+     "delay-in-days": 0,
+     "URL": "https://journals.sagepub.com/page/policies/text-and-data-mining-license"
+    }
+   ],
+   "content-domain": {
+    "domain": [],
+    "crossmark-restriction": false
+   },
+   "short-container-title": [
+    "Educational and Psychological Measurement"
+   ],
+   "published-print": {
+    "date-parts": [
+     [
+      1970,
+      9
+     ]
+    ]
+   },
+   "DOI": "10.1177/001316447003000308",
+   "type": "journal-article",
+   "created": {
+    "date-parts": [
+     [
+      2017,
+      1,
+      28
+     ]
+    ],
+    "date-time": "2017-01-28T03:06:45Z",
+    "timestamp": 1485572805000
+   },
+   "page": "607-610",
+   "source": "Crossref",
+   "is-referenced-by-count": 10204,
+   "title": [
+    "Determining Sample Size for Research Activities"
+   ],
+   "prefix": "10.1177",
+   "volume": "30",
+   "author": [
+    {
+     "given": "Robert V.",
+     "family": "Krejcie",
+     "sequence": "first",
+     "affiliation": [
+      {
+       "name": "University of Minnesota, Duluth"
+      }
+     ],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "given": "Daryle W.",
+     "family": "Morgan",
+     "sequence": "additional",
+     "affiliation": [
+      {
+       "name": "Texas A. & M. University"
+      }
+     ],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    }
+   ],
+   "member": "179",
+   "published-online": {
+    "date-parts": [
+     [
+      1970,
+      9,
+      1
+     ]
+    ]
+   },
+   "reference": [
+    {
+     "key": "bibr1-001316447003000308",
+     "unstructured": "Small-Sample Techniques. The NEA Research Bulletin, Vol. 38 (December, 1960), p. 99."
+    }
+   ],
+   "container-title": [
+    "Educational and Psychological Measurement"
+   ],
+   "original-title": [],
+   "language": "en",
+   "link": [
+    {
+     "URL": "https://journals.sagepub.com/doi/pdf/10.1177/001316447003000308",
+     "content-type": "application/pdf",
+     "content-version": "vor",
+     "intended-application": "text-mining"
+    },
+    {
+     "URL": "https://journals.sagepub.com/doi/pdf/10.1177/001316447003000308",
+     "content-type": "unspecified",
+     "content-version": "vor",
+     "intended-application": "similarity-checking"
+    }
+   ],
+   "deposited": {
+    "date-parts": [
+     [
+      2026,
+      4,
+      28
+     ]
+    ],
+    "date-time": "2026-04-28T20:37:27Z",
+    "timestamp": 1777408647000
+   },
+   "score": 1,
+   "resource": {
+    "primary": {
+     "URL": "https://journals.sagepub.com/doi/10.1177/001316447003000308"
+    }
+   },
+   "subtitle": [],
+   "short-title": [],
+   "issued": {
+    "date-parts": [
+     [
+      1970,
+      9
+     ]
+    ]
+   },
+   "references-count": 1,
+   "journal-issue": {
+    "issue": "3",
+    "published-print": {
+     "date-parts": [
+      [
+       1970,
+       9
+      ]
+     ]
+    }
+   },
+   "alternative-id": [
+    "10.1177/001316447003000308"
+   ],
+   "URL": "https://doi.org/10.1177/001316447003000308",
+   "relation": {},
+   "ISSN": [
+    "0013-1644",
+    "1552-3888"
+   ],
+   "issn-type": [
+    {
+     "value": "0013-1644",
+     "type": "print"
+    },
+    {
+     "value": "1552-3888",
+     "type": "electronic"
+    }
+   ],
+   "subject": [],
+   "published": {
+    "date-parts": [
+     [
+      1970,
+      9
+     ]
+    ]
+   }
+  }
+ }
+}

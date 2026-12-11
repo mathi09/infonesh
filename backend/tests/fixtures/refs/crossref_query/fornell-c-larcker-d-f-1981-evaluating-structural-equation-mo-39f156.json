@@ -1,0 +1,335 @@
+{
+ "request": {
+  "url": "https://api.crossref.org/works",
+  "params": {
+   "query.bibliographic": "Fornell 1981 Evaluating structural equation models with unobservable variables and measurement error Journal of Marketing Research",
+   "rows": "5",
+   "select": "DOI,title,author,issued,published-print,published-online,container-title,type,volume,issue,page,publisher,updated-by,score"
+  },
+  "retrieved_at": "2026-12-11T00:41:55+00:00"
+ },
+ "status": 200,
+ "body": {
+  "status": "ok",
+  "message-type": "work-list",
+  "message-version": "1.0.0",
+  "message": {
+   "facets": {},
+   "total-results": 465217,
+   "items": [
+    {
+     "publisher": "JSTOR",
+     "issue": "1",
+     "published-print": {
+      "date-parts": [
+       [
+        1981,
+        2
+       ]
+      ]
+     },
+     "DOI": "10.2307/3151312",
+     "type": "journal-article",
+     "page": "39",
+     "title": [
+      "Evaluating Structural Equation Models with Unobservable Variables and Measurement Error"
+     ],
+     "volume": "18",
+     "author": [
+      {
+       "given": "Claes",
+       "family": "Fornell",
+       "sequence": "first",
+       "affiliation": [],
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "David F.",
+       "family": "Larcker",
+       "sequence": "additional",
+       "affiliation": [],
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "container-title": [
+      "Journal of Marketing Research"
+     ],
+     "score": 88.45015,
+     "issued": {
+      "date-parts": [
+       [
+        1981,
+        2
+       ]
+      ]
+     }
+    },
+    {
+     "publisher": "SAGE Publications",
+     "issue": "1",
+     "published-print": {
+      "date-parts": [
+       [
+        1981,
+        2
+       ]
+      ]
+     },
+     "DOI": "10.1177/002224378101800104",
+     "type": "journal-article",
+     "page": "39-50",
+     "title": [
+      "Evaluating Structural Equation Models with Unobservable Variables and Measurement Error"
+     ],
+     "volume": "18",
+     "author": [
+      {
+       "given": "Claes",
+       "family": "Fornell",
+       "sequence": "first",
+       "affiliation": [
+        {
+         "name": "The University of Michigan."
+        }
+       ],
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "David F.",
+       "family": "Larcker",
+       "sequence": "additional",
+       "affiliation": [
+        {
+         "name": "Northwestern University."
+        }
+       ],
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "published-online": {
+      "date-parts": [
+       [
+        1981,
+        2,
+        1
+       ]
+      ]
+     },
+     "container-title": [
+      "Journal of Marketing Research"
+     ],
+     "score": 85.597115,
+     "issued": {
+      "date-parts": [
+       [
+        1981,
+        2
+       ]
+      ]
+     }
+    },
+    {
+     "publisher": "JSTOR",
+     "issue": "3",
+     "published-print": {
+      "date-parts": [
+       [
+        1981,
+        8
+       ]
+      ]
+     },
+     "DOI": "10.2307/3150980",
+     "type": "journal-article",
+     "page": "382",
+     "title": [
+      "Structural Equation Models with Unobservable Variables and Measurement Error: Algebra and Statistics"
+     ],
+     "volume": "18",
+     "author": [
+      {
+       "given": "Claes",
+       "family": "Fornell",
+       "sequence": "first",
+       "affiliation": [],
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "David F.",
+       "family": "Larcker",
+       "sequence": "additional",
+       "affiliation": [],
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "container-title": [
+      "Journal of Marketing Research"
+     ],
+     "score": 80.696236,
+     "issued": {
+      "date-parts": [
+       [
+        1981,
+        8
+       ]
+      ]
+     }
+    },
+    {
+     "publisher": "SAGE Publications",
+     "issue": "3",
+     "published-print": {
+      "date-parts": [
+       [
+        1981,
+        8
+       ]
+      ]
+     },
+     "DOI": "10.1177/002224378101800313",
+     "type": "journal-article",
+     "page": "382-388",
+     "title": [
+      "Structural Equation Models with Unobservable Variables and Measurement Error: Algebra and Statistics"
+     ],
+     "volume": "18",
+     "author": [
+      {
+       "given": "Claes",
+       "family": "Fornell",
+       "sequence": "first",
+       "affiliation": [
+        {
+         "name": "Graduate School of Business Administration, University of Michigan"
+        }
+       ],
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "David F.",
+       "family": "Larcker",
+       "sequence": "additional",
+       "affiliation": [
+        {
+         "name": "J. L. Kellogg Graduate School of Management, Northwestern University."
+        }
+       ],
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "published-online": {
+      "date-parts": [
+       [
+        1981,
+        8,
+        1
+       ]
+      ]
+     },
+     "container-title": [
+      "Journal of Marketing Research"
+     ],
+     "score": 77.49965,
+     "issued": {
+      "date-parts": [
+       [
+        1981,
+        8
+       ]
+      ]
+     }
+    },
+    {
+     "publisher": "JSTOR",
+     "issue": "3",
+     "published-print": {
+      "date-parts": [
+       [
+        1981,
+        8
+       ]
+      ]
+     },
+     "DOI": "10.2307/3150979",
+     "type": "journal-article",
+     "page": "375",
+     "title": [
+      "Evaluating Structural Equation Models with Unobservable Variables and Measurement Error: A Comment"
+     ],
+     "volume": "18",
+     "author": [
+      {
+       "given": "Richard P.",
+       "family": "Bagozzi",
+       "sequence": "first",
+       "affiliation": [],
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "container-title": [
+      "Journal of Marketing Research"
+     ],
+     "score": 76.25085,
+     "issued": {
+      "date-parts": [
+       [
+        1981,
+        8
+       ]
+      ]
+     }
+    }
+   ],
+   "items-per-page": 5,
+   "query": {
+    "start-index": 0,
+    "search-terms": null
+   }
+  }
+ }
+}

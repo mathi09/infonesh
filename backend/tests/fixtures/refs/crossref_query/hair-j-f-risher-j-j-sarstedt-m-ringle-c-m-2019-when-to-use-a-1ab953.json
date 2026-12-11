@@ -1,0 +1,393 @@
+{
+ "request": {
+  "url": "https://api.crossref.org/works",
+  "params": {
+   "query.bibliographic": "Hair 2019 When to use and how to report the results of PLS-SEM European Business Review",
+   "rows": "5",
+   "select": "DOI,title,author,issued,published-print,published-online,container-title,type,volume,issue,page,publisher,updated-by,score"
+  },
+  "retrieved_at": "2026-12-11T00:42:10+00:00"
+ },
+ "status": 200,
+ "body": {
+  "status": "ok",
+  "message-type": "work-list",
+  "message-version": "1.0.0",
+  "message": {
+   "facets": {},
+   "total-results": 1577410,
+   "items": [
+    {
+     "publisher": "Emerald",
+     "issue": "1",
+     "published-print": {
+      "date-parts": [
+       [
+        2019,
+        1,
+        14
+       ]
+      ]
+     },
+     "DOI": "10.1108/ebr-11-2018-0203",
+     "type": "journal-article",
+     "page": "2-24",
+     "title": [
+      "When to use and how to report the results of PLS-SEM"
+     ],
+     "volume": "31",
+     "author": [
+      {
+       "given": "Joseph F.",
+       "family": "Hair",
+       "sequence": "first",
+       "affiliation": [],
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Jeffrey J.",
+       "family": "Risher",
+       "sequence": "additional",
+       "affiliation": [],
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Marko",
+       "family": "Sarstedt",
+       "sequence": "additional",
+       "affiliation": [],
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Christian M.",
+       "family": "Ringle",
+       "sequence": "additional",
+       "affiliation": [],
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "container-title": [
+      "European Business Review"
+     ],
+     "score": 66.009926,
+     "issued": {
+      "date-parts": [
+       [
+        2019,
+        1,
+        14
+       ]
+      ]
+     }
+    },
+    {
+     "publisher": "Emerald",
+     "issue": "2",
+     "published-print": {
+      "date-parts": [
+       [
+        2014,
+        3,
+        4
+       ]
+      ]
+     },
+     "DOI": "10.1108/ebr-10-2013-0128",
+     "type": "journal-article",
+     "page": "106-121",
+     "title": [
+      "Partial least squares structural equation modeling (PLS-SEM)"
+     ],
+     "volume": "26",
+     "author": [
+      {
+       "given": "Joe",
+       "family": "F. Hair Jr",
+       "sequence": "first",
+       "affiliation": [],
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Marko",
+       "family": "Sarstedt",
+       "sequence": "additional",
+       "affiliation": [],
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Lucas",
+       "family": "Hopkins",
+       "sequence": "additional",
+       "affiliation": [],
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Volker",
+       "family": "G. Kuppelwieser",
+       "sequence": "additional",
+       "affiliation": [],
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "container-title": [
+      "European Business Review"
+     ],
+     "score": 37.898804,
+     "issued": {
+      "date-parts": [
+       [
+        2014,
+        3,
+        4
+       ]
+      ]
+     }
+    },
+    {
+     "publisher": "Malaga University",
+     "issue": "2",
+     "DOI": "10.24310/ejfbejfb.v8i2.5567",
+     "type": "journal-article",
+     "page": "151-162",
+     "title": [
+      "Using PLS-SEM to Model Family Business Behavior When Addressing the Protocol"
+     ],
+     "volume": "8",
+     "author": [
+      {
+       "given": "Maria-Isabel",
+       "family": "Rodríguez-Zapatero",
+       "sequence": "first",
+       "affiliation": [],
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      },
+      {
+       "given": "Leonor",
+       "family": "Pérez-Naranjo",
+       "sequence": "additional",
+       "affiliation": [],
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      },
+      {
+       "given": "Magdalena",
+       "family": "Rodríguez-Jiménez",
+       "sequence": "additional",
+       "affiliation": [],
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      },
+      {
+       "given": "Isabel",
+       "family": "Ramírez-Faz",
+       "sequence": "additional",
+       "affiliation": [],
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      }
+     ],
+     "published-online": {
+      "date-parts": [
+       [
+        2019,
+        3,
+        1
+       ]
+      ]
+     },
+     "container-title": [
+      "European Journal of Family Business"
+     ],
+     "score": 34.704014,
+     "issued": {
+      "date-parts": [
+       [
+        2019,
+        3,
+        1
+       ]
+      ]
+     }
+    },
+    {
+     "publisher": "Elsevier BV",
+     "published-print": {
+      "date-parts": [
+       [
+        2020,
+        3
+       ]
+      ]
+     },
+     "DOI": "10.1016/j.jbusres.2019.11.069",
+     "type": "journal-article",
+     "page": "101-110",
+     "title": [
+      "Assessing measurement model quality in PLS-SEM using confirmatory composite analysis"
+     ],
+     "volume": "109",
+     "author": [
+      {
+       "suffix": "Jr.",
+       "given": "Joe F.",
+       "family": "Hair",
+       "sequence": "first",
+       "affiliation": [],
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Matt C.",
+       "family": "Howard",
+       "sequence": "additional",
+       "affiliation": [],
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Christian",
+       "family": "Nitzl",
+       "sequence": "additional",
+       "affiliation": [],
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "container-title": [
+      "Journal of Business Research"
+     ],
+     "score": 31.431505,
+     "issued": {
+      "date-parts": [
+       [
+        2020,
+        3
+       ]
+      ]
+     }
+    },
+    {
+     "publisher": "Korea Business Association",
+     "issue": "5",
+     "published-print": {
+      "date-parts": [
+       [
+        2026,
+        10,
+        31
+       ]
+      ]
+     },
+     "DOI": "10.31152/jb.2026.10.11.5.123",
+     "type": "journal-article",
+     "page": "123-128",
+     "title": [
+      "A PLS-SEM Approach Using NAVAL-SEM"
+     ],
+     "volume": "11",
+     "author": [
+      {
+       "given": "Myung-Seong",
+       "family": "Yim",
+       "sequence": "first",
+       "affiliation": [],
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "container-title": [
+      "Journal of Business Convergence"
+     ],
+     "score": 31.330107,
+     "issued": {
+      "date-parts": [
+       [
+        2026,
+        10,
+        31
+       ]
+      ]
+     }
+    }
+   ],
+   "items-per-page": 5,
+   "query": {
+    "start-index": 0,
+    "search-terms": null
+   }
+  }
+ }
+}

@@ -1,0 +1,417 @@
+{
+ "request": {
+  "url": "https://api.crossref.org/works",
+  "params": {
+   "query.bibliographic": "Venkatesh 2003 User acceptance of information technology: toward a unified view MIS Q",
+   "rows": "5",
+   "select": "DOI,title,author,issued,published-print,published-online,container-title,type,volume,issue,page,publisher,updated-by,score"
+  },
+  "retrieved_at": "2026-12-11T00:43:20+00:00"
+ },
+ "status": 200,
+ "body": {
+  "status": "ok",
+  "message-type": "work-list",
+  "message-version": "1.0.0",
+  "message": {
+   "facets": {},
+   "total-results": 715372,
+   "items": [
+    {
+     "publisher": "MIS Quarterly",
+     "issue": "3",
+     "published-print": {
+      "date-parts": [
+       [
+        2003,
+        9,
+        1
+       ]
+      ]
+     },
+     "DOI": "10.2307/30036540",
+     "type": "journal-article",
+     "page": "425-478",
+     "title": [
+      "User Acceptance of Information Technology: Toward A Unified View1"
+     ],
+     "volume": "27",
+     "author": [
+      {
+       "given": "Viswanath",
+       "family": "Venkatesh",
+       "sequence": "first",
+       "affiliation": [
+        {
+         "name": "Robert H. Smith School of Business, University of Maryland, Van Munching Hall, College Park, MD 20742, U.S.A."
+        }
+       ],
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Michael G.",
+       "family": "Morris",
+       "sequence": "additional",
+       "affiliation": [
+        {
+         "name": "McIntire School of Commerce, University of Virginia, Monroe Hall, Charlottesville, VA 22903-2493, U.S.A."
+        }
+       ],
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Gordon B.",
+       "family": "Davis",
+       "sequence": "additional",
+       "affiliation": [
+        {
+         "name": "Carlson School of Management, University of Minnesota, 321 19th Avenue South, Minneapolis, MN 55455, U.S.A."
+        }
+       ],
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Fred D.",
+       "family": "Davis",
+       "sequence": "additional",
+       "affiliation": [
+        {
+         "name": "Sam M. Walton College of Business, University of Arkansas, Fayetteville, AR 72701-1201, U.S.A."
+        }
+       ],
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "published-online": {
+      "date-parts": [
+       [
+        2003,
+        9,
+        1
+       ]
+      ]
+     },
+     "container-title": [
+      "MIS Quarterly"
+     ],
+     "score": 60.07156,
+     "issued": {
+      "date-parts": [
+       [
+        2003,
+        9,
+        1
+       ]
+      ]
+     }
+    },
+    {
+     "publisher": "MIS Quarterly",
+     "issue": "1",
+     "published-print": {
+      "date-parts": [
+       [
+        2012,
+        3,
+        1
+       ]
+      ]
+     },
+     "DOI": "10.2307/41410412",
+     "type": "journal-article",
+     "page": "157-178",
+     "title": [
+      "Consumer Acceptance and Use of Information Technology: Extending the Unified Theory of Acceptance and Use of Technology1"
+     ],
+     "volume": "36",
+     "author": [
+      {
+       "given": "Viswanath",
+       "family": "Venkatesh",
+       "sequence": "first",
+       "affiliation": [
+        {
+         "name": "Sam M. Walton College of Business, University of Arkansas, Fayetteville, AR 72701 U.S.A."
+        }
+       ],
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "James Y. L.",
+       "family": "Thong",
+       "sequence": "additional",
+       "affiliation": [
+        {
+         "name": "Department of ISOM, Hong Kong University of Science and Technology, Clear Water Bay, Kowloon, Hong Kong"
+        }
+       ],
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Xin",
+       "family": "Xu",
+       "sequence": "additional",
+       "affiliation": [
+        {
+         "name": "Department of Management and Marketing, Hong Kong Polytechnic University, Hung Hom, Kowloon, Hong Kong"
+        }
+       ],
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "published-online": {
+      "date-parts": [
+       [
+        2012,
+        3,
+        1
+       ]
+      ]
+     },
+     "container-title": [
+      "MIS Quarterly"
+     ],
+     "score": 41.620502,
+     "issued": {
+      "date-parts": [
+       [
+        2012,
+        3,
+        1
+       ]
+      ]
+     }
+    },
+    {
+     "publisher": "American Psychological Association (APA)",
+     "published-print": {
+      "date-parts": [
+       [
+        2021,
+        3,
+        8
+       ]
+      ]
+     },
+     "DOI": "10.1037/t57185-000",
+     "type": "dataset",
+     "title": [
+      "Unified Theory of Acceptance and Use of Technology"
+     ],
+     "author": [
+      {
+       "given": "Viswanath",
+       "family": "Venkatesh",
+       "sequence": "first",
+       "affiliation": [],
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Michael G.",
+       "family": "Morris",
+       "sequence": "additional",
+       "affiliation": [],
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Gordon B.",
+       "family": "Davis",
+       "sequence": "additional",
+       "affiliation": [],
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Fred D.",
+       "family": "Davis",
+       "sequence": "additional",
+       "affiliation": [],
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "container-title": [
+      "PsycTESTS Dataset"
+     ],
+     "score": 37.299248,
+     "issued": {
+      "date-parts": [
+       [
+        2003
+       ]
+      ]
+     }
+    },
+    {
+     "publisher": "Wiley",
+     "DOI": "10.1002/9781118785317.weom070047",
+     "type": "other",
+     "page": "1-9",
+     "title": [
+      "Technology Acceptance Model And The Unified Theory Of Acceptance And Use Of Technology"
+     ],
+     "author": [
+      {
+       "given": "Viswanath",
+       "family": "Venkatesh",
+       "sequence": "first",
+       "affiliation": [],
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "published-online": {
+      "date-parts": [
+       [
+        2015,
+        1,
+        21
+       ]
+      ]
+     },
+     "container-title": [
+      "Wiley Encyclopedia of Management"
+     ],
+     "score": 35.36824,
+     "issued": {
+      "date-parts": [
+       [
+        2015,
+        1,
+        21
+       ]
+      ]
+     }
+    },
+    {
+     "publisher": "Informa UK Limited",
+     "issue": "1",
+     "published-print": {
+      "date-parts": [
+       [
+        2010,
+        1
+       ]
+      ]
+     },
+     "DOI": "10.1080/1097198x.2010.10856507",
+     "type": "journal-article",
+     "page": "5-27",
+     "title": [
+      "Unified Theory of Acceptance and Use of Technology: U.S. Vs. China"
+     ],
+     "volume": "13",
+     "author": [
+      {
+       "given": "Viswanath",
+       "family": "Venkatesh",
+       "sequence": "first",
+       "affiliation": [],
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Xiaojun",
+       "family": "Zhang",
+       "sequence": "additional",
+       "affiliation": [],
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "published-online": {
+      "date-parts": [
+       [
+        2014,
+        9,
+        9
+       ]
+      ]
+     },
+     "container-title": [
+      "Journal of Global Information Technology Management"
+     ],
+     "score": 34.120422,
+     "issued": {
+      "date-parts": [
+       [
+        2010,
+        1
+       ]
+      ]
+     }
+    }
+   ],
+   "items-per-page": 5,
+   "query": {
+    "start-index": 0,
+    "search-terms": null
+   }
+  }
+ }
+}

@@ -15,12 +15,12 @@ from sqlalchemy.orm import Session
 from app.api.deps import api_error, current_user
 from app.core import storage
 from app.core.config import get_settings
-from app.core.security import UploadRejected, validate_docx_upload
+from app.core.security import UploadRejected, validate_upload
 from app.core.yaml_config import load_config
 from app.models.db import get_db
 from app.models.manuscript import Manuscript
 from app.models.orm import ManuscriptParse, ManuscriptRecord, User, utcnow
-from app.parsing.parse import PARSER_VERSION, parse_docx
+from app.parsing.parse import PARSER_VERSION, parse_manuscript, sniff_format
 from app.parsing.structure import relabel_kinds
 from app.reports.cleaned_docx import clean_docx
 from app.workers.pipeline import structure_summary
@@ -47,6 +47,7 @@ def _summary(rec: ManuscriptRecord) -> dict[str, Any]:
         "uploaded_at": rec.uploaded_at.isoformat(),
         "expires_at": rec.expires_at.isoformat(),
         "deleted": rec.deleted_at is not None,
+        "file_type": "pdf" if rec.filename.lower().endswith(".pdf") else "docx",
     }
 
 
@@ -65,10 +66,10 @@ async def upload_manuscript(
     db: Session = Depends(get_db),
     user: User = Depends(current_user),
 ) -> dict[str, Any]:
-    """Validate, encrypt, store and parse a .docx manuscript."""
+    """Validate, encrypt, store and parse a .docx or .pdf manuscript."""
     data = await _read_upload(file)
     try:
-        validate_docx_upload(file.filename or "", data)
+        validate_upload(file.filename or "", data)
     except UploadRejected as exc:
         raise api_error(415, exc.message_key, **exc.params) from exc
     group, version_no = None, 1
@@ -92,7 +93,10 @@ async def upload_manuscript(
     if not group:
         rec.version_group_id = rec.id
     try:
-        ms = parse_docx(data, load_config(), manuscript_id=rec.id)
+        ms = parse_manuscript(data, load_config(), manuscript_id=rec.id)
+    except UploadRejected as exc:
+        db.rollback()
+        raise api_error(422, exc.message_key, **exc.params) from exc
     except Exception as exc:
         db.rollback()
         raise api_error(422, "upload.parse_failed") from exc
@@ -155,7 +159,7 @@ def relabel_sections(
     merged = {int(o["par_index"]): o for o in (rec.section_overrides or [])}
     merged.update({o.par_index: o.model_dump() for o in overrides})
     rec.section_overrides = list(merged.values())
-    ms = parse_docx(data, config, overrides=rec.section_overrides, manuscript_id=rec.id)
+    ms = parse_manuscript(data, config, overrides=rec.section_overrides, manuscript_id=rec.id)
     parse = db.get(ManuscriptParse, rec.id)
     if parse is not None:
         parse.data = ms.model_dump(mode="json")
@@ -169,7 +173,10 @@ def cleaned_copy(manuscript_id: str, db: Session = Depends(get_db), user: User =
     rec = _owned(db, user, manuscript_id)
     if rec.storage_key is None:
         raise api_error(410, "manuscript.deleted")
-    data = clean_docx(storage.load_decrypted(rec.storage_key))
+    raw = storage.load_decrypted(rec.storage_key)
+    if sniff_format(raw) == "pdf":
+        raise api_error(409, "manuscript.cleaned_pdf_not_available")
+    data = clean_docx(raw)
     name = (rec.filename.rsplit(".", 1)[0] or "manuscript") + "-cleaned.docx"
     return Response(
         content=data,

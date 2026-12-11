@@ -1,0 +1,264 @@
+{
+ "request": {
+  "url": "https://api.crossref.org/works",
+  "params": {
+   "query.bibliographic": "Snyder 2019 Literature review as a research methodology: an overview and guidelines Journal of Business Research",
+   "rows": "5",
+   "select": "DOI,title,author,issued,published-print,published-online,container-title,type,volume,issue,page,publisher,updated-by,score"
+  },
+  "retrieved_at": "2026-12-11T00:44:21+00:00"
+ },
+ "status": 200,
+ "body": {
+  "status": "ok",
+  "message-type": "work-list",
+  "message-version": "1.0.0",
+  "message": {
+   "facets": {},
+   "total-results": 10931495,
+   "items": [
+    {
+     "publisher": "Elsevier BV",
+     "published-print": {
+      "date-parts": [
+       [
+        2019,
+        11
+       ]
+      ]
+     },
+     "DOI": "10.1016/j.jbusres.2019.07.039",
+     "type": "journal-article",
+     "page": "333-339",
+     "title": [
+      "Literature review as a research methodology: An overview and guidelines"
+     ],
+     "volume": "104",
+     "author": [
+      {
+       "ORCID": "https://orcid.org/0000-0002-6604-2727",
+       "authenticated-orcid": false,
+       "given": "Hannah",
+       "family": "Snyder",
+       "sequence": "first",
+       "affiliation": [],
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "container-title": [
+      "Journal of Business Research"
+     ],
+     "score": 59.842026,
+     "issued": {
+      "date-parts": [
+       [
+        2019,
+        11
+       ]
+      ]
+     }
+    },
+    {
+     "publisher": "Springer International Publishing",
+     "published-print": {
+      "date-parts": [
+       [
+        2022
+       ]
+      ]
+     },
+     "DOI": "10.1007/978-3-030-76857-7_5",
+     "type": "book-chapter",
+     "page": "85-95",
+     "title": [
+      "Review of Literature"
+     ],
+     "author": [
+      {
+       "given": "Sergey K.",
+       "family": "Aityan",
+       "sequence": "first",
+       "affiliation": [],
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "published-online": {
+      "date-parts": [
+       [
+        2022,
+        1,
+        1
+       ]
+      ]
+     },
+     "container-title": [
+      "Classroom Companion: Business",
+      "Business Research Methodology"
+     ],
+     "score": 31.839497,
+     "issued": {
+      "date-parts": [
+       [
+        2022
+       ]
+      ]
+     }
+    },
+    {
+     "publisher": "Elsevier BV",
+     "issue": "1",
+     "published-print": {
+      "date-parts": [
+       [
+        2026,
+        12
+       ]
+      ]
+     },
+     "DOI": "10.1016/j.sbr.2026.100287",
+     "type": "journal-article",
+     "page": "100287",
+     "title": [
+      "Theory as a research component: An overview and guidelines"
+     ],
+     "volume": "2",
+     "author": [
+      {
+       "ORCID": "https://orcid.org/0000-0003-0640-9766",
+       "authenticated-orcid": false,
+       "given": "Raphael",
+       "family": "Aryee",
+       "sequence": "first",
+       "affiliation": [],
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Sarah",
+       "family": "Quayson",
+       "sequence": "additional",
+       "affiliation": [],
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "container-title": [
+      "Strategic Business Research"
+     ],
+     "score": 31.343977,
+     "issued": {
+      "date-parts": [
+       [
+        2026,
+        12
+       ]
+      ]
+     }
+    },
+    {
+     "publisher": "SAGE Publications Ltd",
+     "published-print": {
+      "date-parts": [
+       [
+        2013
+       ]
+      ]
+     },
+     "DOI": "10.4135/9781529681383.n3",
+     "type": "book-chapter",
+     "page": "44-65",
+     "title": [
+      "Research Design: Comprehensive Literature Review as a Research Methodology"
+     ],
+     "container-title": [
+      "Doing a Research Project in Nursing and Midwifery: A Basic Guide to Research Using the Literature Review Methodology"
+     ],
+     "score": 30.319826,
+     "issued": {
+      "date-parts": [
+       [
+        2013
+       ]
+      ]
+     }
+    },
+    {
+     "publisher": "Academic Conferences and Publishing Limited",
+     "published-print": {
+      "date-parts": [
+       [
+        2019,
+        6,
+        20
+       ]
+      ]
+     },
+     "DOI": "10.34190/rm.19.093",
+     "type": "proceedings-article",
+     "title": [
+      "Guidelines for Designing an Interpretive Case Study for Business and Management Doctoral Students"
+     ],
+     "author": [
+      {
+       "given": "Rennie",
+       "family": "Naidoo",
+       "sequence": "first",
+       "affiliation": [],
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      }
+     ],
+     "published-online": {
+      "date-parts": [
+       [
+        2019,
+        6,
+        20
+       ]
+      ]
+     },
+     "container-title": [
+      "Proceedings of the 18th European Conference on Research Methodology for Business and Management Studies"
+     ],
+     "score": 30.262543,
+     "issued": {
+      "date-parts": [
+       [
+        2019,
+        6,
+        20
+       ]
+      ]
+     }
+    }
+   ],
+   "items-per-page": 5,
+   "query": {
+    "start-index": 0,
+    "search-terms": null
+   }
+  }
+ }
+}

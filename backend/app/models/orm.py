@@ -124,6 +124,8 @@ class ReviewRun(Base):
     started_at: Mapped[datetime | None] = mapped_column(DateTime(timezone=True))
     finished_at: Mapped[datetime | None] = mapped_column(DateTime(timezone=True))
     content_purged: Mapped[bool] = mapped_column(Boolean, default=False)
+    # Phase 3: reference verification results (ReferenceVerification), encrypted: they describe the manuscript.
+    reference_checks: Mapped[Any] = mapped_column(EncryptedJSON, nullable=True)
 
 
 class RunTarget(Base):
@@ -148,6 +150,9 @@ class ModuleProgress(Base):
     finished_at: Mapped[datetime | None] = mapped_column(DateTime(timezone=True))
     error_key: Mapped[str | None] = mapped_column(String(100))
     issue_count: Mapped[int] = mapped_column(Integer, default=0)
+    # For long steps (reference lookups): items finished so far and items in total.
+    progress_done: Mapped[int | None] = mapped_column(Integer)
+    progress_total: Mapped[int | None] = mapped_column(Integer)
 
 
 class IssueRecord(Base):

@@ -20,6 +20,7 @@ from app.models.orm import (
     RunTarget,
 )
 from app.models.profile import JournalProfile
+from app.reports.references import reference_section
 from app.workers.pipeline import record_to_issue
 
 PARAM_NAMESPACES = {
@@ -34,9 +35,6 @@ PARAM_NAMESPACES = {
 }
 SEVERITY_RANK = {Severity.CRITICAL: 0, Severity.MAJOR: 1, Severity.MINOR: 2, Severity.SUGGESTION: 3}
 NOT_AVAILABLE = [
-    ("reference_verification", 3),
-    ("retraction_check", 3),
-    ("reference_charts", 3),
     ("ai_review", 4),
     ("golden_thread", 4),
     ("journal_fit", 4),
@@ -95,6 +93,12 @@ def _params(issue: Issue, lang: str) -> dict[str, Any]:
         ns = PARAM_NAMESPACES.get(k)
         if v is None:
             out[k] = t("report.not_provided", lang)
+        elif k == "differences" and isinstance(v, list):
+            out[k] = "; ".join(
+                t("refcheck.difference", lang, field=t(f"refcheck.field.{d.get('field')}", lang),
+                  reference=d.get("reference") or "-", database=d.get("database") or "-")
+                for d in v if isinstance(d, dict)
+            )  # fmt: skip
         elif ns and isinstance(v, str) and has_key(f"{ns}.{v}", lang):
             out[k] = t(f"{ns}.{v}", lang)
         elif isinstance(v, list):
@@ -105,6 +109,33 @@ def _params(issue: Issue, lang: str) -> dict[str, Any]:
         lo, hi = out["count_low"], out["count_high"]
         out["count_range"] = f"{lo:,}" if lo == hi else t("report.range", lang, low=f"{lo:,}", high=f"{hi:,}")
     return out
+
+
+def progress_rows(db: Session, run_id: str, lang: str) -> list[dict[str, Any]]:
+    """Per-module progress in pipeline order, with item counts for long steps (references looked up so far)."""
+    from app.checks.registry import LATER_MODULES, REFERENCE_STEPS, RULE_MODULES
+
+    order = (
+        {"journal_refresh": -1}
+        | {m.code: i for i, m in enumerate(RULE_MODULES)}
+        | {c: 50 + i for i, c in enumerate(REFERENCE_STEPS)}
+        | {c: 100 + i for i, (c, _) in enumerate(LATER_MODULES)}
+    )
+    rows = [
+        {
+            "module": p.module_code,
+            "name": t(f"modules.{p.module_code}", lang),
+            "status": p.status,
+            "status_label": t(f"progress.{p.status}", lang),
+            "issues": p.issue_count,
+            "done": p.progress_done,
+            "total": p.progress_total,
+            "error": t(p.error_key, lang) if p.error_key else None,
+        }
+        for p in db.scalars(select(ModuleProgress).where(ModuleProgress.run_id == run_id))
+    ]
+    rows.sort(key=lambda r: order.get(r["module"], 999))
+    return rows
 
 
 def render_issue(issue: Issue, lang: str, purged: bool = False) -> dict[str, Any]:
@@ -209,17 +240,7 @@ def build_report(db: Session, run: ReviewRun, target: RunTarget, lang: str | Non
                 "profile_value_label": _code_list_label(row.get("profile_value"), lang),
             }
         )
-    progress = [
-        {
-            "module": p.module_code,
-            "name": t(f"modules.{p.module_code}", lang),
-            "status": p.status,
-            "status_label": t(f"progress.{p.status}", lang),
-            "issues": p.issue_count,
-            "error": t(p.error_key, lang) if p.error_key else None,
-        }
-        for p in db.scalars(select(ModuleProgress).where(ModuleProgress.run_id == run.id))
-    ]
+    progress = progress_rows(db, run.id, lang)
     ms_rec = db.get(ManuscriptRecord, run.manuscript_id)
     return {
         "report_language": lang,
@@ -237,6 +258,7 @@ def build_report(db: Session, run: ReviewRun, target: RunTarget, lang: str | Non
                 "id": run.manuscript_id,
                 "version_no": ms_rec.version_no if ms_rec else None,
                 "deleted": bool(ms_rec and ms_rec.deleted_at),
+                "file_type": "pdf" if ms_rec and ms_rec.filename.lower().endswith(".pdf") else "docx",
             },
         },
         "target_id": target.id,
@@ -250,6 +272,7 @@ def build_report(db: Session, run: ReviewRun, target: RunTarget, lang: str | Non
         "issues": rendered,
         "compliance": compliance,
         "reference_stats": target.reference_stats,
+        "reference_verification": reference_section(run, lang),
         "structure": target.structure_summary,
         "progress": progress,
         "notices": [

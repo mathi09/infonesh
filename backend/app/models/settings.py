@@ -8,6 +8,7 @@ from enum import Enum
 from pydantic import BaseModel, ConfigDict, Field
 
 from app.core.yaml_config import ConfigBundle
+from app.models.refcheck import ReferenceVerification
 
 
 class ArticleType(str, Enum):
@@ -39,4 +40,6 @@ class CheckSettings(BaseModel):
     author_names: list[str] = Field(default_factory=list)
     current_year: int = Field(default_factory=lambda: date.today().year)
     prior_papers: list[PriorPaperText] = Field(default_factory=list)
+    # B2 to B4 results, computed once per run before the checks. None: verification was not run for this review.
+    reference_verification: ReferenceVerification | None = None
     config: ConfigBundle

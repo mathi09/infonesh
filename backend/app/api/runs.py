@@ -12,7 +12,7 @@ from sqlalchemy.orm import Session
 
 from app.analysis.compliance import evaluate_compliance
 from app.api.deps import api_error, current_user
-from app.checks.registry import LATER_MODULES, RULE_MODULES
+from app.checks.registry import LATER_MODULES, REFERENCE_STEPS, RULE_MODULES
 from app.core.config import get_settings
 from app.core.i18n import available_locales, t
 from app.core.yaml_config import load_config
@@ -29,7 +29,7 @@ from app.models.orm import (
 )
 from app.models.profile import JournalProfile
 from app.models.settings import ArticleType
-from app.reports.builder import build_export, build_report
+from app.reports.builder import build_export, build_report, progress_rows
 from app.reports.comparison import build_comparison
 from app.scoring.scorer import score_issues
 from app.workers.pipeline import record_to_issue
@@ -78,23 +78,8 @@ def _run_summary(db: Session, run: ReviewRun) -> dict[str, Any]:
             }
         )
     lang = run.report_language
-    progress = [
-        {
-            "module": p.module_code,
-            "name": t(f"modules.{p.module_code}", lang),
-            "status": p.status,
-            "status_label": t(f"progress.{p.status}", lang),
-            "issues": p.issue_count,
-            "error": t(p.error_key, lang) if p.error_key else None,
-        }
-        for p in db.scalars(select(ModuleProgress).where(ModuleProgress.run_id == run.id))
-    ]
-    order = (
-        {"journal_refresh": -1}
-        | {m.code: i for i, m in enumerate(RULE_MODULES)}
-        | {c: 100 + i for i, (c, _) in enumerate(LATER_MODULES)}
-    )
-    progress.sort(key=lambda p: order.get(p["module"], 999))
+    progress = progress_rows(db, run.id, lang)
+    ms_rec = db.get(ManuscriptRecord, run.manuscript_id)
     return {
         "id": run.id,
         "manuscript_id": run.manuscript_id,
@@ -107,6 +92,7 @@ def _run_summary(db: Session, run: ReviewRun) -> dict[str, Any]:
         "journals": journals,
         "progress": progress,
         "content_purged": run.content_purged,
+        "manuscript_file_type": "pdf" if ms_rec and ms_rec.filename.lower().endswith(".pdf") else "docx",
     }
 
 
@@ -165,6 +151,8 @@ def _create_run(
         db.add(RunTarget(run_id=run.id, profile_version_id=vid, position=pos))
     for m in RULE_MODULES:
         db.add(ModuleProgress(run_id=run.id, module_code=m.code, status="queued"))
+    for code in REFERENCE_STEPS:
+        db.add(ModuleProgress(run_id=run.id, module_code=code, status="queued"))
     for code, _phase in LATER_MODULES:
         db.add(ModuleProgress(run_id=run.id, module_code=code, status="not_available"))
     db.commit()

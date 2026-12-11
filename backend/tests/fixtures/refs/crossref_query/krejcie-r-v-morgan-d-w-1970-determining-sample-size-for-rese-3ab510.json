@@ -1,0 +1,351 @@
+{
+ "request": {
+  "url": "https://api.crossref.org/works",
+  "params": {
+   "query.bibliographic": "Krejcie 1970 Determining sample size for research activities Educational and Psychological Measurement",
+   "rows": "5",
+   "select": "DOI,title,author,issued,published-print,published-online,container-title,type,volume,issue,page,publisher,updated-by,score"
+  },
+  "retrieved_at": "2026-12-11T00:42:27+00:00"
+ },
+ "status": 200,
+ "body": {
+  "status": "ok",
+  "message-type": "work-list",
+  "message-version": "1.0.0",
+  "message": {
+   "facets": {},
+   "total-results": 470580,
+   "items": [
+    {
+     "publisher": "SAGE Publications",
+     "issue": "3",
+     "published-print": {
+      "date-parts": [
+       [
+        1970,
+        9
+       ]
+      ]
+     },
+     "DOI": "10.1177/001316447003000308",
+     "type": "journal-article",
+     "page": "607-610",
+     "title": [
+      "Determining Sample Size for Research Activities"
+     ],
+     "volume": "30",
+     "author": [
+      {
+       "given": "Robert V.",
+       "family": "Krejcie",
+       "sequence": "first",
+       "affiliation": [
+        {
+         "name": "University of Minnesota, Duluth"
+        }
+       ],
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Daryle W.",
+       "family": "Morgan",
+       "sequence": "additional",
+       "affiliation": [
+        {
+         "name": "Texas A. & M. University"
+        }
+       ],
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "published-online": {
+      "date-parts": [
+       [
+        1970,
+        9,
+        1
+       ]
+      ]
+     },
+     "container-title": [
+      "Educational and Psychological Measurement"
+     ],
+     "score": 75.56552,
+     "issued": {
+      "date-parts": [
+       [
+        1970,
+        9
+       ]
+      ]
+     }
+    },
+    {
+     "publisher": "SAGE Publications",
+     "issue": "1",
+     "published-print": {
+      "date-parts": [
+       [
+        1957,
+        4
+       ]
+      ]
+     },
+     "DOI": "10.1177/001316445701700112",
+     "type": "journal-article",
+     "page": "136-141",
+     "title": [
+      "Determining Sample Size in Validation Research"
+     ],
+     "volume": "17",
+     "author": [
+      {
+       "given": "Richard B.",
+       "family": "McHugh",
+       "sequence": "first",
+       "affiliation": [
+        {
+         "name": "Iowa State College"
+        }
+       ],
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      }
+     ],
+     "published-online": {
+      "date-parts": [
+       [
+        1957,
+        4,
+        1
+       ]
+      ]
+     },
+     "container-title": [
+      "Educational and Psychological Measurement"
+     ],
+     "score": 48.848526,
+     "issued": {
+      "date-parts": [
+       [
+        1957,
+        4
+       ]
+      ]
+     }
+    },
+    {
+     "publisher": "SAGE Publications",
+     "issue": "4",
+     "published-print": {
+      "date-parts": [
+       [
+        1970,
+        12
+       ]
+      ]
+     },
+     "DOI": "10.1177/001316447003000404",
+     "type": "journal-article",
+     "page": "811-831",
+     "title": [
+      "Approximate Power and Sample Size Determination for Common one-Sample and two-Sample Hypothesis Tests"
+     ],
+     "volume": "30",
+     "author": [
+      {
+       "given": "Jacob",
+       "family": "Cohen",
+       "sequence": "first",
+       "affiliation": [
+        {
+         "name": "New York University"
+        }
+       ],
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "published-online": {
+      "date-parts": [
+       [
+        1970,
+        12,
+        1
+       ]
+      ]
+     },
+     "container-title": [
+      "Educational and Psychological Measurement"
+     ],
+     "score": 46.581184,
+     "issued": {
+      "date-parts": [
+       [
+        1970,
+        12
+       ]
+      ]
+     }
+    },
+    {
+     "publisher": "SAGE Publications",
+     "issue": "3",
+     "published-print": {
+      "date-parts": [
+       [
+        1999,
+        6
+       ]
+      ]
+     },
+     "DOI": "10.1177/00131649921969901",
+     "type": "journal-article",
+     "page": "518-531",
+     "title": [
+      "Minsize2: a Computer Program for Determining Effect Size and Minimum Sample Size for Statistical Significance for Univariate, Multivariate, and Nonparametric Tests"
+     ],
+     "volume": "59",
+     "author": [
+      {
+       "given": "David T.",
+       "family": "Morse",
+       "sequence": "first",
+       "affiliation": [
+        {
+         "name": "Mississippi State University"
+        }
+       ],
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      }
+     ],
+     "published-online": {
+      "date-parts": [
+       [
+        1999,
+        6,
+        1
+       ]
+      ]
+     },
+     "container-title": [
+      "Educational and Psychological Measurement"
+     ],
+     "score": 41.309048,
+     "issued": {
+      "date-parts": [
+       [
+        1999,
+        6
+       ]
+      ]
+     }
+    },
+    {
+     "publisher": "SAGE Publications",
+     "issue": "2",
+     "published-print": {
+      "date-parts": [
+       [
+        2008,
+        4
+       ]
+      ]
+     },
+     "DOI": "10.1177/0013164407305589",
+     "type": "journal-article",
+     "page": "233-244",
+     "title": [
+      "Population Validity and Cross-Validity"
+     ],
+     "volume": "68",
+     "author": [
+      {
+       "given": "James",
+       "family": "Algina",
+       "sequence": "first",
+       "affiliation": [
+        {
+         "name": "University of Florida,"
+        }
+       ],
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      },
+      {
+       "given": "H.J.",
+       "family": "Keselman",
+       "sequence": "additional",
+       "affiliation": [
+        {
+         "name": "University of Manitoba"
+        }
+       ],
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      }
+     ],
+     "published-online": {
+      "date-parts": [
+       [
+        2007,
+        6,
+        22
+       ]
+      ]
+     },
+     "container-title": [
+      "Educational and Psychological Measurement"
+     ],
+     "score": 39.778595,
+     "issued": {
+      "date-parts": [
+       [
+        2007,
+        6,
+        22
+       ]
+      ]
+     }
+    }
+   ],
+   "items-per-page": 5,
+   "query": {
+    "start-index": 0,
+    "search-terms": null
+   }
+  }
+ }
+}

@@ -9,7 +9,7 @@ import pytest
 from cryptography.exceptions import InvalidTag
 
 from app.core import crypto, storage
-from app.core.security import UploadRejected, validate_docx_upload
+from app.core.security import UploadRejected, validate_upload
 from app.parsing.docx_reader import read_docx
 from app.reports.cleaned_docx import clean_docx
 from tests.fixtures.build_fixtures import build_one, load_spec
@@ -61,18 +61,18 @@ def _with_extra(data: bytes, name: str, content: bytes = b"x") -> bytes:
         ("a.docx", lambda d: b"PK\x03\x04 broken", "upload.not_a_docx"),
         ("a.docx", lambda d: d[:100], "upload.not_a_docx"),
         ("a.odt", lambda d: d, "upload.wrong_type"),
-        ("a.pdf", lambda d: d, "upload.pdf_not_available"),
+        ("a.pdf", lambda d: d, "upload.not_a_pdf"),  # a Word file renamed to .pdf
         ("a.tex", lambda d: d, "upload.tex_not_available"),
     ],
 )
 def test_upload_validation(name: str, make, key: str) -> None:  # type: ignore[no-untyped-def]
     with pytest.raises(UploadRejected) as exc:
-        validate_docx_upload(name, make(_docx(planted=False)))
+        validate_upload(name, make(_docx(planted=False)))
     assert exc.value.message_key == key
 
 
 def test_valid_docx_is_accepted() -> None:
-    validate_docx_upload("paper.docx", _docx(planted=False))
+    validate_upload("paper.docx", _docx(planted=False))
 
 
 def test_zip_without_word_document_is_rejected() -> None:
@@ -80,7 +80,7 @@ def test_zip_without_word_document_is_rejected() -> None:
     with zipfile.ZipFile(out, "w") as z:
         z.writestr("[Content_Types].xml", "<Types/>")
     with pytest.raises(UploadRejected) as exc:
-        validate_docx_upload("a.docx", out.getvalue())
+        validate_upload("a.docx", out.getvalue())
     assert exc.value.message_key == "upload.not_a_docx"
 
 
@@ -93,4 +93,4 @@ def test_cleaned_copy_removes_identifying_metadata() -> None:
     after = read_docx(cleaned)
     assert not after.properties.author and not after.properties.last_modified_by and not after.properties.company
     assert [p.text for p in after.paragraphs] == [p.text for p in before.paragraphs]
-    validate_docx_upload("cleaned.docx", cleaned)
+    validate_upload("cleaned.docx", cleaned)

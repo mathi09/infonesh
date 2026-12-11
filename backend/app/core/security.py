@@ -1,43 +1,52 @@
-"""Upload validation. Rejects macro-enabled files, oversized files and malformed archives.
+"""Upload validation. Rejects macro-enabled files, oversized files, malformed archives and unreadable PDFs.
 
-Macros are never executed: .docx files are only read as ZIP/XML.
+Nothing in an upload is executed: .docx files are only read as ZIP/XML, and PDFs only for their text and
+metadata (scripts, forms and embedded files in a PDF are ignored).
 """
 
 from __future__ import annotations
 
 import io
 import zipfile
-from dataclasses import dataclass
 
 from app.core.config import get_settings
+from app.core.upload_errors import UploadRejected
+from app.parsing.pdf_reader import open_pdf
 
 MAX_UNCOMPRESSED_BYTES = 300 * 1024 * 1024
 MAX_ARCHIVE_MEMBERS = 2000
 MACRO_CONTENT_TYPE = "application/vnd.ms-word.document.macroEnabled"
 
 
-@dataclass
-class UploadRejected(Exception):
-    """Raised with an i18n message key and parameters when an upload is refused."""
-
-    message_key: str
-    params: dict[str, object]
-
-
-def validate_docx_upload(filename: str, data: bytes) -> None:
-    """Validate an uploaded manuscript. Raises UploadRejected when it must be refused."""
+def validate_upload(filename: str, data: bytes) -> None:
+    """Validate an uploaded manuscript (.docx or .pdf). Raises UploadRejected when it must be refused."""
     name = (filename or "").lower()
     max_bytes = get_settings().max_upload_mb * 1024 * 1024
     if len(data) > max_bytes:
         raise UploadRejected("upload.too_large", {"max_mb": get_settings().max_upload_mb})
     if name.endswith((".docm", ".dotm")):
         raise UploadRejected("upload.macro_rejected", {})
-    if name.endswith(".pdf"):
-        raise UploadRejected("upload.pdf_not_available", {})
     if name.endswith(".tex"):
         raise UploadRejected("upload.tex_not_available", {})
+    if name.endswith(".pdf"):
+        _validate_pdf(data)
+        return
     if not name.endswith(".docx"):
         raise UploadRejected("upload.wrong_type", {})
+    _validate_docx(data)
+
+
+def _validate_pdf(data: bytes) -> None:
+    """A PDF must start like one, open without a password and stay within the page limit."""
+    if b"%PDF-" not in data[:1024]:
+        raise UploadRejected("upload.not_a_pdf", {})
+    max_pages = get_settings().max_pdf_pages
+    with open_pdf(data) as pdf:
+        if len(pdf.pages) > max_pages:
+            raise UploadRejected("upload.pdf_too_many_pages", {"max_pages": max_pages})
+
+
+def _validate_docx(data: bytes) -> None:
     try:
         zf = zipfile.ZipFile(io.BytesIO(data))
     except zipfile.BadZipFile as exc:

@@ -4,9 +4,10 @@ For screenshots and walkthroughs without touching live websites or an AI service
 
     JOB_BACKEND=thread .venv/bin/python -m tests.demo_offline --db /tmp/demo.db --storage /tmp/demo-storage
 
-Every page the connector "fetches" is a saved copy from tests/fixtures/connector (see SOURCES.md there); the AI
-answers come from simple rules that copy sentences from those pages. Nothing is sent over the network. The
-contact email is a reserved example.org address and never leaves the process. Do not use this for real reviews.
+Every page the connector "fetches" is a saved copy from tests/fixtures/connector (see SOURCES.md there), and every
+Crossref and OpenAlex answer is a saved copy from tests/fixtures/refs. The AI answers come from simple rules that copy
+sentences from those pages. Nothing is sent over the network. The contact email is a reserved example.org address and
+never leaves the process. Do not use this for real reviews.
 """
 
 from __future__ import annotations
@@ -116,6 +117,12 @@ def main() -> None:
     service.PoliteClient = client_factory  # type: ignore[assignment,misc]
     journals_api.PoliteClient = client_factory  # type: ignore[assignment,misc]
     service.get_provider = lambda _s: provider  # type: ignore[assignment]
+
+    import app.workers.reference_stage as reference_stage
+    from tests.refs_fakes import FakeBibliographicWeb, make_refs_client
+
+    refs_web = FakeBibliographicWeb()  # saved Crossref and OpenAlex answers (tests/fixtures/refs)
+    reference_stage.PoliteClient = lambda config=None, **_k: make_refs_client(refs_web, config or load_config())  # type: ignore[assignment,misc]
     journals_api.ai_status = lambda _s=None: {  # type: ignore[assignment]
         "available": True,
         "provider": "demo",

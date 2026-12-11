@@ -1,0 +1,578 @@
+{
+ "request": {
+  "url": "https://api.crossref.org/works",
+  "params": {
+   "query.bibliographic": "Wakefield 1998 Ileal-lymphoid-nodular hyperplasia, non-specific colitis, and pervasive developmental disorder in children The Lancet",
+   "rows": "5",
+   "select": "DOI,title,author,issued,published-print,published-online,container-title,type,volume,issue,page,publisher,updated-by,score"
+  },
+  "retrieved_at": "2026-12-11T00:44:38+00:00"
+ },
+ "status": 200,
+ "body": {
+  "status": "ok",
+  "message-type": "work-list",
+  "message-version": "1.0.0",
+  "message": {
+   "facets": {},
+   "total-results": 208475,
+   "items": [
+    {
+     "publisher": "Elsevier BV",
+     "issue": "9123",
+     "published-print": {
+      "date-parts": [
+       [
+        1998,
+        7
+       ]
+      ]
+     },
+     "DOI": "10.1016/s0140-6736(05)77837-5",
+     "type": "journal-article",
+     "page": "234-235",
+     "title": [
+      "Ileal-lymphoid-nodular hyperplasia, non-specific colitis, and pervasive developmental disorder in children"
+     ],
+     "volume": "352",
+     "author": [
+      {
+       "given": "Aderbal",
+       "family": "Sabra",
+       "sequence": "first",
+       "affiliation": [],
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      },
+      {
+       "given": "Joseph A",
+       "family": "Bellanti",
+       "sequence": "additional",
+       "affiliation": [],
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      },
+      {
+       "given": "Angel R",
+       "family": "Colón",
+       "sequence": "additional",
+       "affiliation": [],
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      }
+     ],
+     "container-title": [
+      "The Lancet"
+     ],
+     "score": 93.533714,
+     "issued": {
+      "date-parts": [
+       [
+        1998,
+        7
+       ]
+      ]
+     }
+    },
+    {
+     "publisher": "Elsevier BV",
+     "issue": "9713",
+     "published-print": {
+      "date-parts": [
+       [
+        2010,
+        2
+       ]
+      ]
+     },
+     "DOI": "10.1016/s0140-6736(10)60175-4",
+     "type": "journal-article",
+     "page": "445",
+     "title": [
+      "Retraction—Ileal-lymphoid-nodular hyperplasia, non-specific colitis, and pervasive developmental disorder in children"
+     ],
+     "volume": "375",
+     "author": [
+      {
+       "family": "The Editors of The Lancet",
+       "sequence": "first",
+       "affiliation": [],
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "container-title": [
+      "The Lancet"
+     ],
+     "score": 91.882286,
+     "issued": {
+      "date-parts": [
+       [
+        2010,
+        2
+       ]
+      ]
+     }
+    },
+    {
+     "publisher": "Elsevier BV",
+     "issue": "9103",
+     "published-print": {
+      "date-parts": [
+       [
+        1998,
+        2
+       ]
+      ]
+     },
+     "DOI": "10.1016/s0140-6736(97)11096-0",
+     "type": "journal-article",
+     "page": "637-641",
+     "title": [
+      "RETRACTED: Ileal-lymphoid-nodular hyperplasia, non-specific colitis, and pervasive developmental disorder in children"
+     ],
+     "volume": "351",
+     "author": [
+      {
+       "given": "AJ",
+       "family": "Wakefield",
+       "sequence": "first",
+       "affiliation": [],
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "SH",
+       "family": "Murch",
+       "sequence": "additional",
+       "affiliation": [],
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "A",
+       "family": "Anthony",
+       "sequence": "additional",
+       "affiliation": [],
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "J",
+       "family": "Linnell",
+       "sequence": "additional",
+       "affiliation": [],
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "DM",
+       "family": "Casson",
+       "sequence": "additional",
+       "affiliation": [],
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "M",
+       "family": "Malik",
+       "sequence": "additional",
+       "affiliation": [],
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "M",
+       "family": "Berelowitz",
+       "sequence": "additional",
+       "affiliation": [],
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "AP",
+       "family": "Dhillon",
+       "sequence": "additional",
+       "affiliation": [],
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "MA",
+       "family": "Thomson",
+       "sequence": "additional",
+       "affiliation": [],
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "P",
+       "family": "Harvey",
+       "sequence": "additional",
+       "affiliation": [],
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "A",
+       "family": "Valentine",
+       "sequence": "additional",
+       "affiliation": [],
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "SE",
+       "family": "Davies",
+       "sequence": "additional",
+       "affiliation": [],
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "JA",
+       "family": "Walker-Smith",
+       "sequence": "additional",
+       "affiliation": [],
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "updated-by": [
+      {
+       "DOI": "10.1016/s0140-6736(04)15715-2",
+       "type": "correction",
+       "label": "Correction",
+       "source": "retraction-watch",
+       "updated": {
+        "date-parts": [
+         [
+          2004,
+          3,
+          6
+         ]
+        ],
+        "date-time": "2004-03-06T00:00:00Z",
+        "timestamp": 1078531200000
+       },
+       "record-id": "17269"
+      },
+      {
+       "DOI": "10.1016/s0140-6736(10)60175-4",
+       "type": "retraction",
+       "label": "Retraction",
+       "source": "retraction-watch",
+       "updated": {
+        "date-parts": [
+         [
+          2010,
+          2,
+          6
+         ]
+        ],
+        "date-time": "2010-02-06T00:00:00Z",
+        "timestamp": 1265414400000
+       },
+       "record-id": "4036"
+      }
+     ],
+     "container-title": [
+      "The Lancet"
+     ],
+     "score": 83.97773,
+     "issued": {
+      "date-parts": [
+       [
+        1998,
+        2
+       ]
+      ]
+     }
+    },
+    {
+     "publisher": "Elsevier BV",
+     "issue": "9323",
+     "published-print": {
+      "date-parts": [
+       [
+        2002,
+        6
+       ]
+      ]
+     },
+     "DOI": "10.1016/s0140-6736(02)08948-1",
+     "type": "journal-article",
+     "page": "2051-2052",
+     "title": [
+      "MMR vaccination, ileal lymphoid nodular hyperplasia, and pervasive developmental disorder"
+     ],
+     "volume": "359",
+     "author": [
+      {
+       "given": "Barbara A",
+       "family": "Hendrickson",
+       "sequence": "first",
+       "affiliation": [],
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      },
+      {
+       "given": "Jerrold R",
+       "family": "Turner",
+       "sequence": "additional",
+       "affiliation": [],
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      }
+     ],
+     "container-title": [
+      "The Lancet"
+     ],
+     "score": 68.68171,
+     "issued": {
+      "date-parts": [
+       [
+        2002,
+        6
+       ]
+      ]
+     }
+    },
+    {
+     "publisher": "Elsevier BV",
+     "issue": "5",
+     "published-print": {
+      "date-parts": [
+       [
+        2001,
+        4
+       ]
+      ]
+     },
+     "DOI": "10.1016/s0016-5085(01)82543-9",
+     "type": "journal-article",
+     "page": "A512-A512",
+     "title": [
+      "Persistent messles virus (MV) infection of lleal lymphoid tissue in children with lise-colonic lymphoid nodular hyperplasia, entero-colitis and developmental disorder"
+     ],
+     "volume": "120",
+     "author": [
+      {
+       "given": "V",
+       "family": "UHLMANN",
+       "sequence": "first",
+       "affiliation": [],
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      },
+      {
+       "given": "C",
+       "family": "MARTIN",
+       "sequence": "additional",
+       "affiliation": [],
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      },
+      {
+       "given": "O",
+       "family": "SHIELS",
+       "sequence": "additional",
+       "affiliation": [],
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      },
+      {
+       "given": "A",
+       "family": "ANTHONY",
+       "sequence": "additional",
+       "affiliation": [],
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      },
+      {
+       "given": "M",
+       "family": "FOGARTY",
+       "sequence": "additional",
+       "affiliation": [],
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      },
+      {
+       "given": "S",
+       "family": "MURCH",
+       "sequence": "additional",
+       "affiliation": [],
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      },
+      {
+       "given": "M",
+       "family": "THOMSON",
+       "sequence": "additional",
+       "affiliation": [],
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      },
+      {
+       "given": "J",
+       "family": "WALKERSMITH",
+       "sequence": "additional",
+       "affiliation": [],
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      },
+      {
+       "given": "A",
+       "family": "WAKEFIELD",
+       "sequence": "additional",
+       "affiliation": [],
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      },
+      {
+       "given": "J",
+       "family": "OLEARY",
+       "sequence": "additional",
+       "affiliation": [],
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      }
+     ],
+     "container-title": [
+      "Gastroenterology"
+     ],
+     "score": 52.18059,
+     "issued": {
+      "date-parts": [
+       [
+        2001,
+        4
+       ]
+      ]
+     }
+    }
+   ],
+   "items-per-page": 5,
+   "query": {
+    "start-index": 0,
+    "search-terms": null
+   }
+  }
+ }
+}

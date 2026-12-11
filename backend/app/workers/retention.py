@@ -6,11 +6,15 @@ Removed: the file, the parsed text, quotes and parameters inside issues, author 
 
 from __future__ import annotations
 
+from datetime import timedelta
+
 from sqlalchemy import select, update
 from sqlalchemy.orm import Session
 
+from app.connectors.cache import purge_api_cache
 from app.core import storage
 from app.core.logging import get_logger
+from app.core.yaml_config import load_config
 from app.models.db import new_session
 from app.models.orm import IssueRecord, ManuscriptParse, ManuscriptRecord, ReviewRun, RunTarget, utcnow
 
@@ -34,7 +38,11 @@ def purge_manuscript(db: Session, rec: ManuscriptRecord) -> None:
         db.execute(
             update(RunTarget).where(RunTarget.run_id.in_(run_ids)).values(reference_stats=None, structure_summary=None)
         )
-        db.execute(update(ReviewRun).where(ReviewRun.id.in_(run_ids)).values(author_names=None, content_purged=True))
+        db.execute(
+            update(ReviewRun)
+            .where(ReviewRun.id.in_(run_ids))
+            .values(author_names=None, reference_checks=None, content_purged=True)
+        )
     db.commit()
 
 
@@ -50,7 +58,9 @@ def purge_expired() -> int:
         )
         for rec in expired:
             purge_manuscript(db, rec)
-        log.info("retention purge: %d manuscripts", len(expired))
+        days = int(load_config().get_path("references:cache.purge_after_days", 30))
+        cached = purge_api_cache(db, timedelta(days=days))
+        log.info("retention purge: %d manuscripts, %d cached API answers", len(expired), cached)
         return len(expired)
     finally:
         db.close()

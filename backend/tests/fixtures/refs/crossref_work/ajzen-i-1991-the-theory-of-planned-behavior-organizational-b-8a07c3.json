@@ -1,0 +1,1070 @@
+{
+ "request": {
+  "url": "https://api.crossref.org/works/10.1016/0749-5978%2891%2990020-T",
+  "params": {},
+  "retrieved_at": "2026-12-11T00:32:22+00:00"
+ },
+ "status": 200,
+ "body": {
+  "status": "ok",
+  "message-type": "work",
+  "message-version": "1.0.0",
+  "message": {
+   "indexed": {
+    "date-parts": [
+     [
+      2026,
+      12,
+      10
+     ]
+    ],
+    "date-time": "2026-12-10T12:35:37Z",
+    "timestamp": 1796906137965,
+    "version": "4.11.3"
+   },
+   "reference-count": 100,
+   "publisher": "Elsevier BV",
+   "issue": "2",
+   "license": [
+    {
+     "start": {
+      "date-parts": [
+       [
+        1991,
+        12,
+        1
+       ]
+      ],
+      "date-time": "1991-12-01T00:00:00Z",
+      "timestamp": 691545600000
+     },
+     "content-version": "tdm",
+     "delay-in-days": 0,
+     "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+    }
+   ],
+   "content-domain": {
+    "domain": [],
+    "crossmark-restriction": false
+   },
+   "short-container-title": [
+    "Organizational Behavior and Human Decision Processes"
+   ],
+   "published-print": {
+    "date-parts": [
+     [
+      1991,
+      12
+     ]
+    ]
+   },
+   "DOI": "10.1016/0749-5978(91)90020-t",
+   "type": "journal-article",
+   "created": {
+    "date-parts": [
+     [
+      2004,
+      7,
+      28
+     ]
+    ],
+    "date-time": "2004-07-28T10:41:05Z",
+    "timestamp": 1091011265000
+   },
+   "page": "179-211",
+   "source": "Crossref",
+   "is-referenced-by-count": 72818,
+   "title": [
+    "The theory of planned behavior"
+   ],
+   "prefix": "10.1016",
+   "volume": "50",
+   "author": [
+    {
+     "given": "Icek",
+     "family": "Ajzen",
+     "sequence": "first",
+     "affiliation": [],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    }
+   ],
+   "member": "78",
+   "reference": [
+    {
+     "key": "10.1016/0749-5978(91)90020-T_BIB1",
+     "series-title": "Computer simulation of personality",
+     "first-page": "277",
+     "article-title": "Computer simulation of hot cognition",
+     "author": "Abelson",
+     "year": "1963"
+    },
+    {
+     "key": "10.1016/0749-5978(91)90020-T_BIB2",
+     "doi-asserted-by": "crossref",
+     "first-page": "619",
+     "DOI": "10.1037/0022-3514.42.4.619",
+     "article-title": "Affective and semantic components in political person perception",
+     "volume": "42",
+     "author": "Abelson",
+     "year": "1982",
+     "journal-title": "Journal of Personality and Social Psychology"
+    },
+    {
+     "key": "10.1016/0749-5978(91)90020-T_BIB3",
+     "doi-asserted-by": "crossref",
+     "first-page": "374",
+     "DOI": "10.1037/h0036002",
+     "article-title": "Effects of information on interpersonal attraction: Similarity versus affective value",
+     "volume": "29",
+     "author": "Ajzen",
+     "year": "1974",
+     "journal-title": "Journal of Personality and Social Psychology"
+    },
+    {
+     "key": "10.1016/0749-5978(91)90020-T_BIB4",
+     "series-title": "Action-control: From cognition to behavior",
+     "first-page": "11",
+     "article-title": "From intentions to actions: A theory of planned behavior",
+     "author": "Ajzen",
+     "year": "1985"
+    },
+    {
+     "key": "10.1016/0749-5978(91)90020-T_BIB5",
+     "first-page": "1",
+     "article-title": "Attitudes, traits, and actions: Dispositional prediction of behavior in personality and social psychology",
+     "volume": "Vol. 20",
+     "author": "Ajzen",
+     "year": "1987"
+    },
+    {
+     "key": "10.1016/0749-5978(91)90020-T_BIB6",
+     "author": "Ajzen",
+     "year": "1988"
+    },
+    {
+     "key": "10.1016/0749-5978(91)90020-T_BIB95_1",
+     "doi-asserted-by": "crossref",
+     "unstructured": "Ajzen, I., & Driver, B. E. (in press, a). Application of the theory of planned behavior to leisure choice. Journal of Leisure Research.",
+     "DOI": "10.1080/00222216.1992.11969889"
+    },
+    {
+     "key": "10.1016/0749-5978(91)90020-T_BIB95_2",
+     "doi-asserted-by": "crossref",
+     "unstructured": "Ajzen, I., & Driver, B. L. (in press, b.) Prediction of leisure participation from behavioral, normative, and control beliefs: An application of the theory of planned behavior. Journal of Leisure Sciences.",
+     "DOI": "10.1080/01490409109513137"
+    },
+    {
+     "key": "10.1016/0749-5978(91)90020-T_BIB7",
+     "doi-asserted-by": "crossref",
+     "first-page": "400",
+     "DOI": "10.1016/0022-1031(69)90033-X",
+     "article-title": "The prediction of behavioral intentions in a choice situation",
+     "volume": "5",
+     "author": "Ajzen",
+     "year": "1969",
+     "journal-title": "Journal of Experimental Social Psychology"
+    },
+    {
+     "key": "10.1016/0749-5978(91)90020-T_BIB8",
+     "doi-asserted-by": "crossref",
+     "first-page": "466",
+     "DOI": "10.1016/0022-1031(70)90057-0",
+     "article-title": "The prediction of behavior from attitudinal and normative variables",
+     "volume": "6",
+     "author": "Ajzen",
+     "year": "1970",
+     "journal-title": "Journal of Experimental Social Psychology"
+    },
+    {
+     "key": "10.1016/0749-5978(91)90020-T_BIB9",
+     "doi-asserted-by": "crossref",
+     "first-page": "888",
+     "DOI": "10.1037/0033-2909.84.5.888",
+     "article-title": "Attitude-behavior relations: A theoretical analysis and review of empirical research",
+     "volume": "84",
+     "author": "Ajzen",
+     "year": "1977",
+     "journal-title": "Psychological Bulletin"
+    },
+    {
+     "key": "10.1016/0749-5978(91)90020-T_BIB10",
+     "author": "Ajzen",
+     "year": "1980"
+    },
+    {
+     "key": "10.1016/0749-5978(91)90020-T_BIB11",
+     "doi-asserted-by": "crossref",
+     "first-page": "453",
+     "DOI": "10.1016/0022-1031(86)90045-4",
+     "article-title": "Prediction of goal-directed behavior: Attitudes, intentions, and perceived behavioral control",
+     "volume": "22",
+     "author": "Ajzen",
+     "year": "1986",
+     "journal-title": "Journal of Experimental Social Psychology"
+    },
+    {
+     "key": "10.1016/0749-5978(91)90020-T_BIB12",
+     "doi-asserted-by": "crossref",
+     "first-page": "259",
+     "DOI": "10.1207/s15324834basp0704_2",
+     "article-title": "Correspondence between health attitudes and behavior",
+     "volume": "7",
+     "author": "Ajzen",
+     "year": "1986",
+     "journal-title": "Journal of Basic and Applied Social Psychology"
+    },
+    {
+     "key": "10.1016/0749-5978(91)90020-T_BIB13",
+     "first-page": "1",
+     "article-title": "Cognitive algebra: Integration theory applied to social attribution",
+     "volume": "Vol. 7",
+     "author": "Anderson",
+     "year": "1974"
+    },
+    {
+     "key": "10.1016/0749-5978(91)90020-T_BIB14",
+     "author": "Atkinson",
+     "year": "1964"
+    },
+    {
+     "key": "10.1016/0749-5978(91)90020-T_BIB15",
+     "doi-asserted-by": "crossref",
+     "first-page": "607",
+     "DOI": "10.1037/0022-3514.41.4.607",
+     "article-title": "Attitudes, intentions, and behavior: A test of some key hypotheses",
+     "volume": "41",
+     "author": "Bagozzi",
+     "year": "1981",
+     "journal-title": "Journal of Personality and Social Psychology"
+    },
+    {
+     "key": "10.1016/0749-5978(91)90020-T_BIB16",
+     "doi-asserted-by": "crossref",
+     "first-page": "95",
+     "DOI": "10.1111/j.2044-8309.1986.tb00708.x",
+     "article-title": "Attitude formation under the theory of reasoned action and a purposeful behavior reformulation",
+     "volume": "25",
+     "author": "Bagozzi",
+     "year": "1986",
+     "journal-title": "British Journal of Social Psychology"
+    },
+    {
+     "key": "10.1016/0749-5978(91)90020-T_BIB17",
+     "doi-asserted-by": "crossref",
+     "first-page": "97",
+     "DOI": "10.1111/j.2044-8309.1989.tb00851.x",
+     "article-title": "An investigation of the role of affective and moral evaluations in the purposeful behavior model of attitude",
+     "volume": "28",
+     "author": "Bagozzi",
+     "year": "1989",
+     "journal-title": "British Journal of Social Psychology"
+    },
+    {
+     "key": "10.1016/0749-5978(91)90020-T_BIB18",
+     "doi-asserted-by": "crossref",
+     "first-page": "35",
+     "DOI": "10.1016/0167-4870(89)90056-1",
+     "article-title": "An investigation into the role of intentions as mediators of the attitude-behavior relationship",
+     "volume": "10",
+     "author": "Bagozzi",
+     "year": "1989",
+     "journal-title": "Journal of Economic Psychology"
+    },
+    {
+     "key": "10.1016/0749-5978(91)90020-T_BIB19",
+     "series-title": "An examination of the etiology of the attitude-behavior relation for goal-directed and mindless behaviors",
+     "author": "Bagozzi",
+     "year": "1990"
+    },
+    {
+     "key": "10.1016/0749-5978(91)90020-T_BIB20",
+     "doi-asserted-by": "crossref",
+     "first-page": "127",
+     "DOI": "10.1086/208543",
+     "article-title": "Trying to consume",
+     "volume": "17",
+     "author": "Bagozzi",
+     "year": "1990",
+     "journal-title": "Journal of Consumer Research"
+    },
+    {
+     "key": "10.1016/0749-5978(91)90020-T_BIB21",
+     "doi-asserted-by": "crossref",
+     "first-page": "191",
+     "DOI": "10.1037/0033-295X.84.2.191",
+     "article-title": "Self-efficacy: Toward a unifying theory of behavioral change",
+     "volume": "84",
+     "author": "Bandura",
+     "year": "1977",
+     "journal-title": "Psychological Review"
+    },
+    {
+     "key": "10.1016/0749-5978(91)90020-T_BIB22",
+     "doi-asserted-by": "crossref",
+     "first-page": "122",
+     "DOI": "10.1037/0003-066X.37.2.122",
+     "article-title": "Self-efficacy mechanism in human agency",
+     "volume": "37",
+     "author": "Bandura",
+     "year": "1982",
+     "journal-title": "American Psychologist"
+    },
+    {
+     "key": "10.1016/0749-5978(91)90020-T_BIB23",
+     "author": "Bandura",
+     "year": "1986"
+    },
+    {
+     "key": "10.1016/0749-5978(91)90020-T_BIB24",
+     "doi-asserted-by": "crossref",
+     "DOI": "10.1016/0749-5978(91)90022-L",
+     "article-title": "Social-cognitive theory of self-regulation",
+     "volume": "50",
+     "author": "Bandura",
+     "year": "1991",
+     "journal-title": "Organizational Behavior and Human Decision Processes"
+    },
+    {
+     "key": "10.1016/0749-5978(91)90020-T_BIB25",
+     "doi-asserted-by": "crossref",
+     "first-page": "125",
+     "DOI": "10.1037/0022-3514.35.3.125",
+     "article-title": "Cognitive processes mediating behavioral change",
+     "volume": "35",
+     "author": "Bandura",
+     "year": "1977",
+     "journal-title": "Journal of Personality and Social Psychology"
+    },
+    {
+     "key": "10.1016/0749-5978(91)90020-T_BIB26",
+     "doi-asserted-by": "crossref",
+     "first-page": "39",
+     "DOI": "10.1007/BF01173354",
+     "article-title": "Tests of the generality of self-efficacy theory",
+     "volume": "4",
+     "author": "Bandura",
+     "year": "1980",
+     "journal-title": "Cognitive Therapy and Research"
+    },
+    {
+     "key": "10.1016/0749-5978(91)90020-T_BIB27",
+     "doi-asserted-by": "crossref",
+     "first-page": "409",
+     "DOI": "10.1111/j.1559-1816.1991.tb00528.x",
+     "article-title": "Predicting mothers' intentions to limit frequency of infants' sugar intake: Testing the theory of planned behavior",
+     "volume": "21",
+     "author": "Beale",
+     "year": "1991",
+     "journal-title": "Journal of Applied Social Psychology"
+    },
+    {
+     "key": "10.1016/0749-5978(91)90020-T_BIB96",
+     "doi-asserted-by": "crossref",
+     "unstructured": "Beck, L., & Ajzen, I. (in press). Predicting dishonest actions using the theory of planned behavior. Journal of Research in Personality.",
+     "DOI": "10.1016/0092-6566(91)90021-H"
+    },
+    {
+     "key": "10.1016/0749-5978(91)90020-T_BIB28",
+     "doi-asserted-by": "crossref",
+     "first-page": "452",
+     "DOI": "10.1037/0033-295X.86.5.452",
+     "article-title": "Models of attitude-behavior relations",
+     "volume": "86",
+     "author": "Bentler",
+     "year": "1979",
+     "journal-title": "Psychological Review"
+    },
+    {
+     "key": "10.1016/0749-5978(91)90020-T_BIB29",
+     "doi-asserted-by": "crossref",
+     "first-page": "854",
+     "DOI": "10.1037/h0037132",
+     "article-title": "Reply to the devil's advocates: Don't confound model testing with measurement",
+     "volume": "81",
+     "author": "Birnbaum",
+     "year": "1972",
+     "journal-title": "Psychological Bulletin"
+    },
+    {
+     "key": "10.1016/0749-5978(91)90020-T_BIB30",
+     "series-title": "Attitude structure and function",
+     "first-page": "407",
+     "article-title": "On defining attitude and attitude theory: Once more with feeling",
+     "author": "Breckler",
+     "year": "1989"
+    },
+    {
+     "key": "10.1016/0749-5978(91)90020-T_BIB31",
+     "doi-asserted-by": "crossref",
+     "first-page": "95",
+     "DOI": "10.1521/soco.1987.5.2.95",
+     "article-title": "Response bias and the theory of reasoned action",
+     "volume": "5",
+     "author": "Budd",
+     "year": "1987",
+     "journal-title": "Social Cognition"
+    },
+    {
+     "key": "10.1016/0749-5978(91)90020-T_BIB32",
+     "doi-asserted-by": "crossref",
+     "first-page": "549",
+     "DOI": "10.1037/0033-2909.93.3.549",
+     "article-title": "Analysis of multiplicative combination rules when the causal variables are measured with error",
+     "volume": "93",
+     "author": "Busemeyer",
+     "year": "1983",
+     "journal-title": "Psychological Bulletin"
+    },
+    {
+     "key": "10.1016/0749-5978(91)90020-T_BIB33",
+     "first-page": "94",
+     "article-title": "Social attitudes and other acquired behavioral dispositions",
+     "volume": "Vol. 6",
+     "author": "Campbell",
+     "year": "1963"
+    },
+    {
+     "key": "10.1016/0749-5978(91)90020-T_BIB34",
+     "author": "Canary",
+     "year": "1984"
+    },
+    {
+     "key": "10.1016/0749-5978(91)90020-T_BIB35",
+     "author": "Dawes",
+     "year": "1972"
+    },
+    {
+     "key": "10.1016/0749-5978(91)90020-T_BIB36",
+     "doi-asserted-by": "crossref",
+     "first-page": "33",
+     "DOI": "10.1037/0022-3514.49.1.33",
+     "article-title": "Attitude organization and the attitude-behavior relation: A critique of Bagozzi and Burnkrant's reanalysis of Fishbein and Ajzen",
+     "volume": "49",
+     "author": "Dillon",
+     "year": "1985",
+     "journal-title": "Journal of Personality and Social Psychology"
+    },
+    {
+     "key": "10.1016/0749-5978(91)90020-T_BIB37",
+     "series-title": "The effects of direct experience on the attitude-behavior relation: Stability versus accessibility",
+     "author": "Doll",
+     "year": "1990"
+    },
+    {
+     "key": "10.1016/0749-5978(91)90020-T_BIB97",
+     "unstructured": "Doll, J., Ajzen, I., & Madden, T. J. (in press). Optimale Skalierung und Urteilsbildung in unterschiedlichen Einstellungsbereichen: Eine Reanalyse. Zeitschrift für Sozialpsychologie."
+    },
+    {
+     "key": "10.1016/0749-5978(91)90020-T_BIB38",
+     "doi-asserted-by": "crossref",
+     "first-page": "161",
+     "DOI": "10.1007/BF00435299",
+     "article-title": "The impact of response format on relations among intentions, attitudes and social norms",
+     "volume": "1",
+     "author": "Ellen",
+     "year": "1990",
+     "journal-title": "Marketing Letters"
+    },
+    {
+     "key": "10.1016/0749-5978(91)90020-T_BIB39",
+     "doi-asserted-by": "crossref",
+     "first-page": "360",
+     "DOI": "10.1111/j.1467-6494.1983.tb00338.x",
+     "article-title": "Aggregation and beyond: Some basic issues on the prediction of behavior",
+     "volume": "51",
+     "author": "Epstein",
+     "year": "1983",
+     "journal-title": "Journal of Personality"
+    },
+    {
+     "key": "10.1016/0749-5978(91)90020-T_BIB40",
+     "doi-asserted-by": "crossref",
+     "first-page": "233",
+     "DOI": "10.1177/001872676301600302",
+     "article-title": "An investigation of the relationships between beliefs about an object and the attitude toward that object",
+     "volume": "16",
+     "author": "Fishbein",
+     "year": "1963",
+     "journal-title": "Human Relations"
+    },
+    {
+     "key": "10.1016/0749-5978(91)90020-T_BIB41",
+     "doi-asserted-by": "crossref",
+     "first-page": "59",
+     "DOI": "10.1037/h0035872",
+     "article-title": "Attitudes toward objects as predictors of single and multiple behavioral criteria",
+     "volume": "81",
+     "author": "Fishbein",
+     "year": "1974",
+     "journal-title": "Psychological Review"
+    },
+    {
+     "key": "10.1016/0749-5978(91)90020-T_BIB42",
+     "series-title": "Belief, attitude, intention, and behavior: An introduction to theory and research",
+     "author": "Fishbein",
+     "year": "1975"
+    },
+    {
+     "key": "10.1016/0749-5978(91)90020-T_BIB43",
+     "first-page": "253",
+     "article-title": "Attitudes and voting behavior: An application of the theory of reasoned action",
+     "volume": "Vol. 1",
+     "author": "Fishbein",
+     "year": "1981"
+    },
+    {
+     "key": "10.1016/0749-5978(91)90020-T_BIB44",
+     "doi-asserted-by": "crossref",
+     "first-page": "78",
+     "DOI": "10.1037/h0044885",
+     "article-title": "A relationship between incentive motivation and ability level in psychomotor performance",
+     "volume": "56",
+     "author": "Fleishman",
+     "year": "1958",
+     "journal-title": "Journal of Experimental Psychology"
+    },
+    {
+     "key": "10.1016/0749-5978(91)90020-T_BIB45",
+     "doi-asserted-by": "crossref",
+     "first-page": "501",
+     "DOI": "10.1037/0022-3514.45.3.501",
+     "article-title": "Attitude-behavior relations: A comparison of the Fishbein-Ajzen and the Bentler-Speckart models",
+     "volume": "45",
+     "author": "Fredricks",
+     "year": "1983",
+     "journal-title": "Journal of Personality and Social Psychology"
+    },
+    {
+     "key": "10.1016/0749-5978(91)90020-T_BIB46",
+     "series-title": "International perspectives on adapted physical activity",
+     "article-title": "Psychosocial factors influencing intentions to exercise in a group of individuals ranging from 45 to 74 years of age",
+     "author": "Godin",
+     "year": "1987"
+    },
+    {
+     "key": "10.1016/0749-5978(91)90020-T_BIB47",
+     "series-title": "Prediction of intention to exercise of individuals who have suffered from coronary heart disease",
+     "author": "Godin",
+     "year": "1990"
+    },
+    {
+     "key": "10.1016/0749-5978(91)90020-T_BIB48",
+     "first-page": "188",
+     "article-title": "Factors influencing intentions of pregnant women to exercise after giving birth",
+     "volume": "104",
+     "author": "Godin",
+     "year": "1989",
+     "journal-title": "Public Health Reports"
+    },
+    {
+     "key": "10.1016/0749-5978(91)90020-T_BIB49",
+     "doi-asserted-by": "crossref",
+     "first-page": "1025",
+     "DOI": "10.1037/0022-3514.44.5.1025",
+     "article-title": "Moral obligation and attitudes: Their relation to behavioral intentions",
+     "volume": "44",
+     "author": "Gorsuch",
+     "year": "1983",
+     "journal-title": "Journal of Personality and Social Psychology"
+    },
+    {
+     "key": "10.1016/0749-5978(91)90020-T_BIB50",
+     "doi-asserted-by": "crossref",
+     "first-page": "358",
+     "DOI": "10.1037/h0055425",
+     "article-title": "Social perception and phenomenal casuality",
+     "volume": "51",
+     "author": "Heider",
+     "year": "1944",
+     "journal-title": "Psychological Review"
+    },
+    {
+     "key": "10.1016/0749-5978(91)90020-T_BIB51",
+     "doi-asserted-by": "crossref",
+     "first-page": "165",
+     "DOI": "10.1086/208692",
+     "article-title": "Comparing multiattribute models by optimal scaling",
+     "volume": "4",
+     "author": "Holbrook",
+     "year": "1977",
+     "journal-title": "Journal of Consumer Research"
+    },
+    {
+     "key": "10.1016/0749-5978(91)90020-T_BIB52",
+     "author": "Hull",
+     "year": "1943"
+    },
+    {
+     "key": "10.1016/0749-5978(91)90020-T_BIB53",
+     "doi-asserted-by": "crossref",
+     "first-page": "228",
+     "DOI": "10.1037/h0029826",
+     "article-title": "Attitude toward birth control and cognitive consistency: Theoretical and practical implications of survey data",
+     "volume": "16",
+     "author": "Insko",
+     "year": "1970",
+     "journal-title": "Journal of Personality and Social Psychology"
+    },
+    {
+     "key": "10.1016/0749-5978(91)90020-T_BIB54",
+     "doi-asserted-by": "crossref",
+     "first-page": "228",
+     "DOI": "10.1111/j.1559-1816.1972.tb01274.x",
+     "article-title": "Toward an understanding of family planning behavior: An initial investigation",
+     "volume": "2",
+     "author": "Jaccard",
+     "year": "1972",
+     "journal-title": "Journal of Applied Social Psychology"
+    },
+    {
+     "key": "10.1016/0749-5978(91)90020-T_BIB55",
+     "doi-asserted-by": "crossref",
+     "first-page": "554",
+     "DOI": "10.1037/h0092818",
+     "article-title": "Construct validity and the predictability of behavior",
+     "volume": "49",
+     "author": "Jackson",
+     "year": "1985",
+     "journal-title": "Journal of Personality and Social Psychology"
+    },
+    {
+     "key": "10.1016/0749-5978(91)90020-T_BIB56",
+     "first-page": "99",
+     "article-title": "Volitional aspect of achievement motivation and learned helplessness: Toward a comprehensive theory of action control",
+     "volume": "Vol. 13",
+     "author": "Kuhl",
+     "year": "1985"
+    },
+    {
+     "key": "10.1016/0749-5978(91)90020-T_BIB57",
+     "author": "Lefcourt",
+     "year": "1982"
+    },
+    {
+     "key": "10.1016/0749-5978(91)90020-T_BIB58",
+     "series-title": "Research with the locus of control construct: Vol. I. Assessment methods",
+     "first-page": "15",
+     "article-title": "Differentiating among internality, powerful others, and chance",
+     "author": "Levenson",
+     "year": "1981"
+    },
+    {
+     "key": "10.1016/0749-5978(91)90020-T_BIB59",
+     "first-page": "333",
+     "article-title": "Level of aspiration",
+     "volume": "Vol. 1",
+     "author": "Lewin",
+     "year": "1944"
+    },
+    {
+     "key": "10.1016/0749-5978(91)90020-T_BIB60",
+     "doi-asserted-by": "crossref",
+     "first-page": "61",
+     "DOI": "10.2307/3033889",
+     "article-title": "A critical examination of the causal structure of the Fishbein/Ajzen attitude-behavior model",
+     "volume": "47",
+     "author": "Liska",
+     "year": "1984",
+     "journal-title": "Social Psychology Quarterly"
+    },
+    {
+     "key": "10.1016/0749-5978(91)90020-T_BIB61",
+     "doi-asserted-by": "crossref",
+     "first-page": "719",
+     "DOI": "10.2466/pms.1965.21.3.719",
+     "article-title": "Interaction of ability and motivation in performance",
+     "volume": "21",
+     "author": "Locke",
+     "year": "1965",
+     "journal-title": "Perceptual and Motor Skills"
+    },
+    {
+     "key": "10.1016/0749-5978(91)90020-T_BIB62",
+     "doi-asserted-by": "crossref",
+     "first-page": "241",
+     "DOI": "10.1037/0021-9010.69.2.241",
+     "article-title": "Effect of self-efficacy, goals, and task strategies on task performances",
+     "volume": "69",
+     "author": "Locke",
+     "year": "1984",
+     "journal-title": "Journal of Applied Psychology"
+    },
+    {
+     "key": "10.1016/0749-5978(91)90020-T_BIB63",
+     "doi-asserted-by": "crossref",
+     "first-page": "269",
+     "DOI": "10.1111/j.1744-6570.1978.tb00446.x",
+     "article-title": "The interaction of ability and motivation in performance: An exploration of the meaning of moderators",
+     "volume": "31",
+     "author": "Locke",
+     "year": "1978",
+     "journal-title": "Personnel Psychology"
+    },
+    {
+     "key": "10.1016/0749-5978(91)90020-T_BIB98",
+     "doi-asserted-by": "crossref",
+     "unstructured": "Madden, T. J., Ellen, P. S., & Ajzen, I. (in press). A comparison of the theory of planned behavior to the theory of reasoned action. Personality and Social Psychology Bulletin.",
+     "DOI": "10.1177/0146167292181001"
+    },
+    {
+     "key": "10.1016/0749-5978(91)90020-T_BIB64",
+     "doi-asserted-by": "crossref",
+     "first-page": "657",
+     "DOI": "10.1037/0022-3514.44.4.657",
+     "article-title": "Predicting and understanding mothers' infant-feeding intentions and behavior: Testing the theory of reasoned action",
+     "volume": "44",
+     "author": "Manstead",
+     "year": "1983",
+     "journal-title": "Journal of Personality and Social Psychology"
+    },
+    {
+     "key": "10.1016/0749-5978(91)90020-T_BIB65",
+     "first-page": "233",
+     "article-title": "Attitudes and attitude change",
+     "volume": "Vol. 2",
+     "author": "McGuire",
+     "year": "1985"
+    },
+    {
+     "key": "10.1016/0749-5978(91)90020-T_BIB66",
+     "doi-asserted-by": "crossref",
+     "first-page": "81",
+     "DOI": "10.1037/h0043158",
+     "article-title": "The magical number seven plus or minus two: Some limits on our capacity for processing information",
+     "volume": "63",
+     "author": "Miller",
+     "year": "1956",
+     "journal-title": "Psychological Review"
+    },
+    {
+     "key": "10.1016/0749-5978(91)90020-T_BIB67",
+     "doi-asserted-by": "crossref",
+     "first-page": "309",
+     "DOI": "10.1016/0022-1031(81)90031-7",
+     "article-title": "An examination of the Fishbein behavioral intentions model's concepts and measures",
+     "volume": "17",
+     "author": "Miniard",
+     "year": "1981",
+     "journal-title": "Journal of Experimental Social Psychology"
+    },
+    {
+     "key": "10.1016/0749-5978(91)90020-T_BIB68",
+     "author": "Mischel",
+     "year": "1968"
+    },
+    {
+     "key": "10.1016/0749-5978(91)90020-T_BIB69",
+     "series-title": "A comparison of three behavioral intention models using within and across subjects designs",
+     "author": "Netemeyer",
+     "year": "1990"
+    },
+    {
+     "key": "10.1016/0749-5978(91)90020-T_BIB70",
+     "series-title": "A comparison of two models for the prediction of volitional and goal-directed behaviors: A confirmatory analysis approach",
+     "author": "Netemeyer",
+     "year": "1990"
+    },
+    {
+     "key": "10.1016/0749-5978(91)90020-T_BIB71",
+     "first-page": "101",
+     "article-title": "Bedeutsamkeitsanalysen bilinearer Einstellungsmodelle",
+     "volume": "16",
+     "author": "Orth",
+     "year": "1985",
+     "journal-title": "Zeitschrift für Sozial-psychologie"
+    },
+    {
+     "key": "10.1016/0749-5978(91)90020-T_BIB99",
+     "unstructured": "Otis, J., Godin, G., & Lambert, J. (in press). AIDS prevention: Intentions of high school students to use condoms. Advances in Health Education."
+    },
+    {
+     "key": "10.1016/0749-5978(91)90020-T_BIB72",
+     "series-title": "Intention to commit driving violations: An application of the theory of planned behavior",
+     "author": "Parker",
+     "year": "1990"
+    },
+    {
+     "key": "10.1016/0749-5978(91)90020-T_BIB73",
+     "first-page": "123",
+     "article-title": "The Elaboration Likelihood Model of persuasion",
+     "volume": "Vol. 19",
+     "author": "Petty",
+     "year": "1986"
+    },
+    {
+     "key": "10.1016/0749-5978(91)90020-T_BIB74",
+     "doi-asserted-by": "crossref",
+     "first-page": "317",
+     "DOI": "10.1037/0022-3514.33.3.317",
+     "article-title": "An informational approach to altruistic behavior",
+     "volume": "33",
+     "author": "Pomazal",
+     "year": "1976",
+     "journal-title": "Journal of Personality and Social Psychology"
+    },
+    {
+     "key": "10.1016/0749-5978(91)90020-T_BIB75",
+     "series-title": "Attitude structure and function",
+     "first-page": "71",
+     "article-title": "The cognitive representation of attitudes",
+     "author": "Pratkanis",
+     "year": "1989"
+    },
+    {
+     "key": "10.1016/0749-5978(91)90020-T_BIB76",
+     "doi-asserted-by": "crossref",
+     "first-page": "367",
+     "DOI": "10.1037/h0044579",
+     "article-title": "Cognitive structure and attitudinal affect",
+     "volume": "53",
+     "author": "Rosenberg",
+     "year": "1956",
+     "journal-title": "Journal of Abnormal and Social Psychology"
+    },
+    {
+     "key": "10.1016/0749-5978(91)90020-T_BIB77",
+     "author": "Rotter",
+     "year": "1954"
+    },
+    {
+     "key": "10.1016/0749-5978(91)90020-T_BIB78",
+     "doi-asserted-by": "crossref",
+     "first-page": "1",
+     "DOI": "10.1037/h0092976",
+     "article-title": "Generalized expectancies for internal versus external control of reinforcement",
+     "volume": "80",
+     "author": "Rotter",
+     "year": "1966",
+     "journal-title": "Psychological Monographs"
+    },
+    {
+     "key": "10.1016/0749-5978(91)90020-T_BIB79",
+     "doi-asserted-by": "crossref",
+     "first-page": "155",
+     "DOI": "10.1111/j.1468-5914.1983.tb00469.x",
+     "article-title": "Ajzen and Fishbein's “theory of reasoned action”: A critical assessment",
+     "volume": "13",
+     "author": "Sarver",
+     "year": "1983",
+     "journal-title": "Journal for the Theory of Social Behavior"
+    },
+    {
+     "key": "10.1016/0749-5978(91)90020-T_BIB80",
+     "doi-asserted-by": "crossref",
+     "first-page": "843",
+     "DOI": "10.1037/0022-3514.49.3.843",
+     "article-title": "Intention, perceived control, and weight loss: An application of the theory of planned behavior",
+     "volume": "49",
+     "author": "Schifter",
+     "year": "1985",
+     "journal-title": "Journal of Personality and Social Psychology"
+    },
+    {
+     "key": "10.1016/0749-5978(91)90020-T_BIB81",
+     "series-title": "Problem drinking: A problem for the theory of reasoned action?",
+     "author": "Schlegel",
+     "year": "1990"
+    },
+    {
+     "key": "10.1016/0749-5978(91)90020-T_BIB82",
+     "doi-asserted-by": "crossref",
+     "first-page": "243",
+     "DOI": "10.1016/0030-5073(73)90016-0",
+     "article-title": "Implications of a measurement problem for expectancy theory research",
+     "volume": "10",
+     "author": "Schmidt",
+     "year": "1973",
+     "journal-title": "Organizational Behavior and Human Performance"
+    },
+    {
+     "key": "10.1016/0749-5978(91)90020-T_BIB83",
+     "doi-asserted-by": "crossref",
+     "first-page": "225",
+     "DOI": "10.1037/h0033365",
+     "article-title": "A test of a model for reducing measured attitude-behavior inconsistencies",
+     "volume": "24",
+     "author": "Schwartz",
+     "year": "1972",
+     "journal-title": "Journal of Personality and Social Psychology"
+    },
+    {
+     "key": "10.1016/0749-5978(91)90020-T_BIB84",
+     "doi-asserted-by": "crossref",
+     "first-page": "325",
+     "DOI": "10.1086/209170",
+     "article-title": "The theory of reasoned action: A meta-analysis of past research with recommendations for modifications and future research",
+     "volume": "15",
+     "author": "Sheppard",
+     "year": "1988",
+     "journal-title": "Journal of Consumer Research"
+    },
+    {
+     "key": "10.1016/0749-5978(91)90020-T_BIB85",
+     "doi-asserted-by": "crossref",
+     "first-page": "308",
+     "DOI": "10.1111/j.1467-6494.1983.tb00336.x",
+     "article-title": "Parallels between attitudes and traits as predictors of behavior",
+     "volume": "51",
+     "author": "Sherman",
+     "year": "1983",
+     "journal-title": "Journal of Personality"
+    },
+    {
+     "key": "10.1016/0749-5978(91)90020-T_BIB86",
+     "author": "Triandis",
+     "year": "1977"
+    },
+    {
+     "key": "10.1016/0749-5978(91)90020-T_BIB87",
+     "doi-asserted-by": "crossref",
+     "first-page": "723",
+     "DOI": "10.2466/pr0.1988.63.3.723",
+     "article-title": "An item-analytic investigation of the Fishbein and Ajzen multiplicative scale: The problem of a simultaneous negative evaluation of belief and outcome",
+     "volume": "63",
+     "author": "Valiquette",
+     "year": "1988",
+     "journal-title": "Psychological Reports"
+    },
+    {
+     "key": "10.1016/0749-5978(91)90020-T_BIB88",
+     "series-title": "The effect of variable order in measuring the theory of reasoned action",
+     "author": "van den Putte",
+     "year": "1990"
+    },
+    {
+     "key": "10.1016/0749-5978(91)90020-T_BIB89",
+     "series-title": "The role of experimentally manipulated self-efficacy in determining job-search behavior among the unemployed",
+     "author": "van Ryn",
+     "year": "1990"
+    },
+    {
+     "key": "10.1016/0749-5978(91)90020-T_BIB90",
+     "author": "Vroom",
+     "year": "1964"
+    },
+    {
+     "key": "10.1016/0749-5978(91)90020-T_BIB91",
+     "series-title": "Research with the locus of control construct: Vol. 1. Assessment methods",
+     "first-page": "189",
+     "article-title": "Health locus of control scales",
+     "author": "Wallston",
+     "year": "1981"
+    },
+    {
+     "key": "10.1016/0749-5978(91)90020-T_BIB92",
+     "doi-asserted-by": "crossref",
+     "first-page": "314",
+     "DOI": "10.2466/pr0.1972.30.1.314",
+     "article-title": "Generalized expectancy for locus of control and academic performance",
+     "volume": "30",
+     "author": "Warehime",
+     "year": "1972",
+     "journal-title": "Psychological Reports"
+    },
+    {
+     "key": "10.1016/0749-5978(91)90020-T_BIB93",
+     "series-title": "Reasoned/intuitive action: An individual difference moderator of the attitude-behavior relationship in the 1988 U.S. presidential election",
+     "author": "Watters",
+     "year": "1989"
+    },
+    {
+     "key": "10.1016/0749-5978(91)90020-T_BIB94",
+     "doi-asserted-by": "crossref",
+     "first-page": "41",
+     "DOI": "10.1111/j.1540-4560.1969.tb00619.x",
+     "article-title": "Attitudes versus actions: The relationship of verbal and overt behavioral responses to attitude objects",
+     "volume": "25",
+     "author": "Wicker",
+     "year": "1969",
+     "journal-title": "Journal of Social Issues"
+    }
+   ],
+   "container-title": [
+    "Organizational Behavior and Human Decision Processes"
+   ],
+   "original-title": [],
+   "language": "en",
+   "link": [
+    {
+     "URL": "https://api.elsevier.com/content/article/PII:074959789190020T?httpAccept=text/xml",
+     "content-type": "text/xml",
+     "content-version": "vor",
+     "intended-application": "text-mining"
+    },
+    {
+     "URL": "https://api.elsevier.com/content/article/PII:074959789190020T?httpAccept=text/plain",
+     "content-type": "text/plain",
+     "content-version": "vor",
+     "intended-application": "text-mining"
+    }
+   ],
+   "deposited": {
+    "date-parts": [
+     [
+      2019,
+      2,
+      5
+     ]
+    ],
+    "date-time": "2019-02-05T05:53:36Z",
+    "timestamp": 1549346016000
+   },
+   "score": 1,
+   "resource": {
+    "primary": {
+     "URL": "https://linkinghub.elsevier.com/retrieve/pii/074959789190020T"
+    }
+   },
+   "subtitle": [],
+   "short-title": [],
+   "issued": {
+    "date-parts": [
+     [
+      1991,
+      12
+     ]
+    ]
+   },
+   "references-count": 100,
+   "journal-issue": {
+    "issue": "2",
+    "published-print": {
+     "date-parts": [
+      [
+       1991,
+       12
+      ]
+     ]
+    }
+   },
+   "alternative-id": [
+    "074959789190020T"
+   ],
+   "URL": "https://doi.org/10.1016/0749-5978(91)90020-t",
+   "relation": {},
+   "ISSN": [
+    "0749-5978"
+   ],
+   "issn-type": [
+    {
+     "value": "0749-5978",
+     "type": "print"
+    }
+   ],
+   "subject": [],
+   "published": {
+    "date-parts": [
+     [
+      1991,
+      12
+     ]
+    ]
+   }
+  }
+ }
+}

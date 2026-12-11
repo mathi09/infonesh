@@ -11,14 +11,16 @@ from datetime import date
 from functools import cache
 from pathlib import Path
 
-from app.checks.registry import RULE_MODULES
+from app.checks.registry import ALL_MODULES
 from app.core.yaml_config import load_config
 from app.models.issue import Issue
 from app.parsing.parse import parse_docx
 from app.workers.pipeline import review_manuscript
 from tests.fixtures.build_fixtures import SPEC_MODULES, Planted, Spec, apply_ops, load_spec, render
 from tests.fixtures.run_fixture import load_profile
+from tests.refs_fakes import fake_verification
 
+CURRENT_PHASE = 3  # planted errors for modules built up to this phase are expected to be detected
 REPORT = Path(__file__).resolve().parent / "reports" / "detection_summary.md"
 
 
@@ -33,7 +35,7 @@ class Detection:
     @property
     def scheduled(self) -> bool:
         """Planted for a module that a later phase builds."""
-        return self.planted.phase > 1
+        return self.planted.phase > CURRENT_PHASE
 
     @property
     def missing(self) -> list[str]:
@@ -68,6 +70,7 @@ def _review(spec: Spec, blocks: list, meta: dict) -> list[Issue]:
         current_year=2026,
         config=config,
     )
+    settings.reference_verification = fake_verification(ms, config)
     return review_manuscript(ms, load_profile(spec.profile), settings)
 
 
@@ -97,37 +100,45 @@ def all_detections() -> list[Detection]:
 def write_detection_summary(path: Path = REPORT) -> None:
     """Markdown summary: detection rate per planted error, per error type and per rule module."""
     rows = all_detections()
-    phase1 = [d for d in rows if not d.scheduled]
-    caught = [d for d in phase1 if d.detected]
+    built = [d for d in rows if not d.scheduled]
+    caught = [d for d in built if d.detected]
     lines = [
         "# Planted-error detection summary",
         "",
         f"Generated {date.today().isoformat()} by the pytest run. Synthetic manuscripts only.",
         "",
-        "Each planted error is applied on its own to the clean manuscript, which itself produces no issues.",
+        "Each planted error is applied on its own to the clean manuscript. Reference lookups use saved Crossref and",
+        "OpenAlex answers (tests/fixtures/refs), so no test calls the live APIs.",
         "",
-        f"**Phase 1 rule modules: {len(caught)} of {len(phase1)} planted errors detected "
-        f"({100 * len(caught) / max(1, len(phase1)):.0f}%).** "
-        f"Planted errors for modules scheduled in later phases: {len(rows) - len(phase1)}.",
+        f"**Modules built in Phases 1 to {CURRENT_PHASE} (rule checks A1 to A14, reference checks B2 and B3): "
+        f"{len(caught)} of {len(built)} planted errors detected "
+        f"({100 * len(caught) / max(1, len(built)):.0f}%).** "
+        f"Planted errors for modules scheduled in later phases: {len(rows) - len(built)}.",
         "",
         "## Clean versions",
         "",
-        "| Fixture | Issues on the clean version |",
-        "|---|---|",
+        "| Fixture | Issues on the clean version | Codes |",
+        "|---|---|---|",
     ]
     for s in specs():
-        n = len(clean_issues(s.id))
-        lines.append(f"| {s.id} | {n} |")
+        found = clean_issues(s.id)
+        lines.append(f"| {s.id} | {len(found)} | {', '.join(sorted({i.rule_code for i in found})) or '-'} |")
+    lines += [
+        "",
+        "The one finding on the clean m1_quant_en is expected: Hair et al. (2022), a book, is in neither Crossref nor",
+        "OpenAlex in the form cited, so B2 reports it as a Suggestion to check (B2.not_found_other). Books are often",
+        "missing from both databases, which is why this code is not a Major finding.",
+    ]
     lines += ["", "## By error type", "", "| Error type | Detected | Rate |", "|---|---|---|"]
     by_type: dict[str, list[Detection]] = {}
-    for d in phase1:
+    for d in built:
         by_type.setdefault(d.planted.error_type, []).append(d)
     for etype, ds in sorted(by_type.items()):
         hit = sum(d.detected for d in ds)
         lines.append(f"| {etype} | {hit} / {len(ds)} | {100 * hit / len(ds):.0f}% |")
-    lines += ["", "## By rule module", "", "| Module | Planted errors | Detected |", "|---|---|---|"]
-    for module in RULE_MODULES:
-        ds = [d for d in phase1 if any(c.startswith(module.code + ".") for c in d.planted.expected)]
+    lines += ["", "## By module", "", "| Module | Planted errors | Detected |", "|---|---|---|"]
+    for module in ALL_MODULES:
+        ds = [d for d in built if any(c.startswith(module.code + ".") for c in d.planted.expected)]
         note = "" if ds else " (no planted error; covered by unit tests)"
         lines.append(f"| {module.code} | {len(ds)}{note} | {sum(d.detected for d in ds)} |")
     lines += [

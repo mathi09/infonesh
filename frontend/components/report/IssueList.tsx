@@ -40,7 +40,7 @@ function IssueCard({ issue, runId, onChange }: { issue: Issue; runId: string; on
       </div>
       <p className="text-sm">{issue.problem}</p>
       {issue.location.quote && (
-        <blockquote className="border-l-4 border-accent/40 bg-stone-50 px-3 py-1.5 text-sm italic text-stone-700">
+        <blockquote className="border-l-4 border-accent/40 bg-stone-50 px-3 py-1.5 text-sm break-words italic text-stone-700">
           {issue.location.quote}
           <span className="ml-2 not-italic text-xs text-stone-400">({issue.section_name})</span>
         </blockquote>
@@ -136,9 +136,9 @@ export function IssueList({ issues, runId, onChange }: { issues: Issue[]; runId:
   );
 
   const select = (label: string, value: string, set: (v: string) => void, opts: [string, string][]) => (
-    <label className="flex items-center gap-1 text-sm">
+    <label className="flex max-w-full min-w-0 items-center gap-1 text-sm">
       <span className="text-stone-500">{label}</span>
-      <select className="rounded border border-stone-300 px-2 py-1" value={value} onChange={(e) => set(e.target.value)}>
+      <select className="min-w-0 max-w-[14rem] rounded border border-stone-300 px-2 py-1" value={value} onChange={(e) => set(e.target.value)}>
         <option value="">{t("report.all")}</option>
         {opts.map(([v, l]) => (
           <option key={v} value={v}>
@@ -155,7 +155,7 @@ export function IssueList({ issues, runId, onChange }: { issues: Issue[]; runId:
         <h2 className="text-lg font-semibold">
           {t("report.issues")} <span className="text-sm font-normal text-stone-500">({t("report.issue_count", { n: shown.length })})</span>
         </h2>
-        <div className="ml-auto flex flex-wrap gap-3">
+        <div className="ml-auto flex min-w-0 max-w-full flex-wrap gap-3">
           {select(t("report.filter_severity"), severity, setSeverity, options.severity)}
           {select(t("report.filter_module"), module, setModule, options.module)}
           {select(t("report.filter_section"), section, setSection, options.section)}

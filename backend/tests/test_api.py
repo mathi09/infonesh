@@ -68,7 +68,7 @@ def test_upload_rejects_macro_and_wrong_types(client: TestClient) -> None:
     good = build_one(load_spec("m2_conceptual_en"), planted=False)
     for name, data, key in [
         ("paper.docm", good, "upload.macro_rejected"),
-        ("paper.pdf", b"%PDF-1.7", "upload.pdf_not_available"),
+        ("paper.pdf", b"%PDF-1.7", "upload.not_a_pdf"),
         ("paper.txt", b"hello", "upload.wrong_type"),
         ("paper.docx", b"not a zip", "upload.not_a_docx"),
     ]:
@@ -94,7 +94,9 @@ def test_full_review_flow(client: TestClient) -> None:
     assert run["status"] == "done"
     statuses = {p["module"]: p["status"] for p in run["progress"]}
     assert all(statuses[f"A{n:02d}"] == "done" for n in range(1, 15))
-    assert statuses["B2"] == "not_available" and statuses["C9"] == "not_available"
+    # No contact email in the test settings: reference lookups are shown as "Not checked", never as done.
+    assert statuses["B1"] == "done" and statuses["C9"] == "not_available"
+    assert statuses["B2"] == statuses["B3"] == statuses["B4"] == "not_checked"
 
     reports = []
     for j in run["journals"]:

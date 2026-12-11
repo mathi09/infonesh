@@ -24,6 +24,14 @@ def _minority(counter: Counter[str]) -> str:
     return min(counter, key=lambda k: (counter[k], k))
 
 
+def _dois_found_by_verification(settings: CheckSettings) -> set[int]:
+    """References without a DOI for which Crossref or OpenAlex found one (B2.doi_missing covers them)."""
+    v = settings.reference_verification
+    if v is None or not v.available:
+        return set()
+    return {c.ref_index for c in v.checks if c.match is not None and c.match.doi}
+
+
 class ReferenceFormatCheck(CheckModule):
     """Ordering, citation type, DOI format, missing DOIs and mixed formatting."""
 
@@ -105,8 +113,9 @@ class ReferenceFormatCheck(CheckModule):
                         params={"count": len(wrong), "style": profile.reference_style if profile else ""},
                     )
                 )
+        found_doi = _dois_found_by_verification(settings)
         for r in refs:
-            if r.type_guess == "journal" and not r.doi:
+            if r.type_guess == "journal" and not r.doi and r.index not in found_doi:  # B2 reports those, with the DOI
                 issues.append(
                     make_issue(
                         self.code,

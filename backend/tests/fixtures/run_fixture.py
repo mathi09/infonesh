@@ -14,6 +14,7 @@ from app.models.settings import ArticleType, CheckSettings
 from app.parsing.parse import parse_docx
 from app.workers.pipeline import review_manuscript
 from tests.fixtures.build_fixtures import Spec, build_one
+from tests.refs_fakes import fake_verification
 
 HERE = Path(__file__).resolve().parent
 
@@ -34,6 +35,7 @@ def review_spec(spec: Spec, planted: bool) -> tuple[Manuscript, list[Issue]]:
         current_year=2026,
         config=config,
     )
+    settings.reference_verification = fake_verification(ms, config)
     return ms, review_manuscript(ms, load_profile(spec.profile), settings)
 
 

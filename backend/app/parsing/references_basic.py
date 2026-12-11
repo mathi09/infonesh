@@ -11,7 +11,8 @@ import re
 from app.models.manuscript import Manuscript, ReferenceEntry
 
 _NUMBER = re.compile(r"^\s*(?:\[(\d+)\]|(\d+)[.)])\s+")
-_DOI = re.compile(r"(https?://(?:dx\.)?doi\.org/|doi:\s*|DOI:\s*)?(10\.\d{4,9}/[^\s\"<>]+)", re.IGNORECASE)
+# Old Wiley DOIs (SICI form) contain < and >, e.g. 10.1002/(SICI)1097-0266(199708)18:7<509::AID-SMJ882>3.0.CO;2-Z
+_DOI = re.compile(r"(https?://(?:dx\.)?doi\.org/|doi:\s*|DOI:\s*)?(10\.\d{4,9}/[^\s\"]+)", re.IGNORECASE)
 _URL = re.compile(r"https?://[^\s]+")
 _YEAR_APA = re.compile(r"\((\d{4})([a-z]?)(?:,\s*[A-Za-z]+(?:\s+\d{1,2})?)?\)(\.?)")
 _YEAR_ND = re.compile(r"\((n\.d\.|t\.t\.)\)(\.?)", re.IGNORECASE)
