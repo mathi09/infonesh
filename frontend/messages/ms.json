@@ -7,7 +7,7 @@
     "admin": "Pentadbir",
     "settings": "Tetapan",
     "language": "Bahasa",
-    "phase_banner": "Binaan Fasa 4: semakan peraturan, penyambung jurnal, pengesahan rujukan dan semakan AI. Komen Word, eksport laporan dan log masuk akan datang dalam fasa berikutnya.",
+    "phase_banner": "Binaan Fasa 5: semakan peraturan, penyambung jurnal, pengesahan rujukan, semakan AI, komen Word, eksport laporan dan perbandingan versi. Log masuk dan halaman pentadbir datang dalam Fasa 6.",
     "login": "Log masuk"
   },
   "common": {
@@ -79,7 +79,8 @@
     "ai_off": "Tiada penyedia AI dikonfigurasi. Garis panduan masih diperoleh dan dipaparkan, tetapi keperluan tidak diekstrak: masukkan secara manual di halaman profil.",
     "selected": "Jurnal dipilih ({n} daripada {max})",
     "your_profiles": "Profil anda dan perpustakaan kongsi ({n})",
-    "wait_for_connection": "Menunggu garis panduan jurnal diperoleh."
+    "wait_for_connection": "Menunggu garis panduan jurnal diperoleh.",
+    "new_version_prefill": "Jurnal, jenis artikel, bahasa dan nama pengarang daripada semakan versi sebelumnya telah diisi. Ubah jika perlu."
   },
   "run": {
     "title": "Semakan",
@@ -95,7 +96,17 @@
     "rerun_hint": "Menyemak manuskrip yang sama sekali lagi berdasarkan versi profil terbaharu setiap jurnal.",
     "rerun_confirm": "Jalankan semakan semula dengan versi profil terbaharu setiap jurnal?",
     "cleaned_copy_pdf": "Salinan tanpa metadata: belum tersedia untuk fail PDF",
-    "items_done": "{done} daripada {total}"
+    "items_done": "{done} daripada {total}",
+    "exports": "Muat turun",
+    "export_report_docx": "Laporan (.docx)",
+    "export_report_pdf": "Laporan (.pdf)",
+    "export_annotated": "Manuskrip dengan komen Word",
+    "export_annotated_hint": "Manuskrip anda dengan komen Word pada setiap isu terbuka bagi jurnal ini. Teks manuskrip tidak diubah.",
+    "annotated_pdf": "Komen Word memerlukan muat naik .docx",
+    "annotated_deleted": "Komen Word tidak tersedia: manuskrip telah dipadam",
+    "compare_previous": "Bandingkan dengan versi sebelumnya",
+    "version": "Versi {n}",
+    "choose_journal": "Buka tab satu jurnal untuk memuat turun laporannya."
   },
   "report": {
     "score": "Skor kesediaan penyerahan",
@@ -233,7 +244,6 @@
   },
   "na": {
     "login": "Log masuk, pengesahan e-mel dan set semula kata laluan akan datang dalam Fasa 6. Binaan ini menggunakan seorang pengguna pembangunan tempatan.",
-    "compare": "Perbandingan versi (Sudah dibaiki, Masih terbuka, Baharu) akan datang dalam Fasa 5. Anda sudah boleh memuat naik versi yang disemak daripada Manuskrip saya.",
     "admin": "Halaman Pentadbir Utama (pengguna, penggunaan, kos, pustaka profil, senarai pengindeksan, penyunting konfigurasi) akan datang dalam Fasa 6.",
     "settings": "Tetapan akaun akan datang dalam Fasa 6."
   },
@@ -637,5 +647,43 @@
     "retrieved": "diambil pada {date}",
     "text_unavailable": "Teks rujukan tidak tersedia.",
     "no_rows": "Tiada rujukan yang sepadan dengan penapis ini."
+  },
+  "checklist": {
+    "save_note": "Simpan nota",
+    "saved": "Disimpan",
+    "found_at": "Ditemui dalam manuskrip",
+    "show_quote": "Tunjukkan teks yang ditemui"
+  },
+  "compare": {
+    "title": "Bandingkan versi",
+    "intro": "Muat naik versi yang disemak semula dari halaman Semakan baharu, jalankan semakan, kemudian bandingkan dengan semakan terdahulu di sini. Isu dikumpulkan sebagai telah dibetulkan, masih terbuka dan baharu.",
+    "manuscript": "Manuskrip",
+    "earlier": "Semakan terdahulu",
+    "later": "Semakan kemudian",
+    "choose": "Pilih semakan",
+    "run": "Bandingkan",
+    "none": "Belum ada manuskrip dengan semakan yang selesai.",
+    "need_two": "Manuskrip ini hanya ada satu semakan yang selesai. Muat naik versi yang disemak semula dan semak untuk membandingkan.",
+    "score": "Skor",
+    "change": "Perubahan",
+    "category": "Kategori",
+    "before": "Sebelum",
+    "after": "Selepas",
+    "journal_only_earlier": "Hanya dalam semakan terdahulu: {names}",
+    "journal_only_later": "Hanya dalam semakan kemudian: {names}",
+    "was_ignored": "Diabaikan dalam semakan terdahulu: {reason}",
+    "details_changed": "Butiran berubah",
+    "none_in_group": "Tiada",
+    "open_report": "Buka laporan",
+    "deleted": "dipadam",
+    "review_option": "Versi {v}, {date}",
+    "direction": {
+      "up": "Naik",
+      "down": "Turun",
+      "same": "Tiada perubahan",
+      "unknown": "Tidak boleh dibandingkan"
+    },
+    "show_all": "Tunjukkan kesemua {n}",
+    "show_fewer": "Tunjukkan kurang"
   }
 }

@@ -5,7 +5,7 @@ from __future__ import annotations
 from fastapi import FastAPI
 from fastapi.middleware.cors import CORSMiddleware
 
-from app.api import journals, manuscripts, meta, prior_papers, profiles, runs
+from app.api import exports, journals, manuscripts, meta, prior_papers, profiles, runs, versions
 from app.core.config import get_settings
 from app.core.logging import configure_logging
 
@@ -28,7 +28,7 @@ def create_app() -> FastAPI:
         allow_methods=["GET", "POST", "PUT", "PATCH", "DELETE"],
         allow_headers=["Content-Type"],
     )
-    for module in (meta, manuscripts, profiles, runs, prior_papers, journals):
+    for module in (meta, manuscripts, profiles, runs, exports, versions, prior_papers, journals):
         app.include_router(module.router)
     return app
 

@@ -94,6 +94,25 @@ function NewReview() {
       .catch(() => setStatus(null));
   }, [loadProfiles]);
 
+  // A revised version starts from the settings of the latest finished review of the version it replaces.
+  const [prefilled, setPrefilled] = useState(false);
+  useEffect(() => {
+    if (!versionOf) return;
+    api
+      .get<RunSummary[]>(`/api/runs?manuscript_id=${encodeURIComponent(versionOf)}`)
+      .then((runs) => {
+        const last = runs.find((r) => r.status === "done");
+        if (!last) return;
+        setNames((n) => ({ ...n, ...Object.fromEntries(last.journals.map((j) => [j.profile_id, j.journal_name])) }));
+        setChosen(last.journals.map((j) => j.profile_id));
+        setArticleType(last.article_type);
+        setReportLang(last.report_language);
+        setAuthors((last.author_names ?? []).join("\n"));
+        setPrefilled(true);
+      })
+      .catch(() => undefined);
+  }, [versionOf]);
+
   const onRunning = useCallback((id: string, running: boolean) => {
     setRunningJobs((r) => (running ? (r.includes(id) ? r : [...r, id]) : r.filter((x) => x !== id)));
   }, []);
@@ -120,7 +139,7 @@ function NewReview() {
       const uploaded = await api.upload<Manuscript>("/api/manuscripts", form);
       const detail = await api.get<Manuscript>(`/api/manuscripts/${uploaded.id}`);
       setMs(detail);
-      setReportLang(detail.language === "ms" ? "ms" : "en");
+      if (!prefilled) setReportLang(detail.language === "ms" ? "ms" : "en");
       setLabels({});
     } catch (e) {
       setError(errorText(e, locale));
@@ -184,6 +203,7 @@ function NewReview() {
     <div className="space-y-5">
       <h1 className="text-2xl font-semibold">{t("review.title")}</h1>
       {error && <p className="rounded bg-red-50 p-3 text-sm text-red-800">{error}</p>}
+      {prefilled && <p className="rounded bg-accent-soft p-3 text-sm text-ink">{t("review.new_version_prefill")}</p>}
 
       <section className="card space-y-3">
         <h2 className="text-lg font-semibold">{t("review.step_upload")}</h2>

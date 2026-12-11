@@ -3,6 +3,7 @@
 import { useI18n } from "@/lib/i18n";
 import type { Report } from "@/lib/types";
 import { SeverityChip } from "@/components/Chips";
+import { ChecklistPanel } from "./ChecklistPanel";
 import { AIOverview, ContributionPanel, JournalFitPanel, SimulatedReviewPanel } from "./AIReviewPanels";
 import { CompliancePanel } from "./CompliancePanel";
 import { GoldenThreadMatrix } from "./GoldenThreadMatrix";
@@ -63,6 +64,8 @@ export function ReportView({ report, runId, onChange }: { report: Report; runId:
       <IssueList issues={report.issues} runId={runId} onChange={onChange} />
 
       {ai && <SimulatedReviewPanel ai={ai} />}
+
+      {report.checklist && <ChecklistPanel checklist={report.checklist} runId={runId} targetId={report.target_id} onChange={onChange} />}
 
       {report.reference_verification && <ReferenceVerificationPanel data={report.reference_verification} />}
       {report.reference_stats && <ReferenceStats stats={report.reference_stats} />}

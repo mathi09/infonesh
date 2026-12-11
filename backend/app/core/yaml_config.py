@@ -32,6 +32,9 @@ CONFIG_FILES = [
     "ai_review.yaml",
     "rubrics.yaml",
     "method_checklists.yaml",
+    "checklist.yaml",
+    "exports.yaml",
+    "versions.yaml",
 ]
 
 

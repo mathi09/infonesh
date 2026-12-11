@@ -145,6 +145,10 @@ class RunTarget(Base):
     reference_stats: Mapped[Any] = mapped_column(EncryptedJSON, nullable=True)
     structure_summary: Mapped[Any] = mapped_column(EncryptedJSON, nullable=True)
     journal_fit: Mapped[Any] = mapped_column(EncryptedJSON, nullable=True)  # Phase 4: C10 for this journal
+    # Phase 5: pre-submission checklist. What was found in the manuscript (encrypted: it quotes the text), and
+    # what the user ticked or noted for each item.
+    checklist: Mapped[Any] = mapped_column(EncryptedJSON, nullable=True)
+    checklist_state: Mapped[Any] = mapped_column(EncryptedJSON, nullable=True)
 
 
 class ModuleProgress(Base):

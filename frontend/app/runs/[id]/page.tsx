@@ -1,7 +1,8 @@
 "use client";
 
+import Link from "next/link";
 import { useRouter } from "next/navigation";
-import { use, useCallback, useEffect, useState } from "react";
+import { type ReactNode, use, useCallback, useEffect, useState } from "react";
 import { api, errorText } from "@/lib/api";
 import { LOCALES, useI18n } from "@/lib/i18n";
 import { useMeta } from "@/components/Providers";
@@ -93,6 +94,9 @@ export default function RunPage({ params }: { params: Promise<{ id: string }> })
     <div className="space-y-5">
       <div className="flex flex-wrap items-center gap-3">
         <h1 className="text-2xl font-semibold">{t("run.title")}</h1>
+        {run.manuscript_version_no > 1 && (
+          <span className="chip bg-stone-100 text-stone-700">{t("run.version", { n: run.manuscript_version_no })}</span>
+        )}
         {finished && (
           <>
             <label className="ml-auto flex items-center gap-2 text-sm">
@@ -108,6 +112,11 @@ export default function RunPage({ params }: { params: Promise<{ id: string }> })
             <a className="btn-quiet" href={`/api/runs/${id}/export.json?lang=${lang}`}>
               {t("run.export_json")}
             </a>
+            {run.previous_run_id && (
+              <Link className="btn-quiet" href={`/compare?earlier=${run.previous_run_id}&later=${id}`}>
+                {t("run.compare_previous")}
+              </Link>
+            )}
             {!run.content_purged && run.manuscript_file_type === "pdf" && (
               <span className="text-sm text-stone-500">{t("run.cleaned_copy_pdf")}</span>
             )}
@@ -151,8 +160,37 @@ export default function RunPage({ params }: { params: Promise<{ id: string }> })
           ))}
         </div>
       )}
+      {finished && target && <Downloads run={run} target={target} lang={lang ?? run.report_language} />}
       {finished && target === COMPARE && comparison && <ComparisonView data={comparison} onOpen={setTarget} />}
       {finished && target !== COMPARE && report && <ReportView report={report} runId={id} onChange={onChange} />}
+    </div>
+  );
+}
+
+/** Report downloads for the journal tab that is open: Word and PDF report, and the manuscript with Word comments. */
+function Downloads({ run, target, lang }: { run: RunSummary; target: string; lang: string }) {
+  const { t } = useI18n();
+  if (target === COMPARE) return <p className="text-sm text-stone-500">{t("run.choose_journal")}</p>;
+  const q = `target_id=${target}&lang=${lang}`;
+  let annotated: ReactNode;
+  if (run.content_purged) annotated = <span className="text-sm text-stone-500">{t("run.annotated_deleted")}</span>;
+  else if (run.manuscript_file_type === "pdf") annotated = <span className="text-sm text-stone-500">{t("run.annotated_pdf")}</span>;
+  else
+    annotated = (
+      <a className="btn-quiet" href={`/api/runs/${run.id}/annotated.docx?${q}`} title={t("run.export_annotated_hint")}>
+        {t("run.export_annotated")}
+      </a>
+    );
+  return (
+    <div className="flex flex-wrap items-center gap-2" aria-label={t("run.exports")}>
+      <span className="text-sm font-medium text-stone-600">{t("run.exports")}:</span>
+      <a className="btn-quiet" href={`/api/runs/${run.id}/report.docx?${q}`}>
+        {t("run.export_report_docx")}
+      </a>
+      <a className="btn-quiet" href={`/api/runs/${run.id}/report.pdf?${q}`}>
+        {t("run.export_report_pdf")}
+      </a>
+      {annotated}
     </div>
   );
 }

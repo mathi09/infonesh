@@ -398,13 +398,13 @@
     "A04": {
       "declaration_missing": {
         "title": "Required declaration missing",
-        "problem": "The journal requires a {section}, but none was found.",
+        "problem": "The journal requires this declaration, but it was not found: {section}.",
         "why": "Missing declarations delay submission and can lead to desk rejection.",
-        "fix": "Add a {section} before the reference list, following the journal's wording if it provides a template."
+        "fix": "Add this declaration before the reference list: {section}. Follow the journal's wording if it provides a template."
       },
       "section_missing": {
         "title": "Required section missing",
-        "problem": "The journal requires a {section} section, but none was found.",
+        "problem": "The journal requires this section, but it was not found: {section}.",
         "why": "Editors check for required sections during the initial screening.",
         "fix": "Add the {section} section, or mark the existing heading as {section} on the manuscript page."
       }
@@ -1126,5 +1126,225 @@
       "major": "Major comments",
       "minor": "Minor comments"
     }
+  },
+  "export": {
+    "title": "Submission Readiness Report",
+    "footer": "{system}. Generated {date}. A heuristic self-assessment, not a prediction of acceptance.",
+    "journal": "Journal",
+    "article_type": "Article type",
+    "manuscript_version": "Manuscript version",
+    "review_finished": "Review finished",
+    "profile_version": "Journal profile version",
+    "review_id": "Review",
+    "config": "Configuration",
+    "purged": "The manuscript was deleted. Quotes and text from it are no longer in this report.",
+    "not_provided": "Not provided",
+    "not_checked": "Not checked",
+    "yes": "Yes",
+    "no": "No",
+    "score_title": "Submission Readiness Score",
+    "overall_score": "Overall score: {score} of 100",
+    "category": "Category",
+    "weight": "Weight",
+    "status": "Status",
+    "score": "Score",
+    "open_issues": "Open issues",
+    "fix_first_title": "Fix before submitting",
+    "fix_first_none": "No likely desk-reject trigger was found.",
+    "why": "Why it matters",
+    "fix": "Suggested fix",
+    "rewrite": "Suggested wording",
+    "ignore_reason": "Reason for ignoring",
+    "prompt_version": "Prompt",
+    "requirement_source": "Requirement from {url}, retrieved {date}",
+    "journal_title": "Journal",
+    "publisher": "Publisher",
+    "homepage": "Homepage",
+    "peer_review": "Peer review",
+    "reference_style": "Reference style",
+    "last_verified": "Profile last verified",
+    "profile_source": "Profile source",
+    "indexing": "Indexing",
+    "index": "Index",
+    "source": "Source",
+    "metrics": "Metrics",
+    "metric": "Metric",
+    "value": "Value",
+    "year": "Year",
+    "open_access_line": "Open access: {oa}. Listed in DOAJ: {doaj}.",
+    "guideline_pages": "Guideline pages used",
+    "page": "Page",
+    "page_type": "Type",
+    "retrieved": "Retrieved",
+    "fields_check": "Requirements marked Check (confirm them against the journal's guidelines): {fields}",
+    "compliance_title": "Journal requirements",
+    "requirement": "Requirement",
+    "journal_value": "Journal requires",
+    "result": "Result",
+    "ai_title": "AI content review",
+    "ai_not_run": "The AI review did not run.",
+    "ai_provider": "AI provider",
+    "checklists": "Method checklists used",
+    "golden_thread_title": "Golden Thread alignment matrix",
+    "link_to_next": "Link to the next step: {link}",
+    "contribution_title": "Contribution clarity",
+    "fit_title": "Journal fit",
+    "scope_phrases": "Scope phrases matched: {phrases}",
+    "issues_title": "Issues ({n})",
+    "no_issues": "No issues were found.",
+    "references_title": "Reference verification",
+    "reference": "Reference",
+    "details": "Details",
+    "references_all_verified": "Every reference that was checked was verified.",
+    "reference_stats_title": "Reference statistics",
+    "total_references": "Total references",
+    "recent": "Published in the last {years} years ({from_year} to {to_year})",
+    "self_citations": "Self-citations",
+    "target_journal_refs": "References from the target journal",
+    "reference_type": "Type",
+    "count": "Count",
+    "reference_types": {
+      "journal_articles": "Journal articles",
+      "books": "Books and chapters",
+      "web_sources": "Web sources",
+      "preprints": "Preprints",
+      "other": "Other"
+    },
+    "simulated_title": "Simulated peer review",
+    "major_comments": "Major comments",
+    "minor_comments": "Minor comments",
+    "checklist_title": "Pre-submission checklist",
+    "comparison_title": "Journal comparison",
+    "scope_fit": "Scope fit",
+    "compliance": "Requirements",
+    "changes": "Changes needed",
+    "effort": "Revision effort",
+    "no_changes": "None",
+    "comment_unverified": "Unverified: the quoted passage could not be found in the manuscript.",
+    "comment_journal": "Journal: {journal}",
+    "comment_shortened": "(shortened; see the full report)",
+    "general_comment_title": "Readiness Checker: findings about the whole manuscript, or without a place in the text ({journal})",
+    "manuscript_deleted": "The manuscript has been deleted, so a copy with comments cannot be made. The report can still be downloaded.",
+    "docx_only": "Word comments can only be added to a .docx manuscript. For a PDF, download the report instead.",
+    "values": {
+      "min": "min",
+      "max": "max",
+      "max_words": "max words",
+      "max_characters": "max characters",
+      "structured": "structured",
+      "required_headings": "headings",
+      "required": "required",
+      "min_items": "min items",
+      "max_items": "max items",
+      "max_characters_each": "max characters each",
+      "counts_references": "counts references",
+      "counts_tables": "counts tables",
+      "counts_abstract": "counts abstract",
+      "counts_appendices": "counts appendices",
+      "counts_captions": "counts captions",
+      "counts_footnotes": "counts footnotes",
+      "counts_declarations": "counts declarations",
+      "is_oa": "open access",
+      "in_doaj": "in DOAJ",
+      "apc_note": "APC"
+    },
+    "method": {
+      "manual": "Entered by hand",
+      "auto_extracted": "Extracted from the journal's pages",
+      "template": "Publisher template",
+      "database": "Database"
+    },
+    "confidence": "confidence {c}",
+    "confirmed": "confirmed by you"
+  },
+  "checklist": {
+    "title": "Pre-submission checklist",
+    "intro": "Things to prepare before you submit. Tick each item when it is done. The system fills in what it found in the manuscript; it never invents content such as reviewer names.",
+    "done": "Done",
+    "note": "Note",
+    "progress": "{done} of {total} done",
+    "status": {
+      "prepare": "To prepare",
+      "found": "Found in the manuscript",
+      "not_found": "Not found in the manuscript",
+      "missing": "Required by the journal, not found",
+      "review": "Check permissions",
+      "none_marked": "No caption marks a reused figure or table",
+      "not_applicable": "No figures or tables"
+    },
+    "required": {
+      "yes": "Required by the journal profile for {journal}.",
+      "not_listed": "The journal profile for {journal} does not list this as required. Check the submission instructions.",
+      "unknown": "The journal profile does not say whether this is required. Check the submission instructions.",
+      "cover_letter": "Most journals ask for a cover letter. Check the submission instructions.",
+      "permissions": "Needed for any figure or table taken or adapted from another work."
+    },
+    "unavailable": {
+      "content_deleted": "The manuscript was deleted, so the checklist cannot be worked out.",
+      "not_recorded": "The checklist was not recorded for this review. Run the review again to see it."
+    },
+    "items": {
+      "cover_letter": {
+        "label": "Cover letter",
+        "guidance": "Points to cover, taken from your manuscript and this report:"
+      },
+      "suggested_reviewers": {
+        "label": "Suggested reviewers",
+        "guidance": "If the journal asks for suggested reviewers, prepare names, affiliations and institutional emails of experts in your topic.",
+        "no_names": "Choose people with no conflict of interest: not co-authors, colleagues or supervisors. This system does not suggest names."
+      },
+      "orcid": {
+        "label": "ORCID iD",
+        "guidance": "Most journals ask each author for an ORCID iD in the submission system.",
+        "blind_warning": "This journal uses double-blind review. An ORCID iD in the manuscript file can reveal who you are. Give it in the submission system instead."
+      },
+      "credit": {
+        "label": "Author contributions (CRediT)",
+        "guidance": "State each author's role using the CRediT roles (for example Conceptualization, Methodology, Writing - original draft)."
+      },
+      "data_availability": {
+        "label": "Data availability statement",
+        "guidance": "Say where the data can be found, or why they cannot be shared."
+      },
+      "ai_disclosure": {
+        "label": "Generative AI use disclosure",
+        "guidance": "Follow the journal's AI policy. Say whether and how generative AI tools were used in writing or analysis."
+      },
+      "figure_permissions": {
+        "label": "Permissions for reused figures and tables",
+        "guidance": "For any figure or table taken or adapted from another work, get permission from the copyright holder where needed and credit the source.",
+        "reused": "{label}: \"{quote}\"",
+        "more": "{n} more figures or tables with a source line."
+      }
+    },
+    "cover": {
+      "journal_and_type": "Name the journal and the article type: {journal}, {article_type}.",
+      "fit_matched": "Explain why the manuscript fits the journal. The journal-fit review matched these phrases of the aims and scope: {phrases}.",
+      "fit_unknown": "Explain why the manuscript fits the journal's aims and scope. No journal-fit assessment is available, so compare it yourself.",
+      "contribution_quoted": "State the contribution in one or two sentences. Where the manuscript states it:",
+      "contribution": "State the contribution in one or two sentences.",
+      "originality": "Confirm that the manuscript is original, has not been published, and is not under review elsewhere.",
+      "approval": "Confirm that all authors have approved the submission.",
+      "funding_conflicts": "Mention funding and any conflicts of interest, as stated in the manuscript.",
+      "anonymised": "Say that the manuscript file has been anonymised for double-blind review.",
+      "ai_use": "Mention any use of generative AI, consistent with the declaration in the manuscript."
+    },
+    "unknown_item": "Unknown checklist item: {value}"
+  },
+  "versions": {
+    "notice": "This compares two reviews. A lower number of issues means the checks found fewer problems; it does not predict the editor's decision.",
+    "summary": "Fixed: {fixed}. Still open: {still_open}. New: {new}.",
+    "fixed": "Fixed",
+    "still_open": "Still open",
+    "new": "New",
+    "score": "Score",
+    "earlier": "Earlier review",
+    "later": "Later review",
+    "profile_changed": "The journal's requirements changed between the two reviews (profile version {before} to {after}). Some differences may come from the journal, not from your changes.",
+    "config_changed": "The checking rules were changed between the two reviews. Some differences may come from that.",
+    "different_manuscripts": "These reviews are of files that were not uploaded as versions of the same manuscript.",
+    "content_deleted": "One of the manuscripts was deleted, so quotes are missing for its issues.",
+    "same_review": "Choose two different reviews.",
+    "no_common_journal": "The two reviews have no journal in common, so they cannot be compared."
   }
 }

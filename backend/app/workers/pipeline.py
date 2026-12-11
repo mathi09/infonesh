@@ -36,6 +36,7 @@ from app.models.orm import (
 from app.models.profile import JournalProfile
 from app.models.refcheck import RefSnapshot
 from app.models.settings import ArticleType, CheckSettings, PriorPaperText
+from app.reports.checklist import detect_checklist
 from app.scoring.scorer import score_issues
 from app.workers.ai_stage import mark_unfinished_failed, run_ai_stage
 from app.workers.reference_stage import mark_not_checked, parse_step, verify_run_references
@@ -276,6 +277,10 @@ def execute_run(run_id: str, db: Session | None = None) -> None:
             t.compliance = evaluate_compliance(profiles[t.id], issues, config)
             t.reference_stats = compute_reference_stats(ms, profiles[t.id], settings)
             t.structure_summary = structure_summary(ms)
+            try:
+                t.checklist = detect_checklist(ms, profiles[t.id], config)
+            except Exception:  # noqa: BLE001 - the checklist must never stop the report
+                log.error("checklist failed: %s", traceback.format_exc(limit=3).splitlines()[-1])
         run.status, run.finished_at = "done", utcnow()
         db.add(
             UsageEvent(

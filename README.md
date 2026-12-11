@@ -2,13 +2,14 @@
 
 A web system that reviews an unpublished journal manuscript before the author submits it. The author picks one or more target journals and gets a separate Readiness Report for each one.
 
-**Status: Phase 4 of 7.**
+**Status: Phase 5 of 7.**
 - Phase 1: rule-based checks A1 to A14, manual journal profiles, scoring for the rule-based categories, a report page and JSON export. See [docs/phase-1.md](docs/phase-1.md).
 - Phase 2: the Journal Connector. Journal search by title or ISSN, guideline retrieval from DOAJ, publisher adapters and a crawler, a manual route for sites that block automated access, requirement extraction with source sentence and confidence, indexing and legitimacy checks, change tracking, and a comparison table across journals. See [docs/phase-2.md](docs/phase-2.md).
 - Phase 3: reference verification. Reference parsing, lookups in Crossref and OpenAlex with a local cache, the retraction check, reference statistics with charts, and basic PDF input. See [docs/phase-3.md](docs/phase-3.md).
 - Phase 4: AI review. Modules C1 to C13 with quote verification, the Golden Thread alignment matrix, journal fit in the comparison, simulated peer review, token and cost logging, and monthly AI limits per user. See [docs/phase-4.md](docs/phase-4.md).
+- Phase 5: exports and revisions. The manuscript with Word comments at each issue, the report as .docx and .pdf, version comparison (Fixed, Still open, New) and the pre-submission checklist. See [docs/phase-5.md](docs/phase-5.md).
 
-Word exports, version comparison, sign-in and production deployment come in later phases.
+Sign-in, roles, the admin pages and production deployment come in Phase 6.
 
 This system is not a plagiarism checker and not an AI-text detector. Similarity checking requires iThenticate or Turnitin.
 
@@ -109,6 +110,12 @@ In `backend/.env`:
 
 Without a key the review still runs: rule checks and reference checks are reported, and the AI modules show "Not checked". Quote matching, severity and text limits are in `backend/config/ai_review.yaml`; rubrics in `rubrics.yaml`; method checklists in `method_checklists.yaml`.
 
+## Report exports
+
+- **What you can download:** each journal tab of a finished review has three downloads: the report as .docx, the report as .pdf, and the manuscript with Word comments. The comments need a .docx upload, and the manuscript must not have been deleted yet.
+- **Settings:** `backend/config/exports.yaml` sets which issues get a comment, the comment author name and the PDF fonts.
+- **PDF fonts:** the PDF uses DejaVu Sans so that Malay text and symbols print correctly. On Debian or Ubuntu, install `fonts-dejavu-core`, or point `PDF_FONT_DIR` to a folder with `DejaVuSans.ttf`, `DejaVuSans-Bold.ttf` and `DejaVuSans-Oblique.ttf`. Without them the PDF uses Helvetica and replaces symbols it cannot print.
+
 ## Offline demo
 
 ```bash
@@ -195,3 +202,5 @@ Uploaded manuscripts, parsed text, issue quotes and file names are encrypted at 
 - GROBID, if configured, receives the reference entries from PDF uploads.
 
 Reference results are stored encrypted with the run and are deleted with the manuscript.
+
+The report exports and the manuscript with Word comments are made when you download them and are not stored on the server. They contain quotes from the manuscript, so keep the downloaded files as confidential as the manuscript.

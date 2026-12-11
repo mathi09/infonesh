@@ -31,6 +31,7 @@ from app.models.profile import JournalProfile
 from app.models.settings import ArticleType
 from app.reports.builder import build_export, build_report, progress_rows
 from app.reports.comparison import build_comparison
+from app.reports.versions import previous_review
 from app.scoring.scorer import score_issues
 from app.workers.pipeline import record_to_issue
 from app.workers.tasks import enqueue_run
@@ -93,6 +94,9 @@ def _run_summary(db: Session, run: ReviewRun) -> dict[str, Any]:
         "progress": progress,
         "content_purged": run.content_purged,
         "manuscript_file_type": "pdf" if ms_rec and ms_rec.filename.lower().endswith(".pdf") else "docx",
+        "manuscript_version_no": ms_rec.version_no if ms_rec else None,
+        "author_names": run.author_names or [],
+        "previous_run_id": previous_review(db, run) if run.status == "done" else None,
     }
 
 

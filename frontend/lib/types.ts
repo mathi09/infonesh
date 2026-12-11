@@ -97,6 +97,9 @@ export interface RunSummary {
   progress: Progress[];
   content_purged: boolean;
   manuscript_file_type: "docx" | "pdf";
+  manuscript_version_no: number;
+  author_names: string[];
+  previous_run_id: string | null;
 }
 
 export interface Issue {
@@ -296,6 +299,7 @@ export interface Report {
   notices: string[];
   not_available: { feature: string; label: string; phase: number; status: string }[];
   filters: { severities: string[]; modules: string[]; sections: string[] };
+  checklist: Checklist;
 }
 
 // ---------------------------------------------------------------- Phase 2: journal connector
@@ -568,4 +572,95 @@ export interface ReferenceVerification {
   counts: Partial<Record<RefStatus, number>>;
   retractions: Record<string, number>;
   rows: RefRow[];
+}
+
+// ---------------------------------------------------------------- Phase 5: checklist and version comparison
+
+export interface ChecklistItem {
+  id: string;
+  label: string;
+  guidance: string;
+  status: string;
+  status_label: string;
+  required_label: string;
+  done: boolean;
+  note: string;
+  details: string[];
+  quote: string | null;
+  par_index: number | null;
+  points: { text: string; quote?: string | null }[];
+  declaration_label?: string;
+}
+
+export interface Checklist {
+  title: string;
+  intro: string;
+  done_label: string;
+  note_label: string;
+  available: boolean;
+  reason_label?: string;
+  items: ChecklistItem[];
+  progress_label?: string;
+}
+
+export interface ScoreDelta {
+  before: number | null;
+  after: number | null;
+  change: number | null;
+  direction: "up" | "down" | "same" | "unknown";
+}
+
+export interface ComparedIssue extends Issue {
+  earlier_status?: string;
+  earlier_status_label?: string;
+  earlier_ignore_reason?: string | null;
+  details_changed?: boolean;
+}
+
+export interface JournalVersionComparison {
+  profile_id: string;
+  journal_name: string;
+  earlier_target_id: string;
+  later_target_id: string;
+  score: ScoreDelta;
+  categories: (ScoreDelta & { category: string; label: string })[];
+  fixed: ComparedIssue[];
+  still_open: ComparedIssue[];
+  new: ComparedIssue[];
+  counts: { fixed: number; still_open: number; new: number };
+  summary: string;
+  notes: string[];
+}
+
+export interface ReviewInfo {
+  run_id: string;
+  created_at: string;
+  manuscript_id: string;
+  version_no: number;
+  version_group_id: string;
+  content_purged: boolean;
+}
+
+export interface VersionComparison {
+  earlier: ReviewInfo;
+  later: ReviewInfo;
+  journals: JournalVersionComparison[];
+  only_in_earlier: string[];
+  only_in_later: string[];
+  notices: string[];
+  labels: Record<string, string>;
+}
+
+export interface VersionGroup {
+  version_group_id: string;
+  filename: string;
+  latest_upload: string;
+  versions: {
+    manuscript_id: string;
+    version_no: number;
+    filename: string;
+    uploaded_at: string;
+    deleted: boolean;
+    runs: { run_id: string; created_at: string; journals: { profile_id: string; journal_name: string; overall_score: number | null }[] }[];
+  }[];
 }

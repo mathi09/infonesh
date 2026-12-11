@@ -7,7 +7,7 @@
     "admin": "Admin",
     "settings": "Settings",
     "language": "Language",
-    "phase_banner": "Phase 4 build: rule checks, journal connector, reference verification and AI review. Word comments, report exports and sign-in come in later phases.",
+    "phase_banner": "Phase 5 build: rule checks, journal connector, reference verification, AI review, Word comments, report exports and version comparison. Sign-in and the admin pages come in Phase 6.",
     "login": "Sign in"
   },
   "common": {
@@ -79,7 +79,8 @@
     "ai_off": "No AI provider is configured. Guidelines are still retrieved and shown, but requirements are not extracted: enter them by hand on the profile page.",
     "selected": "Selected journals ({n} of {max})",
     "your_profiles": "Your profiles and the shared library ({n})",
-    "wait_for_connection": "Waiting for journal guidelines to be retrieved."
+    "wait_for_connection": "Waiting for journal guidelines to be retrieved.",
+    "new_version_prefill": "The journals, article type, language and author names from the review of the previous version are filled in. Change them if needed."
   },
   "run": {
     "title": "Review",
@@ -95,7 +96,17 @@
     "rerun_hint": "Reviews the same manuscript again against each journal's newest profile version.",
     "rerun_confirm": "Run the review again with each journal's newest profile version?",
     "cleaned_copy_pdf": "Copy with metadata removed: not available yet for PDF files",
-    "items_done": "{done} of {total}"
+    "items_done": "{done} of {total}",
+    "exports": "Download",
+    "export_report_docx": "Report (.docx)",
+    "export_report_pdf": "Report (.pdf)",
+    "export_annotated": "Manuscript with Word comments",
+    "export_annotated_hint": "Your manuscript with a Word comment at each open issue for this journal. The text of the manuscript is not changed.",
+    "annotated_pdf": "Word comments need a .docx upload",
+    "annotated_deleted": "Word comments are not available: the manuscript was deleted",
+    "compare_previous": "Compare with the previous version",
+    "version": "Version {n}",
+    "choose_journal": "Open one journal's tab to download its report."
   },
   "report": {
     "score": "Submission readiness score",
@@ -233,7 +244,6 @@
   },
   "na": {
     "login": "Sign-in, email verification and password reset come in Phase 6. This build uses a single local development user.",
-    "compare": "Version comparison (Fixed, Still open, New) comes in Phase 5. You can already upload a revised version from My manuscripts.",
     "admin": "Master Admin pages (users, usage, costs, profile library, indexing lists, configuration editor) come in Phase 6.",
     "settings": "Account settings come in Phase 6."
   },
@@ -637,5 +647,43 @@
     "retrieved": "retrieved {date}",
     "text_unavailable": "Reference text not available.",
     "no_rows": "No references match this filter."
+  },
+  "checklist": {
+    "save_note": "Save note",
+    "saved": "Saved",
+    "found_at": "Found in the manuscript",
+    "show_quote": "Show the text found"
+  },
+  "compare": {
+    "title": "Compare versions",
+    "intro": "Upload a revised version from the New review page, run the review, then compare it with an earlier review here. Issues are grouped as fixed, still open and new.",
+    "manuscript": "Manuscript",
+    "earlier": "Earlier review",
+    "later": "Later review",
+    "choose": "Choose a review",
+    "run": "Compare",
+    "none": "No manuscript has a finished review yet.",
+    "need_two": "This manuscript has only one finished review. Upload a revised version and review it to compare.",
+    "score": "Score",
+    "change": "Change",
+    "category": "Category",
+    "before": "Before",
+    "after": "After",
+    "journal_only_earlier": "Only in the earlier review: {names}",
+    "journal_only_later": "Only in the later review: {names}",
+    "was_ignored": "Ignored in the earlier review: {reason}",
+    "details_changed": "Details changed",
+    "none_in_group": "None",
+    "open_report": "Open report",
+    "deleted": "deleted",
+    "review_option": "Version {v}, {date}",
+    "direction": {
+      "up": "Up",
+      "down": "Down",
+      "same": "No change",
+      "unknown": "Not comparable"
+    },
+    "show_all": "Show all {n}",
+    "show_fewer": "Show fewer"
   }
 }

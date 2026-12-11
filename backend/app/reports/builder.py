@@ -10,10 +10,13 @@ from sqlalchemy.orm import Session
 
 from app.core.config import get_settings
 from app.core.i18n import has_key, t
+from app.core.yaml_config import load_config
 from app.models.issue import Certainty, Issue, IssueStatus, Severity
+from app.models.manuscript import Manuscript
 from app.models.orm import (
     IssueRecord,
     JournalProfileVersion,
+    ManuscriptParse,
     ManuscriptRecord,
     ModuleProgress,
     ReviewRun,
@@ -21,6 +24,7 @@ from app.models.orm import (
 )
 from app.models.profile import JournalProfile
 from app.reports.ai_section import ai_section, criterion_label
+from app.reports.checklist import detect_checklist, render_checklist
 from app.reports.references import reference_section
 from app.workers.pipeline import record_to_issue
 
@@ -35,12 +39,7 @@ PARAM_NAMESPACES = {
     "expected": "citation_styles_expected",
 }
 SEVERITY_RANK = {Severity.CRITICAL: 0, Severity.MAJOR: 1, Severity.MINOR: 2, Severity.SUGGESTION: 3}
-NOT_AVAILABLE = [
-    ("annotated_docx", 5),
-    ("report_docx_pdf", 5),
-    ("version_comparison", 5),
-    ("presubmission_checklist", 5),
-]
+NOT_AVAILABLE: list[tuple[str, int]] = []
 STALE_DAYS = 365
 STANDARD_INDEXES = [("scopus", "Scopus"), ("wos", "Web of Science"), ("sjr", "SCImago (SJR)"), ("doaj", "DOAJ")]
 
@@ -248,6 +247,7 @@ def build_report(db: Session, run: ReviewRun, target: RunTarget, lang: str | Non
         )
     progress = progress_rows(db, run.id, lang)
     ms_rec = db.get(ManuscriptRecord, run.manuscript_id)
+    ai = ai_section(db, run, target, lang)
     return {
         "report_language": lang,
         "run": {
@@ -279,7 +279,8 @@ def build_report(db: Session, run: ReviewRun, target: RunTarget, lang: str | Non
         "compliance": compliance,
         "reference_stats": target.reference_stats,
         "reference_verification": reference_section(run, lang),
-        "ai_review": ai_section(db, run, target, lang),
+        "ai_review": ai,
+        "checklist": checklist_section(db, run, target, profile, ai, lang),
         "structure": target.structure_summary,
         "progress": progress,
         "notices": [
@@ -301,6 +302,31 @@ def build_report(db: Session, run: ReviewRun, target: RunTarget, lang: str | Non
             "sections": sorted({i.location.section for i in issues if i.location.section}),
         },
     }
+
+
+def checklist_section(
+    db: Session, run: ReviewRun, target: RunTarget, profile: JournalProfile, ai: dict[str, Any], lang: str
+) -> dict[str, Any]:
+    """The pre-submission checklist. Reviews from before Phase 5 have none stored; it is worked out from the
+    stored manuscript when that still exists."""
+    config = load_config()
+    detected = target.checklist
+    if detected is None and not run.content_purged:
+        parse = db.get(ManuscriptParse, run.manuscript_id)
+        if parse is not None:
+            detected = detect_checklist(Manuscript.model_validate(parse.data), profile, config)
+    order = (config.get("checklist") or {}).get("items") or []
+    return render_checklist(
+        detected,
+        target.checklist_state,
+        profile,
+        ai,
+        ai.get("journal_fit"),
+        t(f"article_types.{run.article_type}", lang),
+        order,
+        lang,
+        run.content_purged,
+    )
 
 
 def build_export(db: Session, run: ReviewRun, lang: str | None = None) -> dict[str, Any]:

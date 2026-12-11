@@ -52,7 +52,22 @@ def purge_manuscript(db: Session, rec: ManuscriptRecord) -> None:
             if tg.journal_fit:
                 keep = ("status", "reason", "fit", "journal_name", "scope_phrases_matched", "scope_source")
                 tg.journal_fit = {k: tg.journal_fit.get(k) for k in keep if k in tg.journal_fit}
+            if tg.checklist:
+                tg.checklist = strip_checklist_text(tg.checklist)
+            if tg.checklist_state:
+                tg.checklist_state = {k: {"done": bool((v or {}).get("done"))} for k, v in tg.checklist_state.items()}
     db.commit()
+
+
+def strip_checklist_text(checklist: dict) -> dict:  # type: ignore[type-arg]
+    """The checklist without quotes from the manuscript: only found or not found, and counts."""
+    items = {}
+    for key, item in (checklist.get("items") or {}).items():
+        kept = {k: v for k, v in (item or {}).items() if k not in ("quote", "items")}
+        if key == "figure_permissions":
+            kept["reused_count"] = len((item or {}).get("items") or []) + int((item or {}).get("more") or 0)
+        items[key] = kept
+    return {**checklist, "items": items}
 
 
 def purge_expired() -> int:
