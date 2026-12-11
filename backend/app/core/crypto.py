@@ -28,16 +28,26 @@ class EncryptionKeyError(RuntimeError):
 
 
 def _key() -> bytes:
-    raw = get_settings().encryption_key
+    return _decode_key(get_settings().encryption_key)
+
+
+def _decode_key(raw: str | None) -> bytes:
     if not raw:
         raise EncryptionKeyError("ENCRYPTION_KEY is not set. Generate one with: python -m app.core.crypto --new-key")
     try:
-        key = base64.b64decode(raw)
-    except ValueError as exc:  # pragma: no cover - defensive
-        raise EncryptionKeyError("ENCRYPTION_KEY is not valid base64") from exc
+        key = base64.b64decode(raw, validate=True)
+    except ValueError as exc:
+        raise EncryptionKeyError(
+            "ENCRYPTION_KEY is not valid base64. Generate one with: python -m app.core.crypto --new-key"
+        ) from exc
     if len(key) != 32:
         raise EncryptionKeyError("ENCRYPTION_KEY must decode to exactly 32 bytes")
     return key
+
+
+def check_key(raw: str | None) -> None:
+    """Raise EncryptionKeyError now if this key is missing or malformed (used at start-up)."""
+    _decode_key(raw)
 
 
 def encrypt_bytes(data: bytes) -> bytes:

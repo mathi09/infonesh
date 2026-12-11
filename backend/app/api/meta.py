@@ -8,7 +8,7 @@ from fastapi import APIRouter
 
 from app.ai.providers import ai_status
 from app.checks.registry import AI_STEPS, LATER_MODULES, REFERENCE_STEPS, RULE_MODULES
-from app.core.config import get_settings
+from app.core.config import Settings, get_settings
 from app.core.i18n import available_locales, t
 from app.core.yaml_config import load_config
 from app.models.settings import ArticleType
@@ -45,7 +45,10 @@ def meta(lang: str = "en") -> dict[str, Any]:
     lang = lang if lang in available_locales() else "en"
     kinds = list((config["headings"].get("kinds") or {}).keys())
     return {
-        "app_name": t("app.name", lang),
+        # A name set in .env or on the Admin page wins over the translated working name.
+        "app_name": settings.app_name
+        if settings.app_name != Settings.model_fields["app_name"].default
+        else t("app.name", lang),
         "locales": available_locales(),
         "article_types": [{"value": a.value, "label": t(f"article_types.{a.value}", lang)} for a in ArticleType],
         # Labels for every section kind the parser can report; relabel_kinds are the ones a user may choose.
@@ -63,6 +66,7 @@ def meta(lang: str = "en") -> dict[str, Any]:
         "max_journals_per_run": settings.max_journals_per_run,
         "max_upload_mb": settings.max_upload_mb,
         "retention_days": settings.retention_days,
+        "password_min_length": settings.password_min_length,
         "config_hash": config.config_hash,
         "notices": {
             "pre_run": pre_run_notice(lang),

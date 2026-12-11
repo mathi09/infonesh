@@ -2,14 +2,13 @@
 
 A web system that reviews an unpublished journal manuscript before the author submits it. The author picks one or more target journals and gets a separate Readiness Report for each one.
 
-**Status: Phase 5 of 7.**
+**Status: Phase 6 of 7.** Phases 1 to 6 are built; Phase 7 is optional and not started.
 - Phase 1: rule-based checks A1 to A14, manual journal profiles, scoring for the rule-based categories, a report page and JSON export. See [docs/phase-1.md](docs/phase-1.md).
 - Phase 2: the Journal Connector. Journal search by title or ISSN, guideline retrieval from DOAJ, publisher adapters and a crawler, a manual route for sites that block automated access, requirement extraction with source sentence and confidence, indexing and legitimacy checks, change tracking, and a comparison table across journals. See [docs/phase-2.md](docs/phase-2.md).
 - Phase 3: reference verification. Reference parsing, lookups in Crossref and OpenAlex with a local cache, the retraction check, reference statistics with charts, and basic PDF input. See [docs/phase-3.md](docs/phase-3.md).
 - Phase 4: AI review. Modules C1 to C13 with quote verification, the Golden Thread alignment matrix, journal fit in the comparison, simulated peer review, token and cost logging, and monthly AI limits per user. See [docs/phase-4.md](docs/phase-4.md).
 - Phase 5: exports and revisions. The manuscript with Word comments at each issue, the report as .docx and .pdf, version comparison (Fixed, Still open, New) and the pre-submission checklist. See [docs/phase-5.md](docs/phase-5.md).
-
-Sign-in, roles, the admin pages and production deployment come in Phase 6.
+- Phase 6: accounts and administration. Sign-up with email verification, password reset, sessions, the User and Master Admin roles, rate limits, the Master Admin pages (users, usage and costs, profile library, indexing lists, settings and API keys, configuration editor, audit log), monthly AI limits, emails for guideline changes, the full English and Bahasa Melayu interface, and the Docker Compose production stack with nginx and HTTPS. See [docs/phase-6.md](docs/phase-6.md) and, for a server, [docs/deployment.md](docs/deployment.md).
 
 This system is not a plagiarism checker and not an AI-text detector. Similarity checking requires iThenticate or Turnitin.
 
@@ -35,6 +34,12 @@ Paste the printed key into `backend/.env` as `ENCRYPTION_KEY=...`. Keep a copy s
 make migrate
 ```
 
+Create your own Master Admin account (it asks for a password):
+
+```bash
+make admin EMAIL=you@example.org
+```
+
 Then start the API and the web interface in two terminals:
 
 ```bash
@@ -45,7 +50,7 @@ make api
 make web
 ```
 
-Open http://localhost:3000. Add a journal under **Journal profiles** (search for it, or enter it by hand), then start a **New review**. The synthetic test manuscripts in `backend/tests/fixtures/generated/` (created by `make fixtures`) are a good first upload.
+Open http://localhost:3000 and sign in. Add a journal under **Journal profiles** (search for it, or enter it by hand), then start a **New review**. The synthetic test manuscripts in `backend/tests/fixtures/generated/` (created by `make fixtures`) are a good first upload.
 
 ## Journal Connector settings
 
@@ -61,7 +66,7 @@ For pages that need JavaScript, install the headless browser once:
 make browser
 ```
 
-Indexing list files (SCImago, Web of Science Master Journal List, Scopus discontinued titles, Retraction Watch hijacked journals) are loaded from the command line until the admin page arrives in Phase 6:
+Indexing list files (SCImago, Web of Science Master Journal List, Scopus discontinued titles, Retraction Watch hijacked journals) are uploaded on the Admin page (**Indexing lists**), or loaded from the command line:
 
 ```bash
 cd backend && .venv/bin/python -m app.cli load-index-file sjr /path/to/scimagojr.csv --file-date 2026-12-01
@@ -109,6 +114,25 @@ In `backend/.env`:
 - `AI_PRICE_INPUT_PER_MTOK_USD`, `AI_PRICE_OUTPUT_PER_MTOK_USD` and the two cache prices. Without them, token counts are logged but the cost shows as not available, and monthly limits cannot be measured.
 
 Without a key the review still runs: rule checks and reference checks are reported, and the AI modules show "Not checked". Quote matching, severity and text limits are in `backend/config/ai_review.yaml`; rubrics in `rubrics.yaml`; method checklists in `method_checklists.yaml`.
+
+## Accounts and sign-in
+
+- **Sign-up:** anyone who can reach the site can create an account. The account must confirm its email address before it can sign in (`REQUIRE_EMAIL_VERIFICATION`).
+- **Email:** set `SMTP_HOST`, `SMTP_PORT`, `SMTP_USERNAME`, `SMTP_PASSWORD` and `MAIL_FROM` in `backend/.env`. Without a mail server, each email is saved as an .eml file in `backend/storage/outbox/`, so you can open the verification or reset link by hand during development.
+- **Passwords:** at least `PASSWORD_MIN_LENGTH` characters (default 10), stored as Argon2id hashes. Sign-in lasts `SESSION_DAYS` (default 14). A password reset or change signs the account out everywhere else.
+- **Roles:** User (own manuscripts, runs and reports only) and Master Admin. `make admin EMAIL=...` creates the first Master Admin or promotes an existing account; after that, roles are changed on the Admin page.
+- **Rate limits:** sign-in, sign-up, emails, uploads and review runs are limited per address or per user (`RATE_LIMIT_*`). Use `RATE_LIMIT_BACKEND=redis` when more than one API process runs.
+- **Development shortcut:** `DEV_USER_LOGIN=true` signs everyone in as one local user without a password. The server refuses to start with it when `APP_ENV=production`. `make demo` uses it.
+
+## Master Admin pages
+
+The Admin page has eight tabs: Overview, Users (role, enable or disable, monthly AI limit, send a reset link), Usage and costs, Profile library (shared profiles, refresh all), Indexing lists (upload and switch off), Settings and keys, Configuration (edit the YAML files, with a history of earlier versions) and Audit log. The admin sees usage metadata (user, date, word count, cost), never manuscript content.
+
+**Settings and keys** stores the contact email, retention days, journal limits, the AI provider, model, effort and prices, and the API keys for Anthropic, Elsevier, Clarivate and OpenAlex. A value saved there takes priority over `backend/.env` and reaches the API and the worker within about 30 seconds. Keys are stored encrypted and are never shown again; **Clear** returns to the `backend/.env` value.
+
+## Production deployment
+
+`docker/docker-compose.yml` runs nginx (HTTPS with Let's Encrypt), the web interface, the API, the Celery worker and scheduler, PostgreSQL and Redis, with GROBID as an option. [docs/deployment.md](docs/deployment.md) walks through a VPS install step by step, with backups, restore and upgrades.
 
 ## Report exports
 
@@ -173,7 +197,8 @@ backend/
   tests/           pytest suite, fixture builder, journal profiles, detection report
 frontend/          Next.js (TypeScript, Tailwind) web interface
   messages/        UI text per language, plus locales.json
-docker/            development services (PostgreSQL, Redis)
+docker/            development services (docker-compose.dev.yml) and the production stack
+                   (docker-compose.yml, nginx/, backup.sh)
 docs/              phase notes and screenshots
 ```
 
@@ -181,7 +206,7 @@ Two folders differ from the suggested layout. `app/analysis` holds the reference
 
 ## Configuration
 
-Word lists, heading dictionaries, declaration names, score weights and thresholds are YAML files in `backend/config/`. They are read at the start of each run, and each run records a hash of the configuration it used. A settings page for the Master Admin comes in Phase 6. Until then, edit the files directly.
+Word lists, heading dictionaries, declaration names, score weights and thresholds are YAML files in `backend/config/`. They are read at the start of each run, and each run records a hash of the configuration it used. The Master Admin edits them on the Admin page (**Configuration**): a save is refused if the YAML is broken or the configuration no longer loads, and the previous version is kept in `config/.history/`. Editing the files directly also works.
 
 ## Adding a UI language
 
@@ -190,6 +215,8 @@ Word lists, heading dictionaries, declaration names, score weights and threshold
 3. For report text, copy `backend/app/i18n/en.json` to the same language code and translate it.
 
 No code changes are needed. A test checks that every language file has the same keys as English.
+
+Two limits: right-to-left languages such as Arabic need page layout changes that are not built, and a PDF report in a script the DejaVu fonts do not cover (⚠ VERIFY: Chinese and Tamil, as far as I know) needs another font in `PDF_FONT_DIR`. Checking manuscripts written in a new language also needs its heading dictionary, phrase list and rubric texts in `backend/config/`.
 
 ## Confidentiality
 
@@ -202,5 +229,7 @@ Uploaded manuscripts, parsed text, issue quotes and file names are encrypted at 
 - GROBID, if configured, receives the reference entries from PDF uploads.
 
 Reference results are stored encrypted with the run and are deleted with the manuscript.
+
+The Master Admin pages show usage metadata only (user, date, word count, AI cost), never manuscript text, file names or issue quotes. Admin actions, sign-ins and failed sign-ins are recorded in the audit log. Backups of a production server hold encrypted copies of manuscripts until the backups themselves are deleted; [docs/deployment.md](docs/deployment.md) explains how to keep that within the retention period.
 
 The report exports and the manuscript with Word comments are made when you download them and are not stored on the server. They contain quotes from the manuscript, so keep the downloaded files as confidential as the manuscript.

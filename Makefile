@@ -2,7 +2,7 @@
 PY := backend/.venv/bin/python
 VENV := backend/.venv/bin
 
-.PHONY: setup setup-backend setup-frontend browser key migrate api worker beat web web-build test lint fixtures services-up services-down check-adapters refresh-profiles demo
+.PHONY: setup setup-backend setup-frontend browser key admin migrate api worker beat web web-build test lint fixtures services-up services-down check-adapters refresh-profiles demo
 
 setup: setup-backend setup-frontend
 
@@ -20,6 +20,10 @@ browser:  ## headless Chromium for journal pages that need JavaScript (optional)
 
 key:  ## print a new ENCRYPTION_KEY to paste into backend/.env
 	cd backend && .venv/bin/python -m app.core.crypto --new-key
+
+admin:  ## create the first Master Admin (asks for a password): make admin EMAIL=you@example.org
+	@test -n "$(EMAIL)" || (echo "Usage: make admin EMAIL=you@example.org" && exit 1)
+	cd backend && .venv/bin/python -m app.cli create-admin "$(EMAIL)" --set-password
 
 migrate:
 	cd backend && .venv/bin/alembic upgrade head

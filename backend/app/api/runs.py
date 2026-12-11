@@ -13,6 +13,7 @@ from sqlalchemy.orm import Session
 from app.analysis.compliance import evaluate_compliance
 from app.api.deps import api_error, current_user
 from app.checks.registry import AI_STEPS, LATER_MODULES, REFERENCE_STEPS, RULE_MODULES
+from app.core import ratelimit
 from app.core.config import get_settings
 from app.core.i18n import available_locales, t
 from app.core.yaml_config import load_config
@@ -106,6 +107,7 @@ def start_run(body: RunIn, db: Session = Depends(get_db), user: User = Depends(c
     settings = get_settings()
     if not body.notice_acknowledged:
         raise api_error(400, "run.notice_required")
+    ratelimit.enforce("ai", user.id, settings.rate_limit_ai)
     try:
         ArticleType(body.article_type)
     except ValueError as exc:
@@ -173,6 +175,7 @@ def rerun(run_id: str, body: RerunIn, db: Session = Depends(get_db), user: User 
     if not body.notice_acknowledged:
         raise api_error(400, "run.notice_required")
     old = _owned_run(db, user, run_id)
+    ratelimit.enforce("ai", user.id, get_settings().rate_limit_ai)
     ms = db.get(ManuscriptRecord, old.manuscript_id)
     if ms is None or ms.deleted_at is not None:
         raise api_error(410, "manuscript.deleted")

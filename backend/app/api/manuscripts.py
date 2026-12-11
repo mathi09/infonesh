@@ -13,7 +13,7 @@ from sqlalchemy import func, select
 from sqlalchemy.orm import Session
 
 from app.api.deps import api_error, current_user
-from app.core import storage
+from app.core import ratelimit, storage
 from app.core.config import get_settings
 from app.core.security import UploadRejected, validate_upload
 from app.core.yaml_config import load_config
@@ -67,6 +67,7 @@ async def upload_manuscript(
     user: User = Depends(current_user),
 ) -> dict[str, Any]:
     """Validate, encrypt, store and parse a .docx or .pdf manuscript."""
+    ratelimit.enforce("upload", user.id, get_settings().rate_limit_upload)
     data = await _read_upload(file)
     try:
         validate_upload(file.filename or "", data)

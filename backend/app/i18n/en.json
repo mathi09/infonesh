@@ -3,7 +3,21 @@
     "name": "Manuscript Readiness Checker (working name)"
   },
   "auth": {
-    "not_available": "Sign-in is not available yet (Phase 6). The development user is disabled in production."
+    "required": "Please sign in to continue.",
+    "admin_only": "Only a Master Admin can do this.",
+    "bad_origin": "This request came from another website and was refused.",
+    "rate_limited": "Too many attempts. Please wait about {minutes} minute(s) and try again.",
+    "invalid_email": "Enter a valid email address.",
+    "invalid_locale": "That language is not available.",
+    "password_too_short": "The password must have at least {minimum} characters.",
+    "password_too_long": "The password must have at most 256 characters.",
+    "password_is_email": "The password must not be your email address.",
+    "password_too_simple": "The password needs more variety: use at least 4 different characters.",
+    "bad_credentials": "The email or password is not correct.",
+    "account_disabled": "This account has been disabled. Contact the system administrator.",
+    "email_not_verified": "Please verify your email address first. Use the link in the email we sent, or ask for a new one.",
+    "token_invalid": "This link is not valid or has expired. Ask for a new one.",
+    "current_password_wrong": "The current password is not correct."
   },
   "upload": {
     "too_large": "The file is larger than {max_mb} MB.",
@@ -1346,5 +1360,52 @@
     "content_deleted": "One of the manuscripts was deleted, so quotes are missing for its issues.",
     "same_review": "Choose two different reviews.",
     "no_common_journal": "The two reviews have no journal in common, so they cannot be compared."
+  },
+  "email": {
+    "footer": "{app}\n{url}\nYou receive this email because an account uses this address.",
+    "verify": {
+      "subject": "{app}: confirm your email address",
+      "body": "Please confirm your email address by opening this link:\n\n{url}\n\nThe link works for {hours} hours. If you did not create an account, ignore this email."
+    },
+    "reset": {
+      "subject": "{app}: reset your password",
+      "body": "To choose a new password, open this link:\n\n{url}\n\nThe link works for {minutes} minutes and only once. If you did not ask for this, ignore this email; your password stays the same."
+    },
+    "account_exists": {
+      "subject": "{app}: sign-up attempt with your address",
+      "body": "Someone tried to create an account with this email address, but you already have one. If it was you, sign in, or reset your password here:\n\n{url}\n\nIf it was not you, ignore this email."
+    },
+    "password_changed": {
+      "subject": "{app}: your password was changed",
+      "body": "The password of your account was changed and your other browsers were signed out. If you did not do this, reset your password at once and contact the system administrator."
+    },
+    "profile_changed": {
+      "subject": "{app}: guidelines changed for {journal}",
+      "body": "The author guidelines of {journal} changed since you last reviewed a manuscript against this journal. Changed requirements: {fields}.\n\nSee the changes and run your review again here:\n\n{url}\n\nYou can switch these emails off on the Settings page."
+    }
+  },
+  "admin": {
+    "user_not_found": "User not found.",
+    "bad_role": "Unknown role.",
+    "not_on_self": "You cannot change your own role or disable your own account.",
+    "last_admin": "At least one active Master Admin must remain.",
+    "list_bad_type": "Upload a .csv, .tsv, .txt or .xlsx file ({allowed}).",
+    "list_too_large": "The file is larger than {mb} MB.",
+    "bad_date": "Enter the date as YYYY-MM-DD.",
+    "list_format": "The file could not be read as this list: {detail}",
+    "list_unknown_type": "Unknown list type: {list_type}.",
+    "list_not_found": "List not found.",
+    "config_unknown": "There is no configuration file named {name}.",
+    "config_yaml": "The YAML text has an error near line {line}: {detail}",
+    "config_not_mapping": "The file must contain a YAML mapping (key: value pairs) at the top level.",
+    "config_invalid": "The configuration did not load with this change, so nothing was saved: {detail}",
+    "settings": {
+      "unknown": "Unknown setting: {setting}.",
+      "invalid_text": "{setting}: use one line of at most 500 characters.",
+      "invalid_email": "{setting}: enter a valid email address.",
+      "invalid_choice": "{setting}: choose one of {choices}.",
+      "invalid_number": "{setting}: enter a number.",
+      "out_of_range": "{setting}: enter a value from {minimum} to {maximum}."
+    }
   }
 }

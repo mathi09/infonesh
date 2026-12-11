@@ -3,7 +3,21 @@
     "name": "Penyemak Kesediaan Manuskrip (nama sementara)"
   },
   "auth": {
-    "not_available": "Log masuk belum tersedia (Fasa 6). Pengguna pembangunan dinyahaktifkan dalam persekitaran produksi."
+    "required": "Sila log masuk untuk meneruskan.",
+    "admin_only": "Hanya Pentadbir Induk boleh melakukan tindakan ini.",
+    "bad_origin": "Permintaan ini datang dari laman web lain dan telah ditolak.",
+    "rate_limited": "Terlalu banyak cubaan. Sila tunggu kira-kira {minutes} minit dan cuba lagi.",
+    "invalid_email": "Masukkan alamat e-mel yang sah.",
+    "invalid_locale": "Bahasa itu tidak tersedia.",
+    "password_too_short": "Kata laluan mesti mempunyai sekurang-kurangnya {minimum} aksara.",
+    "password_too_long": "Kata laluan mesti mempunyai paling banyak 256 aksara.",
+    "password_is_email": "Kata laluan tidak boleh sama dengan alamat e-mel anda.",
+    "password_too_simple": "Kata laluan perlu lebih pelbagai: gunakan sekurang-kurangnya 4 aksara yang berbeza.",
+    "bad_credentials": "E-mel atau kata laluan tidak betul.",
+    "account_disabled": "Akaun ini telah dinyahaktifkan. Hubungi pentadbir sistem.",
+    "email_not_verified": "Sila sahkan alamat e-mel anda dahulu. Gunakan pautan dalam e-mel yang kami hantar, atau minta pautan baharu.",
+    "token_invalid": "Pautan ini tidak sah atau telah tamat tempoh. Minta pautan baharu.",
+    "current_password_wrong": "Kata laluan semasa tidak betul."
   },
   "upload": {
     "too_large": "Saiz fail melebihi {max_mb} MB.",
@@ -1346,5 +1360,52 @@
     "content_deleted": "Salah satu manuskrip telah dipadam, jadi petikan bagi isunya tiada.",
     "same_review": "Pilih dua semakan yang berbeza.",
     "no_common_journal": "Dua semakan itu tiada jurnal yang sama, jadi tidak boleh dibandingkan."
+  },
+  "email": {
+    "footer": "{app}\n{url}\nAnda menerima e-mel ini kerana terdapat akaun yang menggunakan alamat ini.",
+    "verify": {
+      "subject": "{app}: sahkan alamat e-mel anda",
+      "body": "Sila sahkan alamat e-mel anda dengan membuka pautan ini:\n\n{url}\n\nPautan ini sah selama {hours} jam. Jika anda tidak mendaftar akaun, abaikan e-mel ini."
+    },
+    "reset": {
+      "subject": "{app}: tetapkan semula kata laluan anda",
+      "body": "Untuk memilih kata laluan baharu, buka pautan ini:\n\n{url}\n\nPautan ini sah selama {minutes} minit dan boleh digunakan sekali sahaja. Jika anda tidak membuat permintaan ini, abaikan e-mel ini; kata laluan anda tidak berubah."
+    },
+    "account_exists": {
+      "subject": "{app}: cubaan mendaftar dengan alamat anda",
+      "body": "Seseorang cuba mendaftar akaun dengan alamat e-mel ini, tetapi anda sudah mempunyai akaun. Jika itu anda, sila log masuk, atau tetapkan semula kata laluan di sini:\n\n{url}\n\nJika itu bukan anda, abaikan e-mel ini."
+    },
+    "password_changed": {
+      "subject": "{app}: kata laluan anda telah ditukar",
+      "body": "Kata laluan akaun anda telah ditukar dan pelayar anda yang lain telah dilog keluar. Jika anda tidak melakukannya, tetapkan semula kata laluan anda dengan segera dan hubungi pentadbir sistem."
+    },
+    "profile_changed": {
+      "subject": "{app}: garis panduan {journal} telah berubah",
+      "body": "Garis panduan penulis {journal} telah berubah sejak kali terakhir anda menyemak manuskrip berdasarkan jurnal ini. Keperluan yang berubah: {fields}.\n\nLihat perubahan dan jalankan semula semakan anda di sini:\n\n{url}\n\nAnda boleh mematikan e-mel ini di halaman Tetapan."
+    }
+  },
+  "admin": {
+    "user_not_found": "Pengguna tidak ditemui.",
+    "bad_role": "Peranan tidak dikenali.",
+    "not_on_self": "Anda tidak boleh menukar peranan sendiri atau menyahaktifkan akaun sendiri.",
+    "last_admin": "Sekurang-kurangnya seorang Pentadbir Induk yang aktif mesti kekal.",
+    "list_bad_type": "Muat naik fail .csv, .tsv, .txt atau .xlsx ({allowed}).",
+    "list_too_large": "Fail ini lebih besar daripada {mb} MB.",
+    "bad_date": "Masukkan tarikh dalam format YYYY-MM-DD.",
+    "list_format": "Fail ini tidak dapat dibaca sebagai senarai ini: {detail}",
+    "list_unknown_type": "Jenis senarai tidak dikenali: {list_type}.",
+    "list_not_found": "Senarai tidak ditemui.",
+    "config_unknown": "Tiada fail konfigurasi bernama {name}.",
+    "config_yaml": "Teks YAML mempunyai ralat berhampiran baris {line}: {detail}",
+    "config_not_mapping": "Fail mesti mengandungi pemetaan YAML (pasangan kunci: nilai) pada peringkat teratas.",
+    "config_invalid": "Konfigurasi tidak dapat dimuatkan dengan perubahan ini, jadi tiada apa-apa disimpan: {detail}",
+    "settings": {
+      "unknown": "Tetapan tidak dikenali: {setting}.",
+      "invalid_text": "{setting}: gunakan satu baris dengan paling banyak 500 aksara.",
+      "invalid_email": "{setting}: masukkan alamat e-mel yang sah.",
+      "invalid_choice": "{setting}: pilih salah satu daripada {choices}.",
+      "invalid_number": "{setting}: masukkan nombor.",
+      "out_of_range": "{setting}: masukkan nilai antara {minimum} hingga {maximum}."
+    }
   }
 }

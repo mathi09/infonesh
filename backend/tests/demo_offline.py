@@ -91,6 +91,9 @@ def main() -> None:
     os.environ["STORAGE_DIR"] = args.storage
     os.environ["CONTACT_EMAIL"] = DEMO_CONTACT
     os.environ.setdefault("JOB_BACKEND", "thread")
+    # The demo is local and offline: sign in as the development user, no account needed.
+    os.environ["DEV_USER_LOGIN"] = "true"
+    os.environ["APP_ENV"] = "development"
     os.environ["AI_PROVIDER"] = "none"  # the real provider is never called; the stand-in below answers
 
     import uvicorn

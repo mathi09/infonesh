@@ -8,6 +8,8 @@ const nextConfig: NextConfig = {
     return [{ source: "/api/:path*", destination: `${backend}/api/:path*` }];
   },
   poweredByHeader: false,
+  // Self-contained server for the Docker image (frontend/Dockerfile). `next dev` and `next start` still work.
+  output: "standalone",
 };
 
 export default nextConfig;

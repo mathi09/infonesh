@@ -46,14 +46,42 @@ class Settings(BaseSettings):
     max_journals_per_run: int = 5
     cors_origins: list[str] = ["http://localhost:3000"]
 
-    # Phase 1 has no sign-in. A single development user is used, and only outside production.
+    # Development and tests only: requests without a session act as this user (a Master Admin). Refused in
+    # production. Leave it off to use the sign-in pages in development too.
+    dev_user_login: bool = False
     dev_user_email: str = "dev-user@localhost"
+
+    # Sign-in (Phase 6)
+    public_base_url: str = "http://localhost:3000"  # used for links in emails and the CSRF origin check
+    session_days: int = 14
+    session_cookie_name: str = "mr_session"
+    password_min_length: int = 10
+    require_email_verification: bool = True
+    verify_token_hours: int = 48
+    reset_token_minutes: int = 60
+
+    # Email. With no SMTP_HOST, messages are written to STORAGE_DIR/outbox as .eml files (development).
+    smtp_host: str = ""
+    smtp_port: int = 587
+    smtp_username: str = ""
+    smtp_password: str = ""
+    smtp_starttls: bool = True
+    smtp_ssl: bool = False
+    mail_from: str = ""
+
+    # Rate limits: "<count>/<seconds>". memory works for one API process; redis is shared by every process.
+    rate_limit_backend: str = "memory"  # memory | redis
+    rate_limit_login: str = "10/900"  # per IP address and per email
+    rate_limit_register: str = "5/3600"  # per IP address
+    rate_limit_email: str = "5/3600"  # verification and reset emails, per IP address and per email
+    rate_limit_upload: str = "20/3600"  # per user
+    rate_limit_ai: str = "10/3600"  # review runs (each can call the AI), per user
 
     # Journal connector (Phase 2). The contact email goes in the User-Agent and in Crossref's mailto parameter.
     # Empty means the connector refuses to contact any outside service.
     contact_email: str = ""
     user_agent_name: str = "ManuscriptReadinessChecker"
-    app_version: str = "0.2"
+    app_version: str = "0.6"
     connector_min_interval_seconds: float = 1.0  # at most one request per second per domain
     connector_timeout_seconds: float = 20.0
     connector_max_bytes: int = 15 * 1024 * 1024
@@ -88,6 +116,11 @@ class Settings(BaseSettings):
     ai_price_output_per_mtok_usd: float | None = None
     ai_price_cache_read_per_mtok_usd: float | None = None
     ai_price_cache_write_per_mtok_usd: float | None = None
+
+    @property
+    def secure_cookies(self) -> bool:
+        """Session cookies are sent over HTTPS only when the public address is HTTPS."""
+        return self.public_base_url.lower().startswith("https://")
 
     @property
     def is_production(self) -> bool:

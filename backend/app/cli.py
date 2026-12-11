@@ -3,6 +3,7 @@
 check-adapters    test each publisher adapter against its example journal on the live web
 refresh-profiles  refresh shared profiles (monthly job) or connected profiles past the refresh period
 load-index-file   load an indexing list file (SJR, Master Journal List, Scopus discontinued, hijacked list)
+create-admin      create the first Master Admin account, or make an existing account a Master Admin
 """
 
 from __future__ import annotations
@@ -100,6 +101,69 @@ def _cmd_load_list(args: argparse.Namespace) -> int:
         db.close()
 
 
+def _read_password(from_stdin: bool) -> str:
+    import getpass
+
+    if from_stdin:
+        return sys.stdin.readline().rstrip("\n")
+    first = getpass.getpass("Password: ")
+    if getpass.getpass("Repeat the password: ") != first:
+        print("The two passwords differ.")
+        return ""
+    return first
+
+
+def _cmd_create_admin(args: argparse.Namespace) -> int:
+    from sqlalchemy import select
+
+    from app.core import audit, auth
+    from app.models.db import new_session
+    from app.models.orm import User
+
+    settings = get_settings()
+    email = auth.normalise_email(args.email)
+    if "@" not in email:
+        print("Give a valid email address.")
+        return 2
+    db = new_session()
+    try:
+        user = db.scalar(select(User).where(User.email == email))
+        password = ""
+        if user is None or not user.password_hash or args.set_password:
+            password = _read_password(args.password_stdin)
+            problem = auth.password_problem(password, email, settings)
+            if problem:
+                print(f"Password not accepted ({problem}). Use at least {settings.password_min_length} characters.")
+                return 2
+        created = user is None
+        if user is None:
+            user = User(email=email, locale="en")
+            db.add(user)
+        user.role = "master_admin"
+        user.is_active = True
+        if user.email_verified_at is None:
+            user.email_verified_at = auth.now()
+        if password:
+            user.password_hash = auth.hash_password(password)
+            if not created:
+                auth.revoke_all_sessions(db, user.id) if user.id else None
+        db.flush()
+        audit.record(
+            db,
+            "cli.admin_created" if created else "cli.admin_promoted",
+            None,
+            target_type="user",
+            target_id=user.id,
+            details={"email": email},
+            actor_email="command line",
+        )
+        db.commit()
+        print(("Created" if created else "Updated") + f" Master Admin {email}")
+        return 0
+    finally:
+        db.close()
+
+
 def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(prog="python -m app.cli", description=__doc__.split("\n\n")[0])
     sub = parser.add_subparsers(dest="command", required=True)
@@ -119,6 +183,12 @@ def main(argv: list[str] | None = None) -> int:
     p.add_argument("--file-date", help="date the file was published, YYYY-MM-DD")
     p.add_argument("--note", help="where the file came from")
     p.set_defaults(func=_cmd_load_list)
+
+    p = sub.add_parser("create-admin", help="create a Master Admin, or make an existing account one")
+    p.add_argument("email")
+    p.add_argument("--set-password", action="store_true", help="also set a new password for an existing account")
+    p.add_argument("--password-stdin", action="store_true", help="read the password from standard input (scripts)")
+    p.set_defaults(func=_cmd_create_admin)
 
     args = parser.parse_args(argv)
     return int(args.func(args))

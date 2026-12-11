@@ -355,7 +355,10 @@ def test_monthly_ai_limit_blocks_the_ai_review(client: TestClient, monkeypatch: 
     ms = upload(client, "m2_conceptual_en")
     pid = create_profile(client, "journal_a")
     with new_session() as db:
-        user = db.scalars(select(User)).first()
+        from app.core.config import get_settings
+
+        # The development user is the one the test client acts as (other test files add more users).
+        user = db.scalar(select(User).where(User.email == get_settings().dev_user_email))
         assert user is not None
         user.monthly_ai_limit_usd = 0.5
         db.add(UsageEvent(user_id=user.id, kind="ai_call", module="C1", ai_cost_usd=0.75))

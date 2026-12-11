@@ -21,6 +21,11 @@ os.environ.update(
         "ENCRYPTION_KEY": base64.b64encode(secrets.token_bytes(32)).decode(),
         "JOB_BACKEND": "sync",
         "CONTACT_EMAIL": "",
+        # Most tests act as the development user; tests/test_auth.py switches this off to test sign-in.
+        "DEV_USER_LOGIN": "true",
+        # Upload and review limits are switched off here; tests/test_auth.py sets them itself.
+        "RATE_LIMIT_UPLOAD": "0",
+        "RATE_LIMIT_AI": "0",
     }
 )
 

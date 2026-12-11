@@ -4,6 +4,7 @@ import "./globals.css";
 import { Header } from "@/components/Header";
 import { Providers } from "@/components/Providers";
 import { Footer } from "@/components/Footer";
+import { AuthGate } from "@/lib/auth";
 
 export const metadata: Metadata = {
   title: "Manuscript Readiness Checker",
@@ -16,7 +17,9 @@ export default function RootLayout({ children }: { children: ReactNode }) {
       <body className="min-h-screen">
         <Providers>
           <Header />
-          <main className="mx-auto max-w-6xl px-4 py-6">{children}</main>
+          <main className="mx-auto max-w-6xl px-4 py-6">
+            <AuthGate>{children}</AuthGate>
+          </main>
           <Footer />
         </Providers>
       </body>

@@ -16,6 +16,7 @@ export interface Meta {
   max_journals_per_run: number;
   max_upload_mb: number;
   retention_days: number;
+  password_min_length: number;
   config_hash: string;
   notices: { pre_run: string; similarity: string; style: string; heuristic: string };
 }
@@ -663,4 +664,145 @@ export interface VersionGroup {
     deleted: boolean;
     runs: { run_id: string; created_at: string; journals: { profile_id: string; journal_name: string; overall_score: number | null }[] }[];
   }[];
+}
+
+// ------------------------------------------------------------------------------------------ Phase 6: accounts
+
+export interface Account {
+  id: string;
+  email: string;
+  role: "user" | "master_admin";
+  display_name: string | null;
+  locale: string;
+  email_verified: boolean;
+  email_notifications: boolean;
+  monthly_ai_limit_usd: number | null;
+  ai_spent_this_month_usd: number;
+  created_at: string | null;
+}
+
+export interface AdminOverview {
+  users: number;
+  active_users: number;
+  admins: number;
+  manuscripts_stored: number;
+  runs_this_month: number;
+  ai_cost_this_month_usd: number | null;
+  ai_prices_configured: boolean;
+  shared_profiles: number;
+  month_start: string;
+  email_delivery: "smtp" | "outbox";
+  contact_email_set: boolean;
+  retention_days: number;
+}
+
+export interface AdminUser {
+  id: string;
+  email: string;
+  display_name: string | null;
+  role: "user" | "master_admin";
+  is_active: boolean;
+  email_verified: boolean;
+  has_password: boolean;
+  created_at: string | null;
+  last_login_at: string | null;
+  monthly_ai_limit_usd: number | null;
+  ai_spent_this_month_usd: number;
+  manuscripts_stored: number;
+  runs_this_month: number;
+}
+
+export interface UsageRow {
+  user_id: string;
+  email: string | null;
+  month: string;
+  runs: number;
+  words: number;
+  ai_calls: number;
+  ai_failed_calls: number;
+  tokens_in: number;
+  tokens_out: number;
+  ai_cost_usd: number;
+  cost_known: boolean;
+}
+
+export interface UsageReport {
+  since: string;
+  rows: UsageRow[];
+  modules_this_month: { module: string; calls: number; tokens_in: number; tokens_out: number; ai_cost_usd: number }[];
+}
+
+export interface LibraryProfile {
+  id: string;
+  journal_name: string;
+  publisher: string | null;
+  issn_print: string | null;
+  issn_online: string | null;
+  last_verified_date: string | null;
+  age_days: number | null;
+  older_than_12_months: boolean;
+  refresh_due: boolean;
+}
+
+export interface LibraryView {
+  profiles: LibraryProfile[];
+  last_refresh: {
+    started_at: string | null;
+    finished_at: string | null;
+    results: { scope?: string; journals?: { journal_name: string; reached: boolean; outcome?: string | null }[] } | null;
+  } | null;
+}
+
+export interface IndexingListView {
+  id: string;
+  list_type: string;
+  file_name: string;
+  file_date: string | null;
+  loaded_at: string | null;
+  row_count: number;
+  source_note: string | null;
+  active: boolean;
+}
+
+export interface IndexingListsView {
+  types: { list_type: string; label: string | null; where: string | null }[];
+  lists: IndexingListView[];
+}
+
+export interface AdminSetting {
+  key: string;
+  group: "general" | "services" | "ai" | "limits";
+  kind: "text" | "email" | "secret" | "int" | "float" | "choice";
+  choices: string[];
+  minimum: number | null;
+  maximum: number | null;
+  source: "admin" | "env" | "default" | "unset";
+  is_set: boolean;
+  updated_at: string | null;
+  value?: string | number | null;
+}
+
+export interface ConfigFileInfo {
+  name: string;
+  bytes: number;
+  modified_at: string;
+  writable: boolean;
+}
+
+export interface ConfigFileView {
+  name: string;
+  text: string;
+  sha256: string;
+  history: { id: string; saved_at: string }[];
+}
+
+export interface AuditEntry {
+  id: string;
+  created_at: string | null;
+  actor_email: string | null;
+  action: string;
+  target_type: string | null;
+  target_id: string | null;
+  details: Record<string, unknown> | null;
+  ip: string | null;
 }

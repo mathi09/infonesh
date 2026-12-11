@@ -42,6 +42,7 @@ from app.models.orm import (
     ProfileChange,
     ReviewRun,
     RunTarget,
+    User,
     utcnow,
 )
 from app.models.profile import JournalProfile, Provenance
@@ -134,20 +135,45 @@ def notify_recent_reviewers(
             .where(JournalProfileVersion.profile_id == rec.id, ReviewRun.created_at >= since)
         )
     )
+    fields = [c["field"] for c in change.changes][:20]
     for uid in users:
         db.add(
             Notification(
                 user_id=uid,
                 kind="profile_changed",
-                params={
-                    "profile_id": rec.id,
-                    "journal_name": rec.journal_name,
-                    "change_id": change.id,
-                    "fields": [c["field"] for c in change.changes][:20],
-                },
+                params={"profile_id": rec.id, "journal_name": rec.journal_name, "change_id": change.id, "fields": fields},
             )
         )
+    _email_change_notice(db, rec, users, fields, settings)
     return len(users)
+
+
+def _email_change_notice(
+    db: Session, rec: JournalProfileRecord, user_ids: set[str], fields: list[str], settings: Settings
+) -> None:
+    """Also email the notice to users who keep email notices on (Settings page). Failures never stop the job."""
+    from app.core import mailer
+    from app.core.i18n import has_key, t
+
+    url = f"{settings.public_base_url.rstrip('/')}/profiles/{rec.id}"
+    for uid in user_ids:
+        user = db.get(User, uid)
+        if user is None or not user.is_active or not user.email_notifications or user.password_hash is None:
+            continue
+        lang = user.locale
+        names = [t(f"profile_fields.{f}", lang) if has_key(f"profile_fields.{f}", lang) else f for f in fields]
+        try:
+            mailer.send(
+                user.email,
+                "profile_changed",
+                lang,
+                settings,
+                journal=rec.journal_name,
+                fields=", ".join(names) or "-",
+                url=url,
+            )
+        except Exception as exc:  # noqa: BLE001
+            log.warning("change notice email not sent: %s", type(exc).__name__)
 
 
 class JobLog:
