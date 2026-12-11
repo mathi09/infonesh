@@ -1,0 +1,75 @@
+{
+ "id": "https://openalex.org/S70698675",
+ "issn_l": "0166-4972",
+ "issn": [
+  "0166-4972",
+  "1879-2383"
+ ],
+ "display_name": "Technovation",
+ "host_organization": "https://openalex.org/P4310320990",
+ "host_organization_name": "Elsevier BV",
+ "works_count": 4056,
+ "oa_works_count": 952,
+ "cited_by_count": 296803,
+ "is_oa": false,
+ "is_in_doaj": false,
+ "is_in_doaj_since_year": null,
+ "is_high_oa_rate": false,
+ "is_high_oa_rate_since_year": null,
+ "is_in_scielo": false,
+ "is_ojs": false,
+ "is_preprint_repository": false,
+ "is_core": true,
+ "is_suspected_hijacked": false,
+ "listed_in": [
+  "abdc-a",
+  "anvur-class-a",
+  "anvur-scientific",
+  "cwts-core",
+  "fnege-2",
+  "jufo-3",
+  "norway-2",
+  "poland-140",
+  "russia-white-list-1",
+  "vabb-shw"
+ ],
+ "oa_flip_year": null,
+ "first_publication_year": 1981,
+ "last_publication_year": 2026,
+ "ids": {
+  "openalex": "https://openalex.org/S70698675",
+  "issn_l": "0166-4972",
+  "issn": [
+   "0166-4972",
+   "1879-2383"
+  ],
+  "mag": "70698675",
+  "wikidata": "https://www.wikidata.org/entity/Q15752053"
+ },
+ "homepage_url": "https://www.journals.elsevier.com/technovation",
+ "apc_prices": [
+  {
+   "price": 3890,
+   "currency": "USD"
+  },
+  {
+   "price": 3640,
+   "currency": "EUR"
+  },
+  {
+   "price": 3110,
+   "currency": "GBP"
+  },
+  {
+   "price": 482480,
+   "currency": "JPY"
+  }
+ ],
+ "apc_usd": 3890,
+ "country_code": "GB",
+ "societies": [],
+ "alternate_titles": [],
+ "type": "journal",
+ "updated_date": "2026-12-10T14:59:42",
+ "created_date": "2016-06-24T00:00:00"
+}

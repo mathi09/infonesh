@@ -1,0 +1,25 @@
+{
+ "status": "ok",
+ "message-type": "journal",
+ "message-version": "1.0.0",
+ "message": {
+  "last-status-check-time": 1791246503679,
+  "publisher": "Emerald (MCB UP)",
+  "title": "Journal of Small Business and Enterprise Development",
+  "subjects": [],
+  "ISSN": [
+   "1462-6004",
+   "1758-7840"
+  ],
+  "issn-type": [
+   {
+    "type": "print",
+    "value": "1462-6004"
+   },
+   {
+    "type": null,
+    "value": "1758-7840"
+   }
+  ]
+ }
+}

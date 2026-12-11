@@ -1,0 +1,55 @@
+{
+ "status": "ok",
+ "message-type": "journal-list",
+ "message-version": "1.0.0",
+ "message": {
+  "items-per-page": 2,
+  "query": {
+   "start-index": 0,
+   "search-terms": "technology management"
+  },
+  "total-results": 220,
+  "items": [
+   {
+    "last-status-check-time": 1791253530719,
+    "publisher": "Chungbuk National University National Technology Management Research Institute",
+    "title": "Technology Management",
+    "subjects": [],
+    "ISSN": [
+     "2384-3772",
+     "2635-7623"
+    ],
+    "issn-type": [
+     {
+      "type": "print",
+      "value": "2384-3772"
+     },
+     {
+      "type": "electronic",
+      "value": "2635-7623"
+     }
+    ]
+   },
+   {
+    "last-status-check-time": 1791249088907,
+    "publisher": "Informa UK (Taylor & Francis)",
+    "title": "Research-Technology Management",
+    "subjects": [],
+    "ISSN": [
+     "0895-6308",
+     "1930-0166"
+    ],
+    "issn-type": [
+     {
+      "type": "print",
+      "value": "0895-6308"
+     },
+     {
+      "type": "electronic",
+      "value": "1930-0166"
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,164 @@
+# Publisher adapters (Section 6.3, step 2). Each adapter goes from a journal's identity to its guideline pages.
+#
+# Placeholders in page URLs: {code} (journal code found by the patterns below), {CODE} (upper case),
+# {issn}, {origin} (scheme and host of the homepage), {ojs_base} (OJS journal base URL).
+# `access_note` records what happened when the pattern was checked on the live site (10 December 2026).
+# Run `python -m app.cli check-adapters` to test every example journal again. Publishers change their sites:
+# ⚠ VERIFY each pattern again before relying on it.
+
+publishers:
+  springer_nature:
+    name: Springer Nature (Springer, SpringerOpen, BMC)
+    publisher_words: [springer, biomed central, bmc, nature portfolio, springeropen]
+    hosts: [link.springer.com, www.springer.com, springer.com, springeropen.com, biomedcentral.com]
+    code_patterns:
+      - 'link\.springer\.com/journal/(?P<code>\d+)'
+      - 'springer\.com/.*?journal/(?P<code>\d+)'
+    # SpringerOpen and BMC homepages redirect their /about page to link.springer.com/journal/<id>/...
+    resolve_by_fetching: ['{origin}/about', '{homepage}']
+    pages:
+      author_guidelines: 'https://link.springer.com/journal/{code}/submission-guidelines'
+      aims_scope: 'https://link.springer.com/journal/{code}/aims-and-scope'
+    example:
+      journal: Small Business Economics
+      issn: 0921-898X
+      homepage: 'http://www.springer.com/business+%26+management/business+for+professionals/journal/11187'
+      expected_url: 'https://link.springer.com/journal/11187/submission-guidelines'
+      expected_text: 'Submission guidelines'
+    access_note: 'Pages load normally (HTTP 200).'
+
+  mdpi:
+    name: MDPI
+    publisher_words: [mdpi, multidisciplinary digital publishing institute]
+    hosts: [www.mdpi.com, mdpi.com]
+    code_patterns: ['mdpi\.com/journal/(?P<code>[a-z0-9-]+)']
+    pages:
+      author_guidelines: 'https://www.mdpi.com/journal/{code}/instructions'
+      aims_scope: 'https://www.mdpi.com/journal/{code}/about'
+    example:
+      journal: Sustainability
+      issn: 2071-1050
+      homepage: 'http://www.mdpi.com/journal/sustainability'
+      expected_url: 'https://www.mdpi.com/journal/sustainability/instructions'
+      expected_text: 'Instructions for Authors'
+    access_note: 'Pages load normally (HTTP 200).'
+
+  ojs:
+    name: Open Journal Systems (many Malaysian university journals)
+    ojs: true
+    pages:
+      author_guidelines: '{ojs_base}/about/submissions'
+      aims_scope: '{ojs_base}/about'
+    example:
+      journal: Malaysian Journal of Library & Information Science
+      issn: 1394-6234
+      homepage: 'https://mjlis.um.edu.my/index.php/MJLIS'
+      expected_url: 'https://mjlis.um.edu.my/index.php/MJLIS/about/submissions'
+      expected_text: 'Author Guidelines'
+    access_note: 'MJLIS loads normally. The UUM and UKM e-journal servers did not answer in time on the day of the check.'
+
+  elsevier:
+    name: Elsevier
+    publisher_words: [elsevier, cell press]
+    hosts: [journals.elsevier.com, www.elsevier.com, www.sciencedirect.com]
+    code_patterns:
+      - 'journals\.elsevier\.com/(?P<code>[a-z0-9-]+)'
+      - 'sciencedirect\.com/journal/(?P<code>[a-z0-9-]+)'
+    code_from_title: slug
+    pages:
+      author_guidelines: 'https://www.sciencedirect.com/journal/{code}/publish/guide-for-authors'
+      aims_scope: 'https://www.sciencedirect.com/journal/{code}/about/aims-and-scope'
+    example:
+      journal: Technovation
+      issn: 0166-4972
+      homepage: 'https://www.journals.elsevier.com/technovation'
+      expected_url: 'https://www.sciencedirect.com/journal/technovation/publish/guide-for-authors'
+      expected_text: 'Guide for authors'
+    access_note: 'sciencedirect.com answers automated requests with a bot challenge (HTTP 403). The journal goes to the manual route.'
+
+  emerald:
+    name: Emerald
+    publisher_words: [emerald]
+    hosts: [www.emerald.com, emerald.com, www.emeraldgrouppublishing.com, www.emeraldinsight.com]
+    code_patterns:
+      - 'emerald\.com/(?P<code>[a-z]{2,8})/?$'
+      - 'emeraldgrouppublishing\.com/journal/(?P<code>[a-z]+)'
+    # ⚠ VERIFY: the current Emerald author-guidelines address could not be seen (every page answered 403).
+    pages:
+      author_guidelines: 'https://www.emeraldgrouppublishing.com/journal/{code}#author-guidelines'
+      aims_scope: 'https://www.emeraldgrouppublishing.com/journal/{code}#aims-and-scope'
+    issn_pages:
+      homepage: 'https://www.emerald.com/insight/publication/issn/{issn}'
+    example:
+      journal: Journal of Small Business and Enterprise Development
+      issn: 1462-6004
+      homepage: 'https://www.emeraldgrouppublishing.com/journal/jsbed'
+      expected_url: 'https://www.emeraldgrouppublishing.com/journal/jsbed#author-guidelines'
+      expected_text: 'Author guidelines'
+    access_note: 'emerald.com and emeraldgrouppublishing.com answer with a bot challenge (HTTP 403). Manual route.'
+
+  taylor_francis:
+    name: Taylor & Francis
+    publisher_words: [taylor & francis, taylor and francis, informa, routledge]
+    hosts: [www.tandfonline.com, tandfonline.com]
+    code_patterns: ['tandfonline\.com/(?:toc|loi|journals|action/journalInformation\?.*journalCode=)/?(?P<code>[a-z]{3,6}\d{2})']
+    pages:
+      author_guidelines: 'https://www.tandfonline.com/action/authorSubmission?show=instructions&journalCode={code}'
+      aims_scope: 'https://www.tandfonline.com/action/journalInformation?show=aimsScope&journalCode={code}'
+    example:
+      journal: Technology Analysis & Strategic Management
+      issn: 0953-7325
+      homepage: 'https://www.tandfonline.com/toc/ctas20/current'
+      expected_url: 'https://www.tandfonline.com/action/authorSubmission?show=instructions&journalCode=ctas20'
+      expected_text: 'Instructions for authors'
+    access_note: 'robots.txt disallows the instructions page, and the aims page answers with a bot challenge (HTTP 403). Manual route.'
+
+  wiley:
+    name: Wiley
+    publisher_words: [wiley, blackwell]
+    hosts: [onlinelibrary.wiley.com]
+    code_patterns: ['onlinelibrary\.wiley\.com/(?:journal|page/journal)/(?P<code>\d+)']
+    pages:
+      author_guidelines: 'https://onlinelibrary.wiley.com/page/journal/{code}/homepage/forauthors.html'
+      aims_scope: 'https://onlinelibrary.wiley.com/page/journal/{code}/homepage/productinformation.html'
+    example:
+      journal: Strategic Management Journal
+      issn: 0143-2095
+      homepage: 'https://onlinelibrary.wiley.com/journal/10970266'
+      expected_url: 'https://onlinelibrary.wiley.com/page/journal/10970266/homepage/forauthors.html'
+      expected_text: 'Author Guidelines'
+    access_note: 'onlinelibrary.wiley.com answers with a bot challenge (HTTP 403). Manual route.'
+
+  sage:
+    name: SAGE
+    publisher_words: [sage]
+    hosts: [journals.sagepub.com, sagepub.com]
+    code_patterns:
+      - 'journals\.sagepub\.com/(?:home|author-instructions|aims-scope)/(?P<code>[a-zA-Z]+)'
+      - '//(?P<code>[a-z]+)\.sagepub\.com'
+    pages:
+      author_guidelines: 'https://journals.sagepub.com/author-instructions/{CODE}'
+      aims_scope: 'https://journals.sagepub.com/aims-scope/{CODE}'
+    example:
+      journal: International Small Business Journal
+      issn: 0266-2426
+      homepage: 'http://isb.sagepub.com/'
+      expected_url: 'https://journals.sagepub.com/author-instructions/ISB'
+      expected_text: 'Submission Guidelines'
+    access_note: 'journals.sagepub.com answers with a bot challenge (HTTP 403). Manual route.'
+
+  ieee:
+    name: IEEE
+    publisher_words: [ieee, institute of electrical and electronics engineers]
+    hosts: [ieeexplore.ieee.org]
+    code_patterns: ['punumber=(?P<code>\d+)']
+    js_required: true
+    pages:
+      aims_scope: 'https://ieeexplore.ieee.org/xpl/aboutJournal.jsp?punumber={code}'
+    example:
+      journal: IEEE Transactions on Engineering Management
+      issn: 0018-9391
+      homepage: 'http://ieeexplore.ieee.org/xpl/RecentIssue.jsp?punumber=17'
+      expected_url: 'https://ieeexplore.ieee.org/xpl/aboutJournal.jsp?punumber=17'
+      expected_text: 'IEEE Transactions on Engineering Management'
+    access_note: 'Loads (HTTP 200) but the content is drawn by JavaScript, so the headless browser is needed. Author instructions for IEEE journals are usually on the society site, which the crawler looks for.'

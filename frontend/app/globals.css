@@ -1,0 +1,40 @@
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif;
+  --color-ink: #1f2933;
+  --color-accent: #0f5c6e;
+  --color-accent-soft: #e3f1f4;
+}
+
+body {
+  @apply bg-stone-50 text-ink antialiased;
+}
+
+h1, h2, h3 {
+  @apply font-serif;
+}
+
+.card {
+  @apply rounded-lg border border-stone-200 bg-white p-5 shadow-sm;
+}
+
+.btn {
+  @apply inline-flex items-center gap-2 rounded-md bg-accent px-4 py-2 text-sm font-medium text-white hover:bg-[#0b4756] disabled:cursor-not-allowed disabled:opacity-50;
+}
+
+.btn-quiet {
+  @apply inline-flex items-center gap-2 rounded-md border border-stone-300 bg-white px-3 py-1.5 text-sm text-ink hover:bg-stone-100 disabled:opacity-50;
+}
+
+.input {
+  @apply w-full rounded-md border border-stone-300 bg-white px-3 py-2 text-sm focus:border-accent focus:outline-none focus:ring-2 focus:ring-accent/20;
+}
+
+.label {
+  @apply mb-1 block text-sm font-medium text-stone-700;
+}
+
+.chip {
+  @apply inline-flex items-center rounded-full px-2 py-0.5 text-xs font-medium;
+}

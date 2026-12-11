@@ -1,0 +1,56 @@
+"""Retention: delete manuscript content after the retention period, or immediately on "Delete now".
+
+Kept after deletion (metadata only): run dates, scores, rule codes, severities, word counts.
+Removed: the file, the parsed text, quotes and parameters inside issues, author names, statistics.
+"""
+
+from __future__ import annotations
+
+from sqlalchemy import select, update
+from sqlalchemy.orm import Session
+
+from app.core import storage
+from app.core.logging import get_logger
+from app.models.db import new_session
+from app.models.orm import IssueRecord, ManuscriptParse, ManuscriptRecord, ReviewRun, RunTarget, utcnow
+
+log = get_logger(__name__)
+
+
+def purge_manuscript(db: Session, rec: ManuscriptRecord) -> None:
+    """Remove all content derived from one manuscript."""
+    storage.delete(rec.storage_key)
+    rec.storage_key = None
+    rec.deleted_at = rec.deleted_at or utcnow()
+    rec.section_overrides = None
+    parse = db.get(ManuscriptParse, rec.id)
+    if parse is not None:
+        db.delete(parse)
+    run_ids = list(db.scalars(select(ReviewRun.id).where(ReviewRun.manuscript_id == rec.id)))
+    if run_ids:
+        db.execute(
+            update(IssueRecord).where(IssueRecord.run_id.in_(run_ids)).values(quote=None, params=None, ignore_reason=None)
+        )
+        db.execute(
+            update(RunTarget).where(RunTarget.run_id.in_(run_ids)).values(reference_stats=None, structure_summary=None)
+        )
+        db.execute(update(ReviewRun).where(ReviewRun.id.in_(run_ids)).values(author_names=None, content_purged=True))
+    db.commit()
+
+
+def purge_expired() -> int:
+    """Purge every manuscript whose retention period has ended. Returns how many were purged."""
+    db = new_session()
+    try:
+        now = utcnow()
+        expired = list(
+            db.scalars(
+                select(ManuscriptRecord).where(ManuscriptRecord.deleted_at.is_(None), ManuscriptRecord.expires_at < now)
+            )
+        )
+        for rec in expired:
+            purge_manuscript(db, rec)
+        log.info("retention purge: %d manuscripts", len(expired))
+        return len(expired)
+    finally:
+        db.close()

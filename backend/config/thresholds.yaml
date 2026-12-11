@@ -1,0 +1,35 @@
+# Editable thresholds for the rule checks. Values marked "default" are the build defaults, not journal rules.
+structure:
+  low_confidence: 0.6            # below this, A1 asks the user to check the detected sections
+acronyms:
+  allow_redefinition_after_abstract: true   # defining once in the abstract and once in the body is accepted
+  ignore_patterns: ['^H\d+[a-z]?$', '^RQ\d+$', '^P\d+[a-z]?$', '^[A-Z]\d+[a-z]?$', '^[IVXLC]+$']
+style:
+  em_dash_per_1000_words: 2.0    # default; more than this is reported as heavy em dash use
+  max_issues_per_phrase: 5
+spelling:
+  uk_accepts_ize: false
+  bm_italic_check_enabled: true
+duplication:
+  min_sentence_words: 8
+  similarity: 95
+  prior_shingle_size: 8
+  prior_min_sentence_words: 12
+  prior_overlap_ratio: 0.5
+  prior_max_issues_per_paper: 10
+reference_stats:
+  recent_windows: [5, 10]        # N calendar years up to and including the current year
+  issue_thresholds:              # null = statistics only (agreed default). Example: min_pct_last_5_years: 30
+    min_pct_last_5_years: null
+    min_pct_last_10_years: null
+    min_total: null
+    max_self_citation_pct: null
+references:
+  citation_order_styles: [vancouver, ieee, ama, nature, numeric]   # numbered in order of first citation
+blind_review:
+  generic_metadata_values: [author, anonymous, user, admin, administrator, windows user, microsoft office user,
+                            python-docx, unknown, owner]
+fuzzy:
+  author_spelling_threshold: 80
+citations:
+  et_al_threshold_apa: 3

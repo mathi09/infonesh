@@ -1,0 +1,156 @@
+{
+ "meta": {
+  "count": 3,
+  "db_response_time_ms": 6,
+  "page": 1,
+  "per_page": 2,
+  "groups_count": null,
+  "x_query": {
+   "oql": "get sources where text has technovation",
+   "x_new_oql": "get sources where text has technovation",
+   "oqo": {
+    "get_rows": "sources",
+    "filter_rows": [
+     {
+      "column_id": "text.search",
+      "value": "technovation",
+      "operator": "has"
+     }
+    ]
+   },
+   "url": "/sources?filter=text.search:technovation&per_page=2",
+   "order": "best matches first",
+   "order_default": true
+  },
+  "cost_usd": 0.001
+ },
+ "results": [
+  {
+   "id": "https://openalex.org/S70698675",
+   "issn_l": "0166-4972",
+   "issn": [
+    "0166-4972",
+    "1879-2383"
+   ],
+   "display_name": "Technovation",
+   "host_organization": "https://openalex.org/P4310320990",
+   "host_organization_name": "Elsevier BV",
+   "relevance_score": 41334.3,
+   "works_count": 4056,
+   "oa_works_count": 952,
+   "cited_by_count": 296803,
+   "is_oa": false,
+   "is_in_doaj": false,
+   "is_in_doaj_since_year": null,
+   "is_high_oa_rate": false,
+   "is_high_oa_rate_since_year": null,
+   "is_in_scielo": false,
+   "is_ojs": false,
+   "is_preprint_repository": false,
+   "is_core": true,
+   "is_suspected_hijacked": false,
+   "listed_in": [
+    "abdc-a",
+    "anvur-class-a",
+    "anvur-scientific",
+    "cwts-core",
+    "fnege-2",
+    "jufo-3",
+    "norway-2",
+    "poland-140",
+    "russia-white-list-1",
+    "vabb-shw"
+   ],
+   "oa_flip_year": null,
+   "first_publication_year": 1981,
+   "last_publication_year": 2026,
+   "ids": {
+    "openalex": "https://openalex.org/S70698675",
+    "issn_l": "0166-4972",
+    "issn": [
+     "0166-4972",
+     "1879-2383"
+    ],
+    "mag": "70698675",
+    "wikidata": "https://www.wikidata.org/entity/Q15752053"
+   },
+   "homepage_url": "https://www.journals.elsevier.com/technovation",
+   "apc_prices": [
+    {
+     "price": 3890,
+     "currency": "USD"
+    },
+    {
+     "price": 3640,
+     "currency": "EUR"
+    },
+    {
+     "price": 3110,
+     "currency": "GBP"
+    },
+    {
+     "price": 482480,
+     "currency": "JPY"
+    }
+   ],
+   "apc_usd": 3890,
+   "country_code": "GB",
+   "societies": [],
+   "alternate_titles": [],
+   "type": "journal",
+   "updated_date": "2026-12-10T14:59:42",
+   "created_date": "2016-06-24T00:00:00"
+  },
+  {
+   "id": "https://openalex.org/S4210191970",
+   "issn_l": "2582-1040",
+   "issn": [
+    "2582-1040"
+   ],
+   "display_name": "International Research Journal of Multidisciplinary Technovation",
+   "host_organization": "https://openalex.org/P4404683319",
+   "host_organization_name": "Asian Research Association",
+   "relevance_score": 2331.457,
+   "works_count": 618,
+   "oa_works_count": 618,
+   "cited_by_count": 2243,
+   "is_oa": true,
+   "is_in_doaj": false,
+   "is_in_doaj_since_year": null,
+   "is_high_oa_rate": true,
+   "is_high_oa_rate_since_year": null,
+   "is_in_scielo": false,
+   "is_ojs": true,
+   "is_preprint_repository": false,
+   "is_core": true,
+   "is_suspected_hijacked": false,
+   "listed_in": [
+    "cwts-core"
+   ],
+   "oa_flip_year": null,
+   "first_publication_year": 2019,
+   "last_publication_year": 2026,
+   "ids": {
+    "openalex": "https://openalex.org/S4210191970",
+    "issn_l": "2582-1040",
+    "issn": [
+     "2582-1040"
+    ],
+    "mag": "4210191970",
+    "wikidata": "http://www.wikidata.org/entity/Q96708050"
+   },
+   "homepage_url": "https://journals.asianresassoc.org/index.php/irjmt",
+   "apc_prices": [],
+   "apc_usd": null,
+   "country_code": "IN",
+   "societies": [],
+   "alternate_titles": [
+    "IRJMT"
+   ],
+   "type": "journal",
+   "updated_date": "2026-12-10T14:59:42",
+   "created_date": "2019-05-03T00:00:00"
+  }
+ ],
+ "group_by": []
+}

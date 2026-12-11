@@ -1,0 +1,20 @@
+{
+  "journal_name": "Jurnal Ujian Pengurusan Teknologi (jurnal rekaan untuk ujian)",
+  "publisher": "Penerbit Ujian Rekaan",
+  "peer_review_type": "double-blind",
+  "article_types_accepted": ["Artikel penyelidikan"],
+  "word_limit": {"min": null, "max": 7000, "counts_references": true, "counts_tables": true, "counts_abstract": true,
+                 "counts_appendices": true, "counts_captions": true, "counts_footnotes": true, "counts_declarations": true},
+  "title": {"max_words": 25, "max_characters": null},
+  "abstract": {"max_words": 250, "structured": false, "required_headings": []},
+  "keywords": {"min": 3, "max": 5},
+  "highlights": {"required": false},
+  "graphical_abstract_required": false,
+  "required_sections": [],
+  "required_declarations": ["Pembiayaan", "Konflik kepentingan", "Kelulusan etika", "Persetujuan termaklum"],
+  "reference_style": "APA 7",
+  "citation_type": "author-date",
+  "spelling": "any",
+  "last_verified_date": "2026-01-15",
+  "verified_by": "Test fixture (fictional journal, not a real journal's requirements)"
+}

@@ -1,0 +1,73 @@
+{
+ "id": "https://openalex.org/S41869786",
+ "issn_l": "0921-898X",
+ "issn": [
+  "0921-898X",
+  "1573-0913"
+ ],
+ "display_name": "Small Business Economics",
+ "host_organization": "https://openalex.org/P4310319900",
+ "host_organization_name": "Springer Science+Business Media",
+ "works_count": 3162,
+ "oa_works_count": 1493,
+ "cited_by_count": 365304,
+ "is_oa": false,
+ "is_in_doaj": false,
+ "is_in_doaj_since_year": null,
+ "is_high_oa_rate": false,
+ "is_high_oa_rate_since_year": null,
+ "is_in_scielo": false,
+ "is_ojs": false,
+ "is_preprint_repository": false,
+ "is_core": true,
+ "is_suspected_hijacked": false,
+ "listed_in": [
+  "abdc-a",
+  "anvur-class-a",
+  "anvur-scientific",
+  "cwts-core",
+  "erih-plus",
+  "fnege-2",
+  "jufo-2",
+  "ki-jl-1",
+  "norway-1",
+  "poland-140",
+  "russia-white-list-1",
+  "vabb-shw"
+ ],
+ "oa_flip_year": null,
+ "first_publication_year": 1989,
+ "last_publication_year": 2026,
+ "ids": {
+  "openalex": "https://openalex.org/S41869786",
+  "issn_l": "0921-898X",
+  "issn": [
+   "0921-898X",
+   "1573-0913"
+  ],
+  "mag": "41869786",
+  "wikidata": "https://www.wikidata.org/entity/Q7542688"
+ },
+ "homepage_url": "http://www.springer.com/business+%26+management/business+for+professionals/journal/11187",
+ "apc_prices": [
+  {
+   "price": 3190,
+   "currency": "USD"
+  },
+  {
+   "price": 2590,
+   "currency": "EUR"
+  },
+  {
+   "price": 2290,
+   "currency": "GBP"
+  }
+ ],
+ "apc_usd": 3190,
+ "country_code": "NL",
+ "societies": [],
+ "alternate_titles": [],
+ "type": "journal",
+ "updated_date": "2026-12-10T14:59:42",
+ "created_date": "2016-06-24T00:00:00"
+}

@@ -1,0 +1,302 @@
+"""SQLAlchemy tables.
+
+Columns holding manuscript content (file names, parsed text, quotes, message parameters)
+are encrypted. Columns the Master Admin may see (Phase 6) hold metadata only.
+"""
+
+from __future__ import annotations
+
+import uuid
+from datetime import UTC, date, datetime
+from typing import Any
+
+from sqlalchemy import JSON, Boolean, Date, DateTime, Float, ForeignKey, Integer, String, Text
+from sqlalchemy.orm import Mapped, mapped_column, relationship
+
+from app.models.db import Base, EncryptedJSON, EncryptedText
+
+
+def _uuid() -> str:
+    return uuid.uuid4().hex
+
+
+def utcnow() -> datetime:
+    """Timezone-aware current time."""
+    return datetime.now(UTC)
+
+
+class User(Base):
+    __tablename__ = "users"
+    id: Mapped[str] = mapped_column(String(32), primary_key=True, default=_uuid)
+    email: Mapped[str] = mapped_column(String(320), unique=True)
+    role: Mapped[str] = mapped_column(String(20), default="user")  # user | master_admin
+    created_at: Mapped[datetime] = mapped_column(DateTime(timezone=True), default=utcnow)
+
+
+class ManuscriptRecord(Base):
+    __tablename__ = "manuscripts"
+    id: Mapped[str] = mapped_column(String(32), primary_key=True, default=_uuid)
+    owner_id: Mapped[str] = mapped_column(ForeignKey("users.id"), index=True)
+    version_group_id: Mapped[str] = mapped_column(String(32), index=True)
+    version_no: Mapped[int] = mapped_column(Integer, default=1)
+    storage_key: Mapped[str | None] = mapped_column(String(200))
+    sha256: Mapped[str] = mapped_column(String(64))
+    size_bytes: Mapped[int] = mapped_column(Integer)
+    filename: Mapped[str] = mapped_column(EncryptedText)
+    word_count: Mapped[int] = mapped_column(Integer, default=0)
+    language: Mapped[str] = mapped_column(String(8), default="en")
+    uploaded_at: Mapped[datetime] = mapped_column(DateTime(timezone=True), default=utcnow)
+    expires_at: Mapped[datetime] = mapped_column(DateTime(timezone=True))
+    deleted_at: Mapped[datetime | None] = mapped_column(DateTime(timezone=True))
+    section_overrides: Mapped[Any] = mapped_column(EncryptedJSON, nullable=True)
+
+
+class ManuscriptParse(Base):
+    __tablename__ = "manuscript_parses"
+    manuscript_id: Mapped[str] = mapped_column(ForeignKey("manuscripts.id", ondelete="CASCADE"), primary_key=True)
+    parser_version: Mapped[str] = mapped_column(String(20))
+    data: Mapped[Any] = mapped_column(EncryptedJSON)
+    created_at: Mapped[datetime] = mapped_column(DateTime(timezone=True), default=utcnow)
+
+
+class PriorPaper(Base):
+    """One of the user's earlier papers, kept until the user deletes it (A14 overlap)."""
+
+    __tablename__ = "prior_papers"
+    id: Mapped[str] = mapped_column(String(32), primary_key=True, default=_uuid)
+    owner_id: Mapped[str] = mapped_column(ForeignKey("users.id"), index=True)
+    label: Mapped[str] = mapped_column(EncryptedText)
+    sentences: Mapped[Any] = mapped_column(EncryptedJSON)
+    word_count: Mapped[int] = mapped_column(Integer, default=0)
+    uploaded_at: Mapped[datetime] = mapped_column(DateTime(timezone=True), default=utcnow)
+
+
+class JournalProfileRecord(Base):
+    __tablename__ = "journal_profiles"
+    id: Mapped[str] = mapped_column(String(32), primary_key=True, default=_uuid)
+    owner_id: Mapped[str] = mapped_column(ForeignKey("users.id"), index=True)
+    visibility: Mapped[str] = mapped_column(String(10), default="private")  # private | shared
+    journal_name: Mapped[str] = mapped_column(String(500))
+    publisher: Mapped[str | None] = mapped_column(String(300))
+    issn_print: Mapped[str | None] = mapped_column(String(20))
+    issn_online: Mapped[str | None] = mapped_column(String(20))
+    current_version_id: Mapped[str | None] = mapped_column(String(32))
+    last_verified_date: Mapped[date | None] = mapped_column(Date)
+    created_at: Mapped[datetime] = mapped_column(DateTime(timezone=True), default=utcnow)
+    updated_at: Mapped[datetime] = mapped_column(DateTime(timezone=True), default=utcnow)
+    deleted_at: Mapped[datetime | None] = mapped_column(DateTime(timezone=True))
+    # Journal connector (Phase 2)
+    openalex_id: Mapped[str | None] = mapped_column(String(40))
+    homepage_url: Mapped[str | None] = mapped_column(Text)
+    connector_status: Mapped[str] = mapped_column(
+        String(30), default="manual"
+    )  # pending|manual|connected|partial|not_accessible|pasted|template
+    last_fetched_at: Mapped[datetime | None] = mapped_column(DateTime(timezone=True))
+    guidelines_hash: Mapped[str | None] = mapped_column(String(64))
+    versions: Mapped[list[JournalProfileVersion]] = relationship(back_populates="profile")
+
+
+class JournalProfileVersion(Base):
+    __tablename__ = "journal_profile_versions"
+    id: Mapped[str] = mapped_column(String(32), primary_key=True, default=_uuid)
+    profile_id: Mapped[str] = mapped_column(ForeignKey("journal_profiles.id"), index=True)
+    version_no: Mapped[int] = mapped_column(Integer)
+    data: Mapped[Any] = mapped_column(JSON)
+    created_by: Mapped[str] = mapped_column(String(32))
+    created_at: Mapped[datetime] = mapped_column(DateTime(timezone=True), default=utcnow)
+    change_note: Mapped[str | None] = mapped_column(Text)
+    profile: Mapped[JournalProfileRecord] = relationship(back_populates="versions")
+
+
+class ReviewRun(Base):
+    __tablename__ = "review_runs"
+    id: Mapped[str] = mapped_column(String(32), primary_key=True, default=_uuid)
+    owner_id: Mapped[str] = mapped_column(ForeignKey("users.id"), index=True)
+    manuscript_id: Mapped[str] = mapped_column(ForeignKey("manuscripts.id"), index=True)
+    article_type: Mapped[str] = mapped_column(String(30))
+    report_language: Mapped[str] = mapped_column(String(8))
+    manuscript_language: Mapped[str] = mapped_column(String(8))
+    author_names: Mapped[Any] = mapped_column(EncryptedJSON, nullable=True)
+    status: Mapped[str] = mapped_column(String(20), default="queued")  # queued|running|done|failed
+    config_hash: Mapped[str | None] = mapped_column(String(32))
+    error_key: Mapped[str | None] = mapped_column(String(100))
+    created_at: Mapped[datetime] = mapped_column(DateTime(timezone=True), default=utcnow)
+    started_at: Mapped[datetime | None] = mapped_column(DateTime(timezone=True))
+    finished_at: Mapped[datetime | None] = mapped_column(DateTime(timezone=True))
+    content_purged: Mapped[bool] = mapped_column(Boolean, default=False)
+
+
+class RunTarget(Base):
+    __tablename__ = "run_targets"
+    id: Mapped[str] = mapped_column(String(32), primary_key=True, default=_uuid)
+    run_id: Mapped[str] = mapped_column(ForeignKey("review_runs.id"), index=True)
+    profile_version_id: Mapped[str] = mapped_column(ForeignKey("journal_profile_versions.id"))
+    position: Mapped[int] = mapped_column(Integer, default=0)
+    overall_score: Mapped[float | None] = mapped_column(Float)
+    category_scores: Mapped[Any] = mapped_column(JSON, nullable=True)
+    compliance: Mapped[Any] = mapped_column(JSON, nullable=True)
+    reference_stats: Mapped[Any] = mapped_column(EncryptedJSON, nullable=True)
+    structure_summary: Mapped[Any] = mapped_column(EncryptedJSON, nullable=True)
+
+
+class ModuleProgress(Base):
+    __tablename__ = "module_progress"
+    run_id: Mapped[str] = mapped_column(ForeignKey("review_runs.id"), primary_key=True)
+    module_code: Mapped[str] = mapped_column(String(10), primary_key=True)
+    status: Mapped[str] = mapped_column(String(20), default="queued")  # queued|running|done|failed|not_available
+    started_at: Mapped[datetime | None] = mapped_column(DateTime(timezone=True))
+    finished_at: Mapped[datetime | None] = mapped_column(DateTime(timezone=True))
+    error_key: Mapped[str | None] = mapped_column(String(100))
+    issue_count: Mapped[int] = mapped_column(Integer, default=0)
+
+
+class IssueRecord(Base):
+    __tablename__ = "issues"
+    id: Mapped[str] = mapped_column(String(32), primary_key=True)
+    run_id: Mapped[str] = mapped_column(ForeignKey("review_runs.id"), index=True)
+    target_id: Mapped[str | None] = mapped_column(ForeignKey("run_targets.id"), index=True)
+    module: Mapped[str] = mapped_column(String(10))
+    rule_code: Mapped[str] = mapped_column(String(80))
+    evidence_type: Mapped[str] = mapped_column(String(10))
+    severity: Mapped[str] = mapped_column(String(12))
+    certainty: Mapped[str] = mapped_column(String(12))
+    category: Mapped[str | None] = mapped_column(String(40))
+    section: Mapped[str | None] = mapped_column(String(40))
+    paragraph_index: Mapped[int | None] = mapped_column(Integer)
+    char_start: Mapped[int | None] = mapped_column(Integer)
+    char_end: Mapped[int | None] = mapped_column(Integer)
+    quote: Mapped[str | None] = mapped_column(EncryptedText)
+    message_key: Mapped[str] = mapped_column(String(120))
+    params: Mapped[Any] = mapped_column(EncryptedJSON, nullable=True)
+    status: Mapped[str] = mapped_column(String(10), default="Open")
+    ignore_reason: Mapped[str | None] = mapped_column(EncryptedText)
+    profile_field: Mapped[str | None] = mapped_column(String(80))
+    profile_provenance: Mapped[Any] = mapped_column(JSON, nullable=True)
+    prompt_version: Mapped[str | None] = mapped_column(String(40))
+    fingerprint: Mapped[str] = mapped_column(String(32), index=True)
+
+
+class UsageEvent(Base):
+    """Metadata only: what the Master Admin is allowed to see."""
+
+    __tablename__ = "usage_events"
+    id: Mapped[str] = mapped_column(String(32), primary_key=True, default=_uuid)
+    user_id: Mapped[str] = mapped_column(ForeignKey("users.id"), index=True)
+    run_id: Mapped[str | None] = mapped_column(String(32))
+    kind: Mapped[str] = mapped_column(String(40))
+    word_count: Mapped[int | None] = mapped_column(Integer)
+    ai_cost_usd: Mapped[float | None] = mapped_column(Float)
+    module: Mapped[str | None] = mapped_column(String(40))
+    model: Mapped[str | None] = mapped_column(String(80))
+    prompt_version: Mapped[str | None] = mapped_column(String(60))
+    tokens_in: Mapped[int | None] = mapped_column(Integer)
+    tokens_out: Mapped[int | None] = mapped_column(Integer)
+    created_at: Mapped[datetime] = mapped_column(DateTime(timezone=True), default=utcnow)
+
+
+class FetchedPage(Base):
+    """A public page or document fetched for a journal profile (guidelines are public, so not encrypted)."""
+
+    __tablename__ = "fetched_pages"
+    id: Mapped[str] = mapped_column(String(32), primary_key=True, default=_uuid)
+    profile_id: Mapped[str | None] = mapped_column(ForeignKey("journal_profiles.id"), index=True)
+    job_id: Mapped[str | None] = mapped_column(String(32), index=True)
+    url: Mapped[str] = mapped_column(Text)
+    final_url: Mapped[str | None] = mapped_column(Text)
+    page_type: Mapped[str] = mapped_column(String(30))  # author_guidelines|aims_scope|policy|homepage|linked_document|manual
+    found_by: Mapped[str] = mapped_column(String(40))  # doaj|adapter:<id>|crawler|manual_paste|manual_upload|browser
+    access_status: Mapped[str] = mapped_column(String(20))
+    http_status: Mapped[int | None] = mapped_column(Integer)
+    reason: Mapped[str | None] = mapped_column(String(60))
+    content_type: Mapped[str | None] = mapped_column(String(100))
+    content_hash: Mapped[str | None] = mapped_column(String(64))
+    retrieved_at: Mapped[datetime] = mapped_column(DateTime(timezone=True), default=utcnow)
+    title: Mapped[str | None] = mapped_column(Text)
+    text: Mapped[str | None] = mapped_column(Text)
+    raw_key: Mapped[str | None] = mapped_column(String(200))
+
+
+class ApiCacheEntry(Base):
+    """Cached bibliographic API responses (metadata only), so repeated searches do not query again."""
+
+    __tablename__ = "api_cache"
+    key: Mapped[str] = mapped_column(String(64), primary_key=True)
+    url: Mapped[str] = mapped_column(Text)
+    http_status: Mapped[int | None] = mapped_column(Integer)
+    body: Mapped[Any] = mapped_column(JSON, nullable=True)
+    retrieved_at: Mapped[datetime] = mapped_column(DateTime(timezone=True), default=utcnow)
+
+
+class IndexingList(Base):
+    """A list file uploaded by the Master Admin (SJR, Master Journal List, discontinued titles, ...)."""
+
+    __tablename__ = "indexing_lists"
+    id: Mapped[str] = mapped_column(String(32), primary_key=True, default=_uuid)
+    list_type: Mapped[str] = mapped_column(String(40), index=True)
+    file_name: Mapped[str] = mapped_column(String(300))
+    source_note: Mapped[str | None] = mapped_column(Text)
+    file_date: Mapped[date | None] = mapped_column(Date)
+    loaded_at: Mapped[datetime] = mapped_column(DateTime(timezone=True), default=utcnow)
+    loaded_by: Mapped[str | None] = mapped_column(String(32))
+    row_count: Mapped[int] = mapped_column(Integer, default=0)
+    active: Mapped[bool] = mapped_column(Boolean, default=True)
+
+
+class IndexingListEntry(Base):
+    __tablename__ = "indexing_list_entries"
+    id: Mapped[int] = mapped_column(Integer, primary_key=True, autoincrement=True)
+    list_id: Mapped[str] = mapped_column(ForeignKey("indexing_lists.id", ondelete="CASCADE"), index=True)
+    issn: Mapped[str] = mapped_column(String(9), index=True)
+    title: Mapped[str | None] = mapped_column(Text)
+    data: Mapped[Any] = mapped_column(JSON, nullable=True)
+
+
+class ConnectorJob(Base):
+    """Building or refreshing one journal profile from official sources."""
+
+    __tablename__ = "connector_jobs"
+    id: Mapped[str] = mapped_column(String(32), primary_key=True, default=_uuid)
+    profile_id: Mapped[str] = mapped_column(ForeignKey("journal_profiles.id"), index=True)
+    user_id: Mapped[str | None] = mapped_column(String(32))
+    kind: Mapped[str] = mapped_column(String(20), default="connect")  # connect | refresh | manual
+    status: Mapped[str] = mapped_column(String(20), default="queued")  # queued|running|done|failed
+    steps: Mapped[Any] = mapped_column(JSON, nullable=True)
+    outcome: Mapped[str | None] = mapped_column(String(30))
+    error_key: Mapped[str | None] = mapped_column(String(100))
+    manual_text: Mapped[str | None] = mapped_column(Text)
+    created_at: Mapped[datetime] = mapped_column(DateTime(timezone=True), default=utcnow)
+    finished_at: Mapped[datetime | None] = mapped_column(DateTime(timezone=True))
+
+
+class ProfileChange(Base):
+    """Requirements that changed when a journal's guidelines changed."""
+
+    __tablename__ = "profile_changes"
+    id: Mapped[str] = mapped_column(String(32), primary_key=True, default=_uuid)
+    profile_id: Mapped[str] = mapped_column(ForeignKey("journal_profiles.id"), index=True)
+    from_version_id: Mapped[str | None] = mapped_column(String(32))
+    to_version_id: Mapped[str] = mapped_column(String(32))
+    changes: Mapped[Any] = mapped_column(JSON)
+    detected_at: Mapped[datetime] = mapped_column(DateTime(timezone=True), default=utcnow)
+
+
+class Notification(Base):
+    """In-app notice (for example: a journal you reviewed against changed its guidelines)."""
+
+    __tablename__ = "notifications"
+    id: Mapped[str] = mapped_column(String(32), primary_key=True, default=_uuid)
+    user_id: Mapped[str] = mapped_column(ForeignKey("users.id"), index=True)
+    kind: Mapped[str] = mapped_column(String(40))
+    params: Mapped[Any] = mapped_column(JSON, nullable=True)
+    created_at: Mapped[datetime] = mapped_column(DateTime(timezone=True), default=utcnow)
+    read_at: Mapped[datetime | None] = mapped_column(DateTime(timezone=True))
+
+
+class RefreshReport(Base):
+    """Result of the scheduled refresh of shared profiles."""
+
+    __tablename__ = "refresh_reports"
+    id: Mapped[str] = mapped_column(String(32), primary_key=True, default=_uuid)
+    started_at: Mapped[datetime] = mapped_column(DateTime(timezone=True), default=utcnow)
+    finished_at: Mapped[datetime | None] = mapped_column(DateTime(timezone=True))
+    results: Mapped[Any] = mapped_column(JSON, nullable=True)

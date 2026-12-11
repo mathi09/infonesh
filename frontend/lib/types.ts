@@ -1,0 +1,411 @@
+/** Shapes returned by the backend (only the fields the UI uses). */
+
+export interface Option {
+  value: string;
+  label: string;
+}
+
+export interface Meta {
+  app_name: string;
+  locales: string[];
+  article_types: Option[];
+  section_kinds: Option[];
+  relabel_kinds: Option[];
+  declaration_kinds: Option[];
+  modules: { code: string; name: string; phase: number }[];
+  max_journals_per_run: number;
+  max_upload_mb: number;
+  retention_days: number;
+  config_hash: string;
+  notices: { pre_run: string; similarity: string; style: string; heuristic: string };
+}
+
+export interface Section {
+  kind: string;
+  label: string;
+  heading_par: number | null;
+  start_par: number;
+  end_par: number;
+  confidence: number;
+  detected_by: string;
+}
+
+export interface Structure {
+  title: string | null;
+  language: string;
+  language_confidence: number;
+  structure_confidence: number;
+  citation_style: string | null;
+  citations: number;
+  references: number;
+  keywords: string[];
+  word_counts: Record<string, number>;
+  sections: Section[];
+}
+
+export interface Manuscript {
+  id: string;
+  filename: string;
+  version_group_id: string;
+  version_no: number;
+  word_count: number;
+  language: string;
+  uploaded_at: string;
+  expires_at: string;
+  deleted: boolean;
+  structure?: Structure;
+  headings?: { par_index: number; text: string; kind: string }[];
+}
+
+export interface ProfileSummary {
+  id: string;
+  journal_name: string;
+  publisher: string | null;
+  issn_print: string | null;
+  issn_online: string | null;
+  visibility: "private" | "shared";
+  connector_status: string | null;
+  last_fetched_at: string | null;
+  last_verified_date: string | null;
+  stale: boolean;
+  mine: boolean;
+  current_version_id: string;
+  updated_at: string;
+}
+
+export interface Progress {
+  module: string;
+  name: string;
+  status: string;
+  status_label: string;
+  issues: number | null;
+  error: string | null;
+}
+
+export interface RunSummary {
+  id: string;
+  manuscript_id: string;
+  status: "queued" | "running" | "done" | "failed";
+  article_type: string;
+  report_language: string;
+  created_at: string;
+  finished_at: string | null;
+  error: string | null;
+  journals: { target_id: string; journal_name: string; profile_id: string; profile_version: number; overall_score: number | null }[];
+  progress: Progress[];
+  content_purged: boolean;
+}
+
+export interface Issue {
+  id: string;
+  module: string;
+  module_name: string;
+  rule_code: string;
+  evidence_type: string;
+  evidence_label: string;
+  severity: "Critical" | "Major" | "Minor" | "Suggestion";
+  severity_label: string;
+  certainty: string;
+  certainty_label: string;
+  category: string;
+  category_label: string;
+  location: {
+    section: string | null;
+    paragraph_index: number | null;
+    char_start: number | null;
+    char_end: number | null;
+    quote: string | null;
+  };
+  section_name: string;
+  status: "Open" | "Fixed" | "Ignored";
+  status_label: string;
+  ignore_reason: string | null;
+  profile_field: string | null;
+  profile_provenance: { method?: string; url?: string | null; retrieved_at?: string | null; confidence?: string } | null;
+  title: string;
+  problem: string;
+  why_it_matters: string;
+  suggested_fix: string;
+}
+
+export interface Category {
+  category: string;
+  label: string;
+  weight: number;
+  status: string;
+  status_label: string;
+  score: number | null;
+  open_issues: Record<string, number>;
+}
+
+export interface ComplianceRow {
+  requirement: string;
+  field: string;
+  label: string;
+  result: string;
+  result_label: string;
+  profile_value: unknown;
+  profile_value_label?: string | null;
+  issue_ids: string[];
+  provenance: { method: string; url: string | null; confidence: string; confirmed_by_user: boolean; retrieved_at: string | null };
+}
+
+export interface Report {
+  report_language: string;
+  run: {
+    id: string;
+    status: string;
+    article_type_label: string;
+    content_purged: boolean;
+    config_hash: string;
+    manuscript: { id: string; version_no: number; deleted: boolean };
+  };
+  target_id: string;
+  journal: {
+    journal_name: string;
+    publisher: string | null;
+    issn_print: string | null;
+    issn_online: string | null;
+    homepage_url: string | null;
+    peer_review_type: string | null;
+    reference_style: string | null;
+    profile_version: number;
+    profile_version_id: string;
+    last_verified_date: string | null;
+    verified_by: string | null;
+    stale: boolean | null;
+    stale_warning: string | null;
+    source_label: string;
+    indexing: IndexingCheck[];
+    metrics: Metric[];
+    open_access: { is_oa: boolean | null; in_doaj: boolean | null; apc_note: string | null };
+    provenance?: Record<string, { source_sentence?: string | null; url?: string | null; retrieved_at?: string | null; method?: string }>;
+    source_pages: SourcePage[];
+    fields_marked_check: string[];
+    fields_marked_check_labels: string[];
+    legitimacy_warnings: LegitimacyWarning[];
+    connector_status: string | null;
+    connector_status_label: string;
+    blocked_sites: string[];
+  };
+  score: {
+    overall: number | null;
+    categories: Category[];
+    explanation: string;
+    heuristic_notice: string;
+    method: { deductions: Record<string, number>; certainty_factor: Record<string, number>; max_counted_per_rule_code: number };
+  };
+  fix_before_submitting: Issue[];
+  issues: Issue[];
+  compliance: ComplianceRow[];
+  reference_stats: {
+    total: number;
+    recent: Record<string, { from_year: number; to_year: number; count: number; pct: number | null }>;
+    types: Record<string, { count: number; pct: number | null }>;
+    self_citations: { count: number; pct: number | null } | null;
+    target_journal_references: number | null;
+    year_histogram: Record<string, number>;
+  } | null;
+  structure: Structure | null;
+  progress: Progress[];
+  notices: string[];
+  not_available: { feature: string; label: string; phase: number; status: string }[];
+  filters: { severities: string[]; modules: string[]; sections: string[] };
+}
+
+// ---------------------------------------------------------------- Phase 2: journal connector
+
+export interface IndexingCheck {
+  index: string;
+  label: string;
+  status: "listed" | "not_listed" | "not_checked" | "error";
+  status_label: string;
+  reason?: string | null;
+  reason_label?: string | null;
+  source?: string | null;
+  url?: string | null;
+  retrieved_at?: string | null;
+}
+
+export interface Metric {
+  name: string;
+  value: string | number | null;
+  year?: number | null;
+  source?: string | null;
+  retrieved_at?: string | null;
+}
+
+export interface SourcePage {
+  url: string;
+  page_type: string;
+  retrieved_at: string | null;
+  content_hash?: string | null;
+  access_status?: string | null;
+  found_by?: string | null;
+}
+
+export interface LegitimacyWarning {
+  key: string;
+  message: string;
+  source?: string | null;
+  url?: string | null;
+  retrieved_at?: string | null;
+}
+
+export interface JournalCandidate {
+  title: string | null;
+  publisher: string | null;
+  issn_print: string | null;
+  issn_online: string | null;
+  issn_l: string | null;
+  issns: string[];
+  homepage_url: string | null;
+  is_oa: boolean | null;
+  is_in_doaj: boolean | null;
+  is_ojs: boolean | null;
+  openalex_id: string | null;
+  sources: string[];
+  warnings: string[];
+  exact_title: boolean;
+  existing_profile_id: string | null;
+  existing_profile_shared: boolean;
+}
+
+export interface SearchResult {
+  query: string;
+  issn_query: string | null;
+  candidates: JournalCandidate[];
+  must_choose: boolean;
+}
+
+export interface JobStep {
+  step: string;
+  status: string;
+  at?: string;
+  [key: string]: unknown;
+}
+
+export interface ConnectorJob {
+  id: string;
+  profile_id: string;
+  kind: string;
+  status: "queued" | "running" | "done" | "failed";
+  outcome: string | null;
+  error_key: string | null;
+  steps: JobStep[];
+  created_at: string;
+  finished_at: string | null;
+}
+
+export interface ConnectorStatus {
+  connector_configured: boolean;
+  ai: { available: boolean; provider: string; model: string | null; reason: string | null };
+  scopus_api: boolean;
+  clarivate_api: boolean;
+  openalex_key: boolean;
+  lists: { list_type: string; file_name: string; file_date: string | null; loaded_at: string; row_count: number }[];
+  max_journals_per_run: number;
+  refresh_days: number;
+}
+
+export interface FetchedPageRow {
+  url: string;
+  page_type: string;
+  found_by: string | null;
+  access_status: string;
+  http_status: number | null;
+  reason: string | null;
+  retrieved_at: string | null;
+  content_hash: string | null;
+  words: number;
+  title: string | null;
+}
+
+export interface SourcesResponse {
+  connector_status: string;
+  last_fetched_at: string | null;
+  refresh_due: boolean;
+  job: ConnectorJob | null;
+  pages: FetchedPageRow[];
+}
+
+export interface RequirementRow {
+  field: string;
+  kind: string;
+  value: unknown;
+  state: "auto" | "check" | "confirmed" | "manual" | "template" | "database" | "not_stated" | "not_extracted" | "not_provided";
+  confidence: "High" | "Medium" | "Low" | null;
+  confirmed_by_user: boolean;
+  method: string | null;
+  source_sentence: string | null;
+  url: string | null;
+  retrieved_at: string | null;
+  notes: string[];
+}
+
+export interface RequirementsResponse {
+  profile_id: string;
+  connector_status: string;
+  guidelines_read: boolean;
+  extraction: { prompt_version: string; model: string | null; at: string } | null;
+  rows: RequirementRow[];
+}
+
+export interface ProfileChangeSet {
+  id: string;
+  detected_at: string;
+  to_version_id: string;
+  changes: { field: string; old: unknown; new: unknown; kind: string; source_sentence: string | null; url: string | null }[];
+}
+
+export interface AppNotification {
+  id: string;
+  kind: string;
+  params: { profile_id?: string; journal_name?: string; change_id?: string; fields?: string[] };
+  created_at: string;
+}
+
+export interface TemplateInfo {
+  id: string;
+  label: string;
+  fields: string[];
+  note: string | null;
+}
+
+export interface ComparisonChange {
+  key: string;
+  params: Record<string, unknown>;
+  certainty: "required" | "check";
+  requirement: string;
+  label: string;
+}
+
+export interface ComparisonRow {
+  rank: number;
+  target_id: string;
+  journal_name: string;
+  publisher: string | null;
+  profile_id: string;
+  profile_version: number;
+  overall_score: number | null;
+  indexing: IndexingCheck[];
+  metrics: Metric[];
+  warnings: LegitimacyWarning[];
+  open_access: { is_oa: boolean | null; in_doaj: boolean | null; apc_note: string | null };
+  scope_fit: { status: string; label: string; phase: number };
+  compliance_counts: Record<string, number>;
+  changes: ComparisonChange[];
+  changes_required: number;
+  changes_to_check: number;
+  effort_points: number;
+  effort: "Low" | "Medium" | "High";
+  effort_label: string;
+  last_verified_date: string | null;
+}
+
+export interface Comparison {
+  run_id: string;
+  journals: ComparisonRow[];
+  notice: string;
+  effort_explanation: string;
+}

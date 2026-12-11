@@ -1,0 +1,66 @@
+# A4: how to recognise each declaration when it has no heading. Regular expressions, case-insensitive,
+# searched only in the title page, the end matter (from the conclusion onwards) and footnotes.
+aliases:
+  conflict_of_interest: [conflict of interest, conflicts of interest, competing interests, competing interest,
+                         declaration of competing interest, coi, konflik kepentingan, percanggahan kepentingan]
+  data_availability: [data availability, data availability statement, ketersediaan data]
+  ethics_approval: [ethics, ethics approval, ethical approval, ethics statement, kelulusan etika]
+  informed_consent: [consent, informed consent, persetujuan termaklum]
+  author_contributions: [credit, author contributions, credit statement, contributions,
+                         credit authorship contribution statement, sumbangan penulis]
+  acknowledgements: [acknowledgments, acknowledgement, acknowledgment, penghargaan]
+  ai_use: [ai, ai use, generative ai, ai declaration, generative ai declaration, ai use declaration,
+           declaration of generative ai, declaration of generative ai and ai-assisted technologies in the writing process]
+  funding: [funding statement, financial support, pembiayaan]
+patterns:
+  funding:
+    - "this (?:research|study|work|project) (?:was|is) (?:funded|supported|financed) by"
+    - "received no (?:specific )?(?:grant|funding|financial support)"
+    - "\\bno (?:external )?funding\\b"
+    - "(?:kajian|penyelidikan) ini (?:telah )?dibiayai"
+    - "tidak menerima sebarang (?:dana|geran|pembiayaan)"
+  conflict_of_interest:
+    - "declare(?:s|d)? (?:that (?:there (?:is|are) )?)?no (?:known )?(?:conflicts?|competing) (?:of )?interests?"
+    - "no (?:potential )?(?:conflicts?|competing) (?:of )?interests?"
+    - "tiada (?:sebarang )?(?:konflik|percanggahan) kepentingan"
+    - "tidak mempunyai (?:sebarang )?(?:konflik|percanggahan) kepentingan"
+  data_availability:
+    - "data (?:that support|supporting|used in) .{0,80}(?:are|is) (?:openly |publicly )?available"
+    - "data (?:are|is) available (?:from|on|upon)"
+    - "data (?:tersedia|boleh diperoleh)"
+  ethics_approval:
+    - "ethic(?:s|al) (?:approval|clearance|committee|review)"
+    - "institutional review board"
+    - "kelulusan etika"
+    - "jawatankuasa etika"
+  informed_consent:
+    - "informed consent (?:was|were) obtained"
+    - "(?:written|verbal) consent"
+    - "persetujuan termaklum"
+  author_contributions:
+    - "conceptuali[sz]ation\\s*[:,]"
+    - "credit authorship"
+    - "sumbangan penulis"
+  acknowledgements:
+    - "the authors? (?:would like to )?(?:thank|acknowledge)"
+    - "penulis (?:ingin )?(?:merakamkan|mengucapkan) (?:penghargaan|terima kasih)"
+  ai_use:
+    - "during the preparation of this (?:work|manuscript|article)"
+    - "(?:did not use|no) (?:any )?generative ai"
+    - "generative ai (?:tools? )?(?:was|were) used"
+    - "penggunaan (?:ai|kecerdasan buatan) generatif"
+    - "tidak menggunakan (?:sebarang )?(?:alat )?(?:ai|kecerdasan buatan) generatif"
+# Words that indicate human participants (ethics and consent apply only then)
+human_participant_terms:
+  - "surveys?"
+  - "questionnaires?"
+  - "respondents?"
+  - "participants?"
+  - "interview(?:s|ees|ed)?"
+  - "focus groups?"
+  - "informants?"
+  - "soal selidik"
+  - "responden"
+  - "temu ?bual"
+  - "peserta"
+  - "informan"

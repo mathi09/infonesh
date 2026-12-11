@@ -1,0 +1,878 @@
+{
+  "app": {
+    "name": "Penyemak Kesediaan Manuskrip (nama sementara)"
+  },
+  "auth": {
+    "not_available": "Log masuk belum tersedia (Fasa 6). Pengguna pembangunan dinyahaktifkan dalam persekitaran produksi."
+  },
+  "upload": {
+    "too_large": "Saiz fail melebihi {max_mb} MB.",
+    "macro_rejected": "Fail Word yang mengandungi makro (.docm, .dotm atau fail bermakro) tidak diterima. Simpan manuskrip sebagai fail .docx biasa.",
+    "pdf_not_available": "Input PDF belum tersedia (Fasa 3). Muat naik versi .docx.",
+    "tex_not_available": "Input LaTeX belum tersedia. Muat naik versi .docx.",
+    "wrong_type": "Hanya fail .docx diterima pada peringkat ini.",
+    "not_a_docx": "Fail ini bukan dokumen .docx yang sah.",
+    "archive_too_large": "Fail .docx ini mengembang kepada saiz yang luar biasa besar dan ditolak demi keselamatan.",
+    "parse_failed": "Dokumen tidak dapat dibaca. Buka dalam Word, simpan semula sebagai .docx dan cuba lagi."
+  },
+  "manuscript": {
+    "not_found": "Manuskrip tidak ditemui.",
+    "deleted": "Manuskrip ini telah dipadam. Kandungannya tidak lagi tersedia.",
+    "unknown_section_kind": "Jenis bahagian tidak dikenali: {kind}."
+  },
+  "profile": {
+    "not_found": "Profil jurnal tidak ditemui.",
+    "shared_admin_only": "Hanya Pentadbir Utama boleh menerbitkan profil ke perpustakaan kongsi.",
+    "not_owner": "Hanya pemilik profil ini boleh mengubahnya.",
+    "invalid": "Profil tidak sah: {detail}"
+  },
+  "prior_paper": {
+    "not_found": "Kertas tidak ditemui."
+  },
+  "run": {
+    "not_found": "Semakan tidak ditemui.",
+    "notice_required": "Sila sahkan bahawa anda telah membaca notis sebelum memulakan semakan.",
+    "no_journals": "Pilih sekurang-kurangnya satu profil jurnal.",
+    "too_many_journals": "Anda boleh memilih paling banyak {max} jurnal bagi satu semakan.",
+    "manuscript_deleted": "Manuskrip telah dipadam sebelum semakan dapat dijalankan.",
+    "failed": "Semakan tidak dapat diselesaikan. Ralat telah direkodkan.",
+    "not_finished": "Semakan belum selesai.",
+    "target_not_found": "Jurnal ini bukan sebahagian daripada semakan.",
+    "issue_not_found": "Isu tidak ditemui.",
+    "ignore_reason_required": "Nyatakan sebab apabila anda menandakan isu sebagai Diabaikan.",
+    "unknown_article_type": "Jenis artikel tidak dikenali: {value}.",
+    "unknown_language": "Bahasa laporan tidak dikenali: {value}."
+  },
+  "module": {
+    "failed": "Semakan ini gagal kerana ralat dalaman. Bahagian lain laporan masih sah."
+  },
+  "sections": {
+    "title": "Tajuk",
+    "front_matter": "Bahagian hadapan (pengarang, afiliasi)",
+    "abstract": "Abstrak",
+    "keywords": "Kata kunci",
+    "highlights": "Sorotan utama (highlights)",
+    "introduction": "Pengenalan",
+    "literature_review": "Sorotan literatur",
+    "methodology": "Metodologi",
+    "results": "Dapatan kajian",
+    "discussion": "Perbincangan",
+    "implications": "Implikasi",
+    "limitations": "Batasan kajian",
+    "conclusion": "Kesimpulan",
+    "references": "Rujukan",
+    "appendix": "Lampiran",
+    "declarations": "Pengisytiharan",
+    "funding": "Kenyataan pembiayaan",
+    "conflict_of_interest": "Kenyataan konflik kepentingan",
+    "data_availability": "Kenyataan ketersediaan data",
+    "ethics_approval": "Kenyataan kelulusan etika",
+    "informed_consent": "Kenyataan persetujuan termaklum",
+    "author_contributions": "Sumbangan pengarang (CRediT)",
+    "acknowledgements": "Penghargaan",
+    "ai_use": "Pengisytiharan penggunaan AI generatif",
+    "other": "Bahagian lain",
+    "body": "Teks utama",
+    "metadata": "Sifat dokumen",
+    "none": "Bukan tajuk bahagian"
+  },
+  "kinds": {
+    "figure": "rajah",
+    "table": "jadual",
+    "comments": "komen",
+    "revisions": "perubahan terjejak"
+  },
+  "metadata_fields": {
+    "author": "Pengarang",
+    "last_modified_by": "Terakhir diubah oleh",
+    "company": "Syarikat",
+    "manager": "Pengurus"
+  },
+  "languages": {
+    "en": "Bahasa Inggeris",
+    "ms": "Bahasa Melayu"
+  },
+  "citation_styles": {
+    "author_date": "sitasi pengarang-tarikh",
+    "numeric": "sitasi bernombor",
+    "unknown": "gaya sitasi yang tidak jelas"
+  },
+  "citation_styles_expected": {
+    "author-date": "sitasi pengarang-tarikh",
+    "numeric": "sitasi bernombor"
+  },
+  "categories": {
+    "journal_compliance": "Pematuhan Jurnal",
+    "structure_formatting": "Struktur dan Format",
+    "references_citations": "Rujukan dan Sitasi",
+    "theory_argument": "Teori dan Hujah",
+    "methodology_analysis": "Metodologi dan Analisis",
+    "writing_quality": "Kualiti Penulisan",
+    "integrity_ethics": "Integriti dan Etika",
+    "journal_fit": "Kesesuaian dengan Jurnal"
+  },
+  "category_status": {
+    "scored": "Diberi skor",
+    "partial": "Disemak sebahagian, belum diberi skor",
+    "not_available": "Belum tersedia"
+  },
+  "severity": {
+    "Critical": "Kritikal",
+    "Major": "Utama",
+    "Minor": "Kecil",
+    "Suggestion": "Cadangan"
+  },
+  "certainty": {
+    "Confirmed": "Disahkan",
+    "Check": "Semak",
+    "Unverified": "Tidak disahkan"
+  },
+  "evidence": {
+    "Rule": "Peraturan",
+    "Database": "Pangkalan data",
+    "AI": "AI"
+  },
+  "status": {
+    "Open": "Terbuka",
+    "Fixed": "Dibaiki",
+    "Ignored": "Diabaikan"
+  },
+  "compliance": {
+    "pass": "Lulus",
+    "check": "Semak",
+    "fail": "Gagal",
+    "not_provided": "Tidak diberikan",
+    "not_applicable": "Tidak berkaitan"
+  },
+  "requirements": {
+    "word_limit": "Had perkataan",
+    "abstract_length": "Panjang abstrak",
+    "structured_abstract": "Abstrak berstruktur",
+    "title_length": "Panjang tajuk",
+    "keywords": "Kata kunci",
+    "highlights": "Sorotan utama (highlights)",
+    "graphical_abstract": "Abstrak grafik",
+    "required_declarations": "Pengisytiharan yang diwajibkan",
+    "required_sections": "Bahagian yang diwajibkan",
+    "citation_type": "Jenis sitasi",
+    "reference_style": "Gaya rujukan",
+    "spelling": "Ejaan (AS atau UK)",
+    "blind_review": "Kesediaan semakan buta"
+  },
+  "modules": {
+    "A01": "A1 Pengesanan struktur",
+    "A02": "A2 Semakan panjang",
+    "A03": "A3 Struktur abstrak",
+    "A04": "A4 Bahagian dan pengisytiharan wajib",
+    "A05": "A5 Semakan silang sitasi dan rujukan",
+    "A06": "A6 Ketekalan senarai rujukan",
+    "A07": "A7 Statistik rujukan",
+    "A08": "A8 Rajah dan jadual",
+    "A09": "A9 Akronim",
+    "A10": "A10 Ketekalan angka",
+    "A11": "A11 Varian ejaan",
+    "A12": "A12 Gaya: frasa yang terlalu kerap digunakan",
+    "A13": "A13 Kesediaan semakan buta",
+    "A14": "A14 Pengulangan dan pertindihan dengan kertas yang anda muat naik",
+    "B1": "B1 Penghuraian rujukan",
+    "B2": "B2 Pengesahan Crossref",
+    "B3": "B3 Semakan penarikan balik",
+    "B4": "B4 Sandaran OpenAlex",
+    "C1": "C1 Tajuk",
+    "C2": "C2 Abstrak",
+    "C3": "C3 Pengenalan",
+    "C4": "C4 Sorotan literatur dan teori",
+    "C5": "C5 Metodologi",
+    "C6": "C6 Dapatan",
+    "C7": "C7 Perbincangan",
+    "C8": "C8 Kesimpulan",
+    "C9": "C9 Penjajaran Benang Emas (Golden Thread)",
+    "C10": "C10 Kesesuaian dengan jurnal",
+    "C11": "C11 Kejelasan sumbangan",
+    "C12": "C12 Bahasa dan penulisan akademik",
+    "C13": "C13 Simulasi semakan rakan sebaya",
+    "journal_refresh": "Kemas kini panduan jurnal"
+  },
+  "progress": {
+    "queued": "Menunggu",
+    "running": "Sedang berjalan",
+    "done": "Selesai",
+    "failed": "Gagal",
+    "not_available": "Belum tersedia"
+  },
+  "article_types": {
+    "quantitative": "Empirikal kuantitatif",
+    "qualitative": "Empirikal kualitatif",
+    "mixed_methods": "Kaedah campuran",
+    "conceptual": "Kertas konseptual",
+    "systematic_review": "Sorotan literatur bersistematik",
+    "bibliometric": "Analisis bibliometrik",
+    "case_study": "Kajian kes"
+  },
+  "features": {
+    "multi_journal_comparison": "Jadual perbandingan pelbagai jurnal",
+    "indexing_checks": "Semakan pengindeksan, metrik dan kesahihan jurnal",
+    "reference_verification": "Pengesahan rujukan (Crossref, OpenAlex)",
+    "retraction_check": "Semakan penarikan balik",
+    "reference_charts": "Carta statistik rujukan",
+    "ai_review": "Semakan kandungan AI (C1 hingga C13)",
+    "golden_thread": "Matriks penjajaran Benang Emas",
+    "journal_fit": "Kesesuaian dengan jurnal",
+    "simulated_reviews": "Simulasi semakan rakan sebaya",
+    "annotated_docx": ".docx beranotasi dengan komen Word",
+    "report_docx_pdf": "Eksport laporan sebagai .docx dan .pdf",
+    "version_comparison": "Perbandingan versi",
+    "presubmission_checklist": "Senarai semak pra-penyerahan"
+  },
+  "report": {
+    "not_provided": "Tidak diberikan",
+    "range": "{low} hingga {high}",
+    "not_available_yet": "Belum tersedia",
+    "not_checked_until_phase2": "Tidak disemak (semakan pengindeksan dalam Fasa 2)",
+    "stale_profile": "Profil ini kali terakhir disahkan lebih 12 bulan lalu. Semak semula dengan garis panduan terkini jurnal.",
+    "source": {
+      "manual": "Dimasukkan secara manual oleh pengguna",
+      "mixed": "Sumber bercampur: lihat setiap medan"
+    },
+    "score_explanation": "Setiap kategori bermula dengan 100. Setiap isu terbuka menolak mata mengikut tahap keterukan (Kritikal 25, Utama 10, Kecil 3, Cadangan 0). Isu bertanda Semak menolak separuh; isu Tidak disahkan tidak menolak apa-apa. Paling banyak tiga isu bagi peraturan yang sama dikira dalam setiap kategori. Skor keseluruhan ialah purata berpemberat bagi kategori yang boleh diberi skor dalam fasa ini. Pemberat dan potongan ditetapkan dalam config/scoring.yaml.",
+    "heuristic_notice": "Skor kesediaan ialah heuristik untuk persediaan. Ia bukan kebarangkalian penerimaan.",
+    "notice_similarity": "Sistem ini bukan penyemak plagiarisme dan bukan pengesan teks AI. Semakan persamaan memerlukan iThenticate atau Turnitin.",
+    "notice_style": "Semakan A12 ialah semakan gaya sahaja (frasa yang terlalu kerap digunakan). Ia tidak menunjukkan siapa atau apa yang menulis teks.",
+    "notice_rules_only": "Laporan ini mengandungi semakan berasaskan peraturan sahaja. Pengesahan rujukan dan semakan kandungan AI akan tersedia dalam fasa berikutnya.",
+    "notice_suggestions": "Cadangan terhad kepada ayat atau perenggan yang dipetik. Terima atau abaikan setiap cadangan mengikut pertimbangan anda.",
+    "content_purged_issue": "Manuskrip telah dipadam, jadi petikan teks dan butiran dapatan ini tidak lagi tersedia.",
+    "pre_run_notice": "Manuskrip anda disimpan secara tersulit dan hanya anda boleh membukanya. Ia dipadam secara automatik selepas {days} hari, atau serta-merta apabila anda menekan Padam sekarang. Dalam fasa ini semua semakan dijalankan pada pelayan ini: tiada teks manuskrip dihantar kepada penyedia AI atau mana-mana perkhidmatan luar.",
+    "simulated_review_label": "Semakan simulasi untuk penilaian kendiri. Bukan ramalan keputusan editor.",
+    "field_check_label": "Semak: {field}"
+  },
+  "issues": {
+    "A01": {
+      "no_title": {
+        "title": "Tajuk tidak dikesan",
+        "problem": "Sistem tidak dapat mengesan tajuk manuskrip.",
+        "why": "Tanpa tajuk yang dikesan, semakan panjang tajuk tidak dapat dijalankan, dan editor menjangkakan tajuk yang jelas di bahagian atas fail.",
+        "fix": "Letakkan tajuk dalam perenggan pertama dan gunakan gaya Word \"Title\", atau betulkan struktur pada halaman manuskrip."
+      },
+      "no_abstract": {
+        "title": "Abstrak tidak dikesan",
+        "problem": "Tiada bahagian bertajuk Abstrak (atau Abstract) ditemui.",
+        "why": "Hampir semua jurnal mewajibkan abstrak. Ketiadaan abstrak ialah sebab biasa penolakan awal oleh editor.",
+        "fix": "Tambah abstrak dengan tajuk \"Abstrak\", atau tandakan tajuk sedia ada sebagai Abstrak pada halaman manuskrip."
+      },
+      "no_references": {
+        "title": "Senarai rujukan tidak dikesan",
+        "problem": "Tiada bahagian bertajuk Rujukan (atau References) ditemui.",
+        "why": "Semakan sitasi dan statistik rujukan bergantung pada senarai rujukan.",
+        "fix": "Tambah tajuk \"Rujukan\" di atas senarai, atau tandakan tajuk sedia ada pada halaman manuskrip."
+      },
+      "expected_section_missing": {
+        "title": "Bahagian yang dijangka tidak ditemui",
+        "problem": "Bahagian {section} tidak dikesan. Bahagian ini biasanya dijangka bagi jenis artikel ini.",
+        "why": "Penilai mencari bahagian ini. Ia mungkin wujud di bawah tajuk yang tidak dikenali oleh sistem.",
+        "fix": "Tambah bahagian ini, atau jika ia wujud di bawah tajuk lain, tandakan tajuk itu sebagai {section} pada halaman manuskrip."
+      },
+      "no_heading_styles": {
+        "title": "Gaya tajuk Word tidak digunakan",
+        "problem": "Tajuk dalam dokumen ini tidak menggunakan gaya tajuk Word (Heading 1, Heading 2).",
+        "why": "Sistem produksi jurnal dan penyemak ini bergantung pada gaya tajuk. Pengesanan dibuat berdasarkan teks tajuk sahaja, yang kurang tepat.",
+        "fix": "Gunakan Heading 1 bagi tajuk bahagian utama dan Heading 2 bagi subtajuk."
+      },
+      "low_confidence": {
+        "title": "Pengesanan struktur tidak pasti",
+        "problem": "Struktur dikesan dengan keyakinan rendah ({confidence}%). Sesetengah semakan mungkin menggunakan bahagian yang salah.",
+        "why": "Semakan berasaskan bahagian (abstrak, pengisytiharan, ketekalan angka) bergantung pada sempadan bahagian yang betul.",
+        "fix": "Semak bahagian yang dikesan pada halaman manuskrip dan betulkan tajuk yang dilabel salah. Pengesanan berbantukan AI belum tersedia."
+      }
+    },
+    "A02": {
+      "total_over_max": {
+        "title": "Melebihi had perkataan jurnal",
+        "problem": "Manuskrip mempunyai {count_range} perkataan mengikut peraturan kiraan jurnal. Hadnya ialah {limit} perkataan.",
+        "why": "Melebihi had perkataan ialah pencetus biasa penolakan awal oleh editor.",
+        "fix": "Pendekkan manuskrip kepada {limit} perkataan atau kurang. Jika kiraan berbentuk julat, semak dalam garis panduan bahagian mana (rujukan, jadual, abstrak, lampiran) yang dikira."
+      },
+      "total_under_min": {
+        "title": "Kurang daripada panjang minimum jurnal",
+        "problem": "Manuskrip mempunyai {count_range} perkataan mengikut peraturan kiraan jurnal. Minimumnya ialah {limit} perkataan.",
+        "why": "Sesetengah jurnal memulangkan manuskrip yang lebih pendek daripada minimum.",
+        "fix": "Semak sama ada manuskrip sesuai dengan jenis artikel jurnal ini, atau kembangkan hujah."
+      },
+      "abstract_over_max": {
+        "title": "Abstrak melebihi had perkataan",
+        "problem": "Abstrak mempunyai {count} perkataan. Hadnya ialah {limit} perkataan (lebih {over}).",
+        "why": "Sistem penyerahan sering menolak abstrak yang melebihi had.",
+        "fix": "Pendekkan abstrak kepada {limit} perkataan atau kurang."
+      },
+      "title_words_over": {
+        "title": "Tajuk terlalu panjang (perkataan)",
+        "problem": "Tajuk mempunyai {count} perkataan. Hadnya ialah {limit}.",
+        "why": "Jurnal yang menetapkan had tajuk mungkin memulangkan manuskrip.",
+        "fix": "Pendekkan tajuk kepada {limit} perkataan atau kurang sambil mengekalkan konstruk utama dan konteks."
+      },
+      "title_chars_over": {
+        "title": "Tajuk terlalu panjang (aksara)",
+        "problem": "Tajuk mempunyai {count} aksara. Hadnya ialah {limit}.",
+        "why": "Jurnal yang menetapkan had tajuk mungkin memulangkan manuskrip.",
+        "fix": "Pendekkan tajuk kepada {limit} aksara atau kurang."
+      },
+      "keywords_missing": {
+        "title": "Kata kunci tidak ditemui",
+        "problem": "Tiada kata kunci dikesan. Jurnal meminta sekurang-kurangnya {min}.",
+        "why": "Kata kunci diwajibkan semasa penyerahan dan digunakan untuk pengindeksan.",
+        "fix": "Tambah baris yang bermula dengan \"Kata kunci:\" di bawah abstrak."
+      },
+      "keywords_too_few": {
+        "title": "Kata kunci terlalu sedikit",
+        "problem": "{count} kata kunci ditemui. Jurnal meminta sekurang-kurangnya {min}.",
+        "why": "Sistem penyerahan mungkin menolak manuskrip.",
+        "fix": "Tambah kata kunci sehingga sekurang-kurangnya {min}."
+      },
+      "keywords_too_many": {
+        "title": "Kata kunci terlalu banyak",
+        "problem": "{count} kata kunci ditemui. Jurnal membenarkan paling banyak {max}.",
+        "why": "Sistem penyerahan mungkin menolak manuskrip.",
+        "fix": "Kurangkan kata kunci kepada {max} atau kurang."
+      },
+      "highlights_missing": {
+        "title": "Sorotan utama (highlights) tidak ditemui",
+        "problem": "Profil jurnal menyatakan sorotan utama diwajibkan, tetapi tiada bahagian Highlights dikesan.",
+        "why": "Jurnal yang mewajibkan sorotan utama biasanya memintanya sebagai fail atau bahagian berasingan semasa penyerahan.",
+        "fix": "Sediakan sorotan utama seperti yang diterangkan oleh jurnal. Jika anda menyerahkannya sebagai fail berasingan, tandakan isu ini sebagai Diabaikan dengan sebab tersebut."
+      },
+      "highlights_count": {
+        "title": "Bilangan sorotan utama di luar julat jurnal",
+        "problem": "{count} sorotan utama ditemui. Jurnal meminta antara {min} dan {max}.",
+        "why": "Sistem penyerahan mungkin menolak sorotan utama di luar julat.",
+        "fix": "Laraskan bilangan butiran sorotan utama."
+      },
+      "highlight_too_long": {
+        "title": "Sorotan utama terlalu panjang",
+        "problem": "Sorotan utama ini mempunyai {count} aksara. Hadnya ialah {limit} aksara, termasuk ruang.",
+        "why": "Sorotan utama yang melebihi had aksara biasanya dipulangkan untuk pembetulan.",
+        "fix": "Pendekkan sorotan utama ini kepada {limit} aksara atau kurang."
+      },
+      "graphical_abstract_reminder": {
+        "title": "Abstrak grafik diwajibkan",
+        "problem": "Profil jurnal menyatakan abstrak grafik diwajibkan. Perkara ini tidak dapat disemak dalam fail manuskrip.",
+        "why": "Ketiadaan abstrak grafik boleh melambatkan atau menghalang penyerahan.",
+        "fix": "Sediakan abstrak grafik sebagai fail berasingan mengikut spesifikasi jurnal."
+      }
+    },
+    "A03": {
+      "structured_abstract_missing": {
+        "title": "Abstrak berstruktur tiada",
+        "problem": "Jurnal mewajibkan abstrak berstruktur dengan tajuk berikut: {headings}. Tiada satu pun ditemui dalam abstrak.",
+        "why": "Ketiadaan abstrak berstruktur ialah pencetus biasa penolakan awal bagi jurnal yang mewajibkannya.",
+        "fix": "Tulis semula abstrak di bawah tajuk yang diwajibkan, mengikut susunan jurnal."
+      },
+      "heading_missing": {
+        "title": "Tajuk abstrak berstruktur tiada",
+        "problem": "Tajuk abstrak yang diwajibkan \"{heading}\" tidak ditemui.",
+        "why": "Jurnal yang menggunakan abstrak berstruktur menjangkakan setiap tajuk wujud.",
+        "fix": "Tambah tajuk \"{heading}\" beserta kandungannya dalam abstrak."
+      },
+      "heading_order": {
+        "title": "Susunan tajuk abstrak berstruktur salah",
+        "problem": "Tajuk \"{heading}\" sepatutnya selepas \"{expected_after}\".",
+        "why": "Jurnal menerbitkan tajuk abstrak dalam susunan yang tetap.",
+        "fix": "Susun semula tajuk abstrak mengikut susunan jurnal."
+      }
+    },
+    "A04": {
+      "declaration_missing": {
+        "title": "Pengisytiharan wajib tiada",
+        "problem": "Jurnal mewajibkan {section}, tetapi tiada ditemui.",
+        "why": "Ketiadaan pengisytiharan melambatkan penyerahan dan boleh menyebabkan penolakan awal.",
+        "fix": "Tambah {section} sebelum senarai rujukan, mengikut templat jurnal jika ada."
+      },
+      "section_missing": {
+        "title": "Bahagian wajib tiada",
+        "problem": "Jurnal mewajibkan bahagian {section}, tetapi tiada ditemui.",
+        "why": "Editor menyemak bahagian wajib semasa saringan awal.",
+        "fix": "Tambah bahagian {section}, atau tandakan tajuk sedia ada sebagai {section} pada halaman manuskrip."
+      }
+    },
+    "A05": {
+      "year_mismatch": {
+        "title": "Tahun sitasi tidak sepadan dengan senarai rujukan",
+        "problem": "Sitasi \"{citation}\" tidak sepadan dengan tahun dalam senarai rujukan ({listed_years}). Ia muncul {occurrences} kali.",
+        "why": "Ketidakpadanan tahun menyukarkan pembaca mencari sumber dan menunjukkan kesilapan salinan.",
+        "fix": "Betulkan tahun dalam sitasi atau dalam entri rujukan."
+      },
+      "author_spelling_mismatch": {
+        "title": "Ejaan nama pengarang berbeza",
+        "problem": "Sitasi \"{citation}\" mengeja nama pengarang sebagai \"{cited}\", tetapi senarai rujukan menulis \"{listed}\".",
+        "why": "Ketidakpadanan ejaan kelihatan cuai dan boleh merosakkan pautan rujukan automatik.",
+        "fix": "Gunakan ejaan yang sama dalam sitasi dan senarai rujukan."
+      },
+      "citation_without_reference": {
+        "title": "Karya yang disitasi tiada dalam senarai rujukan",
+        "problem": "Sitasi \"{citation}\" tiada entri yang sepadan dalam senarai rujukan. Ia muncul {occurrences} kali.",
+        "why": "Setiap karya yang disitasi mesti disenaraikan. Penilai cepat menyedari rujukan yang tiada.",
+        "fix": "Tambah rujukan penuh ke dalam senarai, atau betulkan sitasi jika ia merujuk karya yang sudah disenaraikan."
+      },
+      "reference_not_cited": {
+        "title": "Rujukan tidak disitasi dalam teks",
+        "problem": "Rujukan ini tidak disitasi di mana-mana dalam teks: \"{reference}\".",
+        "why": "Kebanyakan gaya mewajibkan setiap rujukan yang disenaraikan disitasi.",
+        "fix": "Sitasi rujukan ini di tempat ia menyokong hujah, atau buang daripada senarai."
+      },
+      "et_al_misuse": {
+        "title": "\"et al.\" digunakan bagi satu atau dua pengarang",
+        "problem": "Sitasi \"{citation}\" menggunakan \"et al.\", tetapi rujukan hanya mempunyai {listed_authors} pengarang.",
+        "why": "Gaya pengarang-tarikh seperti APA 7 dan Harvard menamakan kedua-dua pengarang bagi karya dua pengarang.",
+        "fix": "Namakan semua pengarang dalam sitasi ini."
+      },
+      "second_author_missing": {
+        "title": "Pengarang kedua tiada dalam sitasi",
+        "problem": "Sitasi \"{citation}\" menamakan seorang pengarang, tetapi rujukan mempunyai dua. Pengarang kedua ialah {second}.",
+        "why": "Bagi karya dua pengarang, kedua-dua nama perlu muncul dalam setiap sitasi.",
+        "fix": "Tambah nama keluarga pengarang kedua dalam sitasi."
+      },
+      "et_al_required": {
+        "title": "\"et al.\" dijangka",
+        "problem": "Sitasi \"{citation}\" menyenaraikan semua pengarang bagi karya yang mempunyai {listed_authors} pengarang.",
+        "why": "APA 7 menggunakan pengarang pertama diikuti \"et al.\" bagi karya tiga pengarang atau lebih, sejak sitasi pertama.",
+        "fix": "Pendekkan sitasi kepada pengarang pertama diikuti \"et al.\"."
+      },
+      "duplicate_reference": {
+        "title": "Entri rujukan berulang",
+        "problem": "Entri ini kelihatan mengulang entri lain dalam senarai rujukan: \"{reference}\".",
+        "why": "Pengulangan menunjukkan senarai tidak disemak dan boleh mengelirukan kiraan sitasi.",
+        "fix": "Kekalkan satu entri dan buang pendua."
+      },
+      "ambiguous_year_suffix": {
+        "title": "Pengarang dan tahun yang sama tanpa akhiran a/b",
+        "problem": "{author} mempunyai lebih daripada satu rujukan bagi tahun {year} tanpa akhiran a, b dan seterusnya.",
+        "why": "Pembaca tidak dapat menentukan karya mana yang dirujuk oleh sitasi.",
+        "fix": "Tambah akhiran tahun (contohnya {year}a dan {year}b) dalam senarai dan dalam sitasi."
+      },
+      "no_citations_detected": {
+        "title": "Tiada sitasi dalam teks dikesan",
+        "problem": "Senarai rujukan mempunyai entri, tetapi tiada sitasi dalam teks dikenal pasti.",
+        "why": "Sama ada sitasi menggunakan format luar biasa atau semakan silang tidak dapat dijalankan.",
+        "fix": "Pastikan sitasi mengikut gaya pengarang-tarikh atau bernombor yang diterima oleh jurnal."
+      }
+    },
+    "A06": {
+      "citation_type_mismatch": {
+        "title": "Gaya sitasi tidak sepadan dengan jurnal",
+        "problem": "Jurnal menjangkakan {expected} ({style}), tetapi manuskrip menggunakan {found}.",
+        "why": "Penukaran gaya sitasi perlu dibuat sebelum penyerahan dan melibatkan keseluruhan manuskrip.",
+        "fix": "Tukar sitasi dan senarai rujukan kepada gaya jurnal, sebaik-baiknya dengan perisian pengurus rujukan."
+      },
+      "order_alphabetical": {
+        "title": "Senarai rujukan tidak mengikut abjad",
+        "problem": "Entri ini sepatutnya sebelum entri bagi {previous}.",
+        "why": "Gaya pengarang-tarikh menyusun rujukan mengikut abjad nama pengarang pertama.",
+        "fix": "Susun senarai rujukan mengikut abjad nama keluarga pengarang pertama."
+      },
+      "order_numeric": {
+        "title": "Susunan senarai rujukan bernombor salah",
+        "problem": "Entri bernombor {found} berada di kedudukan {expected}.",
+        "why": "Senarai bernombor mesti mengikut urutan.",
+        "fix": "Nomborkan semula senarai rujukan."
+      },
+      "order_citation_sequence": {
+        "title": "Sitasi bernombor tidak mengikut susunan kemunculan pertama",
+        "problem": "Rujukan {number} disitasi sebelum rujukan {expected} muncul.",
+        "why": "Gaya Vancouver, IEEE dan seumpamanya menomborkan rujukan mengikut susunan sitasi pertama.",
+        "fix": "Nomborkan semula rujukan mengikut susunan sitasi pertama, sebaik-baiknya dengan perisian pengurus rujukan."
+      },
+      "doi_format_mixed": {
+        "title": "DOI ditulis dalam format berbeza",
+        "problem": "Senarai rujukan mencampurkan format DOI: {formats}.",
+        "why": "Format yang tidak konsisten menunjukkan senarai tidak disemak.",
+        "fix": "Tulis setiap DOI dalam satu format, seperti yang dikehendaki oleh gaya jurnal."
+      },
+      "doi_format_style": {
+        "title": "Format DOI tidak mengikut gaya",
+        "problem": "{count} DOI tidak ditulis sebagai https://doi.org/... seperti yang dikehendaki oleh {style}.",
+        "why": "APA 7 memaparkan DOI sebagai pautan https://doi.org/.",
+        "fix": "Tulis semula DOI ini dalam bentuk https://doi.org/."
+      },
+      "doi_missing": {
+        "title": "Artikel jurnal tanpa DOI",
+        "problem": "Rujukan ini kelihatan seperti artikel jurnal tetapi tiada DOI: \"{reference}\".",
+        "why": "Banyak gaya mewajibkan DOI jika ada. Carian DOI melalui Crossref akan tersedia dalam Fasa 3.",
+        "fix": "Semak sama ada artikel ini mempunyai DOI dan tambahkannya jika ada."
+      },
+      "year_format_mixed": {
+        "title": "Tahun ditulis dalam format berbeza",
+        "problem": "Senarai rujukan menulis tahun dengan cara berbeza: {formats}.",
+        "why": "Format yang tidak konsisten menunjukkan senarai tidak disemak.",
+        "fix": "Gunakan satu format tahun di seluruh senarai."
+      },
+      "ampersand_mixed": {
+        "title": "\"&\" dan \"and\" kedua-duanya digunakan sebelum pengarang terakhir",
+        "problem": "Sesetengah entri menggunakan \"&\" dan yang lain menggunakan \"and\" sebelum pengarang terakhir.",
+        "why": "Format yang tidak konsisten menunjukkan senarai tidak disemak.",
+        "fix": "Gunakan bentuk yang dikehendaki oleh gaya jurnal dalam setiap entri."
+      },
+      "missing_year": {
+        "title": "Rujukan tanpa tahun",
+        "problem": "Tiada tahun ditemui dalam rujukan ini.",
+        "why": "Gaya pengarang-tarikh memerlukan tahun untuk memadankan sitasi dengan rujukan.",
+        "fix": "Tambah tahun, atau \"t.t.\" / \"n.d.\" jika karya tidak bertarikh."
+      },
+      "et_al_in_list": {
+        "title": "\"et al.\" dalam senarai rujukan",
+        "problem": "Entri ini menggunakan \"et al.\" sebagai ganti nama pengarang.",
+        "why": "APA 7 menyenaraikan sehingga 20 pengarang dalam senarai rujukan.",
+        "fix": "Senaraikan pengarang secara penuh seperti yang dikehendaki oleh gaya."
+      }
+    },
+    "A07": {
+      "low_recent": {
+        "title": "Rujukan terkini sedikit",
+        "problem": "{pct}% rujukan diterbitkan dalam {years} tahun terakhir. Ambang anda ialah {limit}%.",
+        "why": "Penilai sering menyemak sama ada literatur yang digunakan terkini.",
+        "fix": "Semak sama ada kajian terkini tentang topik ini tertinggal."
+      },
+      "too_few_references": {
+        "title": "Rujukan kurang daripada ambang anda",
+        "problem": "Senarai mempunyai {count} rujukan. Ambang anda ialah {limit}.",
+        "why": "Senarai rujukan yang pendek boleh menunjukkan sorotan literatur yang nipis.",
+        "fix": "Semak sama ada literatur utama tertinggal."
+      },
+      "high_self_citation": {
+        "title": "Sitasi kendiri melebihi ambang anda",
+        "problem": "{pct}% rujukan melibatkan salah seorang pengarang yang anda masukkan. Ambang anda ialah {limit}%.",
+        "why": "Editor memerhatikan sitasi kendiri yang berlebihan.",
+        "fix": "Kekalkan sitasi kendiri yang benar-benar diperlukan untuk hujah."
+      }
+    },
+    "A08": {
+      "numbering_duplicate": {
+        "title": "Nombor rajah atau jadual digunakan dua kali",
+        "problem": "{label} mempunyai nombor yang sama dengan kapsyen sebelumnya.",
+        "why": "Nombor berulang menjadikan rujukan silang kabur.",
+        "fix": "Nomborkan semula rajah atau jadual mengikut urutan."
+      },
+      "numbering_gap": {
+        "title": "Penomboran rajah atau jadual tidak mengikut urutan",
+        "problem": "{label} muncul di tempat {kind} {expected} dijangka.",
+        "why": "Nombor mesti mengikut urutan kemunculan.",
+        "fix": "Nomborkan semula kapsyen dan kemas kini rujukan dalam teks."
+      },
+      "not_cited": {
+        "title": "Rajah atau jadual tidak pernah dirujuk dalam teks",
+        "problem": "{label} tidak disebut di mana-mana dalam teks.",
+        "why": "Setiap rajah dan jadual perlu dirujuk dalam teks.",
+        "fix": "Rujuk {label} di tempat teks membincangkannya, atau buang."
+      },
+      "cited_after": {
+        "title": "Rajah atau jadual dirujuk selepas ia muncul",
+        "problem": "{label} kali pertama disebut dalam teks selepas tempat ia muncul.",
+        "why": "Banyak jurnal meminta rajah dan jadual muncul selepas sebutan pertama.",
+        "fix": "Sebut {label} sebelum ia muncul, atau alihkan ke selepas sebutan pertama."
+      },
+      "cited_missing": {
+        "title": "Teks merujuk rajah atau jadual yang tidak wujud",
+        "problem": "Teks merujuk {kind} {number}, tetapi tiada kapsyen dengan nombor itu ditemui.",
+        "why": "Rujukan silang yang rosak mengelirukan penilai.",
+        "fix": "Betulkan nombor dalam teks atau tambah {kind} yang tiada."
+      },
+      "caption_missing": {
+        "title": "Kapsyen tiada",
+        "problem": "Terdapat {kind} tanpa kapsyen di sini.",
+        "why": "Setiap rajah dan jadual memerlukan kapsyen bernombor.",
+        "fix": "Tambah kapsyen bernombor seperti \"Jadual 1. ...\" atau \"Rajah 1. ...\"."
+      }
+    },
+    "A09": {
+      "undefined": {
+        "title": "Akronim tidak ditakrifkan",
+        "problem": "Akronim {acronym} digunakan {uses} kali tetapi tidak pernah ditakrifkan.",
+        "why": "Pembaca di luar bidang mungkin tidak mengetahui istilah ini.",
+        "fix": "Tulis bentuk penuh diikuti ({acronym}) pada penggunaan pertama."
+      },
+      "defined_after_use": {
+        "title": "Akronim digunakan sebelum ditakrifkan",
+        "problem": "{acronym} digunakan di sini sebelum takrifannya.",
+        "why": "Takrifan perlu dibuat pada penggunaan pertama.",
+        "fix": "Alihkan takrifan {acronym} ke penggunaan pertama."
+      },
+      "defined_twice": {
+        "title": "Akronim ditakrifkan lebih daripada sekali",
+        "problem": "{acronym} ditakrifkan {count} kali dalam teks utama.",
+        "why": "Takrifkan setiap akronim sekali sahaja (abstrak boleh mentakrifkannya secara berasingan).",
+        "fix": "Kekalkan takrifan pertama dan gunakan {acronym} sahaja selepas itu."
+      },
+      "long_form_after_definition": {
+        "title": "Bentuk penuh digunakan selepas akronim ditakrifkan",
+        "problem": "\"{long_form}\" ditulis penuh {count} kali selepas {acronym} ditakrifkan.",
+        "why": "Pertukaran antara dua bentuk kelihatan tidak konsisten.",
+        "fix": "Gunakan {acronym} selepas takrifan, kecuali bentuk penuh diperlukan untuk kejelasan."
+      }
+    },
+    "A10": {
+      "sample_size_mismatch": {
+        "title": "Saiz sampel berbeza antara abstrak dengan teks",
+        "problem": "Abstrak melaporkan {abstract_value}, tetapi metodologi atau dapatan melaporkan {other_values}.",
+        "why": "Angka yang tidak konsisten menjejaskan keyakinan terhadap analisis.",
+        "fix": "Semak nilai yang betul dan gunakannya di semua tempat."
+      },
+      "response_rate_mismatch": {
+        "title": "Kadar maklum balas berbeza antara abstrak dengan teks",
+        "problem": "Abstrak melaporkan {abstract_value}%, tetapi metodologi atau dapatan melaporkan {other_values}.",
+        "why": "Angka yang tidak konsisten menjejaskan keyakinan terhadap analisis.",
+        "fix": "Semak nilai yang betul dan gunakannya di semua tempat."
+      },
+      "r2_mismatch": {
+        "title": "R² berbeza antara abstrak dengan teks",
+        "problem": "Abstrak melaporkan R² = {abstract_value}, tetapi dapatan melaporkan {other_values}.",
+        "why": "Angka yang tidak konsisten menjejaskan keyakinan terhadap analisis.",
+        "fix": "Semak nilai yang betul dan gunakannya di semua tempat."
+      },
+      "hypotheses_count_mismatch": {
+        "title": "Bilangan hipotesis tidak sepadan",
+        "problem": "Teks menyatakan {stated} hipotesis, tetapi {found} label hipotesis berbeza ditemui.",
+        "why": "Ketidakpadanan menunjukkan hipotesis ditambah atau digugurkan tanpa mengemas kini teks.",
+        "fix": "Semak bilangan dan label hipotesis di seluruh manuskrip."
+      },
+      "hypothesis_label_mismatch": {
+        "title": "Hipotesis tidak ditemui dalam bahagian lain",
+        "problem": "{label} tidak muncul dalam bahagian {missing_in}.",
+        "why": "Setiap hipotesis perlu dibangunkan dalam sorotan literatur dan diuji dalam dapatan.",
+        "fix": "Bangunkan {label} dengan hujah dan sitasi, atau laporkan keputusan ujiannya."
+      }
+    },
+    "A11": {
+      "variant_against_preference": {
+        "title": "Ejaan tidak mengikut pilihan jurnal",
+        "problem": "\"{word}\" digunakan {count} kali. Jurnal memilih ejaan {preference} (\"{suggestion}\").",
+        "why": "Jurnal meminta ejaan yang konsisten mengikut varian bahasa Inggeris pilihannya.",
+        "fix": "Tukar \"{word}\" kepada \"{suggestion}\"."
+      },
+      "mixed_variants": {
+        "title": "Ejaan AS dan UK bercampur",
+        "problem": "\"{word}\" muncul {count} kali, sedangkan manuskrip kebanyakannya menggunakan varian lain (\"{other}\"). Bentuk AS: {us_count}; bentuk UK: {uk_count}.",
+        "why": "Ejaan bercampur kelihatan belum disunting.",
+        "fix": "Pilih satu varian dan gunakan secara konsisten. Di sini: \"{other}\"."
+      },
+      "bm_english_not_italic": {
+        "title": "Istilah bahasa Inggeris tidak dicondongkan",
+        "problem": "Istilah bahasa Inggeris \"{term}\" tidak dicondongkan ({count} kali).",
+        "why": "Dalam penulisan akademik bahasa Melayu, istilah asing biasanya dicondongkan.",
+        "fix": "Condongkan \"{term}\", atau gunakan padanan bahasa Melayu jika ada."
+      }
+    },
+    "A12": {
+      "stock_phrase": {
+        "title": "Gaya: frasa yang terlalu kerap digunakan",
+        "problem": "Frasa \"{phrase}\" muncul {count} kali.",
+        "why": "Ini semakan gaya sahaja. Frasa klise melemahkan prosa akademik. Ia tidak menunjukkan siapa atau apa yang menulis teks.",
+        "fix": "Nyatakan maksud secara terus dengan perkataan yang lebih mudah."
+      },
+      "em_dash_density": {
+        "title": "Gaya: sengkang panjang (em dash) terlalu kerap",
+        "problem": "Manuskrip mempunyai {count} sengkang panjang ({rate} bagi setiap 1,000 perkataan). Ambang gaya ialah {limit}.",
+        "why": "Ini semakan gaya sahaja. Sengkang yang kerap mengganggu aliran ayat akademik.",
+        "fix": "Gantikan kebanyakan sengkang dengan koma, titik bertindih, kurungan atau ayat berasingan."
+      }
+    },
+    "A13": {
+      "author_name_in_text": {
+        "title": "Nama pengarang kelihatan dalam manuskrip semakan buta berganda",
+        "problem": "Nama pengarang \"{name}\" muncul dalam manuskrip.",
+        "why": "Jurnal menggunakan semakan buta berganda. Identiti yang terdedah ialah sebab biasa manuskrip dipulangkan.",
+        "fix": "Buang nama tersebut, atau gantikan dengan \"[Pengarang]\" seperti arahan jurnal."
+      },
+      "email_in_text": {
+        "title": "Alamat e-mel dalam manuskrip semakan buta berganda",
+        "problem": "Alamat e-mel muncul dalam manuskrip.",
+        "why": "Butiran hubungan mendedahkan identiti pengarang.",
+        "fix": "Alihkan butiran hubungan ke halaman tajuk yang berasingan."
+      },
+      "orcid_in_text": {
+        "title": "ORCID dalam manuskrip semakan buta berganda",
+        "problem": "Pengecam ORCID muncul dalam manuskrip.",
+        "why": "ORCID mendedahkan identiti pengarang.",
+        "fix": "Alihkan ORCID ke halaman tajuk."
+      },
+      "affiliation_in_text": {
+        "title": "Afiliasi dalam manuskrip semakan buta berganda",
+        "problem": "Afiliasi institusi muncul di bahagian hadapan, penghargaan atau nota kaki.",
+        "why": "Afiliasi boleh mendedahkan identiti pengarang.",
+        "fix": "Alihkan afiliasi ke halaman tajuk, atau tanpanamakan."
+      },
+      "grant_number": {
+        "title": "Nombor geran dalam manuskrip semakan buta berganda",
+        "problem": "Nombor rujukan geran muncul dalam manuskrip.",
+        "why": "Nombor geran boleh dikesan kepada penyelidik yang dinamakan.",
+        "fix": "Tanpanamakan nombor geran sehingga diterima, seperti arahan jurnal."
+      },
+      "self_identifying_phrase": {
+        "title": "Frasa yang mendedahkan identiti",
+        "problem": "Frasa \"{phrase}\" mungkin mendedahkan identiti pengarang.",
+        "why": "Frasa seperti \"kajian kami sebelum ini\" membolehkan penilai mengenal pasti pengarang.",
+        "fix": "Rujuk karya anda yang terdahulu dalam bentuk orang ketiga, contohnya \"Pengarang (2021) mendapati\"."
+      },
+      "metadata_identity": {
+        "title": "Identiti pengarang dalam sifat fail",
+        "problem": "Sifat dokumen \"{field}\" mengandungi \"{value}\".",
+        "why": "Penilai boleh melihat sifat fail Word. Ia mendedahkan identiti dalam semakan buta berganda.",
+        "fix": "Muat turun salinan yang telah dibersihkan dari halaman manuskrip, atau buang maklumat peribadi dalam Word (File, Info, Check for Issues, Inspect Document)."
+      },
+      "comment_or_revision_author": {
+        "title": "Nama dalam komen atau perubahan terjejak",
+        "problem": "Fail mengandungi {kind} oleh: {names}.",
+        "why": "Komen dan perubahan terjejak menunjukkan kepada penilai siapa yang menyunting fail.",
+        "fix": "Terima atau tolak semua perubahan terjejak dan padam semua komen sebelum penyerahan, atau gunakan salinan yang telah dibersihkan."
+      }
+    },
+    "A14": {
+      "duplicate_paragraph": {
+        "title": "Perenggan berulang",
+        "problem": "Perenggan ini mengulang perenggan sebelumnya (kali pertama dalam: {first_section}).",
+        "why": "Pengulangan memanjangkan manuskrip dan kelihatan belum disunting.",
+        "fix": "Kekalkan perenggan ini sekali sahaja."
+      },
+      "duplicate_sentence": {
+        "title": "Ayat berulang",
+        "problem": "Ayat ini mengulang ayat sebelumnya (kali pertama dalam: {first_section}).",
+        "why": "Pengulangan memanjangkan manuskrip dan kelihatan belum disunting.",
+        "fix": "Kekalkan ayat ini sekali sahaja, atau ungkapkan semula penggunaan kedua."
+      },
+      "overlap_prior_paper": {
+        "title": "Pertindihan dengan kertas yang anda muat naik",
+        "problem": "{count} petikan bertindih dengan kertas anda \"{paper}\". Petikan ini salah satu daripadanya.",
+        "why": "Penggunaan semula perkataan daripada karya terbitan anda sendiri (kitar semula teks) boleh menimbulkan persoalan editor. Ini bukan semakan plagiarisme.",
+        "fix": "Tulis semula petikan yang bertindih dengan perkataan baharu, atau petik dan sitasi kertas terdahulu."
+      }
+    }
+  },
+  "ai": {
+    "not_configured": "Penyedia AI belum dikonfigurasi (model atau kunci API tiada), jadi keperluan tidak diekstrak secara automatik.",
+    "auth_failed": "Penyedia AI tidak menerima kunci API.",
+    "model_not_found": "Model AI yang dinyatakan dalam tetapan tidak ditemui.",
+    "rate_limited": "Penyedia AI sedang sibuk. Cuba lagi dalam beberapa minit.",
+    "bad_request": "Penyedia AI tidak dapat memproses permintaan ini.",
+    "unavailable": "Penyedia AI tidak dapat dihubungi.",
+    "refused": "Penyedia AI menolak permintaan ini.",
+    "output_truncated": "Jawapan AI terputus sebelum selesai.",
+    "invalid_output": "Jawapan AI tidak mempunyai struktur yang dijangka.",
+    "provider_not_available": "Penyedia AI ini belum tersedia.",
+    "error": "Langkah AI gagal."
+  },
+  "connector": {
+    "no_contact_email": "Penyambung jurnal belum disediakan: e-mel hubungan (CONTACT_EMAIL) tiada dalam tetapan pelayan.",
+    "failed": "Penyambung jurnal terhenti kerana ralat. Anda boleh menampal panduan jurnal sebagai ganti.",
+    "refresh_failed": "Sesetengah jurnal tidak dapat dikemas kini. Semakan menggunakan profil terakhir yang disimpan.",
+    "job_not_found": "Tugas sambungan ini tidak ditemui.",
+    "manual_too_short": "Tampal sekurang-kurangnya 20 patah perkataan daripada panduan jurnal.",
+    "manual_too_long": "Teks terlalu panjang (had {max_chars} aksara).",
+    "manual_file_type": "Muat naik panduan dalam format .pdf, .html, .txt atau .docx.",
+    "manual_file_unreadable": "Tiada teks dapat dibaca daripada fail ini.",
+    "template_not_found": "Templat ini tidak ditemui.",
+    "status": {
+      "connected": "Disambungkan kepada sumber rasmi jurnal",
+      "partial": "Disambungkan sebahagiannya (sesetengah halaman tidak dapat dibaca)",
+      "not_accessible": "Tidak dapat diakses secara automatik",
+      "manual": "Dimasukkan secara manual",
+      "pasted": "Teks panduan diberikan oleh pengguna",
+      "template": "Templat: sahkan dengan panduan terkini jurnal",
+      "pending": "Sedang mendapatkan garis panduan"
+    }
+  },
+  "journal": {
+    "query_too_short": "Taip sekurang-kurangnya 3 aksara tajuk jurnal, atau ISSN."
+  },
+  "notification": {
+    "not_found": "Notis ini tidak ditemui."
+  },
+  "indexing": {
+    "status": {
+      "listed": "Tersenarai",
+      "not_listed": "Tidak tersenarai",
+      "not_checked": "Tidak disemak",
+      "error": "Tidak dapat disemak"
+    },
+    "reason": {
+      "no_api_key": "Kunci API tidak dikonfigurasi",
+      "no_key": "Kunci API tidak dikonfigurasi",
+      "no_list_file": "Fail senarai belum dimuat naik",
+      "clarivate_api_not_available": "Tiada API Clarivate digunakan lagi. Muat naik fail Master Journal List sebagai ganti.",
+      "not_connected": "Profil ini tidak dibina daripada sumber rasmi jurnal",
+      "bad_json": "Sumber memberikan jawapan yang tidak dapat dibaca"
+    }
+  },
+  "legit": {
+    "scopus_discontinued": "Jurnal ini terdapat dalam senarai Elsevier bagi tajuk yang dihentikan daripada Scopus.",
+    "openalex_suspected_hijacked": "OpenAlex menandakan jurnal ini sebagai jurnal yang disyaki dirampas (hijacked).",
+    "rw_hijacked": "Jurnal ini terdapat dalam Retraction Watch Hijacked Journal Checker ({details}).",
+    "homepage_mismatch": "Laman web yang anda capai ({reached}) bukan laman utama yang direkodkan dalam sumber rasmi ({official}). Pastikan anda berada di laman web sebenar jurnal."
+  },
+  "comparison": {
+    "notice": "Perbandingan ini menyusun usaha yang diperlukan untuk menyediakan manuskrip anda bagi setiap jurnal, dan kesesuaian skop. Ia tidak menganggar peluang penerimaan.",
+    "effort_explanation": "Setiap perubahan yang diperlukan diberi mata (ditetapkan dalam config/comparison.yaml). Rendah: sehingga {low} mata. Sederhana: sehingga {medium}. Tinggi: lebih daripada {medium}. Perubahan yang bergantung pada keperluan bertanda Semak dikira pada {factor} daripada matanya.",
+    "effort": {
+      "Low": "Rendah",
+      "Medium": "Sederhana",
+      "High": "Tinggi"
+    },
+    "change": {
+      "cut_words": "Kurangkan sekurang-kurangnya {n} patah perkataan (had {limit})",
+      "add_words": "Tambah sekurang-kurangnya {n} patah perkataan (minimum {limit})",
+      "shorten_abstract": "Pendekkan abstrak sekurang-kurangnya {n} patah perkataan (had {limit})",
+      "convert_structured_abstract": "Tukar abstrak kepada format berstruktur",
+      "fix_abstract_headings": "Betulkan tajuk kecil abstrak berstruktur",
+      "shorten_title": "Pendekkan tajuk",
+      "adjust_keywords": "Ubah bilangan kata kunci mengikut had jurnal",
+      "add_highlights": "Tambah sorotan utama (highlights)",
+      "fix_highlights": "Betulkan sorotan utama (bilangan atau panjang)",
+      "add_graphical_abstract": "Tambah abstrak grafik",
+      "add_declaration": "Tambah: {name}",
+      "add_section": "Tambah bahagian: {name}",
+      "change_citation_type": "Tukar daripada {found} kepada {expected}",
+      "follow_reference_style": "Format rujukan mengikut {style}",
+      "change_spelling": "Gunakan ejaan {to} secara konsisten",
+      "anonymise": "Buang identiti pengarang untuk semakan buta berganda",
+      "fix_requirement": "Penuhi keperluan ini: {requirement}"
+    }
+  },
+  "profile_fields": {
+    "word_limit": {
+      "min": "Panjang minimum (perkataan)",
+      "max": "Panjang maksimum (perkataan)",
+      "counts_references": "Had perkataan termasuk rujukan",
+      "counts_tables": "Had perkataan termasuk jadual",
+      "counts_abstract": "Had perkataan termasuk abstrak",
+      "counts_appendices": "Had perkataan termasuk lampiran",
+      "counts_captions": "Had perkataan termasuk kapsyen",
+      "counts_footnotes": "Had perkataan termasuk nota kaki",
+      "counts_declarations": "Had perkataan termasuk pengisytiharan"
+    },
+    "title": {
+      "max_words": "Tajuk: perkataan maksimum",
+      "max_characters": "Tajuk: aksara maksimum"
+    },
+    "abstract": {
+      "max_words": "Abstrak: perkataan maksimum",
+      "structured": "Abstrak berstruktur diwajibkan",
+      "required_headings": "Tajuk kecil abstrak berstruktur"
+    },
+    "keywords": {
+      "min": "Kata kunci: minimum",
+      "max": "Kata kunci: maksimum"
+    },
+    "highlights": {
+      "required": "Sorotan diwajibkan",
+      "min_items": "Sorotan: item minimum",
+      "max_items": "Sorotan: item maksimum",
+      "max_characters_each": "Sorotan: aksara maksimum setiap item"
+    },
+    "graphical_abstract_required": "Abstrak grafik diwajibkan",
+    "required_sections": "Bahagian yang diwajibkan",
+    "required_declarations": "Pengisytiharan yang diwajibkan",
+    "reference_style": "Gaya rujukan",
+    "citation_type": "Jenis petikan dalam teks",
+    "spelling": "Ejaan (AS atau UK)",
+    "peer_review_type": "Jenis semakan rakan sebaya",
+    "article_types_accepted": "Jenis artikel yang diterima",
+    "ai_use_policy_text": "Polisi penggunaan AI generatif",
+    "aims_and_scope_text": "Matlamat dan skop",
+    "other_rules": "Peraturan lain"
+  }
+}

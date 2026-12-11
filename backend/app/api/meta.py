@@ -1,0 +1,56 @@
+"""Reference data for the UI: languages, article types, section kinds, notices, limits."""
+
+from __future__ import annotations
+
+from typing import Any
+
+from fastapi import APIRouter
+
+from app.checks.registry import LATER_MODULES, RULE_MODULES
+from app.core.config import get_settings
+from app.core.i18n import available_locales, t
+from app.core.yaml_config import load_config
+from app.models.settings import ArticleType
+from app.parsing.structure import relabel_kinds
+
+router = APIRouter(prefix="/api", tags=["meta"])
+
+
+@router.get("/health")
+def health() -> dict[str, str]:
+    """Liveness check."""
+    return {"status": "ok"}
+
+
+@router.get("/meta")
+def meta(lang: str = "en") -> dict[str, Any]:
+    """Labels and limits the UI needs, in the requested language."""
+    settings = get_settings()
+    config = load_config()
+    lang = lang if lang in available_locales() else "en"
+    kinds = list((config["headings"].get("kinds") or {}).keys())
+    return {
+        "app_name": t("app.name", lang),
+        "locales": available_locales(),
+        "article_types": [{"value": a.value, "label": t(f"article_types.{a.value}", lang)} for a in ArticleType],
+        # Labels for every section kind the parser can report; relabel_kinds are the ones a user may choose.
+        "section_kinds": [
+            {"value": k, "label": t(f"sections.{k}", lang)} for k in ["title", "front_matter", *kinds, "other", "none"]
+        ],
+        "relabel_kinds": [{"value": k, "label": t(f"sections.{k}", lang)} for k in relabel_kinds(config)],
+        "declaration_kinds": [
+            {"value": k, "label": t(f"sections.{k}", lang)} for k in config["headings"].get("declaration_kinds") or []
+        ],
+        "modules": [{"code": m.code, "name": t(f"modules.{m.code}", lang), "phase": 1} for m in RULE_MODULES]
+        + [{"code": c, "name": t(f"modules.{c}", lang), "phase": ph} for c, ph in LATER_MODULES],
+        "max_journals_per_run": settings.max_journals_per_run,
+        "max_upload_mb": settings.max_upload_mb,
+        "retention_days": settings.retention_days,
+        "config_hash": config.config_hash,
+        "notices": {
+            "pre_run": t("report.pre_run_notice", lang, days=settings.retention_days),
+            "similarity": t("report.notice_similarity", lang),
+            "style": t("report.notice_style", lang),
+            "heuristic": t("report.heuristic_notice", lang),
+        },
+    }

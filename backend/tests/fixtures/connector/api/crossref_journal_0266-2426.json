@@ -1,0 +1,25 @@
+{
+ "status": "ok",
+ "message-type": "journal",
+ "message-version": "1.0.0",
+ "message": {
+  "last-status-check-time": 1791246713340,
+  "publisher": "SAGE Publications",
+  "title": "International Small Business Journal Researching Entrepreneurship",
+  "subjects": [],
+  "ISSN": [
+   "0266-2426",
+   "1741-2870"
+  ],
+  "issn-type": [
+   {
+    "type": "print",
+    "value": "0266-2426"
+   },
+   {
+    "type": "electronic",
+    "value": "1741-2870"
+   }
+  ]
+ }
+}
