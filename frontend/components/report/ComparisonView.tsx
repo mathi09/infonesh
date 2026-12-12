@@ -29,24 +29,24 @@ export function ComparisonView({ data, onOpen }: { data: Comparison; onOpen: (ta
         </p>
       </div>
       <div className="overflow-x-auto">
-        <table className="w-full min-w-[880px] text-left text-sm">
+        <table className="w-full min-w-[880px] text-start text-sm">
           <thead className="border-b border-stone-200 text-xs uppercase text-stone-500">
             <tr>
-              <th className="py-2 pr-3">#</th>
-              <th className="py-2 pr-3">{t("comparison.journal")}</th>
-              <th className="py-2 pr-3">{t("comparison.indexing")}</th>
-              <th className="py-2 pr-3">{t("comparison.scope_fit")}</th>
-              <th className="py-2 pr-3">{t("comparison.compliance")}</th>
-              <th className="py-2 pr-3">{t("comparison.changes")}</th>
+              <th className="py-2 pe-3">#</th>
+              <th className="py-2 pe-3">{t("comparison.journal")}</th>
+              <th className="py-2 pe-3">{t("comparison.indexing")}</th>
+              <th className="py-2 pe-3">{t("comparison.scope_fit")}</th>
+              <th className="py-2 pe-3">{t("comparison.compliance")}</th>
+              <th className="py-2 pe-3">{t("comparison.changes")}</th>
               <th className="py-2">{t("comparison.effort")}</th>
             </tr>
           </thead>
           <tbody className="divide-y divide-stone-100 align-top">
             {data.journals.map((j) => (
               <tr key={j.target_id}>
-                <td className="py-3 pr-3 font-semibold">{j.rank}</td>
-                <td className="py-3 pr-3">
-                  <button className="text-left font-semibold text-accent underline" onClick={() => onOpen(j.target_id)}>
+                <td className="py-3 pe-3 font-semibold">{j.rank}</td>
+                <td className="py-3 pe-3">
+                  <button className="text-start font-semibold text-accent underline" onClick={() => onOpen(j.target_id)}>
                     {j.journal_name}
                   </button>
                   <p className="text-xs text-stone-500">{j.publisher ?? t("common.not_provided")}</p>
@@ -59,7 +59,7 @@ export function ComparisonView({ data, onOpen }: { data: Comparison; onOpen: (ta
                     </p>
                   ))}
                 </td>
-                <td className="py-3 pr-3 text-xs">
+                <td className="py-3 pe-3 text-xs">
                   <ul className="space-y-0.5">
                     {j.indexing.map((i) => (
                       <li key={i.index} title={[i.source, i.retrieved_at && formatDate(i.retrieved_at, locale)].filter(Boolean).join(", ")}>
@@ -73,7 +73,7 @@ export function ComparisonView({ data, onOpen }: { data: Comparison; onOpen: (ta
                     </p>
                   ))}
                 </td>
-                <td className="py-3 pr-3 text-xs">
+                <td className="py-3 pe-3 text-xs">
                   {j.scope_fit.status === "done" ? (
                     <span
                       className={`chip whitespace-nowrap ${j.scope_fit.fit === "Strong" ? "bg-emerald-100 text-emerald-900" : j.scope_fit.fit === "Moderate" ? "bg-amber-100 text-amber-900" : "bg-red-100 text-red-900"}`}
@@ -86,7 +86,7 @@ export function ComparisonView({ data, onOpen }: { data: Comparison; onOpen: (ta
                     </span>
                   )}
                 </td>
-                <td className="py-3 pr-3 text-xs">
+                <td className="py-3 pe-3 text-xs">
                   <span className="text-emerald-800">
                     {t("comparison.pass")} {j.compliance_counts.pass ?? 0}
                   </span>
@@ -102,16 +102,16 @@ export function ComparisonView({ data, onOpen }: { data: Comparison; onOpen: (ta
                     <p className="text-stone-500">{t("comparison.not_provided_n", { n: j.compliance_counts.not_provided })}</p>
                   )}
                 </td>
-                <td className="py-3 pr-3">
+                <td className="py-3 pe-3">
                   {j.changes.length === 0 ? (
                     <span className="text-xs text-stone-500">{t("comparison.no_changes")}</span>
                   ) : (
-                    <ul className="list-disc space-y-0.5 pl-4 text-xs">
+                    <ul className="list-disc space-y-0.5 ps-4 text-xs">
                       {j.changes.map((c, i) => (
                         <li key={i}>
                           {c.label}
                           {c.certainty === "check" && (
-                            <span className="ml-1 chip bg-amber-100 text-amber-800">{t("comparison.check_label")}</span>
+                            <span className="ms-1 chip bg-amber-100 text-amber-800">{t("comparison.check_label")}</span>
                           )}
                         </li>
                       ))}

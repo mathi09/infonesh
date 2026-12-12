@@ -49,6 +49,7 @@ class Location(BaseModel):
     char_start: int | None = None
     char_end: int | None = None
     quote: str | None = None
+    page: int | None = None  # PDF input: the page the paragraph starts on
 
     @model_validator(mode="after")
     def _limit_quote(self) -> Location:

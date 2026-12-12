@@ -110,17 +110,17 @@ function ChecklistRow({
           <p className="text-sm text-stone-600">{item.required_label}</p>
           {item.guidance && <p className="text-sm text-stone-700">{item.guidance}</p>}
           {item.points.length > 0 && (
-            <ul className="list-disc space-y-1 pl-5 text-sm text-stone-700">
+            <ul className="list-disc space-y-1 ps-5 text-sm text-stone-700">
               {item.points.map((p, i) => (
                 <li key={i}>
                   {p.text}
-                  {p.quote && <q className="ml-1 italic text-stone-500">{p.quote}</q>}
+                  {p.quote && <q className="ms-1 italic text-stone-500">{p.quote}</q>}
                 </li>
               ))}
             </ul>
           )}
           {item.details.length > 0 && (
-            <ul className="list-disc space-y-1 pl-5 text-sm text-stone-700">
+            <ul className="list-disc space-y-1 ps-5 text-sm text-stone-700">
               {item.details.map((d, i) => (
                 <li key={i}>{d}</li>
               ))}
@@ -129,7 +129,7 @@ function ChecklistRow({
           {item.quote && (
             <details className="text-sm">
               <summary className="cursor-pointer text-stone-500">{t("checklist.show_quote")}</summary>
-              <blockquote className="mt-1 border-l-2 border-stone-300 pl-3 italic text-stone-600">{item.quote}</blockquote>
+              <blockquote className="mt-1 border-s-2 border-stone-300 ps-3 italic text-stone-600">{item.quote}</blockquote>
             </details>
           )}
           <div className="flex flex-wrap items-center gap-2 pt-1">

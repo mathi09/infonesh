@@ -6,7 +6,7 @@ import re
 from collections import Counter
 from itertools import pairwise
 
-from app.checks.base import CheckModule, make_issue, requirement_certainty
+from app.checks.base import CheckModule, make_issue, parse_note_issues, requirement_certainty
 from app.models.issue import Certainty, Issue
 from app.models.manuscript import Manuscript, ReferenceEntry
 from app.models.profile import JournalProfile
@@ -45,6 +45,9 @@ class ReferenceFormatCheck(CheckModule):
             return []
         issues: list[Issue] = []
         style = (profile.reference_style or "").lower() if profile else ""
+        # A list written out from a .bib file (LaTeX): its layout is set by the bibliography style file, not by the
+        # author, so only problems in the author's own data are reported (missing DOI or year, "and others").
+        generated = any(r.parsed_by == "bibtex" for r in refs)
         numeric = ms.citation_style_detected == "numeric" or sum(r.number is not None for r in refs) > len(refs) / 2
 
         if profile and profile.citation_type and ms.citation_style_detected != "unknown":
@@ -67,7 +70,9 @@ class ReferenceFormatCheck(CheckModule):
                     )
                 )
 
-        if numeric:
+        if generated:
+            pass
+        elif numeric:
             issues += self._numeric_order(ms, settings, style)
         else:
             for prev, cur in pairwise(refs):
@@ -85,7 +90,7 @@ class ReferenceFormatCheck(CheckModule):
 
         with_doi = [r for r in refs if r.doi]
         formats = Counter(r.doi_format or "bare" for r in with_doi)
-        if len(formats) > 1:
+        if len(formats) > 1 and not generated:
             minor = _minority(formats)
             first = next(r for r in with_doi if (r.doi_format or "bare") == minor)
             issues.append(
@@ -98,7 +103,7 @@ class ReferenceFormatCheck(CheckModule):
                     params={"formats": sorted(formats)},
                 )
             )
-        if "apa" in style:
+        if "apa" in style and not generated:
             wrong = [r for r in with_doi if r.doi_format != "https_doi_org"]
             if wrong:
                 issues.append(
@@ -130,7 +135,7 @@ class ReferenceFormatCheck(CheckModule):
 
         if not numeric:
             yf = Counter(r.year_format for r in refs if r.year_format)
-            if len(yf) > 1:
+            if len(yf) > 1 and not generated:
                 minor = _minority(yf)
                 first = next(r for r in refs if r.year_format == minor)
                 issues.append(
@@ -151,7 +156,7 @@ class ReferenceFormatCheck(CheckModule):
                         amp["&"] += 1
                     elif re.search(r",?\s+and\s+", seg):
                         amp["and"] += 1
-            if len(amp) > 1:
+            if len(amp) > 1 and not generated:
                 minor = _minority(amp)
                 first = next(r for r in refs if len(r.authors) >= 2 and ((" & " in r.raw.split("(")[0]) == (minor == "&")))
                 issues.append(make_issue(self.code, "A06.ampersand_mixed", ms, settings, par_index=first.par_index))
@@ -162,7 +167,7 @@ class ReferenceFormatCheck(CheckModule):
                 for r in refs:
                     if r.et_al_in_list:
                         issues.append(make_issue(self.code, "A06.et_al_in_list", ms, settings, par_index=r.par_index))
-        return issues
+        return issues + parse_note_issues(self.code, ms, settings)
 
     def _numeric_order(self, ms: Manuscript, settings: CheckSettings, style: str) -> list[Issue]:
         issues: list[Issue] = []

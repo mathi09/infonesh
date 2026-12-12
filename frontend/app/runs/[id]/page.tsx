@@ -4,7 +4,8 @@ import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { type ReactNode, use, useCallback, useEffect, useState } from "react";
 import { api, errorText } from "@/lib/api";
-import { LOCALES, useI18n } from "@/lib/i18n";
+import { useI18n } from "@/lib/i18n";
+import { reportLanguages } from "@/lib/languages";
 import { useMeta } from "@/components/Providers";
 import type { Comparison, Report, RunSummary } from "@/lib/types";
 import { ComparisonView } from "@/components/report/ComparisonView";
@@ -92,17 +93,23 @@ export default function RunPage({ params }: { params: Promise<{ id: string }> })
   const finished = run.status === "done";
   return (
     <div className="space-y-5">
+      {run.batch && (
+        <Link className="text-sm text-accent underline" href={`/batches/${run.batch.id}`}>
+          {t("batch.back_to_batch", { name: run.batch.name ?? t("batch.untitled") })}
+        </Link>
+      )}
       <div className="flex flex-wrap items-center gap-3">
         <h1 className="text-2xl font-semibold">{t("run.title")}</h1>
+        {run.batch?.label && <span className="chip bg-stone-100 text-stone-700">{run.batch.label}</span>}
         {run.manuscript_version_no > 1 && (
           <span className="chip bg-stone-100 text-stone-700">{t("run.version", { n: run.manuscript_version_no })}</span>
         )}
         {finished && (
           <>
-            <label className="ml-auto flex items-center gap-2 text-sm">
+            <label className="ms-auto flex items-center gap-2 text-sm">
               {t("run.report_language")}
               <select className="rounded border border-stone-300 px-2 py-1" value={lang ?? "en"} onChange={(e) => setLang(e.target.value)}>
-                {LOCALES.map((l) => (
+                {reportLanguages(meta).map((l) => (
                   <option key={l.code} value={l.code}>
                     {l.name}
                   </option>
@@ -117,10 +124,10 @@ export default function RunPage({ params }: { params: Promise<{ id: string }> })
                 {t("run.compare_previous")}
               </Link>
             )}
-            {!run.content_purged && run.manuscript_file_type === "pdf" && (
-              <span className="text-sm text-stone-500">{t("run.cleaned_copy_pdf")}</span>
+            {!run.content_purged && run.manuscript_file_type === "latex" && (
+              <span className="text-sm text-stone-500">{t("run.cleaned_copy_latex")}</span>
             )}
-            {!run.content_purged && run.manuscript_file_type !== "pdf" && (
+            {!run.content_purged && run.manuscript_file_type !== "latex" && (
               <a className="btn-quiet" href={`/api/manuscripts/${run.manuscript_id}/cleaned`}>
                 {t("run.cleaned_copy")}
               </a>
@@ -155,7 +162,7 @@ export default function RunPage({ params }: { params: Promise<{ id: string }> })
                 j.target_id === target ? "border-stone-200 border-b-white bg-white font-semibold" : "border-transparent text-stone-600"
               }`}
             >
-              {j.journal_name} {j.overall_score !== null && <span className="ml-1 text-accent">{j.overall_score}</span>}
+              {j.journal_name} {j.overall_score !== null && <span className="ms-1 text-accent">{j.overall_score}</span>}
             </button>
           ))}
         </div>
@@ -174,7 +181,13 @@ function Downloads({ run, target, lang }: { run: RunSummary; target: string; lan
   const q = `target_id=${target}&lang=${lang}`;
   let annotated: ReactNode;
   if (run.content_purged) annotated = <span className="text-sm text-stone-500">{t("run.annotated_deleted")}</span>;
-  else if (run.manuscript_file_type === "pdf") annotated = <span className="text-sm text-stone-500">{t("run.annotated_pdf")}</span>;
+  else if (run.manuscript_file_type === "latex") annotated = <span className="text-sm text-stone-500">{t("run.annotated_latex")}</span>;
+  else if (run.manuscript_file_type === "pdf")
+    annotated = (
+      <a className="btn-quiet" href={`/api/runs/${run.id}/annotated.pdf?${q}`} title={t("run.export_annotated_pdf_hint")}>
+        {t("run.export_annotated_pdf")}
+      </a>
+    );
   else
     annotated = (
       <a className="btn-quiet" href={`/api/runs/${run.id}/annotated.docx?${q}`} title={t("run.export_annotated_hint")}>

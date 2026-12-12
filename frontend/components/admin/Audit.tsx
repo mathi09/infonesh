@@ -1,6 +1,7 @@
 "use client";
 
 import { useState } from "react";
+import { dateLocale } from "@/lib/api";
 import { useI18n } from "@/lib/i18n";
 import type { AuditEntry } from "@/lib/types";
 import { Loading, useAdminData } from "./shared";
@@ -42,7 +43,7 @@ export function Audit() {
       ) : (
         <div className="card overflow-x-auto p-0">
           <table className="w-full text-sm">
-            <thead className="bg-stone-50 text-left text-xs uppercase text-stone-500">
+            <thead className="bg-stone-50 text-start text-xs uppercase text-stone-500">
               <tr>
                 <th className="px-3 py-2">{t("admin.col.when")}</th>
                 <th className="px-3 py-2">{t("admin.col.who")}</th>
@@ -54,7 +55,7 @@ export function Audit() {
               {data.entries.map((e) => (
                 <tr key={e.id} className="border-t border-stone-100 align-top">
                   <td className="whitespace-nowrap px-3 py-2 tabular-nums">
-                    {e.created_at ? new Date(e.created_at).toLocaleString(locale === "ms" ? "ms-MY" : "en-GB") : ""}
+                    {e.created_at ? new Date(e.created_at).toLocaleString(dateLocale(locale)) : ""}
                   </td>
                   <td className="px-3 py-2">
                     {e.actor_email ?? ""}

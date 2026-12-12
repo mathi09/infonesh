@@ -49,8 +49,15 @@ export function errorText(e: unknown, locale: string): string {
   return e instanceof Error ? e.message : String(e);
 }
 
+/** The browser locale for dates in an interface language. Arabic keeps the Latin digits used everywhere else. */
+const DATE_LOCALES: Record<string, string> = { en: "en-GB", ms: "ms-MY", zh: "zh-CN", ta: "ta-MY", ar: "ar-u-nu-latn" };
+
+export function dateLocale(locale: string): string {
+  return DATE_LOCALES[locale] ?? locale;
+}
+
 export function formatDate(iso: string | null | undefined, locale: string): string {
   if (!iso) return "";
   const d = new Date(iso);
-  return d.toLocaleDateString(locale === "ms" ? "ms-MY" : "en-GB", { day: "numeric", month: "short", year: "numeric" });
+  return d.toLocaleDateString(dateLocale(locale), { day: "numeric", month: "short", year: "numeric" });
 }

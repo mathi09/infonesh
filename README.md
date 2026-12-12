@@ -2,13 +2,14 @@
 
 A web system that reviews an unpublished journal manuscript before the author submits it. The author picks one or more target journals and gets a separate Readiness Report for each one.
 
-**Status: Phase 6 of 7.** Phases 1 to 6 are built; Phase 7 is optional and not started.
+**Status: all seven phases are built.**
 - Phase 1: rule-based checks A1 to A14, manual journal profiles, scoring for the rule-based categories, a report page and JSON export. See [docs/phase-1.md](docs/phase-1.md).
 - Phase 2: the Journal Connector. Journal search by title or ISSN, guideline retrieval from DOAJ, publisher adapters and a crawler, a manual route for sites that block automated access, requirement extraction with source sentence and confidence, indexing and legitimacy checks, change tracking, and a comparison table across journals. See [docs/phase-2.md](docs/phase-2.md).
 - Phase 3: reference verification. Reference parsing, lookups in Crossref and OpenAlex with a local cache, the retraction check, reference statistics with charts, and basic PDF input. See [docs/phase-3.md](docs/phase-3.md).
 - Phase 4: AI review. Modules C1 to C13 with quote verification, the Golden Thread alignment matrix, journal fit in the comparison, simulated peer review, token and cost logging, and monthly AI limits per user. See [docs/phase-4.md](docs/phase-4.md).
 - Phase 5: exports and revisions. The manuscript with Word comments at each issue, the report as .docx and .pdf, version comparison (Fixed, Still open, New) and the pre-submission checklist. See [docs/phase-5.md](docs/phase-5.md).
 - Phase 6: accounts and administration. Sign-up with email verification, password reset, sessions, the User and Master Admin roles, rate limits, the Master Admin pages (users, usage and costs, profile library, indexing lists, settings and API keys, configuration editor, audit log), monthly AI limits, emails for guideline changes, the full English and Bahasa Melayu interface, and the Docker Compose production stack with nginx and HTTPS. See [docs/phase-6.md](docs/phase-6.md) and, for a server, [docs/deployment.md](docs/deployment.md).
+- Phase 7: LaTeX input (a .tex file or a project .zip, for example from Overleaf), page numbers on issues in PDF manuscripts with an annotated PDF copy and a cleaned PDF copy, draft interface translations in Mandarin, Tamil and Arabic (right to left), and batch review for supervisors with a side-by-side comparison and an Excel download. See [docs/phase-7.md](docs/phase-7.md).
 
 This system is not a plagiarism checker and not an AI-text detector. Similarity checking requires iThenticate or Turnitin.
 
@@ -50,7 +51,7 @@ make api
 make web
 ```
 
-Open http://localhost:3000 and sign in. Add a journal under **Journal profiles** (search for it, or enter it by hand), then start a **New review**. The synthetic test manuscripts in `backend/tests/fixtures/generated/` (created by `make fixtures`) are a good first upload.
+Open http://localhost:3000 and sign in. Add a journal under **Journal profiles** (search for it, or enter it by hand), then start a **New review** with a .docx, .pdf, .tex or LaTeX project .zip file. The synthetic test manuscripts in `backend/tests/fixtures/generated/` (created by `make fixtures`) are a good first upload. To review several manuscripts against the same journals, use **Batch review**.
 
 ## Journal Connector settings
 
@@ -136,7 +137,7 @@ The Admin page has eight tabs: Overview, Users (role, enable or disable, monthly
 
 ## Report exports
 
-- **What you can download:** each journal tab of a finished review has three downloads: the report as .docx, the report as .pdf, and the manuscript with Word comments. The comments need a .docx upload, and the manuscript must not have been deleted yet.
+- **What you can download:** each journal tab of a finished review has the report as .docx and as .pdf, and a copy of the manuscript with a note at each issue: Word comments for a .docx upload, highlights and notes for a .pdf upload. A LaTeX upload has no annotated copy. The manuscript must not have been deleted yet.
 - **Settings:** `backend/config/exports.yaml` sets which issues get a comment, the comment author name and the PDF fonts.
 - **PDF fonts:** the PDF uses DejaVu Sans so that Malay text and symbols print correctly. On Debian or Ubuntu, install `fonts-dejavu-core`, or point `PDF_FONT_DIR` to a folder with `DejaVuSans.ttf`, `DejaVuSans-Bold.ttf` and `DejaVuSans-Oblique.ttf`. Without them the PDF uses Helvetica and replaces symbols it cannot print.
 
@@ -179,14 +180,14 @@ backend/
   app/api          routes
   app/core         settings, encryption, storage, upload validation, i18n loader, config loader
   app/i18n         message catalogues (en.json, ms.json) for issues and reports
-  app/parsing      .docx and .pdf reading, structure detection, citations, reference parsing (rules, AI, GROBID)
+  app/parsing      .docx, .pdf and LaTeX reading, structure detection, citations, reference parsing (rules, AI, GROBID)
   app/analysis     reference statistics and the journal compliance table
   app/checks       check interface, registry, rules/a01 ... a14, refs/ (Crossref and OpenAlex lookup, B2, B3)
   app/connectors   journal search, Crossref/OpenAlex/DOAJ/Scopus clients, publisher adapters, crawler,
                    page fetching and cache, requirement extraction, indexing lists, refresh jobs, check-adapters
   app/ai           AI provider interface; Claude implementation, OpenAI and Gemini stubs
   app/scoring      Readiness Score
-  app/reports      report builder, multi-journal comparison, copy with metadata removed
+  app/reports      report builder, multi-journal comparison, batch comparison, annotated and cleaned copies (.docx, .pdf)
   app/models       Pydantic and SQLAlchemy models
   app/workers      review pipeline, Celery tasks, retention purge
   config/          YAML: headings, phrase lists, declarations, scoring, thresholds, publishers,
@@ -196,7 +197,7 @@ backend/
   alembic/         database migrations
   tests/           pytest suite, fixture builder, journal profiles, detection report
 frontend/          Next.js (TypeScript, Tailwind) web interface
-  messages/        UI text per language, plus locales.json
+  messages/        UI text per language (en, ms; zh, ta and ar as drafts), plus locales.json
 docker/            development services (docker-compose.dev.yml) and the production stack
                    (docker-compose.yml, nginx/, backup.sh)
 docs/              phase notes and screenshots
@@ -211,12 +212,12 @@ Word lists, heading dictionaries, declaration names, score weights and threshold
 ## Adding a UI language
 
 1. Copy `frontend/messages/en.json` to a new file, for example `zh.json`, and translate the values.
-2. Add a line for it in `frontend/messages/locales.json`.
+2. Add a line for it in `frontend/messages/locales.json`. Add `"dir": "rtl"` for a right-to-left script, and `"draft": true` until a native speaker has checked it (a footer then says so).
 3. For report text, copy `backend/app/i18n/en.json` to the same language code and translate it.
 
-No code changes are needed. A test checks that every language file has the same keys as English.
+No code changes are needed. A test checks that English and Bahasa Melayu have the same keys, and that a draft language covers every key outside the admin pages; missing text falls back to English.
 
-Two limits: right-to-left languages such as Arabic need page layout changes that are not built, and a PDF report in a script the DejaVu fonts do not cover (⚠ VERIFY: Chinese and Tamil, as far as I know) needs another font in `PDF_FONT_DIR`. Checking manuscripts written in a new language also needs its heading dictionary, phrase list and rubric texts in `backend/config/`.
+The Mandarin, Tamil and Arabic interface files are drafts of this kind; reports in those languages are not built. A PDF report in a script the DejaVu fonts do not cover (⚠ VERIFY: Chinese and Tamil, as far as I know) needs another font in `PDF_FONT_DIR`. Checking manuscripts written in a new language also needs its heading dictionary, phrase list and rubric texts in `backend/config/`.
 
 ## Confidentiality
 

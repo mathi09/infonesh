@@ -23,6 +23,7 @@ from app.models.orm import (
     RunTarget,
 )
 from app.models.profile import JournalProfile
+from app.parsing.formats import file_type
 from app.reports.ai_section import ai_section, criterion_label
 from app.reports.checklist import detect_checklist, render_checklist
 from app.reports.references import reference_section
@@ -149,6 +150,8 @@ def render_issue(issue: Issue, lang: str, purged: bool = False) -> dict[str, Any
     base = f"issues.{issue.message_key}"
     section = issue.location.section
     gone = t("report.content_purged_issue", lang)
+    section_name = t(f"sections.{section}", lang) if section and has_key(f"sections.{section}", lang) else section
+    page_label = t("report.page_n", lang, n=issue.location.page) if issue.location.page else None
     return {
         **issue.model_dump(mode="json"),
         "title": t(f"{base}.title", lang, **p),
@@ -156,7 +159,9 @@ def render_issue(issue: Issue, lang: str, purged: bool = False) -> dict[str, Any
         "why_it_matters": t(f"{base}.why", lang, **p) if not purged else "",
         "suggested_fix": "" if purged else t(f"{base}.fix", lang, **p),
         "module_name": t(f"modules.{issue.module}", lang),
-        "section_name": t(f"sections.{section}", lang) if section and has_key(f"sections.{section}", lang) else section,
+        "section_name": section_name,
+        "page_label": page_label,
+        "where": ", ".join(x for x in (section_name, page_label) if x) or None,
         "severity_label": t(f"severity.{issue.severity.value}", lang),
         "certainty_label": t(f"certainty.{issue.certainty.value}", lang),
         "evidence_label": t(f"evidence.{issue.evidence_type.value}", lang),
@@ -264,7 +269,7 @@ def build_report(db: Session, run: ReviewRun, target: RunTarget, lang: str | Non
                 "id": run.manuscript_id,
                 "version_no": ms_rec.version_no if ms_rec else None,
                 "deleted": bool(ms_rec and ms_rec.deleted_at),
-                "file_type": "pdf" if ms_rec and ms_rec.filename.lower().endswith(".pdf") else "docx",
+                "file_type": file_type(ms_rec.filename) if ms_rec else "docx",
             },
         },
         "target_id": target.id,

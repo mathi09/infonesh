@@ -10,6 +10,7 @@ from app.ai.providers import ai_status
 from app.checks.registry import AI_STEPS, LATER_MODULES, REFERENCE_STEPS, RULE_MODULES
 from app.core.config import Settings, get_settings
 from app.core.i18n import available_locales, t
+from app.core.security import UPLOAD_EXTENSIONS
 from app.core.yaml_config import load_config
 from app.models.settings import ArticleType
 from app.parsing.structure import relabel_kinds
@@ -64,7 +65,9 @@ def meta(lang: str = "en") -> dict[str, Any]:
         + [{"code": c, "name": t(f"modules.{c}", lang), "phase": 4} for c in AI_STEPS]
         + [{"code": c, "name": t(f"modules.{c}", lang), "phase": ph} for c, ph in LATER_MODULES],
         "max_journals_per_run": settings.max_journals_per_run,
+        "max_batch_size": settings.max_batch_size,
         "max_upload_mb": settings.max_upload_mb,
+        "upload_extensions": list(UPLOAD_EXTENSIONS),
         "retention_days": settings.retention_days,
         "password_min_length": settings.password_min_length,
         "config_hash": config.config_hash,

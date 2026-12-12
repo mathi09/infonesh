@@ -19,7 +19,7 @@ function Link({ cell }: { cell: ThreadCell }) {
   const glyph = cell.link_to_next === "broken" ? "✕" : cell.link_to_next === "weak" ? "⇢" : "→";
   return (
     <span
-      className={`flex w-5 shrink-0 items-center justify-center text-base ${style}`}
+      className={`flex w-5 shrink-0 items-center justify-center text-base rtl:-scale-x-100 ${style}`}
       title={cell.link_label}
       aria-label={cell.link_label}
     >
@@ -37,7 +37,7 @@ function Detail({ cell, unverifiedLabel }: { cell: ThreadCell; unverifiedLabel: 
       </p>
       {cell.summary && <p>{cell.summary}</p>}
       {cell.quote && (
-        <blockquote className="border-l-4 border-accent/40 bg-stone-50 px-3 py-1 italic text-stone-700">{cell.quote}</blockquote>
+        <blockquote className="border-s-4 border-accent/40 bg-stone-50 px-3 py-1 italic text-stone-700">{cell.quote}</blockquote>
       )}
       {cell.quote_unverified && <p className="text-xs text-amber-800">{unverifiedLabel}</p>}
       {cell.note && (
@@ -90,7 +90,7 @@ export function GoldenThreadMatrix({
         <div key={r}>
           <p className="mb-1 font-sans text-sm font-semibold">
             {row.label}
-            {row.problems > 0 && <span className="ml-2 chip bg-red-100 text-red-800">{row.problems}</span>}
+            {row.problems > 0 && <span className="ms-2 chip bg-red-100 text-red-800">{row.problems}</span>}
           </p>
           <div className="overflow-x-auto pb-1">
             <ol className="flex w-full min-w-[60rem] items-stretch">
@@ -103,7 +103,7 @@ export function GoldenThreadMatrix({
                       type="button"
                       onClick={() => setOpen(selected ? null : { row: r, cell: i })}
                       aria-expanded={selected}
-                      className={`flex min-w-0 flex-1 flex-col rounded border p-2 text-left text-xs break-words hyphens-auto transition hover:shadow focus:outline-none focus-visible:ring-2 focus-visible:ring-accent ${st.box} ${selected ? "ring-2 ring-accent" : ""}`}
+                      className={`flex min-w-0 flex-1 flex-col rounded border p-2 text-start text-xs break-words hyphens-auto transition hover:shadow focus:outline-none focus-visible:ring-2 focus-visible:ring-accent ${st.box} ${selected ? "ring-2 ring-accent" : ""}`}
                     >
                       <span className="text-[11px] font-semibold uppercase opacity-80">{c.stage_label}</span>
                       <span className="mt-1 flex items-center gap-1 font-medium">

@@ -5,7 +5,7 @@ import type { AIReview, JournalFit, QuotedComment, ReviewerReport } from "@/lib/
 function Quote({ c, unverified }: { c: QuotedComment; unverified: string }) {
   if (c.quote) {
     return (
-      <blockquote className="mt-1 border-l-4 border-accent/40 bg-stone-50 px-3 py-1 text-sm italic text-stone-700">{c.quote}</blockquote>
+      <blockquote className="mt-1 border-s-4 border-accent/40 bg-stone-50 px-3 py-1 text-sm italic text-stone-700">{c.quote}</blockquote>
     );
   }
   return c.quote_unverified ? <p className="mt-1 text-xs text-amber-800">{unverified}</p> : null;
@@ -13,7 +13,7 @@ function Quote({ c, unverified }: { c: QuotedComment; unverified: string }) {
 
 function Comments({ items, unverified }: { items: QuotedComment[]; unverified: string }) {
   return (
-    <ol className="list-decimal space-y-2 pl-5 text-sm">
+    <ol className="list-decimal space-y-2 ps-5 text-sm">
       {items.map((c, i) => (
         <li key={i}>
           {c.text}
@@ -124,7 +124,7 @@ export function ContributionPanel({ ai }: { ai: AIReview }) {
       {c.contribution_quote && (
         <div>
           <p className="text-xs text-stone-500">{L.contribution_where}</p>
-          <blockquote className="border-l-4 border-accent/40 bg-stone-50 px-3 py-1 italic text-stone-700">
+          <blockquote className="border-s-4 border-accent/40 bg-stone-50 px-3 py-1 italic text-stone-700">
             {c.contribution_quote}
           </blockquote>
         </div>

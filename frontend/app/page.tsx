@@ -120,9 +120,9 @@ export default function Dashboard() {
                     <StatusChip status={r.status} />
                     <span className="flex-1">
                       {r.journals.map((j) => (
-                        <span key={j.target_id} className="mr-3">
+                        <span key={j.target_id} className="me-3">
                           {j.journal_name}
-                          {j.overall_score !== null && <strong className="ml-1 text-accent">{j.overall_score}</strong>}
+                          {j.overall_score !== null && <strong className="ms-1 text-accent">{j.overall_score}</strong>}
                         </span>
                       ))}
                     </span>

@@ -2,6 +2,7 @@
   "nav": {
     "dashboard": "Manuskrip saya",
     "new_review": "Semakan baharu",
+    "batches": "Semakan berkelompok",
     "profiles": "Profil jurnal",
     "compare": "Banding versi",
     "admin": "Pentadbir",
@@ -26,7 +27,8 @@
     "planned_phase": "Dirancang untuk Fasa {phase}.",
     "back": "Kembali",
     "download": "Muat turun",
-    "words": "patah perkataan"
+    "words": "patah perkataan",
+    "translation_draft": "Terjemahan ini ialah draf yang belum disemak oleh penutur asli. Teks yang belum diterjemah, dan laporan, dipaparkan dalam bahasa Inggeris atau Bahasa Melayu."
   },
   "dashboard": {
     "title": "Manuskrip saya",
@@ -47,8 +49,8 @@
   "review": {
     "title": "Semakan baharu",
     "step_upload": "1. Muat naik manuskrip",
-    "upload_hint": "Fail Word .docx atau PDF (sehingga {mb} MB). Fail yang mengandungi makro (.docm) ditolak. Input PDF adalah asas: lapisan teks dibaca, tiada OCR, dan salinan yang dibersihkan hanya tersedia untuk .docx.",
-    "choose_file": "Pilih fail .docx atau PDF",
+    "upload_hint": "Fail Word .docx, PDF atau LaTeX (.tex, atau projek Overleaf dalam .zip), sehingga {mb} MB. Fail yang mengandungi makro (.docm) ditolak. Input PDF adalah asas: lapisan teks dibaca dan tiada OCR. Salinan tanpa metadata pengarang tersedia untuk .docx dan PDF.",
+    "choose_file": "Pilih fail .docx, PDF, .tex atau .zip",
     "uploading": "Sedang memuat naik dan membaca dokumen…",
     "detected": "Apa yang dikesan oleh sistem",
     "language": "Bahasa yang dikesan",
@@ -80,7 +82,8 @@
     "selected": "Jurnal dipilih ({n} daripada {max})",
     "your_profiles": "Profil anda dan perpustakaan kongsi ({n})",
     "wait_for_connection": "Menunggu garis panduan jurnal diperoleh.",
-    "new_version_prefill": "Jurnal, jenis artikel, bahasa dan nama pengarang daripada semakan versi sebelumnya telah diisi. Ubah jika perlu."
+    "new_version_prefill": "Jurnal, jenis artikel, bahasa dan nama pengarang daripada semakan versi sebelumnya telah diisi. Ubah jika perlu.",
+    "latex_hint": "Untuk LaTeX, muat naik keseluruhan projek dalam .zip (dalam Overleaf: Menu, Download, Source) supaya fail .bib dan setiap fail \\input dibaca. Sitasi dan senarai rujukan dibina semula daripada fail .bib; susun atur fail kelas jurnal tidak dihasilkan semula."
   },
   "run": {
     "title": "Semakan",
@@ -95,18 +98,20 @@
     "rerun": "Jalankan semula dengan garis panduan terkini",
     "rerun_hint": "Menyemak manuskrip yang sama sekali lagi berdasarkan versi profil terbaharu setiap jurnal.",
     "rerun_confirm": "Jalankan semakan semula dengan versi profil terbaharu setiap jurnal?",
-    "cleaned_copy_pdf": "Salinan tanpa metadata: belum tersedia untuk fail PDF",
     "items_done": "{done} daripada {total}",
     "exports": "Muat turun",
     "export_report_docx": "Laporan (.docx)",
     "export_report_pdf": "Laporan (.pdf)",
     "export_annotated": "Manuskrip dengan komen Word",
     "export_annotated_hint": "Manuskrip anda dengan komen Word pada setiap isu terbuka bagi jurnal ini. Teks manuskrip tidak diubah.",
-    "annotated_pdf": "Komen Word memerlukan muat naik .docx",
     "annotated_deleted": "Komen Word tidak tersedia: manuskrip telah dipadam",
     "compare_previous": "Bandingkan dengan versi sebelumnya",
     "version": "Versi {n}",
-    "choose_journal": "Buka tab satu jurnal untuk memuat turun laporannya."
+    "choose_journal": "Buka tab satu jurnal untuk memuat turun laporannya.",
+    "cleaned_copy_latex": "Salinan tanpa metadata: tidak tersedia untuk LaTeX. Semak sendiri \\author, \\thanks dan tetapan pdfauthor dalam hyperref.",
+    "annotated_latex": "Komen dalam manuskrip memerlukan muat naik .docx atau PDF",
+    "export_annotated_pdf": "Manuskrip dengan nota (PDF)",
+    "export_annotated_pdf_hint": "PDF anda dengan setiap isu terbuka diserlahkan dan komennya dilampirkan sebagai nota PDF"
   },
   "report": {
     "score": "Skor kesediaan penyerahan",
@@ -868,7 +873,8 @@
       "ai_price_input_per_mtok_usd": "Harga sejuta token input (US$)",
       "ai_price_output_per_mtok_usd": "Harga sejuta token output (US$)",
       "ai_price_cache_read_per_mtok_usd": "Harga sejuta token input cache yang dibaca (US$)",
-      "ai_price_cache_write_per_mtok_usd": "Harga sejuta token input cache yang ditulis (US$)"
+      "ai_price_cache_write_per_mtok_usd": "Harga sejuta token input cache yang ditulis (US$)",
+      "max_batch_size": "Bilangan manuskrip maksimum bagi setiap kelompok"
     },
     "setting_help": {
       "app_name": "Dipaparkan di pengepala, dalam e-mel dan dalam User-Agent yang dihantar kepada laman jurnal dan API bibliografi.",
@@ -890,7 +896,8 @@
       "ai_price_input_per_mtok_usd": "Salin daripada senarai harga semasa penyedia anda. Digunakan untuk menganggar kos sahaja.",
       "ai_price_output_per_mtok_usd": "Salin daripada senarai harga semasa penyedia anda. Digunakan untuk menganggar kos sahaja.",
       "ai_price_cache_read_per_mtok_usd": "Salin daripada senarai harga semasa penyedia anda. Digunakan untuk menganggar kos sahaja.",
-      "ai_price_cache_write_per_mtok_usd": "Salin daripada senarai harga semasa penyedia anda. Digunakan untuk menganggar kos sahaja."
+      "ai_price_cache_write_per_mtok_usd": "Salin daripada senarai harga semasa penyedia anda. Digunakan untuk menganggar kos sahaja.",
+      "max_batch_size": "Bilangan manuskrip yang boleh dimasukkan oleh pengguna dalam satu semakan berkelompok. Setiap manuskrip tetap dikira sebagai satu semakan dalam had sejam dan had bulanan."
     },
     "config_intro": "Fail YAML ini menyimpan kamus tajuk, senarai frasa, rubrik, senarai semak kaedah dan pemberat skor. Semasa menyimpan, sistem menyemak bahawa keseluruhan konfigurasi masih boleh dimuatkan, dan versi sebelumnya disimpan dalam sejarah.",
     "config_file": "Fail",
@@ -911,5 +918,65 @@
     },
     "newer": "Lebih baharu",
     "older": "Lebih lama"
+  },
+  "batch": {
+    "list_title": "Semakan berkelompok",
+    "new": "Kelompok baharu",
+    "intro": "Semak beberapa manuskrip terhadap jurnal yang sama sekali gus, contohnya draf pelajar anda sebelum dihantar. Setiap manuskrip mendapat laporan penuhnya sendiri; halaman ini membandingkannya bersebelahan.",
+    "none": "Anda belum mempunyai sebarang kelompok.",
+    "untitled": "Kelompok tanpa nama",
+    "count": "Manuskrip: {n}",
+    "finished_of": "Selesai: {done} daripada {total}",
+    "name": "Nama kelompok (pilihan)",
+    "name_hint": "Contohnya: Kohort MSc, draf Mac",
+    "step_files": "1. Manuskrip",
+    "files_hint": "Sehingga {max} manuskrip, setiap satu sehingga {mb} MB. Setiap fail dibaca dan disemak sama seperti dalam semakan tunggal.",
+    "default_type": "Jenis artikel bagi fail baharu",
+    "choose_files": "Pilih fail",
+    "files_count": "{n} daripada {max} ditambah",
+    "too_many_files": "Satu kelompok boleh memuatkan sehingga {max} manuskrip sahaja. Fail yang berlebihan tidak ditambah.",
+    "label": "Label yang dipaparkan dalam perbandingan",
+    "waiting": "Menunggu untuk dimuat naik…",
+    "authors_toggle": "Nama pengarang (pilihan)",
+    "remove_hint": "Mengeluarkan fail daripada kelompok dan memadam salinan yang dimuat naik.",
+    "step_journals": "2. Jurnal sasaran (sama bagi setiap manuskrip)",
+    "step_options": "3. Bahasa laporan (sama bagi setiap manuskrip)",
+    "permission_notice": "Muat naik manuskrip pelajar hanya dengan kebenaran pelajar tersebut. Teks pelajar dihantar kepada penyedia AI sama seperti teks anda sendiri, dan laporan hanya boleh dilihat oleh anda.",
+    "quota_notice": "Setiap manuskrip dikira sebagai satu semakan dalam had sejam dan had bulanan anda. Kelompok ini akan menggunakan {n}.",
+    "wait_for_uploads": "Menunggu muat naik selesai.",
+    "need_files": "Tambah sekurang-kurangnya satu manuskrip yang berjaya dimuat naik tanpa ralat.",
+    "start": "Mulakan {n} semakan",
+    "back_to_list": "Semua kelompok",
+    "back_to_batch": "Kembali ke kelompok: {name}",
+    "export_xlsx": "Muat turun perbandingan (Excel)",
+    "delete": "Padam kelompok",
+    "delete_confirm": "Padam kelompok ini dan setiap manuskrip di dalamnya sekarang? Laporan hanya kekal sebagai skor dan kiraan, tanpa sebarang teks daripada manuskrip. Tindakan ini tidak boleh dibatalkan.",
+    "manuscripts": "Manuskrip",
+    "col_manuscript": "Manuskrip",
+    "col_words": "Perkataan",
+    "col_status": "Status",
+    "col_report": "Laporan",
+    "open_report": "Buka laporan",
+    "file_deleted": "Fail telah dipadam",
+    "file_type": {
+      "docx": "Word",
+      "pdf": "PDF",
+      "latex": "LaTeX"
+    },
+    "journals": "Jurnal dalam kelompok ini",
+    "comparison_title": "Perbandingan bagi {journal}",
+    "col_score": "Skor kesediaan",
+    "col_fix_first": "Baiki sebelum menghantar",
+    "col_requirements": "Keperluan",
+    "requirements_counts": "{fail} gagal, {check} perlu disemak",
+    "common_title": "Isu yang ditemui dalam beberapa manuskrip",
+    "common_hint": "Isu yang muncul dalam sekurang-kurangnya dua daripada {n} semakan yang telah selesai. Berguna untuk bengkel atau sesi maklum balas berkumpulan.",
+    "no_common": "Tiada isu yang muncul dalam lebih daripada satu manuskrip.",
+    "none_reviewed": "Belum ada semakan dalam kelompok ini yang selesai.",
+    "col_issue": "Isu",
+    "col_severity": "Tahap keterukan",
+    "col_manuscripts_with": "Manuskrip yang mempunyai isu ini",
+    "col_occurrences": "Bilangan kali ditemui",
+    "n_of_m": "{n} daripada {m}"
   }
 }

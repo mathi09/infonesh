@@ -40,3 +40,33 @@ h3 {
 .chip {
   @apply inline-flex items-center rounded-full px-2 py-0.5 text-xs font-medium;
 }
+
+/* Scripts the default fonts may not cover: use the system's fonts for them, headings included. */
+html:lang(zh) body,
+html:lang(zh) h1,
+html:lang(zh) h2,
+html:lang(zh) h3 {
+  font-family: "Noto Sans SC", "PingFang SC", "Microsoft YaHei", "Hiragino Sans GB", sans-serif;
+}
+
+html:lang(ta) body,
+html:lang(ta) h1,
+html:lang(ta) h2,
+html:lang(ta) h3 {
+  font-family: "Noto Sans Tamil", "Latha", "Nirmala UI", "Tamil MN", sans-serif;
+  line-height: 1.6;
+}
+
+html:lang(ar) body,
+html:lang(ar) h1,
+html:lang(ar) h2,
+html:lang(ar) h3 {
+  font-family: "Noto Naskh Arabic", "Noto Sans Arabic", "Segoe UI", "Geeza Pro", "Arial", sans-serif;
+}
+
+/* Right-to-left interface. Reports, quotes and journal text stay in English or Malay, so each block of text takes
+   its direction from its own first letter: English sentences then read left to right, with the full stop at the end,
+   inside the Arabic layout, and Arabic labels still read right to left. */
+html[dir="rtl"] :is(p, li, td, th, dd, dt, blockquote, summary, h1, h2, h3, h4, span) {
+  unicode-bidi: plaintext;
+}

@@ -38,7 +38,7 @@ export function Library() {
     <div className="space-y-4">
       <div className="flex flex-wrap items-center gap-3">
         <p className="text-sm text-stone-600">{t("admin.library_intro")}</p>
-        <button type="button" className="btn ml-auto" onClick={refreshAll}>
+        <button type="button" className="btn ms-auto" onClick={refreshAll}>
           {t("admin.refresh_all")}
         </button>
       </div>
@@ -49,7 +49,7 @@ export function Library() {
       )}
       <div className="card overflow-x-auto p-0">
         <table className="w-full text-sm">
-          <thead className="bg-stone-50 text-left text-xs uppercase text-stone-500">
+          <thead className="bg-stone-50 text-start text-xs uppercase text-stone-500">
             <tr>
               <th className="px-3 py-2">{t("admin.col.journal")}</th>
               <th className="px-3 py-2">ISSN</th>
@@ -76,9 +76,9 @@ export function Library() {
                 <td className="px-3 py-2 tabular-nums">{[p.issn_print, p.issn_online].filter(Boolean).join(" / ")}</td>
                 <td className="px-3 py-2">
                   {p.last_verified_date ? formatDate(p.last_verified_date, locale) : t("common.not_provided")}
-                  {p.older_than_12_months && <span className="chip ml-2 bg-amber-100 text-amber-900">{t("admin.older_12")}</span>}
+                  {p.older_than_12_months && <span className="chip ms-2 bg-amber-100 text-amber-900">{t("admin.older_12")}</span>}
                   {!p.older_than_12_months && p.refresh_due && (
-                    <span className="chip ml-2 bg-stone-100 text-stone-700">{t("admin.refresh_due")}</span>
+                    <span className="chip ms-2 bg-stone-100 text-stone-700">{t("admin.refresh_due")}</span>
                   )}
                 </td>
                 <td className="px-3 py-2">
@@ -103,7 +103,7 @@ export function Library() {
             ) : (
               <>
                 <p>{t("admin.refresh_unreachable")}</p>
-                <ul className="list-disc pl-5">
+                <ul className="list-disc ps-5">
                   {unreachable.map((j) => (
                     <li key={j.journal_name}>{j.journal_name}</li>
                   ))}

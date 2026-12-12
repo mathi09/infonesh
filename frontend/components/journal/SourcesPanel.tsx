@@ -70,21 +70,21 @@ export function SourcesPanel({ sources, changes }: { sources: SourcesResponse; c
             {changes.map((c) => (
               <li key={c.id}>
                 <p className="text-xs font-medium text-stone-500">{formatDate(c.detected_at, locale)}</p>
-                <table className="mt-1 w-full text-left text-xs">
+                <table className="mt-1 w-full text-start text-xs">
                   <thead className="text-stone-500">
                     <tr>
-                      <th className="py-1 pr-2">{t("req.requirement")}</th>
-                      <th className="py-1 pr-2">{t("sources.old")}</th>
-                      <th className="py-1 pr-2">{t("sources.new")}</th>
+                      <th className="py-1 pe-2">{t("req.requirement")}</th>
+                      <th className="py-1 pe-2">{t("sources.old")}</th>
+                      <th className="py-1 pe-2">{t("sources.new")}</th>
                       <th className="py-1">{t("sources.sentence")}</th>
                     </tr>
                   </thead>
                   <tbody className="divide-y divide-stone-100 align-top">
                     {c.changes.map((ch, i) => (
                       <tr key={i}>
-                        <td className="py-1 pr-2 font-medium">{t(`fields.${ch.field}`)}</td>
-                        <td className="py-1 pr-2 text-red-800 line-through decoration-red-300">{show(ch.old, none)}</td>
-                        <td className="py-1 pr-2 text-emerald-800">{show(ch.new, t("req.state_text.not_stated"))}</td>
+                        <td className="py-1 pe-2 font-medium">{t(`fields.${ch.field}`)}</td>
+                        <td className="py-1 pe-2 text-red-800 line-through decoration-red-300">{show(ch.old, none)}</td>
+                        <td className="py-1 pe-2 text-emerald-800">{show(ch.new, t("req.state_text.not_stated"))}</td>
                         <td className="py-1 italic text-stone-600">
                           {ch.source_sentence ?? "–"}
                           {ch.url?.startsWith("http") && (

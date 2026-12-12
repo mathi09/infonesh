@@ -92,13 +92,13 @@ export function Users() {
       ) : (
         <div className="card overflow-x-auto p-0">
           <table className="w-full text-sm">
-            <thead className="bg-stone-50 text-left text-xs uppercase text-stone-500">
+            <thead className="bg-stone-50 text-start text-xs uppercase text-stone-500">
               <tr>
                 <th className="px-3 py-2">{t("admin.col.user")}</th>
                 <th className="px-3 py-2">{t("admin.col.role")}</th>
                 <th className="px-3 py-2">{t("admin.col.status")}</th>
-                <th className="px-3 py-2 text-right">{t("admin.col.runs")}</th>
-                <th className="px-3 py-2 text-right">{t("admin.col.spent")}</th>
+                <th className="px-3 py-2 text-end">{t("admin.col.runs")}</th>
+                <th className="px-3 py-2 text-end">{t("admin.col.spent")}</th>
                 <th className="px-3 py-2">{t("admin.col.limit")}</th>
                 <th className="px-3 py-2">{t("admin.col.actions")}</th>
               </tr>
@@ -135,8 +135,8 @@ export function Users() {
                         </button>
                       )}
                     </td>
-                    <td className="px-3 py-2 text-right tabular-nums">{u.runs_this_month}</td>
-                    <td className="px-3 py-2 text-right tabular-nums">{usd(u.ai_spent_this_month_usd)}</td>
+                    <td className="px-3 py-2 text-end tabular-nums">{u.runs_this_month}</td>
+                    <td className="px-3 py-2 text-end tabular-nums">{usd(u.ai_spent_this_month_usd)}</td>
                     <td className="px-3 py-2">
                       <LimitEditor key={`${u.id}-${u.monthly_ai_limit_usd}`} user={u} onSaved={replace} />
                     </td>

@@ -94,7 +94,7 @@ export function YearChart({
   const shown = active === null ? null : bins[active];
   return (
     <div>
-      <div ref={ref} className="relative" onPointerLeave={() => setActive(null)}>
+      <div ref={ref} dir="ltr" className="relative" onPointerLeave={() => setActive(null)}>
         <svg
           width={width}
           height={M.top + PLOT_H + M.bottom}

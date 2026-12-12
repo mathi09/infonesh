@@ -6,7 +6,11 @@ import en from "@/messages/en.json";
 
 type Messages = Record<string, unknown>;
 export type Locale = string;
-export const LOCALES: { code: string; name: string }[] = locales;
+/**
+ * Interface languages. "dir" is "rtl" for right-to-left scripts. "draft" marks a translation that a native speaker
+ * has not checked yet; any key it lacks is shown in English (the Master Admin pages are English and Malay only).
+ */
+export const LOCALES: { code: string; name: string; dir?: string; draft?: boolean }[] = locales;
 const STORAGE_KEY = "mr-locale";
 
 function lookup(messages: Messages, key: string): string | undefined {
@@ -25,6 +29,8 @@ function format(template: string, params?: Record<string, string | number>): str
 
 interface I18n {
   locale: Locale;
+  /** True for a translation not yet checked by a native speaker. */
+  draft: boolean;
   setLocale: (l: Locale) => void;
   t: (key: string, params?: Record<string, string | number>) => string;
 }
@@ -45,6 +51,7 @@ export function I18nProvider({ children }: { children: ReactNode }) {
     let alive = true;
     import(`@/messages/${locale}.json`).then((m) => alive && setMessages(m.default as Messages)).catch(() => alive && setMessages(en));
     document.documentElement.lang = locale;
+    document.documentElement.dir = LOCALES.find((l) => l.code === locale)?.dir === "rtl" ? "rtl" : "ltr";
     return () => {
       alive = false;
     };
@@ -60,7 +67,8 @@ export function I18nProvider({ children }: { children: ReactNode }) {
     [messages],
   );
 
-  const value = useMemo(() => ({ locale, setLocale, t }), [locale, setLocale, t]);
+  const draft = Boolean(LOCALES.find((l) => l.code === locale)?.draft);
+  const value = useMemo(() => ({ locale, draft, setLocale, t }), [locale, draft, setLocale, t]);
   return <Ctx.Provider value={value}>{children}</Ctx.Provider>;
 }
 

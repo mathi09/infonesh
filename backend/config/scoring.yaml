@@ -78,6 +78,7 @@ severities:
   A01.low_confidence: Minor
   A01.no_heading_styles: Suggestion
   A01.ai_headings: Suggestion
+  A01.latex_missing_input: Major
   A02.total_over_max: Critical
   A02.total_under_min: Major
   A02.abstract_over_max: Major
@@ -105,6 +106,8 @@ severities:
   A05.duplicate_reference: Minor
   A05.ambiguous_year_suffix: Minor
   A05.no_citations_detected: Minor
+  A05.latex_bib_missing: Major
+  A05.latex_undefined_citation: Major
   A06.citation_type_mismatch: Major
   A06.order_alphabetical: Minor
   A06.order_numeric: Minor
@@ -116,8 +119,10 @@ severities:
   A06.ampersand_mixed: Minor
   A06.missing_year: Minor
   A06.et_al_in_list: Minor
+  A06.latex_generated_list: Suggestion
   A07: Minor
   A08: Minor
+  A08.latex_undefined_ref: Major
   A09.undefined: Minor
   A09.defined_after_use: Minor
   A09.defined_twice: Minor

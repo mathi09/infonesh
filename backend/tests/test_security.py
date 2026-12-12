@@ -62,7 +62,9 @@ def _with_extra(data: bytes, name: str, content: bytes = b"x") -> bytes:
         ("a.docx", lambda d: d[:100], "upload.not_a_docx"),
         ("a.odt", lambda d: d, "upload.wrong_type"),
         ("a.pdf", lambda d: d, "upload.not_a_pdf"),  # a Word file renamed to .pdf
-        ("a.tex", lambda d: d, "upload.tex_not_available"),
+        ("a.tex", lambda d: d, "upload.wrong_type"),  # a Word file renamed to .tex
+        ("a.zip", lambda d: d, "upload.wrong_type"),  # a Word file renamed to .zip
+        ("a.tex", lambda d: b"Just some notes, no LaTeX here.", "upload.latex_not_tex"),
     ],
 )
 def test_upload_validation(name: str, make, key: str) -> None:  # type: ignore[no-untyped-def]

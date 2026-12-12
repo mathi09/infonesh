@@ -1,61 +1,13 @@
 "use client";
 
-import Link from "next/link";
 import { useRouter, useSearchParams } from "next/navigation";
 import { Suspense, useCallback, useEffect, useState } from "react";
 import { api, errorText } from "@/lib/api";
 import { LOCALES, useI18n } from "@/lib/i18n";
 import { useMeta } from "@/components/Providers";
-import { ConnectorJobView, useConnectorJob } from "@/components/journal/ConnectorJobView";
-import { JournalSearch, type Connected } from "@/components/journal/JournalSearch";
-import type { ConnectorJob, ConnectorStatus, Manuscript, ProfileSummary, RunSummary } from "@/lib/types";
-
-/** One selected journal: its connection progress, and the manual route when the site could not be read. */
-function SelectedJournal({
-  profile,
-  job,
-  onRemove,
-  onFinished,
-  onRunning,
-}: {
-  profile: { id: string; name: string };
-  job: ConnectorJob | null;
-  onRemove: () => void;
-  onFinished: () => void;
-  onRunning: (id: string, running: boolean) => void;
-}) {
-  const { t } = useI18n();
-  const { job: live } = useConnectorJob(job, onFinished);
-  const running = Boolean(live && (live.status === "queued" || live.status === "running"));
-  useEffect(() => onRunning(profile.id, running), [profile.id, running, onRunning]);
-  const blocked = live?.outcome?.startsWith("not_accessible") || live?.status === "failed";
-  return (
-    <li className="rounded-md border border-stone-200 p-3 text-sm">
-      <div className="flex flex-wrap items-center gap-2">
-        <span className="flex-1 font-medium">{profile.name}</span>
-        <Link href={`/profiles/${profile.id}`} className="text-accent underline" target="_blank">
-          {t("review.open_profile")}
-        </Link>
-        <button className="btn-quiet" onClick={onRemove}>
-          {t("review.remove")}
-        </button>
-      </div>
-      {live && (
-        <div className="mt-2">
-          <ConnectorJobView job={live} compact />
-        </div>
-      )}
-      {blocked && (
-        <p className="mt-2 rounded bg-amber-50 p-2 text-amber-900">
-          {t("review.could_not_access")}{" "}
-          <Link href={`/profiles/${profile.id}`} className="font-medium underline" target="_blank">
-            {t("review.manual_route")}
-          </Link>
-        </p>
-      )}
-    </li>
-  );
-}
+import { JournalPicker } from "@/components/journal/JournalPicker";
+import { reportLanguages } from "@/lib/languages";
+import type { Manuscript, RunSummary } from "@/lib/types";
 
 function NewReview() {
   const { t, locale } = useI18n();
@@ -65,12 +17,9 @@ function NewReview() {
 
   const [ms, setMs] = useState<Manuscript | null>(null);
   const [uploading, setUploading] = useState(false);
-  const [profiles, setProfiles] = useState<ProfileSummary[]>([]);
   const [chosen, setChosen] = useState<string[]>([]);
   const [names, setNames] = useState<Record<string, string>>({});
-  const [jobs, setJobs] = useState<Record<string, ConnectorJob | null>>({});
-  const [runningJobs, setRunningJobs] = useState<string[]>([]);
-  const [status, setStatus] = useState<ConnectorStatus | null>(null);
+  const [connecting, setConnecting] = useState(false);
   const [articleType, setArticleType] = useState("quantitative");
   const [reportLang, setReportLang] = useState<string>("");
   const [authors, setAuthors] = useState("");
@@ -78,21 +27,6 @@ function NewReview() {
   const [labels, setLabels] = useState<Record<number, string>>({});
   const [busy, setBusy] = useState(false);
   const [error, setError] = useState<string | null>(null);
-
-  const loadProfiles = useCallback(() => {
-    api
-      .get<ProfileSummary[]>("/api/profiles")
-      .then(setProfiles)
-      .catch((e) => setError(errorText(e, locale)));
-  }, [locale]);
-
-  useEffect(() => {
-    loadProfiles();
-    api
-      .get<ConnectorStatus>("/api/journals/status")
-      .then(setStatus)
-      .catch(() => setStatus(null));
-  }, [loadProfiles]);
 
   // A revised version starts from the settings of the latest finished review of the version it replaces.
   const [prefilled, setPrefilled] = useState(false);
@@ -113,20 +47,7 @@ function NewReview() {
       .catch(() => undefined);
   }, [versionOf]);
 
-  const onRunning = useCallback((id: string, running: boolean) => {
-    setRunningJobs((r) => (running ? (r.includes(id) ? r : [...r, id]) : r.filter((x) => x !== id)));
-  }, []);
-
-  function select(id: string, name: string, job: ConnectorJob | null = null) {
-    setNames((n) => ({ ...n, [id]: name }));
-    setJobs((j) => ({ ...j, [id]: job ?? j[id] ?? null }));
-    setChosen((c) => (c.includes(id) ? c : [...c, id]));
-  }
-
-  function onConnected(c: Connected) {
-    select(c.profileId, c.journalName, c.job);
-    loadProfiles();
-  }
+  const onError = useCallback((message: string) => setError(message), []);
 
   async function onFile(file: File | undefined) {
     if (!file) return;
@@ -159,12 +80,6 @@ function NewReview() {
       setError(errorText(e, locale));
     }
   }
-
-  function toggle(id: string) {
-    setChosen((c) => (c.includes(id) ? c.filter((x) => x !== id) : [...c, id]));
-  }
-
-  const nameOf = (id: string) => names[id] ?? profiles.find((p) => p.id === id)?.journal_name ?? id;
 
   async function start() {
     const max = meta?.max_journals_per_run ?? 5;
@@ -208,9 +123,15 @@ function NewReview() {
       <section className="card space-y-3">
         <h2 className="text-lg font-semibold">{t("review.step_upload")}</h2>
         <p className="text-sm text-stone-600">{t("review.upload_hint", { mb: meta?.max_upload_mb ?? 20 })}</p>
+        <p className="text-sm text-stone-600">{t("review.latex_hint")}</p>
         <label className="btn-quiet cursor-pointer">
           {t("review.choose_file")}
-          <input type="file" accept=".docx,.pdf" className="hidden" onChange={(e) => onFile(e.target.files?.[0])} />
+          <input
+            type="file"
+            accept={(meta?.upload_extensions ?? [".docx", ".pdf"]).join(",")}
+            className="hidden"
+            onChange={(e) => onFile(e.target.files?.[0])}
+          />
         </label>
         {uploading && <p className="text-sm text-stone-500">{t("review.uploading")}</p>}
         {ms?.structure && (
@@ -263,69 +184,14 @@ function NewReview() {
 
       <section className="card space-y-4">
         <h2 className="text-lg font-semibold">{t("review.step_journals")}</h2>
-        <p className="text-sm text-stone-600">{t("review.journals_hint", { max: meta?.max_journals_per_run ?? 5 })}</p>
-        {status && !status.connector_configured && (
-          <p className="rounded bg-amber-50 p-3 text-sm text-amber-900">{t("review.connector_off")}</p>
-        )}
-        {status?.connector_configured && !status.ai.available && (
-          <p className="rounded bg-stone-100 p-3 text-sm text-stone-700">{t("review.ai_off")}</p>
-        )}
-        <JournalSearch disabled={!status?.connector_configured} onConnected={onConnected} onUseExisting={(id, name) => select(id, name)} />
-
-        {chosen.length > 0 && (
-          <div>
-            <h3 className="mb-1 text-sm font-semibold">
-              {t("review.selected", { n: chosen.length, max: meta?.max_journals_per_run ?? 5 })}
-            </h3>
-            <ul className="space-y-2">
-              {chosen.map((id) => (
-                <SelectedJournal
-                  key={id}
-                  profile={{ id, name: nameOf(id) }}
-                  job={jobs[id] ?? null}
-                  onRemove={() => {
-                    toggle(id);
-                    onRunning(id, false);
-                  }}
-                  onFinished={loadProfiles}
-                  onRunning={onRunning}
-                />
-              ))}
-            </ul>
-          </div>
-        )}
-
-        <details open={profiles.length > 0 && profiles.length <= 8}>
-          <summary className="cursor-pointer text-sm font-medium">{t("review.your_profiles", { n: profiles.length })}</summary>
-          {profiles.length === 0 ? (
-            <p className="mt-2 text-sm">
-              {t("review.no_profiles")}{" "}
-              <Link href="/profiles/new" className="text-accent underline">
-                {t("review.create_profile")}
-              </Link>
-            </p>
-          ) : (
-            <ul className="mt-2 space-y-1">
-              {profiles.map((p) => (
-                <li key={p.id}>
-                  <label className="flex flex-wrap items-center gap-2 text-sm">
-                    <input
-                      type="checkbox"
-                      checked={chosen.includes(p.id)}
-                      onChange={() => (chosen.includes(p.id) ? toggle(p.id) : select(p.id, p.journal_name))}
-                    />
-                    <span className="font-medium">{p.journal_name}</span>
-                    <span className="text-stone-500">{p.publisher}</span>
-                    {p.connector_status && (
-                      <span className="chip bg-stone-100 text-stone-600">{t(`connector.status.${p.connector_status}`)}</span>
-                    )}
-                    {p.stale && <span className="chip bg-amber-100 text-amber-800">{t("profiles.stale")}</span>}
-                  </label>
-                </li>
-              ))}
-            </ul>
-          )}
-        </details>
+        <JournalPicker
+          chosen={chosen}
+          setChosen={setChosen}
+          names={names}
+          setNames={setNames}
+          onBusyChange={setConnecting}
+          onError={onError}
+        />
       </section>
 
       <section className="card grid gap-4 md:grid-cols-2">
@@ -343,7 +209,7 @@ function NewReview() {
         <label>
           <span className="label">{t("review.report_language")}</span>
           <select className="input" value={reportLang} onChange={(e) => setReportLang(e.target.value)}>
-            {LOCALES.map((l) => (
+            {reportLanguages(meta).map((l) => (
               <option key={l.code} value={l.code}>
                 {l.name}
               </option>
@@ -365,8 +231,8 @@ function NewReview() {
           <input type="checkbox" checked={ack} onChange={(e) => setAck(e.target.checked)} />
           {t("review.acknowledge")}
         </label>
-        {runningJobs.length > 0 && <p className="text-sm text-stone-600">{t("review.wait_for_connection")}</p>}
-        <button className="btn" disabled={!ack || !ms || chosen.length === 0 || busy || runningJobs.length > 0} onClick={start}>
+        {connecting && <p className="text-sm text-stone-600">{t("review.wait_for_connection")}</p>}
+        <button className="btn" disabled={!ack || !ms || chosen.length === 0 || busy || connecting} onClick={start}>
           {busy ? t("review.starting") : t("review.start")}
         </button>
       </section>

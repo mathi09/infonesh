@@ -8,7 +8,7 @@ from fastapi import FastAPI, Request, Response
 from fastapi.middleware.cors import CORSMiddleware
 from fastapi.responses import JSONResponse
 
-from app.api import admin, auth, exports, journals, manuscripts, meta, prior_papers, profiles, runs, versions
+from app.api import admin, auth, batches, exports, journals, manuscripts, meta, prior_papers, profiles, runs, versions
 from app.core import crypto, runtime_settings
 from app.core.config import Settings, get_settings
 from app.core.i18n import available_locales, t
@@ -81,7 +81,7 @@ def create_app() -> FastAPI:
         allow_methods=["GET", "POST", "PUT", "PATCH", "DELETE"],
         allow_headers=["Content-Type"],
     )
-    for module in (auth, admin, meta, manuscripts, profiles, runs, exports, versions, prior_papers, journals):
+    for module in (auth, admin, meta, manuscripts, profiles, runs, batches, exports, versions, prior_papers, journals):
         app.include_router(module.router)
     return app
 

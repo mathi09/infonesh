@@ -35,6 +35,7 @@ class Paragraph(BaseModel):
     is_list: bool = False
     bold_all: bool = False
     runs: list[TextRun] = Field(default_factory=list)
+    page: int | None = None  # 1-based page of the paragraph's first line (PDF input only)
 
     def italic_coverage(self, start: int, end: int) -> bool:
         """True if every non-space character in [start, end) is italic."""
@@ -109,7 +110,7 @@ class ReferenceEntry(BaseModel):
     pages: str | None = None  # first-last, abbreviated ranges expanded (319-40 -> 319-340)
     publisher: str | None = None
     edition: str | None = None
-    parsed_by: Literal["rules", "ai", "grobid"] = "rules"
+    parsed_by: Literal["rules", "ai", "grobid", "bibtex"] = "rules"
     prompt_version: str | None = None  # when parsed_by == "ai"
 
 
@@ -140,6 +141,15 @@ class DocProperties(BaseModel):
     revision_authors: list[str] = Field(default_factory=list)
 
 
+class ParseNote(BaseModel):
+    """Something the reader could not do, reported by the named rule module (LaTeX input)."""
+
+    module: str
+    code: str
+    params: dict[str, str] = Field(default_factory=dict)
+    par_index: int | None = None
+
+
 class Manuscript(BaseModel):
     """A parsed manuscript."""
 
@@ -160,7 +170,8 @@ class Manuscript(BaseModel):
     keywords: list[str] = Field(default_factory=list)
     highlights: list[str] = Field(default_factory=list)
     parser_version: str = "1"
-    source_format: Literal["docx", "pdf"] = "docx"
+    source_format: Literal["docx", "pdf", "latex"] = "docx"
+    parse_notes: list[ParseNote] = Field(default_factory=list)
 
     # ---- helpers -------------------------------------------------------
     def section_of(self, par_index: int) -> Section | None:

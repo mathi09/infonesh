@@ -1,9 +1,10 @@
-"""Exports (Section 8): the manuscript with Word comments, the report as .docx and .pdf, and the pre-submission
-checklist ticks."""
+"""Exports (Section 8): the manuscript with Word comments (or, for a PDF upload, PDF notes), the report as .docx
+and .pdf, and the pre-submission checklist ticks."""
 
 from __future__ import annotations
 
 import re
+from dataclasses import dataclass
 from typing import Any
 
 from fastapi import APIRouter, Depends
@@ -18,12 +19,14 @@ from app.core import storage
 from app.core.i18n import available_locales, t
 from app.core.yaml_config import load_config
 from app.models.db import get_db
-from app.models.issue import Certainty
+from app.models.issue import Certainty, Issue
 from app.models.orm import IssueRecord, ManuscriptRecord, ReviewRun, RunTarget, User
+from app.parsing.formats import file_type
 from app.reports.annotated_docx import CommentSpec, annotate_docx
 from app.reports.builder import SEVERITY_RANK, build_report, render_issue
 from app.reports.comparison import build_comparison
 from app.reports.export_document import build_export_document
+from app.reports.pdf_tools import PdfNote, annotate_pdf
 from app.reports.render_docx import render_docx
 from app.reports.render_pdf import render_pdf
 from app.workers.pipeline import record_to_issue
@@ -115,19 +118,28 @@ def comment_text(item: dict[str, Any], lang: str, journals: str | None, max_char
     return text
 
 
-@router.get("/{run_id}/annotated.docx")
-def annotated_docx(
-    run_id: str, target_id: str | None = None, lang: str | None = None,
-    db: Session = Depends(get_db), user: User = Depends(current_user),
-) -> Response:  # fmt: skip
-    """The author's manuscript with a Word comment at each open issue of one journal's report."""
+@dataclass
+class _Comments:
+    """The open issues of one journal's report as comment texts, in document order."""
+
+    located: list[tuple[Issue, str]]
+    general: list[str]
+    journal: str
+    author: str
+    initials: str
+
+
+def _comments(
+    db: Session, user: User, run_id: str, target_id: str | None, lang: str | None, kind: str
+) -> tuple[ReviewRun, str, ManuscriptRecord, _Comments]:
+    """Checks shared by the Word and PDF copies, then the comments for one journal's open issues."""
     run, lang = _finished(db, user, run_id, lang)
     target = _target(db, run, target_id)
     ms_rec = db.get(ManuscriptRecord, run.manuscript_id)
     if ms_rec is None or run.content_purged or ms_rec.deleted_at is not None or not ms_rec.storage_key:
         raise api_error(410, "export.manuscript_deleted")
-    if ms_rec.filename.lower().endswith(".pdf"):
-        raise api_error(409, "export.docx_only")
+    if file_type(ms_rec.filename) != kind:
+        raise api_error(409, f"export.{kind}_only")
     cfg = (load_config().get("exports") or {}).get("annotated_docx") or {}
     statuses = set(cfg.get("statuses") or ["Open"])
     include_unverified = bool(cfg.get("include_unverified", True))
@@ -140,31 +152,65 @@ def annotated_docx(
             SEVERITY_RANK[i.severity],
         ),
     )
-    report_journal = build_report(db, run, target, lang)["journal"]["journal_name"]
-    specs: list[CommentSpec] = []
-    general: list[str] = []
+    out = _Comments([], [], build_report(db, run, target, lang)["journal"]["journal_name"],
+                    str(cfg.get("author") or "Readiness Checker"), str(cfg.get("initials") or "RC"))  # fmt: skip
     for issue in issues:
         if issue.status.value not in statuses:
             continue
         if issue.certainty == Certainty.UNVERIFIED and not include_unverified:
             continue
         text = comment_text(render_issue(issue, lang), lang, None, max_chars)
-        loc = issue.location
-        if issue.certainty == Certainty.UNVERIFIED or loc.paragraph_index is None:
-            general.append(text)
+        if issue.certainty == Certainty.UNVERIFIED or issue.location.paragraph_index is None:
+            out.general.append(text)
         else:
-            specs.append(CommentSpec(loc.paragraph_index, loc.char_start, loc.char_end, text))
+            out.located.append((issue, text))
+    return run, lang, ms_rec, out
+
+
+@router.get("/{run_id}/annotated.docx")
+def annotated_docx(
+    run_id: str, target_id: str | None = None, lang: str | None = None,
+    db: Session = Depends(get_db), user: User = Depends(current_user),
+) -> Response:  # fmt: skip
+    """The author's manuscript with a Word comment at each open issue of one journal's report."""
+    run, lang, ms_rec, c = _comments(db, user, run_id, target_id, lang, "docx")
+    specs = [
+        CommentSpec(i.location.paragraph_index, i.location.char_start, i.location.char_end, text) for i, text in c.located
+    ]
     data, counts = annotate_docx(
-        storage.load_decrypted(ms_rec.storage_key),
+        storage.load_decrypted(ms_rec.storage_key or ""),
         specs,
-        general,
-        author=str(cfg.get("author") or "Readiness Checker"),
-        initials=str(cfg.get("initials") or "RC"),
-        general_title=t("export.general_comment_title", lang, journal=report_journal),
+        c.general,
+        author=c.author,
+        initials=c.initials,
+        general_title=t("export.general_comment_title", lang, journal=c.journal),
     )
-    name = f"manuscript-with-comments-{_slug(report_journal)}-{run.id[:8]}.docx"
+    name = f"manuscript-with-comments-{_slug(c.journal)}-{run.id[:8]}.docx"
     response = _download(data, DOCX, name)
     response.headers["X-Comments-Anchored"] = str(counts["anchored"])
+    response.headers["X-Comments-General"] = str(counts["general"])
+    return response
+
+
+@router.get("/{run_id}/annotated.pdf")
+def annotated_pdf(
+    run_id: str, target_id: str | None = None, lang: str | None = None,
+    db: Session = Depends(get_db), user: User = Depends(current_user),
+) -> Response:  # fmt: skip
+    """The author's PDF with a highlight and note at each open issue of one journal's report."""
+    run, lang, ms_rec, c = _comments(db, user, run_id, target_id, lang, "pdf")
+    notes = [PdfNote(i.location.page, i.location.quote, text) for i, text in c.located]
+    data, counts = annotate_pdf(
+        storage.load_decrypted(ms_rec.storage_key or ""),
+        notes,
+        c.general,
+        author=c.author,
+        general_title=t("export.general_comment_title", lang, journal=c.journal),
+    )
+    name = f"manuscript-with-notes-{_slug(c.journal)}-{run.id[:8]}.pdf"
+    response = _download(data, "application/pdf", name)
+    response.headers["X-Comments-Anchored"] = str(counts["anchored"])
+    response.headers["X-Comments-Page-Notes"] = str(counts["page_notes"])
     response.headers["X-Comments-General"] = str(counts["general"])
     return response
 

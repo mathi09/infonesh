@@ -65,6 +65,24 @@ def enqueue_run(run_id: str) -> None:
         execute_run(run_id)
 
 
+def _run_in_order(run_ids: list[str]) -> None:
+    for run_id in run_ids:
+        execute_run(run_id)
+
+
+def enqueue_runs(run_ids: list[str]) -> None:
+    """Dispatch a batch. Celery spreads the runs over the worker's processes; the thread backend runs them one after
+    another in a single thread, so a batch does not start ten reviews at once on a development machine."""
+    backend = get_settings().job_backend
+    if backend == "celery":
+        for run_id in run_ids:
+            run_review_task.delay(run_id)
+    elif backend == "thread":
+        threading.Thread(target=_run_in_order, args=(list(run_ids),), daemon=True).start()
+    else:
+        _run_in_order(run_ids)
+
+
 if __name__ == "__main__":  # pragma: no cover
     if "purge" in sys.argv:
         print(purge_expired())

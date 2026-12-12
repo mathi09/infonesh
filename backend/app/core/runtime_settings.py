@@ -43,6 +43,7 @@ EDITABLE: tuple[EditableSetting, ...] = (
     EditableSetting("contact_email", "general", "email"),
     EditableSetting("retention_days", "limits", "int", minimum=1, maximum=365),
     EditableSetting("max_journals_per_run", "limits", "int", minimum=1, maximum=20),
+    EditableSetting("max_batch_size", "limits", "int", minimum=1, maximum=50),
     EditableSetting("profile_refresh_days", "limits", "int", minimum=1, maximum=365),
     EditableSetting("openalex_api_key", "services", "secret"),
     EditableSetting("elsevier_api_key", "services", "secret"),

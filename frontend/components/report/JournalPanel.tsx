@@ -131,7 +131,7 @@ export function JournalPanel({ journal }: { journal: Report["journal"] }) {
         {journal.fields_marked_check_labels.length > 0 &&
           row(
             t("report.fields_check"),
-            <ul className="list-disc pl-4 text-amber-900">
+            <ul className="list-disc ps-4 text-amber-900">
               {journal.fields_marked_check_labels.map((f) => (
                 <li key={f}>{f}</li>
               ))}

@@ -93,7 +93,7 @@ export function ReportView({ report, runId, onChange }: { report: Report; runId:
 
       <section className="rounded-lg bg-stone-100 p-4 text-xs text-stone-600">
         <h2 className="mb-1 font-sans text-sm font-semibold">{t("report.notices")}</h2>
-        <ul className="list-disc space-y-1 pl-5">
+        <ul className="list-disc space-y-1 ps-5">
           {report.notices.map((n) => (
             <li key={n}>{n}</li>
           ))}

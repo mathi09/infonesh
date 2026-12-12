@@ -15,15 +15,15 @@ export function Usage() {
       <div className="card overflow-x-auto p-0">
         <table className="w-full text-sm">
           <caption className="sr-only">{t("admin.tab.usage")}</caption>
-          <thead className="bg-stone-50 text-left text-xs uppercase text-stone-500">
+          <thead className="bg-stone-50 text-start text-xs uppercase text-stone-500">
             <tr>
               <th className="px-3 py-2">{t("admin.col.month")}</th>
               <th className="px-3 py-2">{t("admin.col.user")}</th>
-              <th className="px-3 py-2 text-right">{t("admin.col.runs")}</th>
-              <th className="px-3 py-2 text-right">{t("admin.col.words")}</th>
-              <th className="px-3 py-2 text-right">{t("admin.col.ai_calls")}</th>
-              <th className="px-3 py-2 text-right">{t("admin.col.tokens")}</th>
-              <th className="px-3 py-2 text-right">{t("admin.col.cost")}</th>
+              <th className="px-3 py-2 text-end">{t("admin.col.runs")}</th>
+              <th className="px-3 py-2 text-end">{t("admin.col.words")}</th>
+              <th className="px-3 py-2 text-end">{t("admin.col.ai_calls")}</th>
+              <th className="px-3 py-2 text-end">{t("admin.col.tokens")}</th>
+              <th className="px-3 py-2 text-end">{t("admin.col.cost")}</th>
             </tr>
           </thead>
           <tbody>
@@ -38,16 +38,16 @@ export function Usage() {
               <tr key={`${r.user_id}-${r.month}`} className="border-t border-stone-100">
                 <td className="px-3 py-2 tabular-nums">{r.month}</td>
                 <td className="px-3 py-2">{r.email ?? r.user_id}</td>
-                <td className="px-3 py-2 text-right tabular-nums">{r.runs}</td>
-                <td className="px-3 py-2 text-right tabular-nums">{r.words.toLocaleString()}</td>
-                <td className="px-3 py-2 text-right tabular-nums">
+                <td className="px-3 py-2 text-end tabular-nums">{r.runs}</td>
+                <td className="px-3 py-2 text-end tabular-nums">{r.words.toLocaleString()}</td>
+                <td className="px-3 py-2 text-end tabular-nums">
                   {r.ai_calls}
                   {r.ai_failed_calls > 0 && (
                     <span className="text-xs text-stone-500"> ({t("admin.failed", { n: r.ai_failed_calls })})</span>
                   )}
                 </td>
-                <td className="px-3 py-2 text-right tabular-nums">{(r.tokens_in + r.tokens_out).toLocaleString()}</td>
-                <td className="px-3 py-2 text-right tabular-nums">{r.cost_known ? usd(r.ai_cost_usd) : t("common.not_provided")}</td>
+                <td className="px-3 py-2 text-end tabular-nums">{(r.tokens_in + r.tokens_out).toLocaleString()}</td>
+                <td className="px-3 py-2 text-end tabular-nums">{r.cost_known ? usd(r.ai_cost_usd) : t("common.not_provided")}</td>
               </tr>
             ))}
           </tbody>
@@ -59,21 +59,21 @@ export function Usage() {
           <p className="text-sm text-stone-500">{t("admin.no_usage")}</p>
         ) : (
           <table className="w-full text-sm">
-            <thead className="text-left text-xs uppercase text-stone-500">
+            <thead className="text-start text-xs uppercase text-stone-500">
               <tr>
                 <th className="py-1">{t("admin.col.module")}</th>
-                <th className="py-1 text-right">{t("admin.col.ai_calls")}</th>
-                <th className="py-1 text-right">{t("admin.col.tokens")}</th>
-                <th className="py-1 text-right">{t("admin.col.cost")}</th>
+                <th className="py-1 text-end">{t("admin.col.ai_calls")}</th>
+                <th className="py-1 text-end">{t("admin.col.tokens")}</th>
+                <th className="py-1 text-end">{t("admin.col.cost")}</th>
               </tr>
             </thead>
             <tbody>
               {data.modules_this_month.map((m) => (
                 <tr key={m.module} className="border-t border-stone-100">
                   <td className="py-1">{m.module}</td>
-                  <td className="py-1 text-right tabular-nums">{m.calls}</td>
-                  <td className="py-1 text-right tabular-nums">{(m.tokens_in + m.tokens_out).toLocaleString()}</td>
-                  <td className="py-1 text-right tabular-nums">{usd(m.ai_cost_usd)}</td>
+                  <td className="py-1 text-end tabular-nums">{m.calls}</td>
+                  <td className="py-1 text-end tabular-nums">{(m.tokens_in + m.tokens_out).toLocaleString()}</td>
+                  <td className="py-1 text-end tabular-nums">{usd(m.ai_cost_usd)}</td>
                 </tr>
               ))}
             </tbody>

@@ -22,21 +22,23 @@
   "upload": {
     "too_large": "The file is larger than {max_mb} MB.",
     "macro_rejected": "Macro-enabled Word files (.docm, .dotm or files containing macros) are not accepted. Save the manuscript as a normal .docx file.",
-    "tex_not_available": "LaTeX input is not available yet. Upload a .docx or PDF version.",
-    "wrong_type": "Only .docx and .pdf files are accepted.",
+    "wrong_type": "Only .docx, .pdf, .tex files and LaTeX projects as .zip are accepted.",
     "not_a_docx": "This file is not a valid .docx document.",
     "archive_too_large": "The .docx file expands to an unusually large size and was refused for safety.",
     "parse_failed": "The document could not be read. Open it in Word, save it again as .docx or PDF, and retry.",
     "not_a_pdf": "This file is not a valid PDF document.",
     "pdf_encrypted": "This PDF is protected with a password. Remove the password and upload it again.",
     "pdf_no_text": "This PDF has no text layer (it may be a scanned image). Text recognition (OCR) is not available. Upload the .docx version, or a PDF saved from your word processor.",
-    "pdf_too_many_pages": "The PDF has more than {max_pages} pages."
+    "pdf_too_many_pages": "The PDF has more than {max_pages} pages.",
+    "latex_not_tex": "This .tex file does not look like LaTeX source (no \\documentclass, \\begin{document} or \\section).",
+    "latex_no_main": "No main .tex file was found in the .zip. The main file must contain \\documentclass and \\begin{document}.",
+    "latex_bad_archive": "The .zip file was refused for safety: it is damaged, encrypted, very large when unpacked, or contains paths outside the project folder."
   },
   "manuscript": {
     "not_found": "Manuscript not found.",
     "deleted": "This manuscript has been deleted. Its content is no longer available.",
     "unknown_section_kind": "Unknown section type: {kind}.",
-    "cleaned_pdf_not_available": "A cleaned copy is not available yet for PDF files. Remove personal information in the original document and save the PDF again."
+    "cleaned_latex_not_available": "A cleaned copy is not available for LaTeX uploads. Remove the author block, \\thanks notes and the pdfauthor setting in the source instead."
   },
   "profile": {
     "not_found": "Journal profile not found.",
@@ -268,7 +270,8 @@
     "pre_run_refs_on": "To verify your references, their details (authors, year, title, journal and DOI) are sent to Crossref and OpenAlex. No other manuscript text is sent to them.",
     "pre_run_refs_off": "Reference verification is not set up on this server, so no reference details are sent anywhere.",
     "pre_run_ai_on": "Manuscript text, without the reference list, is sent to the AI provider ({provider}, model {model}) for the content review (C1 to C13). Reference entries that the rules cannot read are also sent, to split them into fields.",
-    "pre_run_ai_off": "No manuscript text is sent to an AI provider."
+    "pre_run_ai_off": "No manuscript text is sent to an AI provider.",
+    "page_n": "page {n}"
   },
   "issues": {
     "A01": {
@@ -313,6 +316,12 @@
         "problem": "Rule-based structure detection had low confidence, so the AI provider labelled {count} headings for this review.",
         "why": "Section-based checks (abstract, declarations, numeric consistency) depend on correct section boundaries.",
         "fix": "Check the detected sections on the manuscript page and confirm or correct the labels. Word heading styles (Heading 1, Heading 2) make detection reliable without AI."
+      },
+      "latex_missing_input": {
+        "title": "Included LaTeX file missing",
+        "problem": "The manuscript includes {file} with \\input or \\include, but that file was not in the upload, so its text was not checked.",
+        "why": "The report only covers the text it could read. Sections in the missing file are absent from every check.",
+        "fix": "Upload the whole project as a .zip file (for example, the source download from Overleaf), or upload the file with the missing text included."
       }
     },
     "A02": {
@@ -483,6 +492,18 @@
         "problem": "The reference list has entries, but no in-text citations were recognised.",
         "why": "Either the citations use an unusual format or the cross-check could not run.",
         "fix": "Check that citations follow an author-date or numbered style the journal accepts."
+      },
+      "latex_bib_missing": {
+        "title": "Bibliography file missing",
+        "problem": "The manuscript uses {files}, but that file was not in the upload, so the reference list and citations could not be checked.",
+        "why": "Without the .bib file the reference list is empty, and every citation is unresolved.",
+        "fix": "Upload the whole project as a .zip file with the .bib file included."
+      },
+      "latex_undefined_citation": {
+        "title": "Citation key not in the bibliography",
+        "problem": "The citation key \"{key}\" has no entry in the bibliography, so LaTeX prints a question mark or the bare key.",
+        "why": "An unresolved citation is visible to the editor and reviewers.",
+        "fix": "Add the entry to the .bib file or correct the key, then compile the paper again and check the log for undefined citations."
       }
     },
     "A06": {
@@ -551,6 +572,12 @@
         "problem": "This entry uses \"et al.\" in place of the author names.",
         "why": "APA 7 lists up to 20 authors in the reference list.",
         "fix": "List the authors in full as the style requires."
+      },
+      "latex_generated_list": {
+        "title": "Reference list layout comes from the bibliography style",
+        "problem": "The reference list was written out from your .bib file. Its layout in the compiled paper is set by the bibliography style ({style}), so the layout checks were not run.",
+        "why": "Problems in the .bib data, such as missing DOIs or years, are still reported. Punctuation, ordering and DOI format depend on the style file.",
+        "fix": "Use the bibliography style or template the journal provides, and check the compiled reference list against the journal's examples."
       }
     },
     "A07": {
@@ -609,6 +636,12 @@
         "problem": "A {kind} without a caption was found here.",
         "why": "Each figure and table needs a numbered caption.",
         "fix": "Add a numbered caption such as \"Table 1. ...\" or \"Figure 1. ...\"."
+      },
+      "latex_undefined_ref": {
+        "title": "Cross-reference to an undefined label",
+        "problem": "The label \"{label}\" is referred to with \\ref or a similar command but is never defined, so LaTeX prints ??.",
+        "why": "\"??\" in the compiled paper looks careless to the editor.",
+        "fix": "Add the missing \\label or correct its name, then compile twice and check the log for undefined references."
       }
     },
     "A09": {
@@ -756,13 +789,19 @@
         "title": "Author identity in the PDF's document information",
         "problem": "The PDF document information field \"{field}\" contains \"{value}\".",
         "why": "Anyone who opens the PDF can see its document properties. They reveal identity in double-blind review.",
-        "fix": "Remove personal information before making the PDF (in Word: File, Info, Check for Issues, Inspect Document), then save the PDF again. A cleaned copy of a PDF is not available yet."
+        "fix": "Download the cleaned copy (it removes the document information, XMP metadata and comment author names), or remove personal information before making the PDF (in Word: File, Info, Check for Issues, Inspect Document) and save it again."
       },
       "comment_or_revision_author_pdf": {
         "title": "Names in PDF comments",
         "problem": "The PDF contains {kind} by: {names}.",
         "why": "The author of each comment is shown to anyone who opens the PDF.",
         "fix": "Delete the comments, or make the PDF again from a version without comments."
+      },
+      "metadata_identity_latex": {
+        "title": "Author identity in the PDF settings of the LaTeX source",
+        "problem": "The source sets the PDF property \"{field}\" to \"{value}\" (for example with \\hypersetup).",
+        "why": "The compiled PDF carries this property, and anyone who opens it can see it. It reveals identity in double-blind review.",
+        "fix": "Remove pdfauthor and similar settings from \\hypersetup or the hyperref options before compiling the anonymous version."
       }
     },
     "A14": {
@@ -1239,7 +1278,7 @@
     "comment_shortened": "(shortened; see the full report)",
     "general_comment_title": "Readiness Checker: findings about the whole manuscript, or without a place in the text ({journal})",
     "manuscript_deleted": "The manuscript has been deleted, so a copy with comments cannot be made. The report can still be downloaded.",
-    "docx_only": "Word comments can only be added to a .docx manuscript. For a PDF, download the report instead.",
+    "docx_only": "Word comments can only be added to a .docx manuscript. For a PDF, download the manuscript with notes; for LaTeX, download the report.",
     "values": {
       "min": "min",
       "max": "max",
@@ -1269,7 +1308,8 @@
       "database": "Database"
     },
     "confidence": "confidence {c}",
-    "confirmed": "confirmed by you"
+    "confirmed": "confirmed by you",
+    "pdf_only": "PDF notes can only be added to a PDF manuscript. For a .docx, download the manuscript with Word comments."
   },
   "checklist": {
     "title": "Pre-submission checklist",
@@ -1407,5 +1447,37 @@
       "invalid_number": "{setting}: enter a number.",
       "out_of_range": "{setting}: enter a value from {minimum} to {maximum}."
     }
+  },
+  "batch": {
+    "untitled": "Untitled batch",
+    "status": {
+      "queued": "Waiting",
+      "running": "Running",
+      "done": "Done",
+      "failed": "Failed"
+    },
+    "notice_ranking": "This table compares how ready each manuscript is for submission to this journal. It is a heuristic, not a judgement of quality and not the chance of acceptance.",
+    "col": {
+      "manuscript": "Manuscript",
+      "status": "Status",
+      "overall": "Readiness score",
+      "fix_first": "Fix before submitting",
+      "compliance_fail": "Requirements failed",
+      "compliance_check": "Requirements to check",
+      "issue": "Issue",
+      "module": "Module",
+      "severity": "Severity",
+      "manuscripts_with": "Manuscripts with this issue",
+      "occurrences": "Times found",
+      "rule_code": "Rule code"
+    },
+    "common_sheet": "Shared issues",
+    "common_title": "Issues found in several manuscripts",
+    "not_found": "This batch was not found.",
+    "empty": "Add at least one manuscript to the batch.",
+    "too_many": "A batch can hold at most {max} manuscripts.",
+    "over_hourly_limit": "This batch has {n} manuscripts, but at most {max} reviews can start in one hour. Split it into smaller batches.",
+    "duplicate_manuscript": "The same manuscript is in the batch twice.",
+    "text_too_long": "Names and labels can be at most {max} characters."
   }
 }

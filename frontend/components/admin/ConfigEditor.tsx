@@ -1,7 +1,7 @@
 "use client";
 
 import { useEffect, useState } from "react";
-import { api, errorText } from "@/lib/api";
+import { api, dateLocale, errorText } from "@/lib/api";
 import { useI18n } from "@/lib/i18n";
 import type { ConfigFileInfo, ConfigFileView } from "@/lib/types";
 import { Loading, useAdminData } from "./shared";
@@ -11,7 +11,7 @@ function stampText(stamp: string, locale: string): string {
   const m = stamp.match(/^(\d{4})(\d{2})(\d{2})T(\d{2})(\d{2})(\d{2})Z$/);
   if (!m) return stamp;
   const d = new Date(Date.UTC(+m[1], +m[2] - 1, +m[3], +m[4], +m[5], +m[6]));
-  return d.toLocaleString(locale === "ms" ? "ms-MY" : "en-GB");
+  return d.toLocaleString(dateLocale(locale));
 }
 
 export function ConfigEditor() {

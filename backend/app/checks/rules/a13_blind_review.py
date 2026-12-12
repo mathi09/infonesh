@@ -149,7 +149,9 @@ class BlindReviewCheck(CheckModule):
                         settings,
                         section="metadata",
                         params={"field": field, "value": value},
-                        message_key="A13.metadata_identity_pdf" if ms.source_format == "pdf" else None,
+                        message_key={"pdf": "A13.metadata_identity_pdf", "latex": "A13.metadata_identity_latex"}.get(
+                            ms.source_format
+                        ),
                         **common,
                     )
                 )

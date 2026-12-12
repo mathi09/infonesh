@@ -123,13 +123,13 @@ export function RequirementsTable({
       )}
       {error && <p className="rounded bg-red-50 p-2 text-red-800">{error}</p>}
       <div className="overflow-x-auto">
-        <table className="w-full text-left">
+        <table className="w-full text-start">
           <thead className="border-b border-stone-200 text-xs uppercase text-stone-500">
             <tr>
               {canEdit && <th className="w-8 py-2" />}
-              <th className="py-2 pr-3">{t("req.requirement")}</th>
-              <th className="py-2 pr-3">{t("req.value")}</th>
-              <th className="py-2 pr-3">{t("req.status")}</th>
+              <th className="py-2 pe-3">{t("req.requirement")}</th>
+              <th className="py-2 pe-3">{t("req.value")}</th>
+              <th className="py-2 pe-3">{t("req.status")}</th>
               <th className="py-2">{t("req.where_from")}</th>
             </tr>
           </thead>
@@ -148,11 +148,11 @@ export function RequirementsTable({
                     )}
                   </td>
                 )}
-                <td className="py-2 pr-3 font-medium">{t(`fields.${r.field}`)}</td>
-                <td className="max-w-xs py-2 pr-3">
+                <td className="py-2 pe-3 font-medium">{t(`fields.${r.field}`)}</td>
+                <td className="max-w-xs py-2 pe-3">
                   <Value row={r} />
                 </td>
-                <td className="py-2 pr-3">
+                <td className="py-2 pe-3">
                   <span className={`chip ${STATE_TONE[r.state] ?? "bg-stone-100"}`}>{t(`req.state.${r.state}`)}</span>
                   {r.confidence && (r.state === "auto" || r.state === "check") && (
                     <p className="mt-1 text-xs text-stone-500">{t("req.confidence", { level: t(`req.level.${r.confidence}`) })}</p>
@@ -161,7 +161,7 @@ export function RequirementsTable({
                 <td className="py-2 text-xs text-stone-600">
                   <p>{source(r)}</p>
                   {r.source_sentence && (
-                    <blockquote className="mt-1 border-l-2 border-stone-300 pl-2 italic">{r.source_sentence}</blockquote>
+                    <blockquote className="mt-1 border-s-2 border-stone-300 ps-2 italic">{r.source_sentence}</blockquote>
                   )}
                   {r.notes.map((n) => (
                     <p key={n} className="mt-1 text-amber-800">

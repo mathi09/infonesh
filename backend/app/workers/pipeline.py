@@ -93,7 +93,16 @@ def review_manuscript(
     out: list[Issue] = []
     for module in modules or ALL_MODULES:
         out.extend(module.run(ms, profile, settings))
-    return out
+    return add_pages(out, ms)
+
+
+def add_pages(issues: list[Issue], ms: Manuscript) -> list[Issue]:
+    """Give each located issue the page its paragraph starts on (PDF input; other formats have no pages)."""
+    for issue in issues:
+        idx = issue.location.paragraph_index
+        if idx is not None and 0 <= idx < len(ms.paragraphs):
+            issue.location.page = ms.paragraphs[idx].page
+    return issues
 
 
 def issue_to_record(issue: Issue, run_id: str, target_id: str | None) -> IssueRecord:
@@ -114,6 +123,7 @@ def issue_to_record(issue: Issue, run_id: str, target_id: str | None) -> IssueRe
         char_start=loc.char_start,
         char_end=loc.char_end,
         quote=loc.quote,
+        page=loc.page,
         message_key=issue.message_key,
         params=issue.params,
         status=issue.status.value,
@@ -142,6 +152,7 @@ def record_to_issue(r: IssueRecord) -> Issue:
                 "char_start": r.char_start,
                 "char_end": r.char_end,
                 "quote": r.quote,
+                "page": r.page,
             },
             "message_key": r.message_key,
             "params": r.params or {},
@@ -268,7 +279,7 @@ def execute_run(run_id: str, db: Session | None = None) -> None:
             log.error("AI stage failed: %s", traceback.format_exc(limit=3).splitlines()[-1])
             mark_unfinished_failed(db, run.id)
         for t in targets:
-            issues = found[t.id]
+            issues = add_pages(found[t.id], ms)
             for issue in issues:
                 db.add(issue_to_record(issue, run_id, t.id))
             scored = score_issues(issues, config, modules_done[t.id])

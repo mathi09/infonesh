@@ -36,17 +36,18 @@ export function TypeBars({ types }: { types: Record<string, { count: number; pct
                     width: `${(v.count / max) * 100}%`,
                     minWidth: 2,
                     background: active === k ? VIZ.seriesHover : VIZ.series,
-                    borderRadius: "0 4px 4px 0",
+                    borderStartEndRadius: 4,
+                    borderEndEndRadius: 4,
                   }}
                 />
               )}
             </span>
-            <span className="text-right text-sm tabular-nums" style={{ color: VIZ.ink }}>
+            <span className="text-end text-sm tabular-nums" style={{ color: VIZ.ink }}>
               {v.pct ?? 0}%
             </span>
             {active === k && (
               <span
-                className="pointer-events-none absolute right-14 -top-1 z-10 -translate-y-full whitespace-nowrap rounded-md border border-stone-200 bg-white px-2 py-1 text-xs shadow-sm"
+                className="pointer-events-none absolute end-14 -top-1 z-10 -translate-y-full whitespace-nowrap rounded-md border border-stone-200 bg-white px-2 py-1 text-xs shadow-sm"
                 role="presentation"
               >
                 <span className="block font-semibold" style={{ color: VIZ.ink }}>

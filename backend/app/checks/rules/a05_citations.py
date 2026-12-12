@@ -6,7 +6,7 @@ from collections import defaultdict
 
 from rapidfuzz import fuzz
 
-from app.checks.base import CheckModule, make_issue
+from app.checks.base import CheckModule, make_issue, parse_note_issues
 from app.models.issue import Certainty, Issue
 from app.models.manuscript import Citation, Manuscript, ReferenceEntry
 from app.models.profile import JournalProfile
@@ -39,9 +39,10 @@ class CitationCrossCheck(CheckModule):
 
     def run(self, manuscript: Manuscript, profile: JournalProfile | None, settings: CheckSettings) -> list[Issue]:
         ms = manuscript
+        notes = parse_note_issues(self.code, ms, settings)
         if not ms.references:
-            return []
-        issues: list[Issue] = []
+            return notes
+        issues: list[Issue] = notes
         if not ms.citations:
             issues.append(make_issue(self.code, "A05.no_citations_detected", ms, settings, certainty=Certainty.CHECK))
         elif ms.citation_style_detected == "numeric":

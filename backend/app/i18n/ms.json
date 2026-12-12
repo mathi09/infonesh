@@ -22,21 +22,23 @@
   "upload": {
     "too_large": "Saiz fail melebihi {max_mb} MB.",
     "macro_rejected": "Fail Word yang mengandungi makro (.docm, .dotm atau fail bermakro) tidak diterima. Simpan manuskrip sebagai fail .docx biasa.",
-    "tex_not_available": "Input LaTeX belum tersedia. Muat naik versi .docx atau PDF.",
-    "wrong_type": "Hanya fail .docx dan .pdf diterima.",
+    "wrong_type": "Hanya fail .docx, .pdf, .tex dan projek LaTeX dalam bentuk .zip diterima.",
     "not_a_docx": "Fail ini bukan dokumen .docx yang sah.",
     "archive_too_large": "Fail .docx ini mengembang kepada saiz yang luar biasa besar dan ditolak demi keselamatan.",
     "parse_failed": "Dokumen tidak dapat dibaca. Buka dalam Word, simpan semula sebagai .docx atau PDF, dan cuba lagi.",
     "not_a_pdf": "Fail ini bukan dokumen PDF yang sah.",
     "pdf_encrypted": "PDF ini dilindungi kata laluan. Buang kata laluan dan muat naik semula.",
     "pdf_no_text": "PDF ini tiada lapisan teks (mungkin imej imbasan). Pengecaman teks (OCR) tidak tersedia. Muat naik versi .docx, atau PDF yang disimpan daripada pemproses perkataan anda.",
-    "pdf_too_many_pages": "PDF ini mempunyai lebih daripada {max_pages} halaman."
+    "pdf_too_many_pages": "PDF ini mempunyai lebih daripada {max_pages} halaman.",
+    "latex_not_tex": "Fail .tex ini tidak kelihatan seperti sumber LaTeX (tiada \\documentclass, \\begin{document} atau \\section).",
+    "latex_no_main": "Tiada fail .tex utama ditemui dalam .zip. Fail utama mesti mengandungi \\documentclass dan \\begin{document}.",
+    "latex_bad_archive": "Fail .zip ditolak demi keselamatan: fail rosak, disulitkan, terlalu besar apabila dibuka, atau mengandungi laluan di luar folder projek."
   },
   "manuscript": {
     "not_found": "Manuskrip tidak ditemui.",
     "deleted": "Manuskrip ini telah dipadam. Kandungannya tidak lagi tersedia.",
     "unknown_section_kind": "Jenis bahagian tidak dikenali: {kind}.",
-    "cleaned_pdf_not_available": "Salinan yang telah dibersihkan belum tersedia untuk fail PDF. Buang maklumat peribadi dalam dokumen asal dan simpan semula PDF."
+    "cleaned_latex_not_available": "Salinan yang telah dibersihkan tidak tersedia untuk muat naik LaTeX. Sebaliknya, buang blok pengarang, nota \\thanks dan tetapan pdfauthor dalam sumber."
   },
   "profile": {
     "not_found": "Profil jurnal tidak ditemui.",
@@ -268,7 +270,8 @@
     "pre_run_refs_on": "Untuk mengesahkan rujukan anda, butirannya (pengarang, tahun, tajuk, jurnal dan DOI) dihantar kepada Crossref dan OpenAlex. Tiada teks manuskrip lain dihantar kepada mereka.",
     "pre_run_refs_off": "Pengesahan rujukan belum disediakan pada pelayan ini, jadi tiada butiran rujukan dihantar ke mana-mana.",
     "pre_run_ai_on": "Teks manuskrip, tanpa senarai rujukan, dihantar kepada penyedia AI ({provider}, model {model}) untuk semakan kandungan (C1 hingga C13). Entri rujukan yang tidak dapat dibaca oleh peraturan juga dihantar untuk dipecahkan kepada medan.",
-    "pre_run_ai_off": "Tiada teks manuskrip dihantar kepada penyedia AI."
+    "pre_run_ai_off": "Tiada teks manuskrip dihantar kepada penyedia AI.",
+    "page_n": "halaman {n}"
   },
   "issues": {
     "A01": {
@@ -313,6 +316,12 @@
         "problem": "Pengesanan struktur berasaskan peraturan mempunyai keyakinan rendah, jadi penyedia AI melabel {count} tajuk untuk semakan ini.",
         "why": "Semakan berasaskan bahagian (abstrak, akuan, ketekalan nombor) bergantung pada sempadan bahagian yang betul.",
         "fix": "Semak bahagian yang dikesan pada halaman manuskrip dan sahkan atau betulkan label. Gaya tajuk Word (Heading 1, Heading 2) menjadikan pengesanan tepat tanpa AI."
+      },
+      "latex_missing_input": {
+        "title": "Fail LaTeX yang disertakan tiada",
+        "problem": "Manuskrip menyertakan {file} melalui \\input atau \\include, tetapi fail itu tiada dalam muat naik, jadi teksnya tidak disemak.",
+        "why": "Laporan hanya merangkumi teks yang dapat dibaca. Bahagian dalam fail yang tiada tidak disemak oleh mana-mana semakan.",
+        "fix": "Muat naik keseluruhan projek sebagai fail .zip (contohnya, muat turun sumber daripada Overleaf), atau muat naik fail yang mengandungi teks tersebut."
       }
     },
     "A02": {
@@ -483,6 +492,18 @@
         "problem": "Senarai rujukan mempunyai entri, tetapi tiada sitasi dalam teks dikenal pasti.",
         "why": "Sama ada sitasi menggunakan format luar biasa atau semakan silang tidak dapat dijalankan.",
         "fix": "Pastikan sitasi mengikut gaya pengarang-tarikh atau bernombor yang diterima oleh jurnal."
+      },
+      "latex_bib_missing": {
+        "title": "Fail bibliografi tiada",
+        "problem": "Manuskrip menggunakan {files}, tetapi fail itu tiada dalam muat naik, jadi senarai rujukan dan sitasi tidak dapat disemak.",
+        "why": "Tanpa fail .bib, senarai rujukan kosong dan setiap sitasi tidak dapat diselesaikan.",
+        "fix": "Muat naik keseluruhan projek sebagai fail .zip yang mengandungi fail .bib."
+      },
+      "latex_undefined_citation": {
+        "title": "Kunci sitasi tiada dalam bibliografi",
+        "problem": "Kunci sitasi \"{key}\" tiada entri dalam bibliografi, jadi LaTeX mencetak tanda soal atau kunci itu sahaja.",
+        "why": "Sitasi yang tidak dapat diselesaikan kelihatan kepada editor dan penilai.",
+        "fix": "Tambah entri dalam fail .bib atau betulkan kunci, kemudian kompil semula dan semak log untuk sitasi yang tidak ditakrifkan."
       }
     },
     "A06": {
@@ -551,6 +572,12 @@
         "problem": "Entri ini menggunakan \"et al.\" sebagai ganti nama pengarang.",
         "why": "APA 7 menyenaraikan sehingga 20 pengarang dalam senarai rujukan.",
         "fix": "Senaraikan pengarang secara penuh seperti yang dikehendaki oleh gaya."
+      },
+      "latex_generated_list": {
+        "title": "Susun atur senarai rujukan ditentukan oleh gaya bibliografi",
+        "problem": "Senarai rujukan dijana daripada fail .bib anda. Susun aturnya dalam kertas yang dikompil ditentukan oleh gaya bibliografi ({style}), jadi semakan susun atur tidak dijalankan.",
+        "why": "Masalah dalam data .bib, seperti DOI atau tahun yang tiada, masih dilaporkan. Tanda baca, susunan dan format DOI bergantung pada fail gaya.",
+        "fix": "Gunakan gaya bibliografi atau templat yang disediakan oleh jurnal, dan semak senarai rujukan yang dikompil berbanding contoh jurnal."
       }
     },
     "A07": {
@@ -609,6 +636,12 @@
         "problem": "Terdapat {kind} tanpa kapsyen di sini.",
         "why": "Setiap rajah dan jadual memerlukan kapsyen bernombor.",
         "fix": "Tambah kapsyen bernombor seperti \"Jadual 1. ...\" atau \"Rajah 1. ...\"."
+      },
+      "latex_undefined_ref": {
+        "title": "Rujukan silang kepada label yang tidak ditakrifkan",
+        "problem": "Label \"{label}\" dirujuk dengan \\ref atau arahan yang serupa tetapi tidak pernah ditakrifkan, jadi LaTeX mencetak ??.",
+        "why": "\"??\" dalam kertas yang dikompil kelihatan cuai kepada editor.",
+        "fix": "Tambah \\label yang tiada atau betulkan namanya, kemudian kompil dua kali dan semak log untuk rujukan yang tidak ditakrifkan."
       }
     },
     "A09": {
@@ -756,13 +789,19 @@
         "title": "Identiti pengarang dalam maklumat dokumen PDF",
         "problem": "Medan maklumat dokumen PDF \"{field}\" mengandungi \"{value}\".",
         "why": "Sesiapa yang membuka PDF boleh melihat sifat dokumennya. Ia mendedahkan identiti dalam semakan buta berganda.",
-        "fix": "Buang maklumat peribadi sebelum membuat PDF (dalam Word: File, Info, Check for Issues, Inspect Document), kemudian simpan semula PDF. Salinan PDF yang telah dibersihkan belum tersedia."
+        "fix": "Muat turun salinan yang dibersihkan (ia membuang maklumat dokumen, metadata XMP dan nama pengarang komen), atau buang maklumat peribadi sebelum membuat PDF (dalam Word: File, Info, Check for Issues, Inspect Document) dan simpan semula."
       },
       "comment_or_revision_author_pdf": {
         "title": "Nama dalam komen PDF",
         "problem": "PDF mengandungi {kind} oleh: {names}.",
         "why": "Nama penulis setiap komen dipaparkan kepada sesiapa yang membuka PDF.",
         "fix": "Padam komen tersebut, atau buat semula PDF daripada versi tanpa komen."
+      },
+      "metadata_identity_latex": {
+        "title": "Identiti pengarang dalam tetapan PDF sumber LaTeX",
+        "problem": "Sumber menetapkan sifat PDF \"{field}\" kepada \"{value}\" (contohnya melalui \\hypersetup).",
+        "why": "PDF yang dikompil membawa sifat ini, dan sesiapa yang membukanya boleh melihatnya. Ia mendedahkan identiti dalam penilaian dua hala buta.",
+        "fix": "Buang pdfauthor dan tetapan serupa daripada \\hypersetup atau pilihan hyperref sebelum mengkompil versi tanpa nama."
       }
     },
     "A14": {
@@ -1239,7 +1278,7 @@
     "comment_shortened": "(dipendekkan; lihat laporan penuh)",
     "general_comment_title": "Readiness Checker: dapatan tentang keseluruhan manuskrip, atau tanpa tempat dalam teks ({journal})",
     "manuscript_deleted": "Manuskrip telah dipadam, jadi salinan dengan komen tidak dapat dibuat. Laporan masih boleh dimuat turun.",
-    "docx_only": "Komen Word hanya boleh ditambah pada manuskrip .docx. Untuk PDF, muat turun laporan.",
+    "docx_only": "Komen Word hanya boleh ditambah pada manuskrip .docx. Untuk PDF, muat turun manuskrip dengan nota; untuk LaTeX, muat turun laporan.",
     "values": {
       "min": "min",
       "max": "maks",
@@ -1269,7 +1308,8 @@
       "database": "Pangkalan data"
     },
     "confidence": "keyakinan {c}",
-    "confirmed": "disahkan oleh anda"
+    "confirmed": "disahkan oleh anda",
+    "pdf_only": "Nota PDF hanya boleh ditambah pada manuskrip PDF. Untuk .docx, muat turun manuskrip dengan komen Word."
   },
   "checklist": {
     "title": "Senarai semak sebelum penyerahan",
@@ -1407,5 +1447,37 @@
       "invalid_number": "{setting}: masukkan nombor.",
       "out_of_range": "{setting}: masukkan nilai antara {minimum} hingga {maximum}."
     }
+  },
+  "batch": {
+    "untitled": "Kelompok tanpa nama",
+    "status": {
+      "queued": "Menunggu",
+      "running": "Sedang berjalan",
+      "done": "Selesai",
+      "failed": "Gagal"
+    },
+    "notice_ranking": "Jadual ini membandingkan tahap kesediaan setiap manuskrip untuk dihantar ke jurnal ini. Ia satu heuristik, bukan penilaian kualiti dan bukan peluang diterima.",
+    "col": {
+      "manuscript": "Manuskrip",
+      "status": "Status",
+      "overall": "Skor kesediaan",
+      "fix_first": "Baiki sebelum dihantar",
+      "compliance_fail": "Keperluan gagal",
+      "compliance_check": "Keperluan untuk disemak",
+      "issue": "Isu",
+      "module": "Modul",
+      "severity": "Tahap",
+      "manuscripts_with": "Manuskrip dengan isu ini",
+      "occurrences": "Kali dijumpai",
+      "rule_code": "Kod peraturan"
+    },
+    "common_sheet": "Isu dikongsi",
+    "common_title": "Isu yang dijumpai dalam beberapa manuskrip",
+    "not_found": "Kelompok ini tidak dijumpai.",
+    "empty": "Tambah sekurang-kurangnya satu manuskrip ke dalam kelompok.",
+    "too_many": "Satu kelompok boleh memuatkan paling banyak {max} manuskrip.",
+    "over_hourly_limit": "Kelompok ini mempunyai {n} manuskrip, tetapi paling banyak {max} semakan boleh dimulakan dalam satu jam. Pecahkan kepada kelompok yang lebih kecil.",
+    "duplicate_manuscript": "Manuskrip yang sama berada dua kali dalam kelompok.",
+    "text_too_long": "Nama dan label boleh mengandungi paling banyak {max} aksara."
   }
 }

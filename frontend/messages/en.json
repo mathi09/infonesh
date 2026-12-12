@@ -2,6 +2,7 @@
   "nav": {
     "dashboard": "My manuscripts",
     "new_review": "New review",
+    "batches": "Batch review",
     "profiles": "Journal profiles",
     "compare": "Compare versions",
     "admin": "Admin",
@@ -26,7 +27,8 @@
     "planned_phase": "Planned for Phase {phase}.",
     "back": "Back",
     "download": "Download",
-    "words": "words"
+    "words": "words",
+    "translation_draft": "This translation is a draft that a native speaker has not checked yet. Text that is not translated, and the reports, are shown in English or Bahasa Melayu."
   },
   "dashboard": {
     "title": "My manuscripts",
@@ -47,8 +49,8 @@
   "review": {
     "title": "New review",
     "step_upload": "1. Upload the manuscript",
-    "upload_hint": "Word .docx or PDF (up to {mb} MB). Files with macros (.docm) are refused. PDF input is basic: the text layer is read, there is no OCR, and the cleaned copy is available for .docx only.",
-    "choose_file": "Choose a .docx or PDF file",
+    "upload_hint": "Word .docx, PDF or LaTeX (.tex, or an Overleaf project as .zip), up to {mb} MB. Files with macros (.docm) are refused. PDF input is basic: the text layer is read and there is no OCR. A cleaned copy without author metadata is available for .docx and PDF.",
+    "choose_file": "Choose a .docx, PDF, .tex or .zip file",
     "uploading": "Uploading and reading the document…",
     "detected": "What the system found",
     "language": "Detected language",
@@ -80,7 +82,8 @@
     "selected": "Selected journals ({n} of {max})",
     "your_profiles": "Your profiles and the shared library ({n})",
     "wait_for_connection": "Waiting for journal guidelines to be retrieved.",
-    "new_version_prefill": "The journals, article type, language and author names from the review of the previous version are filled in. Change them if needed."
+    "new_version_prefill": "The journals, article type, language and author names from the review of the previous version are filled in. Change them if needed.",
+    "latex_hint": "For LaTeX, upload the whole project as .zip (in Overleaf: Menu, Download, Source) so that the .bib file and every \\input file are read. Citations and the reference list are rebuilt from the .bib file; the layout of the journal's own class file is not reproduced."
   },
   "run": {
     "title": "Review",
@@ -95,18 +98,20 @@
     "rerun": "Run again with latest guidelines",
     "rerun_hint": "Reviews the same manuscript again against each journal's newest profile version.",
     "rerun_confirm": "Run the review again with each journal's newest profile version?",
-    "cleaned_copy_pdf": "Copy with metadata removed: not available yet for PDF files",
     "items_done": "{done} of {total}",
     "exports": "Download",
     "export_report_docx": "Report (.docx)",
     "export_report_pdf": "Report (.pdf)",
     "export_annotated": "Manuscript with Word comments",
     "export_annotated_hint": "Your manuscript with a Word comment at each open issue for this journal. The text of the manuscript is not changed.",
-    "annotated_pdf": "Word comments need a .docx upload",
     "annotated_deleted": "Word comments are not available: the manuscript was deleted",
     "compare_previous": "Compare with the previous version",
     "version": "Version {n}",
-    "choose_journal": "Open one journal's tab to download its report."
+    "choose_journal": "Open one journal's tab to download its report.",
+    "cleaned_copy_latex": "Copy with metadata removed: not available for LaTeX. Check \\author, \\thanks and the pdfauthor setting of hyperref yourself.",
+    "annotated_latex": "Comments in the manuscript need a .docx or PDF upload",
+    "export_annotated_pdf": "Manuscript with notes (PDF)",
+    "export_annotated_pdf_hint": "Your PDF with each open issue highlighted and its comment attached as a PDF note"
   },
   "report": {
     "score": "Submission readiness score",
@@ -868,7 +873,8 @@
       "ai_price_input_per_mtok_usd": "Price per million input tokens (US$)",
       "ai_price_output_per_mtok_usd": "Price per million output tokens (US$)",
       "ai_price_cache_read_per_mtok_usd": "Price per million cached input tokens read (US$)",
-      "ai_price_cache_write_per_mtok_usd": "Price per million cached input tokens written (US$)"
+      "ai_price_cache_write_per_mtok_usd": "Price per million cached input tokens written (US$)",
+      "max_batch_size": "Most manuscripts per batch"
     },
     "setting_help": {
       "app_name": "Shown in the header, in emails and in the User-Agent sent to journal sites and bibliographic APIs.",
@@ -890,7 +896,8 @@
       "ai_price_input_per_mtok_usd": "Copy from your provider's current price list. Used only to estimate costs.",
       "ai_price_output_per_mtok_usd": "Copy from your provider's current price list. Used only to estimate costs.",
       "ai_price_cache_read_per_mtok_usd": "Copy from your provider's current price list. Used only to estimate costs.",
-      "ai_price_cache_write_per_mtok_usd": "Copy from your provider's current price list. Used only to estimate costs."
+      "ai_price_cache_write_per_mtok_usd": "Copy from your provider's current price list. Used only to estimate costs.",
+      "max_batch_size": "How many manuscripts a user can put in one batch review. Each manuscript still counts as one review against the hourly and monthly limits."
     },
     "config_intro": "These YAML files hold the heading dictionaries, phrase lists, rubrics, method checklists and score weights. Saving checks that the whole configuration still loads, and keeps the previous version in the history.",
     "config_file": "File",
@@ -911,5 +918,65 @@
     },
     "newer": "Newer",
     "older": "Older"
+  },
+  "batch": {
+    "list_title": "Batch review",
+    "new": "New batch",
+    "intro": "Review several manuscripts against the same journals in one go, for example your students' drafts before submission. Each manuscript gets its own full report; this page compares them side by side.",
+    "none": "You have no batches yet.",
+    "untitled": "Untitled batch",
+    "count": "Manuscripts: {n}",
+    "finished_of": "Finished: {done} of {total}",
+    "name": "Batch name (optional)",
+    "name_hint": "For example: MSc cohort, March drafts",
+    "step_files": "1. Manuscripts",
+    "files_hint": "Up to {max} manuscripts, each up to {mb} MB. Every file is read and checked exactly as in a single review.",
+    "default_type": "Article type for new files",
+    "choose_files": "Choose files",
+    "files_count": "{n} of {max} added",
+    "too_many_files": "A batch can hold at most {max} manuscripts. The extra files were not added.",
+    "label": "Label shown in the comparison",
+    "waiting": "Waiting to upload…",
+    "authors_toggle": "Author names (optional)",
+    "remove_hint": "Removes the file from the batch and deletes the uploaded copy.",
+    "step_journals": "2. Target journals (the same for every manuscript)",
+    "step_options": "3. Report language (the same for every manuscript)",
+    "permission_notice": "Upload a student's manuscript only with the student's permission. The student's text is sent to the AI provider in the same way as your own, and the reports are visible only to you.",
+    "quota_notice": "Each manuscript counts as one review against your hourly and monthly limits. This batch would use {n}.",
+    "wait_for_uploads": "Waiting for the uploads to finish.",
+    "need_files": "Add at least one manuscript that uploaded without errors.",
+    "start": "Start {n} reviews",
+    "back_to_list": "All batches",
+    "back_to_batch": "Back to batch: {name}",
+    "export_xlsx": "Download comparison (Excel)",
+    "delete": "Delete batch",
+    "delete_confirm": "Delete this batch and every manuscript in it now? The reports remain only as scores and counts, without any text from the manuscripts. This cannot be undone.",
+    "manuscripts": "Manuscripts",
+    "col_manuscript": "Manuscript",
+    "col_words": "Words",
+    "col_status": "Status",
+    "col_report": "Report",
+    "open_report": "Open report",
+    "file_deleted": "File deleted",
+    "file_type": {
+      "docx": "Word",
+      "pdf": "PDF",
+      "latex": "LaTeX"
+    },
+    "journals": "Journals in this batch",
+    "comparison_title": "Comparison for {journal}",
+    "col_score": "Readiness score",
+    "col_fix_first": "Fix before submitting",
+    "col_requirements": "Requirements",
+    "requirements_counts": "{fail} failed, {check} to check",
+    "common_title": "Issues found in several manuscripts",
+    "common_hint": "Issues that appear in at least two of the {n} finished reviews. Useful for a group workshop or feedback session.",
+    "no_common": "No issue appears in more than one manuscript.",
+    "none_reviewed": "No review in this batch has finished yet.",
+    "col_issue": "Issue",
+    "col_severity": "Severity",
+    "col_manuscripts_with": "Manuscripts with this issue",
+    "col_occurrences": "Times found",
+    "n_of_m": "{n} of {m}"
   }
 }

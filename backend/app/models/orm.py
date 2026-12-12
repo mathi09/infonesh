@@ -139,6 +139,24 @@ class ReviewRun(Base):
     # Phase 4: AI review output that is not an issue (Golden Thread, contribution, simulated reviews, discarded
     # findings, module statuses), encrypted.
     ai_review: Mapped[Any] = mapped_column(EncryptedJSON, nullable=True)
+    # Phase 7: batch review. The label the supervisor gave this manuscript (for example a student's name) is
+    # encrypted and removed with the manuscript's content.
+    batch_id: Mapped[str | None] = mapped_column(ForeignKey("review_batches.id"), index=True, nullable=True)
+    batch_label: Mapped[str | None] = mapped_column(EncryptedText, nullable=True)
+    batch_position: Mapped[int | None] = mapped_column(Integer, nullable=True)
+
+
+class ReviewBatch(Base):
+    """Phase 7: several manuscripts reviewed against the same journals and compared (batch review for supervisors)."""
+
+    __tablename__ = "review_batches"
+    id: Mapped[str] = mapped_column(String(32), primary_key=True, default=_uuid)
+    owner_id: Mapped[str] = mapped_column(ForeignKey("users.id"), index=True)
+    # The batch name can name a class or a student, so it is encrypted and cleared when its manuscripts are gone.
+    name: Mapped[str | None] = mapped_column(EncryptedText, nullable=True)
+    report_language: Mapped[str] = mapped_column(String(8))
+    created_at: Mapped[datetime] = mapped_column(DateTime(timezone=True), default=utcnow)
+    deleted_at: Mapped[datetime | None] = mapped_column(DateTime(timezone=True), nullable=True)
 
 
 class RunTarget(Base):
@@ -189,6 +207,7 @@ class IssueRecord(Base):
     char_start: Mapped[int | None] = mapped_column(Integer)
     char_end: Mapped[int | None] = mapped_column(Integer)
     quote: Mapped[str | None] = mapped_column(EncryptedText)
+    page: Mapped[int | None] = mapped_column(Integer)  # Phase 7: page of a PDF manuscript
     message_key: Mapped[str] = mapped_column(String(120))
     params: Mapped[Any] = mapped_column(EncryptedJSON, nullable=True)
     status: Mapped[str] = mapped_column(String(10), default="Open")

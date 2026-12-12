@@ -29,7 +29,7 @@ function IssueCard({ issue, runId, onChange }: { issue: Issue; runId: string; on
       <div className="flex flex-wrap items-center gap-2">
         <SeverityChip severity={issue.severity} label={issue.severity_label} />
         <h3 className="font-sans text-sm font-semibold">{issue.title}</h3>
-        <span className="ml-auto flex flex-wrap gap-1">
+        <span className="ms-auto flex flex-wrap gap-1">
           <Tag>{issue.module_name}</Tag>
           <Tag>
             {t("report.evidence")}: {issue.evidence_label}
@@ -40,14 +40,14 @@ function IssueCard({ issue, runId, onChange }: { issue: Issue; runId: string; on
       </div>
       <p className="text-sm">{issue.problem}</p>
       {issue.location.quote && (
-        <blockquote className="border-l-4 border-accent/40 bg-stone-50 px-3 py-1.5 text-sm break-words italic text-stone-700">
+        <blockquote className="border-s-4 border-accent/40 bg-stone-50 px-3 py-1.5 text-sm break-words italic text-stone-700">
           {issue.location.quote}
-          <span className="ml-2 not-italic text-xs text-stone-400">({issue.section_name})</span>
+          {issue.where && <span className="ms-2 not-italic text-xs text-stone-400">({issue.where})</span>}
         </blockquote>
       )}
-      {!issue.location.quote && issue.section_name && (
+      {!issue.location.quote && issue.where && (
         <p className="text-xs text-stone-500">
-          {t("report.location")}: {issue.section_name}
+          {t("report.location")}: {issue.where}
         </p>
       )}
       {issue.why_it_matters && (
@@ -166,7 +166,7 @@ export function IssueList({ issues, runId, onChange }: { issues: Issue[]; runId:
         <h2 className="text-lg font-semibold">
           {t("report.issues")} <span className="text-sm font-normal text-stone-500">({t("report.issue_count", { n: shown.length })})</span>
         </h2>
-        <div className="ml-auto flex min-w-0 max-w-full flex-wrap gap-3">
+        <div className="ms-auto flex min-w-0 max-w-full flex-wrap gap-3">
           {select(t("report.filter_severity"), severity, setSeverity, options.severity)}
           {select(t("report.filter_module"), module, setModule, options.module)}
           {select(t("report.filter_section"), section, setSection, options.section)}

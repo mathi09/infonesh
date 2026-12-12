@@ -100,11 +100,11 @@ export function Lists() {
       </form>
       <div className="card overflow-x-auto p-0">
         <table className="w-full text-sm">
-          <thead className="bg-stone-50 text-left text-xs uppercase text-stone-500">
+          <thead className="bg-stone-50 text-start text-xs uppercase text-stone-500">
             <tr>
               <th className="px-3 py-2">{t("admin.list_type")}</th>
               <th className="px-3 py-2">{t("admin.list_file")}</th>
-              <th className="px-3 py-2 text-right">{t("admin.col.rows")}</th>
+              <th className="px-3 py-2 text-end">{t("admin.col.rows")}</th>
               <th className="px-3 py-2">{t("admin.col.loaded")}</th>
               <th className="px-3 py-2">{t("admin.col.status")}</th>
               <th className="px-3 py-2" />
@@ -126,7 +126,7 @@ export function Lists() {
                   {l.file_date && <div className="text-xs">{t("admin.file_dated", { date: formatDate(l.file_date, locale) })}</div>}
                   {l.source_note && <div className="text-xs">{l.source_note}</div>}
                 </td>
-                <td className="px-3 py-2 text-right tabular-nums">{l.row_count.toLocaleString()}</td>
+                <td className="px-3 py-2 text-end tabular-nums">{l.row_count.toLocaleString()}</td>
                 <td className="px-3 py-2">{formatDate(l.loaded_at, locale)}</td>
                 <td className="px-3 py-2">{l.active ? t("admin.in_use") : t("admin.not_in_use")}</td>
                 <td className="px-3 py-2">

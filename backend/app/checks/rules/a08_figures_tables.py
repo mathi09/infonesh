@@ -5,7 +5,7 @@ from __future__ import annotations
 import re
 from dataclasses import dataclass
 
-from app.checks.base import CheckModule, make_issue
+from app.checks.base import CheckModule, make_issue, parse_note_issues
 from app.models.issue import Issue
 from app.models.manuscript import FigTab, Manuscript
 from app.models.profile import JournalProfile
@@ -162,4 +162,4 @@ class FiguresTablesCheck(CheckModule):
                 issues.append(
                     make_issue(self.code, "A08.caption_missing", ms, settings, par_index=p.index, params={"kind": "figure"})
                 )
-        return issues
+        return issues + parse_note_issues(self.code, ms, settings)

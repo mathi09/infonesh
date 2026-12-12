@@ -2,11 +2,13 @@
 
 from __future__ import annotations
 
+import io
 from collections.abc import Callable
 from pathlib import Path
 
 import pytest
 from fastapi.testclient import TestClient
+from pypdf import PdfReader
 
 from app.core.config import get_settings
 from app.core.security import validate_upload
@@ -18,11 +20,13 @@ from app.models.manuscript import Manuscript
 from app.models.settings import ArticleType, CheckSettings
 from app.parsing.parse import parse_manuscript
 from app.parsing.pdf_reader import read_pdf
+from app.reports.pdf_tools import PdfNote, annotate_pdf, clean_pdf
 from app.workers.pipeline import review_manuscript
 from tests.fixtures.build_fixtures import build_one, load_spec
 from tests.fixtures.pdf_builder import Page, PdfDoc, text_width
 from tests.fixtures.run_fixture import load_profile
 from tests.refs_fakes import fake_verification
+from tests.test_api import create_profile, start_run
 
 PDFS = Path(__file__).resolve().parent / "fixtures" / "pdf"
 LOREM = (
@@ -277,7 +281,7 @@ def client() -> TestClient:
     return TestClient(create_app())
 
 
-def test_pdf_upload_and_cleaned_copy_not_available(client: TestClient) -> None:
+def test_pdf_upload_cleaned_copy_and_notes(client: TestClient, config: ConfigBundle) -> None:
     data = (PDFS / "m1_quant_en_planted.pdf").read_bytes()
     r = client.post("/api/manuscripts", files={"file": ("paper.pdf", data, PDF)})
     assert r.status_code == 200, r.text
@@ -285,8 +289,63 @@ def test_pdf_upload_and_cleaned_copy_not_available(client: TestClient) -> None:
     assert body["file_type"] == "pdf"
     assert body["structure"]["references"] == 18
     r = client.get(f"/api/manuscripts/{body['id']}/cleaned")
-    assert r.status_code == 409
-    assert r.json()["detail"]["message_key"] == "manuscript.cleaned_pdf_not_available"
+    assert r.status_code == 200 and r.headers["content-type"] == PDF
+    assert 'filename="paper-cleaned.pdf"' in r.headers["content-disposition"]
+    cleaned = parse_manuscript(r.content, config)
+    assert not cleaned.properties.author and [p.text for p in cleaned.paragraphs] == [
+        p.text for p in parse_manuscript(data, config).paragraphs
+    ]
+
+    run = start_run(client, body["id"], [create_profile(client, "journal_a")]).json()
+    report = client.get(f"/api/runs/{run['id']}/report").json()
+    located = [i for i in report["issues"] if i["location"]["paragraph_index"] is not None]
+    assert located and all(i["location"]["page"] for i in located)
+    assert any(i["where"] and "page" in i["where"] for i in located)
+    r = client.get(f"/api/runs/{run['id']}/annotated.pdf")
+    assert r.status_code == 200, r.text
+    assert int(r.headers["X-Comments-Anchored"]) >= len(located) // 2
+    annots = [a.get_object() for page in PdfReader(io.BytesIO(r.content)).pages for a in page.get("/Annots") or []]
+    assert {str(a["/Subtype"]) for a in annots} >= {"/Highlight", "/Text"}
+    assert all(str(a["/T"]) == "Readiness Checker" for a in annots)
+    r = client.get(f"/api/runs/{run['id']}/annotated.docx")
+    assert r.status_code == 409 and r.json()["detail"]["message_key"] == "export.docx_only"
+
+
+def test_cleaned_pdf_removes_metadata_and_comment_authors(config: ConfigBundle) -> None:
+    doc = PdfDoc(info={"Author": "Siti Aminah", "Title": "AI adoption draft"}, xmp_creators=["Siti Aminah"])
+    page = doc.new_page()
+    _page_of_text(page, 0)
+    page.comment("Dr Rahim Yusof", "Please check this sentence.")
+    original = doc.build()
+    cleaned = clean_pdf(original)
+    reader = PdfReader(io.BytesIO(cleaned))
+    assert not reader.metadata and "/Metadata" not in reader.trailer["/Root"]
+    ms = parse_manuscript(cleaned, config)
+    assert ms.properties.author == "" and ms.properties.title == ""
+    assert ms.properties.comment_authors == ["Anonymous"]
+    assert [p.text for p in ms.paragraphs] == [p.text for p in parse_manuscript(original, config).paragraphs]
+
+
+def test_pdf_paragraphs_know_their_page(config: ConfigBundle) -> None:
+    ms = parse_manuscript((PDFS / "m1_quant_en_planted.pdf").read_bytes(), config)
+    pages = [p.page for p in ms.paragraphs]
+    assert pages[0] == 1 and pages == sorted(pages) and pages[-1] > 3
+    issues = _review(ms, "m1_quant_en", config)
+    assert all(i.location.page == ms.paragraphs[i.location.paragraph_index].page
+               for i in issues if i.location.paragraph_index is not None)  # fmt: skip
+    docx = parse_manuscript(build_one(load_spec("m1_quant_en"), True), config)
+    assert all(i.location.page is None for i in _review(docx, "m1_quant_en", config))
+
+
+def test_notes_fall_back_to_the_margin_and_page_one() -> None:
+    data = (PDFS / "m1_quant_en_clean.pdf").read_bytes()
+    notes = [PdfNote(2, "words that are not on the page anywhere", "margin"), PdfNote(None, None, "nowhere")]
+    out, counts = annotate_pdf(data, notes, ["general"], author="RC", general_title="Whole manuscript")
+    assert counts == {"anchored": 0, "page_notes": 1, "general": 2}
+    pages = PdfReader(io.BytesIO(out)).pages
+    first = [a.get_object() for a in pages[0]["/Annots"]]
+    assert str(first[0]["/Contents"]).startswith("Whole manuscript") and "nowhere" in str(first[0]["/Contents"])
+    assert [str(a.get_object()["/Contents"]) for a in pages[1]["/Annots"]] == ["margin"]
 
 
 def test_pdf_upload_refusals_have_messages_in_both_languages(client: TestClient) -> None:

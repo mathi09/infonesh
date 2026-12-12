@@ -1,11 +1,11 @@
 # Planted-error detection summary
 
-Generated 2026-12-11 by the pytest run. Synthetic manuscripts only.
+Generated 2026-12-12 by the pytest run. Synthetic manuscripts only.
 
 Each planted error is applied on its own to the clean manuscript. Reference lookups use saved Crossref and
 OpenAlex answers (tests/fixtures/refs), so no test calls the live APIs.
 
-**Modules built in Phases 1 to 6 (rule checks A1 to A14, reference checks B2 and B3): 45 of 45 planted errors detected (100%).** Planted errors for modules scheduled in later phases: 0.
+**Modules built in Phases 1 to 7 (rule checks A1 to A14, reference checks B2 and B3): 45 of 45 planted errors detected (100%).** Planted errors for modules scheduled in later phases: 0.
 
 ## Clean versions
 

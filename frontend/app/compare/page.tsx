@@ -157,7 +157,7 @@ function ComparisonResult({ data }: { data: VersionComparison }) {
   return (
     <div className="space-y-5">
       <section className="rounded-lg bg-stone-100 p-4 text-sm text-stone-700">
-        <ul className="list-disc space-y-1 pl-5">
+        <ul className="list-disc space-y-1 ps-5">
           {data.notices.map((n) => (
             <li key={n}>{n}</li>
           ))}
@@ -186,7 +186,7 @@ function JournalComparison({ j, data }: { j: JournalVersionComparison; data: Ver
         <span className="text-sm text-stone-600">{j.summary}</span>
       </div>
       {j.notes.length > 0 && (
-        <ul className="list-disc pl-5 text-sm text-amber-900">
+        <ul className="list-disc ps-5 text-sm text-amber-900">
           {j.notes.map((n) => (
             <li key={n}>{n}</li>
           ))}
@@ -196,7 +196,10 @@ function JournalComparison({ j, data }: { j: JournalVersionComparison; data: Ver
         <div className="space-y-2">
           <p className="text-sm text-stone-500">{t("compare.score")}</p>
           <p className="text-3xl font-semibold">
-            <span className="text-stone-400">{fmt(j.score.before)}</span> <span aria-hidden="true">{"→"}</span>{" "}
+            <span className="text-stone-400">{fmt(j.score.before)}</span>{" "}
+            <span aria-hidden="true" className="inline-block rtl:-scale-x-100">
+              {"→"}
+            </span>{" "}
             <span className="sr-only">{t("compare.after")}</span>
             {fmt(j.score.after)}
           </p>
@@ -211,21 +214,21 @@ function JournalComparison({ j, data }: { j: JournalVersionComparison; data: Ver
           </div>
         </div>
         <div className="overflow-x-auto">
-          <table className="w-full text-left text-sm">
+          <table className="w-full text-start text-sm">
             <thead className="text-stone-500">
               <tr>
-                <th className="py-1 pr-3 font-medium">{t("compare.category")}</th>
-                <th className="py-1 pr-3 text-right font-medium">{t("compare.before")}</th>
-                <th className="py-1 pr-3 text-right font-medium">{t("compare.after")}</th>
+                <th className="py-1 pe-3 font-medium">{t("compare.category")}</th>
+                <th className="py-1 pe-3 text-end font-medium">{t("compare.before")}</th>
+                <th className="py-1 pe-3 text-end font-medium">{t("compare.after")}</th>
                 <th className="py-1 font-medium">{t("compare.change")}</th>
               </tr>
             </thead>
             <tbody className="divide-y divide-stone-100">
               {j.categories.map((c) => (
                 <tr key={c.category}>
-                  <td className="py-1.5 pr-3">{c.label}</td>
-                  <td className="py-1.5 pr-3 text-right tabular-nums text-stone-500">{fmt(c.before)}</td>
-                  <td className="py-1.5 pr-3 text-right tabular-nums">{fmt(c.after)}</td>
+                  <td className="py-1.5 pe-3">{c.label}</td>
+                  <td className="py-1.5 pe-3 text-end tabular-nums text-stone-500">{fmt(c.before)}</td>
+                  <td className="py-1.5 pe-3 text-end tabular-nums">{fmt(c.after)}</td>
                   <td className="py-1.5">
                     <DeltaChip d={c} />
                   </td>

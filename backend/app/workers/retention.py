@@ -16,7 +16,7 @@ from app.core import storage
 from app.core.logging import get_logger
 from app.core.yaml_config import load_config
 from app.models.db import new_session
-from app.models.orm import IssueRecord, ManuscriptParse, ManuscriptRecord, ReviewRun, RunTarget, utcnow
+from app.models.orm import IssueRecord, ManuscriptParse, ManuscriptRecord, ReviewBatch, ReviewRun, RunTarget, utcnow
 
 log = get_logger(__name__)
 
@@ -41,7 +41,7 @@ def purge_manuscript(db: Session, rec: ManuscriptRecord) -> None:
         db.execute(
             update(ReviewRun)
             .where(ReviewRun.id.in_(run_ids))
-            .values(author_names=None, reference_checks=None, content_purged=True)
+            .values(author_names=None, reference_checks=None, content_purged=True, batch_label=None)
         )
         # AI output quotes and paraphrases the manuscript: keep only labels that carry no manuscript text.
         for run in db.scalars(select(ReviewRun).where(ReviewRun.id.in_(run_ids))):
@@ -56,7 +56,24 @@ def purge_manuscript(db: Session, rec: ManuscriptRecord) -> None:
                 tg.checklist = strip_checklist_text(tg.checklist)
             if tg.checklist_state:
                 tg.checklist_state = {k: {"done": bool((v or {}).get("done"))} for k, v in tg.checklist_state.items()}
+        _clear_batch_names(db, run_ids)
     db.commit()
+
+
+def _clear_batch_names(db: Session, run_ids: list[str]) -> None:
+    """A batch name can name a class or a student: drop it once none of the batch's manuscripts is left."""
+    batch_ids = {b for b in db.scalars(select(ReviewRun.batch_id).where(ReviewRun.id.in_(run_ids))) if b}
+    for batch_id in batch_ids:
+        live = db.scalar(
+            select(ManuscriptRecord.id)
+            .join(ReviewRun, ReviewRun.manuscript_id == ManuscriptRecord.id)
+            .where(ReviewRun.batch_id == batch_id, ManuscriptRecord.deleted_at.is_(None))
+            .limit(1)
+        )
+        if live is None:
+            batch = db.get(ReviewBatch, batch_id)
+            if batch is not None:
+                batch.name = None
 
 
 def strip_checklist_text(checklist: dict) -> dict:  # type: ignore[type-arg]

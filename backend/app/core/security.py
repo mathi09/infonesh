@@ -1,7 +1,8 @@
 """Upload validation. Rejects macro-enabled files, oversized files, malformed archives and unreadable PDFs.
 
-Nothing in an upload is executed: .docx files are only read as ZIP/XML, and PDFs only for their text and
-metadata (scripts, forms and embedded files in a PDF are ignored).
+Nothing in an upload is executed: .docx files are only read as ZIP/XML, PDFs only for their text and
+metadata (scripts, forms and embedded files in a PDF are ignored), and LaTeX only as text: it is never compiled,
+and a project .zip is read in memory (see app/parsing/latex_source.py).
 """
 
 from __future__ import annotations
@@ -11,29 +12,42 @@ import zipfile
 
 from app.core.config import get_settings
 from app.core.upload_errors import UploadRejected
+from app.parsing.latex_source import load_source, looks_like_latex
 from app.parsing.pdf_reader import open_pdf
 
 MAX_UNCOMPRESSED_BYTES = 300 * 1024 * 1024
 MAX_ARCHIVE_MEMBERS = 2000
 MACRO_CONTENT_TYPE = "application/vnd.ms-word.document.macroEnabled"
+# File types a manuscript can be uploaded as. The UI reads this list from /api/meta.
+UPLOAD_EXTENSIONS = (".docx", ".pdf", ".tex", ".zip")
 
 
 def validate_upload(filename: str, data: bytes) -> None:
-    """Validate an uploaded manuscript (.docx or .pdf). Raises UploadRejected when it must be refused."""
+    """Validate an uploaded manuscript (.docx, .pdf, .tex or a LaTeX project .zip). Raises UploadRejected if refused."""
     name = (filename or "").lower()
     max_bytes = get_settings().max_upload_mb * 1024 * 1024
     if len(data) > max_bytes:
         raise UploadRejected("upload.too_large", {"max_mb": get_settings().max_upload_mb})
     if name.endswith((".docm", ".dotm")):
         raise UploadRejected("upload.macro_rejected", {})
-    if name.endswith(".tex"):
-        raise UploadRejected("upload.tex_not_available", {})
+    if name.endswith((".tex", ".zip")):
+        _validate_latex(data, zipped=name.endswith(".zip"))
+        return
     if name.endswith(".pdf"):
         _validate_pdf(data)
         return
     if not name.endswith(".docx"):
         raise UploadRejected("upload.wrong_type", {})
     _validate_docx(data)
+
+
+def _validate_latex(data: bytes, zipped: bool) -> None:
+    """A .tex file must be LaTeX text; a .zip must be a LaTeX project with a main file (checked by reading it)."""
+    if zipped != (data[:2] == b"PK"):
+        raise UploadRejected("upload.wrong_type", {})
+    if not zipped and not looks_like_latex(data):
+        raise UploadRejected("upload.latex_not_tex", {})
+    load_source(data)  # raises UploadRejected for unsafe archives, a Word file renamed to .zip, or no main file
 
 
 def _validate_pdf(data: bytes) -> None:

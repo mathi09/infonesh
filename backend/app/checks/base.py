@@ -124,3 +124,13 @@ def citation_spans(ms: Manuscript) -> dict[int, list[tuple[int, int]]]:
 def in_spans(pos: int, spans: list[tuple[int, int]]) -> bool:
     """True if a position falls inside any span."""
     return any(a <= pos < b for a, b in spans)
+
+
+def parse_note_issues(module: str, ms: Manuscript, settings: CheckSettings) -> list[Issue]:
+    """Issues for what the file reader reported it could not do, for one module (LaTeX input: missing \\input
+    files, a missing .bib file, undefined citation keys and labels)."""
+    return [
+        make_issue(module, f"{module}.{n.code}", ms, settings, par_index=n.par_index, params=dict(n.params))
+        for n in ms.parse_notes
+        if n.module == module
+    ]

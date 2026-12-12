@@ -2,7 +2,7 @@
 
 from __future__ import annotations
 
-from app.checks.base import CheckModule, make_issue
+from app.checks.base import CheckModule, make_issue, parse_note_issues
 from app.models.issue import Certainty, Issue
 from app.models.manuscript import Manuscript
 from app.models.profile import JournalProfile
@@ -68,4 +68,4 @@ class StructureCheck(CheckModule):
                     params={"confidence": round(ms.structure_confidence * 100)},
                 )
             )
-        return issues
+        return issues + parse_note_issues(self.code, ms, settings)

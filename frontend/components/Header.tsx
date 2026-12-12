@@ -9,6 +9,7 @@ import { useAuth } from "@/lib/auth";
 const NAV = [
   { href: "/", key: "nav.dashboard" },
   { href: "/review/new", key: "nav.new_review" },
+  { href: "/batches", key: "nav.batches" },
   { href: "/profiles", key: "nav.profiles" },
   { href: "/compare", key: "nav.compare" },
   { href: "/admin", key: "nav.admin", admin: true },
@@ -49,7 +50,7 @@ export function Header() {
             );
           })}
         </nav>
-        <div className="ml-auto flex flex-wrap items-center gap-3 text-sm text-stone-600">
+        <div className="ms-auto flex flex-wrap items-center gap-3 text-sm text-stone-600">
           <label className="flex items-center gap-2">
             {t("nav.language")}
             <select className="rounded border border-stone-300 px-2 py-1" value={locale} onChange={(e) => setLocale(e.target.value)}>

@@ -65,9 +65,9 @@ export function TableView({ summary, head, rows }: { summary: string; head: stri
       <summary className="cursor-pointer text-stone-600 hover:text-ink">{summary}</summary>
       <table className="mt-2 w-full max-w-sm tabular-nums">
         <thead>
-          <tr className="border-b border-stone-200 text-left text-stone-600">
+          <tr className="border-b border-stone-200 text-start text-stone-600">
             {head.map((h) => (
-              <th key={h} className="py-1 pr-3 font-medium">
+              <th key={h} className="py-1 pe-3 font-medium">
                 {h}
               </th>
             ))}
@@ -77,7 +77,7 @@ export function TableView({ summary, head, rows }: { summary: string; head: stri
           {rows.map((r) => (
             <tr key={String(r[0])} className="border-b border-stone-100">
               {r.map((c, i) => (
-                <td key={i} className={`py-1 pr-3 ${i > 0 ? "text-right" : ""}`}>
+                <td key={i} className={`py-1 pe-3 ${i > 0 ? "text-end" : ""}`}>
                   {c}
                 </td>
               ))}

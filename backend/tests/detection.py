@@ -20,7 +20,7 @@ from tests.fixtures.build_fixtures import SPEC_MODULES, Planted, Spec, apply_ops
 from tests.fixtures.run_fixture import load_profile
 from tests.refs_fakes import fake_verification
 
-CURRENT_PHASE = 6  # planted errors for modules built up to this phase are expected to be detected
+CURRENT_PHASE = 7  # planted errors for modules built up to this phase are expected to be detected
 REPORT = Path(__file__).resolve().parent / "reports" / "detection_summary.md"
 
 

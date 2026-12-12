@@ -248,7 +248,7 @@ class _Assembler:
         for block in blocks:
             index = len(paragraphs)
             if block.lines[0].image:
-                paragraphs.append(Paragraph(index=index, text="", has_image=True))
+                paragraphs.append(Paragraph(index=index, text="", has_image=True, page=block.lines[0].page + 1))
                 sizes.append(0.0)
                 continue
             text, runs = self._text_and_runs(block.lines)
@@ -260,6 +260,7 @@ class _Assembler:
                 is_list=block.is_list,
                 bold_all=all(ln.bold for ln in block.lines),
                 runs=runs,
+                page=block.lines[0].page + 1,
             )
             if block.table is not None:
                 tables.setdefault(block.table, []).append(index)

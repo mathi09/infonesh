@@ -157,7 +157,7 @@ def _issue_blocks(issue: dict[str, Any], lang: str, short: bool = False) -> list
     meta = [
         issue.get("module_name"),
         issue.get("evidence_label"),
-        issue.get("section_name"),
+        issue.get("where") or issue.get("section_name"),
         issue.get("certainty_label"),
         issue.get("status_label"),
     ]

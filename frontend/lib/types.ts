@@ -14,7 +14,9 @@ export interface Meta {
   declaration_kinds: Option[];
   modules: { code: string; name: string; phase: number }[];
   max_journals_per_run: number;
+  max_batch_size: number;
   max_upload_mb: number;
+  upload_extensions: string[];
   retention_days: number;
   password_min_length: number;
   config_hash: string;
@@ -97,10 +99,11 @@ export interface RunSummary {
   journals: { target_id: string; journal_name: string; profile_id: string; profile_version: number; overall_score: number | null }[];
   progress: Progress[];
   content_purged: boolean;
-  manuscript_file_type: "docx" | "pdf";
+  manuscript_file_type: "docx" | "pdf" | "latex";
   manuscript_version_no: number;
   author_names: string[];
   previous_run_id: string | null;
+  batch: { id: string; name: string | null; label: string | null } | null;
 }
 
 export interface Issue {
@@ -122,8 +125,11 @@ export interface Issue {
     char_start: number | null;
     char_end: number | null;
     quote: string | null;
+    page: number | null;
   };
   section_name: string;
+  page_label: string | null;
+  where: string | null;
   status: "Open" | "Fixed" | "Ignored";
   status_label: string;
   ignore_reason: string | null;
@@ -252,7 +258,7 @@ export interface Report {
     article_type_label: string;
     content_purged: boolean;
     config_hash: string;
-    manuscript: { id: string; version_no: number; deleted: boolean; file_type: "docx" | "pdf" };
+    manuscript: { id: string; version_no: number; deleted: boolean; file_type: "docx" | "pdf" | "latex" };
   };
   target_id: string;
   ai_review?: AIReview;
@@ -805,4 +811,80 @@ export interface AuditEntry {
   target_id: string | null;
   details: Record<string, unknown> | null;
   ip: string | null;
+}
+
+/** Phase 7: batch review for supervisors. */
+export interface BatchListItem {
+  id: string;
+  name: string | null;
+  created_at: string;
+  report_language: string;
+  total: number;
+  finished: number;
+  journals: string[];
+}
+
+export interface BatchManuscript {
+  run_id: string;
+  manuscript_id: string;
+  label: string;
+  filename: string | null;
+  file_type: "docx" | "pdf" | "latex";
+  word_count: number | null;
+  language: string;
+  article_type: string;
+  article_type_label: string;
+  status: "queued" | "running" | "done" | "failed";
+  status_label: string;
+  progress: number;
+  error: string | null;
+  deleted: boolean;
+}
+
+export interface BatchRow {
+  run_id: string;
+  target_id: string;
+  label: string;
+  status: string;
+  overall_score: number | null;
+  categories: Record<string, number | null>;
+  fix_before_submitting: number | null;
+  severity_counts: Record<string, number> | null;
+  compliance: Record<string, number> | null;
+}
+
+export interface BatchCommonIssue {
+  rule_code: string;
+  module: string;
+  module_name: string;
+  label: string;
+  severity: "Critical" | "Major" | "Minor" | "Suggestion";
+  severity_label: string;
+  evidence_type: string;
+  manuscript_count: number;
+  occurrences: number;
+}
+
+export interface BatchJournal {
+  position: number;
+  journal_name: string | null;
+  profile_id: string | null;
+  rows: BatchRow[];
+  reviewed: number;
+  common_issues: BatchCommonIssue[];
+}
+
+export interface Batch {
+  id: string;
+  name: string;
+  report_language: string;
+  created_at: string;
+  total: number;
+  finished: number;
+  status: "running" | "done";
+  manuscripts: BatchManuscript[];
+  journals: BatchJournal[];
+  category_labels: Record<string, string>;
+  severity_labels: Record<string, string>;
+  notices: string[];
 }

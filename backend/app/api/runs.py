@@ -24,12 +24,14 @@ from app.models.orm import (
     JournalProfileVersion,
     ManuscriptRecord,
     ModuleProgress,
+    ReviewBatch,
     ReviewRun,
     RunTarget,
     User,
 )
 from app.models.profile import JournalProfile
 from app.models.settings import ArticleType
+from app.parsing.formats import file_type
 from app.reports.builder import build_export, build_report, progress_rows
 from app.reports.comparison import build_comparison
 from app.reports.versions import previous_review
@@ -94,11 +96,22 @@ def _run_summary(db: Session, run: ReviewRun) -> dict[str, Any]:
         "journals": journals,
         "progress": progress,
         "content_purged": run.content_purged,
-        "manuscript_file_type": "pdf" if ms_rec and ms_rec.filename.lower().endswith(".pdf") else "docx",
+        "manuscript_file_type": file_type(ms_rec.filename) if ms_rec else "docx",
         "manuscript_version_no": ms_rec.version_no if ms_rec else None,
         "author_names": run.author_names or [],
         "previous_run_id": previous_review(db, run) if run.status == "done" else None,
+        "batch": _batch_link(db, run),
     }
+
+
+def _batch_link(db: Session, run: ReviewRun) -> dict[str, Any] | None:
+    """Phase 7: the batch this run belongs to, for the link back to the batch comparison."""
+    if not run.batch_id:
+        return None
+    batch = db.get(ReviewBatch, run.batch_id)
+    if batch is None or batch.deleted_at is not None:
+        return None
+    return {"id": batch.id, "name": batch.name, "label": run.batch_label}
 
 
 @router.post("")
@@ -108,10 +121,7 @@ def start_run(body: RunIn, db: Session = Depends(get_db), user: User = Depends(c
     if not body.notice_acknowledged:
         raise api_error(400, "run.notice_required")
     ratelimit.enforce("ai", user.id, settings.rate_limit_ai)
-    try:
-        ArticleType(body.article_type)
-    except ValueError as exc:
-        raise api_error(422, "run.unknown_article_type", value=body.article_type) from exc
+    check_article_type(body.article_type)
     ms = db.get(ManuscriptRecord, body.manuscript_id)
     if ms is None or ms.owner_id != user.id:
         raise api_error(404, "manuscript.not_found")
@@ -120,7 +130,19 @@ def start_run(body: RunIn, db: Session = Depends(get_db), user: User = Depends(c
     lang = body.report_language or ms.language
     if lang not in available_locales():
         raise api_error(422, "run.unknown_language", value=lang)
-    ids = list(dict.fromkeys(body.profile_ids))
+    versions = resolve_profile_versions(db, user, body.profile_ids)
+    names = clean_author_names(body.author_names)
+    return _create_run(db, user, ms, body.article_type, lang, names, versions)
+
+
+def clean_author_names(names: list[str]) -> list[str]:
+    return [" ".join(n.split()) for n in names if n.strip()]
+
+
+def resolve_profile_versions(db: Session, user: User, profile_ids: list[str]) -> list[str]:
+    """The current version of each chosen profile the user may use (their own or shared), in the order given."""
+    settings = get_settings()
+    ids = list(dict.fromkeys(profile_ids))
     if not ids:
         raise api_error(422, "run.no_journals")
     if len(ids) > settings.max_journals_per_run:
@@ -136,13 +158,30 @@ def start_run(body: RunIn, db: Session = Depends(get_db), user: User = Depends(c
         ):
             raise api_error(404, "profile.not_found")
         versions.append(rec.current_version_id)
-    names = [" ".join(n.split()) for n in body.author_names if n.strip()]
-    return _create_run(db, user, ms, body.article_type, lang, names, versions)
+    return versions
 
 
-def _create_run(
-    db: Session, user: User, ms: ManuscriptRecord, article_type: str, lang: str, names: list[str], versions: list[str]
-) -> dict[str, Any]:
+def check_article_type(value: str) -> None:
+    try:
+        ArticleType(value)
+    except ValueError as exc:
+        raise api_error(422, "run.unknown_article_type", value=value) from exc
+
+
+def new_run(
+    db: Session,
+    user: User,
+    ms: ManuscriptRecord,
+    article_type: str,
+    lang: str,
+    names: list[str],
+    versions: list[str],
+    *,
+    batch_id: str | None = None,
+    batch_label: str | None = None,
+    batch_position: int | None = None,
+) -> ReviewRun:
+    """Add a queued run with its journals and module rows to the session (no commit, not yet dispatched)."""
     run = ReviewRun(
         owner_id=user.id,
         manuscript_id=ms.id,
@@ -150,6 +189,9 @@ def _create_run(
         report_language=lang,
         manuscript_language=ms.language,
         author_names=names,
+        batch_id=batch_id,
+        batch_label=batch_label,
+        batch_position=batch_position,
     )
     db.add(run)
     db.flush()
@@ -163,6 +205,13 @@ def _create_run(
         db.add(ModuleProgress(run_id=run.id, module_code=code, status="queued"))
     for code, _phase in LATER_MODULES:
         db.add(ModuleProgress(run_id=run.id, module_code=code, status="not_available"))
+    return run
+
+
+def _create_run(
+    db: Session, user: User, ms: ManuscriptRecord, article_type: str, lang: str, names: list[str], versions: list[str]
+) -> dict[str, Any]:
+    run = new_run(db, user, ms, article_type, lang, names, versions)
     db.commit()
     enqueue_run(run.id)
     db.refresh(run)

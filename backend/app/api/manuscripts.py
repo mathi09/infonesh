@@ -20,9 +20,11 @@ from app.core.yaml_config import load_config
 from app.models.db import get_db
 from app.models.manuscript import Manuscript
 from app.models.orm import ManuscriptParse, ManuscriptRecord, User, utcnow
-from app.parsing.parse import PARSER_VERSION, parse_manuscript, sniff_format
+from app.parsing.formats import file_type, sniff_format
+from app.parsing.parse import PARSER_VERSION, parse_manuscript
 from app.parsing.structure import relabel_kinds
 from app.reports.cleaned_docx import clean_docx
+from app.reports.pdf_tools import clean_pdf
 from app.workers.pipeline import structure_summary
 from app.workers.retention import purge_manuscript
 
@@ -47,7 +49,7 @@ def _summary(rec: ManuscriptRecord) -> dict[str, Any]:
         "uploaded_at": rec.uploaded_at.isoformat(),
         "expires_at": rec.expires_at.isoformat(),
         "deleted": rec.deleted_at is not None,
-        "file_type": "pdf" if rec.filename.lower().endswith(".pdf") else "docx",
+        "file_type": file_type(rec.filename),
     }
 
 
@@ -175,15 +177,16 @@ def cleaned_copy(manuscript_id: str, db: Session = Depends(get_db), user: User =
     if rec.storage_key is None:
         raise api_error(410, "manuscript.deleted")
     raw = storage.load_decrypted(rec.storage_key)
-    if sniff_format(raw) == "pdf":
-        raise api_error(409, "manuscript.cleaned_pdf_not_available")
-    data = clean_docx(raw)
-    name = (rec.filename.rsplit(".", 1)[0] or "manuscript") + "-cleaned.docx"
-    return Response(
-        content=data,
-        headers={"Content-Disposition": f'attachment; filename="{name}"'},
-        media_type="application/vnd.openxmlformats-officedocument.wordprocessingml.document",
-    )
+    fmt = sniff_format(raw)
+    if fmt == "latex":
+        raise api_error(409, "manuscript.cleaned_latex_not_available")
+    stem = rec.filename.rsplit(".", 1)[0] or "manuscript"
+    if fmt == "pdf":
+        data, name, media = clean_pdf(raw), stem + "-cleaned.pdf", "application/pdf"
+    else:
+        data, name = clean_docx(raw), stem + "-cleaned.docx"
+        media = "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+    return Response(content=data, headers={"Content-Disposition": f'attachment; filename="{name}"'}, media_type=media)
 
 
 @router.delete("/{manuscript_id}")

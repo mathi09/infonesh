@@ -44,6 +44,8 @@ class Settings(BaseSettings):
     grobid_url: str = ""
     grobid_timeout_seconds: float = 60.0
     max_journals_per_run: int = 5
+    # Phase 7: most manuscripts in one batch review. Each manuscript also counts against RATE_LIMIT_AI.
+    max_batch_size: int = 10
     cors_origins: list[str] = ["http://localhost:3000"]
 
     # Development and tests only: requests without a session act as this user (a Master Admin). Refused in
