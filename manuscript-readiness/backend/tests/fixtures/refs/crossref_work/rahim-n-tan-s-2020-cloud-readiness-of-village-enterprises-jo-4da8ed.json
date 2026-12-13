@@ -1,0 +1,9 @@
+{
+ "request": {
+  "url": "https://api.crossref.org/works/10.9999/nonexistent.2020.001",
+  "params": {},
+  "retrieved_at": "2026-12-11T00:36:42+00:00"
+ },
+ "status": 404,
+ "body": "Resource not found."
+}

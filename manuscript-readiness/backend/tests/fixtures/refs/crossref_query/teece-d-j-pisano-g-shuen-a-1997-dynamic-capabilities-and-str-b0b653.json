@@ -1,0 +1,270 @@
+{
+ "request": {
+  "url": "https://api.crossref.org/works",
+  "params": {
+   "query.bibliographic": "Teece 1997 Dynamic capabilities and strategic management Strategic Management Journal",
+   "rows": "5",
+   "select": "DOI,title,author,issued,published-print,published-online,container-title,type,volume,issue,page,publisher,updated-by,score"
+  },
+  "retrieved_at": "2026-12-11T00:45:10+00:00"
+ },
+ "status": 200,
+ "body": {
+  "status": "ok",
+  "message-type": "work-list",
+  "message-version": "1.0.0",
+  "message": {
+   "facets": {},
+   "total-results": 7106131,
+   "items": [
+    {
+     "publisher": "Wiley",
+     "issue": "7",
+     "published-print": {
+      "date-parts": [
+       [
+        1997,
+        8
+       ]
+      ]
+     },
+     "DOI": "10.1002/(sici)1097-0266(199708)18:7<509::aid-smj882>3.0.co;2-z",
+     "type": "journal-article",
+     "page": "509-533",
+     "title": [
+      "Dynamic capabilities and strategic management"
+     ],
+     "volume": "18",
+     "author": [
+      {
+       "given": "David J.",
+       "family": "Teece",
+       "sequence": "first",
+       "affiliation": [],
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Gary",
+       "family": "Pisano",
+       "sequence": "additional",
+       "affiliation": [],
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Amy",
+       "family": "Shuen",
+       "sequence": "additional",
+       "affiliation": [],
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "container-title": [
+      "Strategic Management Journal"
+     ],
+     "score": 62.202785,
+     "issued": {
+      "date-parts": [
+       [
+        1997,
+        8
+       ]
+      ]
+     }
+    },
+    {
+     "DOI": "10.2139/ssrn.6487938",
+     "title": [
+      "Dynamic Capabilities and Strategic Management: A Critical Analysis of Teece, Pisano, and Shuen (1997)&amp;nbsp;"
+     ],
+     "author": [
+      {
+       "ORCID": "https://orcid.org/0000-0002-9275-2052",
+       "authenticated-orcid": true,
+       "given": "Himanshu",
+       "family": "Bhardwaj",
+       "sequence": "first",
+       "affiliation": [],
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      }
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2026
+       ]
+      ]
+     },
+     "type": "posted-content",
+     "publisher": "Elsevier BV",
+     "score": 59.77118
+    },
+    {
+     "publisher": "Elsevier",
+     "published-print": {
+      "date-parts": [
+       [
+        1999
+       ]
+      ]
+     },
+     "DOI": "10.1016/b978-0-7506-7088-3.50009-7",
+     "type": "book-chapter",
+     "page": "77-115",
+     "title": [
+      "Dynamic Capabilities and Strategic Management"
+     ],
+     "author": [
+      {
+       "given": "D",
+       "family": "TEECE",
+       "sequence": "first",
+       "affiliation": [],
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "container-title": [
+      "Knowledge and Strategy"
+     ],
+     "score": 58.205566,
+     "issued": {
+      "date-parts": [
+       [
+        1999
+       ]
+      ]
+     }
+    },
+    {
+     "publisher": "Palgrave Macmillan UK",
+     "published-print": {
+      "date-parts": [
+       [
+        2016
+       ]
+      ]
+     },
+     "DOI": "10.1057/978-1-349-94848-2_689-1",
+     "type": "book-chapter",
+     "page": "1-9",
+     "title": [
+      "Dynamic Capabilities"
+     ],
+     "author": [
+      {
+       "given": "David J.",
+       "family": "Teece",
+       "sequence": "first",
+       "affiliation": [],
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "published-online": {
+      "date-parts": [
+       [
+        2016,
+        7,
+        1
+       ]
+      ]
+     },
+     "container-title": [
+      "The Palgrave Encyclopedia of Strategic Management"
+     ],
+     "score": 57.254154,
+     "issued": {
+      "date-parts": [
+       [
+        2016
+       ]
+      ]
+     }
+    },
+    {
+     "publisher": "Palgrave Macmillan UK",
+     "published-print": {
+      "date-parts": [
+       [
+        2018
+       ]
+      ]
+     },
+     "DOI": "10.1057/978-1-137-00772-8_689",
+     "type": "book-chapter",
+     "page": "444-452",
+     "title": [
+      "Dynamic Capabilities"
+     ],
+     "author": [
+      {
+       "given": "David J.",
+       "family": "Teece",
+       "sequence": "first",
+       "affiliation": [],
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "published-online": {
+      "date-parts": [
+       [
+        2018,
+        5,
+        1
+       ]
+      ]
+     },
+     "container-title": [
+      "The Palgrave Encyclopedia of Strategic Management"
+     ],
+     "score": 56.857574,
+     "issued": {
+      "date-parts": [
+       [
+        2018
+       ]
+      ]
+     }
+    }
+   ],
+   "items-per-page": 5,
+   "query": {
+    "start-index": 0,
+    "search-terms": null
+   }
+  }
+ }
+}

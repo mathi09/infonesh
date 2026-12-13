@@ -1,0 +1,1354 @@
+{
+ "request": {
+  "url": "https://api.crossref.org/works/10.1016/j.techfore.2016.08.019",
+  "params": {},
+  "retrieved_at": "2026-12-11T00:34:07+00:00"
+ },
+ "status": 200,
+ "body": {
+  "status": "ok",
+  "message-type": "work",
+  "message-version": "1.0.0",
+  "message": {
+   "indexed": {
+    "date-parts": [
+     [
+      2026,
+      12,
+      10
+     ]
+    ],
+    "date-time": "2026-12-10T10:26:33Z",
+    "timestamp": 1796898393563,
+    "version": "4.11.3"
+   },
+   "reference-count": 127,
+   "publisher": "Elsevier BV",
+   "license": [
+    {
+     "start": {
+      "date-parts": [
+       [
+        2017,
+        1,
+        1
+       ]
+      ],
+      "date-time": "2017-01-01T00:00:00Z",
+      "timestamp": 1483228800000
+     },
+     "content-version": "tdm",
+     "delay-in-days": 0,
+     "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+    },
+    {
+     "start": {
+      "date-parts": [
+       [
+        2017,
+        1,
+        1
+       ]
+      ],
+      "date-time": "2017-01-01T00:00:00Z",
+      "timestamp": 1483228800000
+     },
+     "content-version": "tdm",
+     "delay-in-days": 0,
+     "URL": "https://www.elsevier.com/legal/tdmrep-license"
+    }
+   ],
+   "content-domain": {
+    "domain": [
+     "elsevier.com",
+     "sciencedirect.com"
+    ],
+    "crossmark-restriction": true
+   },
+   "short-container-title": [
+    "Technological Forecasting and Social Change"
+   ],
+   "published-print": {
+    "date-parts": [
+     [
+      2017,
+      1
+     ]
+    ]
+   },
+   "DOI": "10.1016/j.techfore.2016.08.019",
+   "type": "journal-article",
+   "created": {
+    "date-parts": [
+     [
+      2016,
+      10,
+      1
+     ]
+    ],
+    "date-time": "2016-10-01T09:23:17Z",
+    "timestamp": 1475313797000
+   },
+   "page": "254-280",
+   "update-policy": "https://doi.org/10.1016/elsevier_cm_policy",
+   "source": "Crossref",
+   "is-referenced-by-count": 5880,
+   "special_numbering": "C",
+   "title": [
+    "The future of employment: How susceptible are jobs to computerisation?"
+   ],
+   "prefix": "10.1016",
+   "volume": "114",
+   "author": [
+    {
+     "given": "Carl Benedikt",
+     "family": "Frey",
+     "sequence": "first",
+     "affiliation": [],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "given": "Michael A.",
+     "family": "Osborne",
+     "sequence": "additional",
+     "affiliation": [],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    }
+   ],
+   "member": "78",
+   "reference": [
+    {
+     "issue": "1",
+     "key": "10.1016/j.techfore.2016.08.019_bb0005",
+     "doi-asserted-by": "crossref",
+     "first-page": "7",
+     "DOI": "10.1257/jel.40.1.7",
+     "article-title": "Technical change, inequality, and the labor market",
+     "volume": "40",
+     "author": "Acemoglu",
+     "year": "2002",
+     "journal-title": "J. Econ. Lit."
+    },
+    {
+     "issue": "1",
+     "key": "10.1016/j.techfore.2016.08.019_bb0010",
+     "doi-asserted-by": "crossref",
+     "first-page": "1",
+     "DOI": "10.1162/154247603322256756",
+     "article-title": "Labor- and capital-augmenting technical change",
+     "volume": "1",
+     "author": "Acemoglu",
+     "year": "2003",
+     "journal-title": "J. Eur. Econ. Assoc."
+    },
+    {
+     "key": "10.1016/j.techfore.2016.08.019_bb0015",
+     "doi-asserted-by": "crossref",
+     "first-page": "1043",
+     "DOI": "10.1016/S0169-7218(11)02410-5",
+     "article-title": "Skills, tasks and technologies: implications for employment and earnings",
+     "volume": "4",
+     "author": "Acemoglu",
+     "year": "2011",
+     "journal-title": "Handb. Labor Econ."
+    },
+    {
+     "key": "10.1016/j.techfore.2016.08.019_bb0020",
+     "series-title": "Why Nations Fail: The Origins of Power, Prosperity, and Poverty",
+     "author": "Acemoglu",
+     "year": "2012"
+    },
+    {
+     "issue": "6",
+     "key": "10.1016/j.techfore.2016.08.019_bb0025",
+     "doi-asserted-by": "crossref",
+     "first-page": "40",
+     "DOI": "10.1109/MSPEC.2011.5779788",
+     "article-title": "5 technologies that will shape the web",
+     "volume": "48",
+     "author": "Ackerman",
+     "year": "2011",
+     "journal-title": "Spectr. IEEE"
+    },
+    {
+     "issue": "3",
+     "key": "10.1016/j.techfore.2016.08.019_bb0030",
+     "doi-asserted-by": "crossref",
+     "first-page": "477",
+     "DOI": "10.2307/2297900",
+     "article-title": "Growth and unemployment",
+     "volume": "61",
+     "author": "Aghion",
+     "year": "1994",
+     "journal-title": "Rev. Econ. Stud."
+    },
+    {
+     "issue": "4",
+     "key": "10.1016/j.techfore.2016.08.019_bb0035",
+     "doi-asserted-by": "crossref",
+     "first-page": "418",
+     "DOI": "10.1016/j.eeh.2009.04.004",
+     "article-title": "Engels' pause: technical change, capital accumulation, and inequality in the British industrial revolution",
+     "volume": "46",
+     "author": "Allen",
+     "year": "2009",
+     "journal-title": "Explor. Econ. Hist."
+    },
+    {
+     "issue": "04",
+     "key": "10.1016/j.techfore.2016.08.019_bb0040",
+     "doi-asserted-by": "crossref",
+     "first-page": "901",
+     "DOI": "10.1017/S0022050709001326",
+     "article-title": "The industrial revolution in miniature: the spinning Jenny in Britain, France, and India",
+     "volume": "69",
+     "author": "Allen",
+     "year": "2009",
+     "journal-title": "J. Econ. Hist."
+    },
+    {
+     "issue": "2",
+     "key": "10.1016/j.techfore.2016.08.019_bb0045",
+     "doi-asserted-by": "crossref",
+     "first-page": "440",
+     "DOI": "10.1086/319567",
+     "article-title": "Technology and the wage structure",
+     "volume": "19",
+     "author": "Allen",
+     "year": "2001",
+     "journal-title": "J. Labor Econ."
+    },
+    {
+     "key": "10.1016/j.techfore.2016.08.019_bb0050",
+     "series-title": "Technical report.",
+     "article-title": "How we’re predicting AI - or failing to",
+     "author": "Armstrong",
+     "year": "2012"
+    },
+    {
+     "issue": "01",
+     "key": "10.1016/j.techfore.2016.08.019_bb0055",
+     "doi-asserted-by": "crossref",
+     "first-page": "172",
+     "DOI": "10.1017/S0022050704002645",
+     "article-title": "Skill intensity and rising wage dispersion in nineteenth-century American manufacturing",
+     "volume": "64",
+     "author": "Atack",
+     "year": "2004",
+     "journal-title": "J. Econ. Hist."
+    },
+    {
+     "issue": "2",
+     "key": "10.1016/j.techfore.2016.08.019_bb0060",
+     "doi-asserted-by": "crossref",
+     "first-page": "185",
+     "DOI": "10.1016/j.eeh.2007.08.002",
+     "article-title": "Steam power, establishment size, and labor productivity growth in nineteenth century American manufacturing",
+     "volume": "45",
+     "author": "Atack",
+     "year": "2008",
+     "journal-title": "Explor. Econ. Hist."
+    },
+    {
+     "key": "10.1016/j.techfore.2016.08.019_bb0065",
+     "series-title": "NBER Working Paper No. 14410",
+     "article-title": "Railroads and the rise of the factory: evidence for the United States, 1850–1870",
+     "author": "Atack",
+     "year": "2008"
+    },
+    {
+     "key": "10.1016/j.techfore.2016.08.019_bb0070",
+     "series-title": "The Changing Distribution of Earnings in OECD Countries",
+     "author": "Atkinson",
+     "year": "2008"
+    },
+    {
+     "issue": "5",
+     "key": "10.1016/j.techfore.2016.08.019_bb0075",
+     "doi-asserted-by": "crossref",
+     "first-page": "1553",
+     "DOI": "10.1257/aer.103.5.1553",
+     "article-title": "The growth of low skill service jobs and the polarization of the US labor market",
+     "volume": "103",
+     "author": "Autor",
+     "year": "2013",
+     "journal-title": "Am. Econ. Rev."
+    },
+    {
+     "issue": "4",
+     "key": "10.1016/j.techfore.2016.08.019_bb0080",
+     "doi-asserted-by": "crossref",
+     "first-page": "1169",
+     "DOI": "10.1162/003355398555874",
+     "article-title": "Computing inequality: have computers changed the labor market?",
+     "volume": "113",
+     "author": "Autor",
+     "year": "1998",
+     "journal-title": "Q. J. Econ."
+    },
+    {
+     "issue": "4",
+     "key": "10.1016/j.techfore.2016.08.019_bb0085",
+     "doi-asserted-by": "crossref",
+     "first-page": "1279",
+     "DOI": "10.1162/003355303322552801",
+     "article-title": "The skill content of recent technological change: an empirical exploration",
+     "volume": "118",
+     "author": "Autor",
+     "year": "2003",
+     "journal-title": "Q. J. Econ."
+    },
+    {
+     "issue": "1",
+     "key": "10.1016/j.techfore.2016.08.019_bb0090",
+     "doi-asserted-by": "crossref",
+     "first-page": "9",
+     "DOI": "10.1068/a3579",
+     "article-title": "Building mass customised housing through innovation in the production system: lessons from Japan",
+     "volume": "37",
+     "author": "Barlow",
+     "year": "2005",
+     "journal-title": "Environ. Plan. A"
+    },
+    {
+     "key": "10.1016/j.techfore.2016.08.019_bb0095",
+     "series-title": "Technical report, NBER Working Paper No. 18901",
+     "article-title": "The great reversal in the demand for skill and cognitive tasks",
+     "author": "Beaudry",
+     "year": "2013"
+    },
+    {
+     "key": "10.1016/j.techfore.2016.08.019_bb0100",
+     "series-title": "The Control Revolution: Technological and Economic Origins of the Information Society",
+     "author": "Beniger",
+     "year": "1986"
+    },
+    {
+     "issue": "2",
+     "key": "10.1016/j.techfore.2016.08.019_bb0105",
+     "first-page": "41",
+     "article-title": "How many US jobs might be offshorable?",
+     "volume": "10",
+     "author": "Blinder",
+     "year": "2009",
+     "journal-title": "World Econ."
+    },
+    {
+     "issue": "2",
+     "key": "10.1016/j.techfore.2016.08.019_bb0110",
+     "doi-asserted-by": "crossref",
+     "first-page": "S97",
+     "DOI": "10.1086/669061",
+     "article-title": "Alternative measures of offshorability: a survey approach",
+     "volume": "31",
+     "author": "Blinder",
+     "year": "2013",
+     "journal-title": "J. Labor Econ."
+    },
+    {
+     "issue": "6",
+     "key": "10.1016/j.techfore.2016.08.019_bb0115",
+     "doi-asserted-by": "crossref",
+     "first-page": "567",
+     "DOI": "10.1108/01439911111179075",
+     "article-title": "Mobile hospital robots cure numerous logistic needs",
+     "volume": "38",
+     "author": "Bloss",
+     "year": "2011",
+     "journal-title": "Ind. Robot. Int. J."
+    },
+    {
+     "key": "10.1016/j.techfore.2016.08.019_bb0120",
+     "series-title": "The Creative Mind: Myths and Mechanisms",
+     "author": "Boden",
+     "year": "2003"
+    },
+    {
+     "key": "10.1016/j.techfore.2016.08.019_bb0125",
+     "series-title": "Labor and Monopoly Capital: The Degradation of Work in the Twentieth Century",
+     "author": "Braverman",
+     "year": "1974"
+    },
+    {
+     "key": "10.1016/j.techfore.2016.08.019_bb0130",
+     "first-page": "13",
+     "article-title": "Studying learning in the worldwide classroom: research into edX's first MOOC",
+     "volume": "8",
+     "author": "Breslow",
+     "year": "2013",
+     "journal-title": "Res. Pract. Assess."
+    },
+    {
+     "issue": "456",
+     "key": "10.1016/j.techfore.2016.08.019_bb0135",
+     "doi-asserted-by": "crossref",
+     "first-page": "390",
+     "DOI": "10.1111/1468-0297.00442",
+     "article-title": "Computerisation and wage dispersion: an analytical reinterpretation",
+     "volume": "109",
+     "author": "Bresnahan",
+     "year": "1999",
+     "journal-title": "Econ. J."
+    },
+    {
+     "issue": "1",
+     "key": "10.1016/j.techfore.2016.08.019_bb0140",
+     "doi-asserted-by": "crossref",
+     "first-page": "339",
+     "DOI": "10.1162/003355302753399526",
+     "article-title": "Information technology, workplace organization, and the demand for skilled labor: firm-level evidence",
+     "volume": "117",
+     "author": "Bresnahan",
+     "year": "2002",
+     "journal-title": "Q. J. Econ."
+    },
+    {
+     "key": "10.1016/j.techfore.2016.08.019_bb0145",
+     "article-title": "Automation and management",
+     "author": "Bright",
+     "year": "1958"
+    },
+    {
+     "issue": "2",
+     "key": "10.1016/j.techfore.2016.08.019_bb0150",
+     "first-page": "94",
+     "article-title": "Assistive social robots in elderly care: a review",
+     "volume": "8",
+     "author": "Broekens",
+     "year": "2009",
+     "journal-title": "Gerontechnology"
+    },
+    {
+     "issue": "44",
+     "key": "10.1016/j.techfore.2016.08.019_bb0155",
+     "doi-asserted-by": "crossref",
+     "first-page": "18809",
+     "DOI": "10.1073/pnas.1003250107",
+     "article-title": "Universal robotic gripper based on the jamming of granular material",
+     "volume": "107",
+     "author": "Brown",
+     "year": "2010",
+     "journal-title": "Proc. Natl. Acad. Sci."
+    },
+    {
+     "issue": "3",
+     "key": "10.1016/j.techfore.2016.08.019_bb0160",
+     "doi-asserted-by": "crossref",
+     "first-page": "743",
+     "DOI": "10.1017/S0022050700046854",
+     "article-title": "Craft labor and mechanization in nineteenth-century American canning",
+     "volume": "46",
+     "author": "Brown",
+     "year": "1986",
+     "journal-title": "J. Econ. Hist."
+    },
+    {
+     "key": "10.1016/j.techfore.2016.08.019_bb0165",
+     "series-title": "Race against the machine: how the digital revolution is accelerating innovation, driving productivity, and irreversibly transforming employment and the economy",
+     "author": "Brynjolfsson",
+     "year": "2011"
+    },
+    {
+     "issue": "3",
+     "key": "10.1016/j.techfore.2016.08.019_bb0170",
+     "doi-asserted-by": "crossref",
+     "first-page": "62",
+     "DOI": "10.1038/scientificamerican0909-62",
+     "article-title": "Origin of computing",
+     "volume": "301",
+     "author": "Campbell-Kelly",
+     "year": "2009",
+     "journal-title": "Sci. Am. Mag."
+    },
+    {
+     "key": "10.1016/j.techfore.2016.08.019_bb0175",
+     "series-title": "The Visible Hand: The Managerial Revolution in American Business",
+     "author": "Chandler",
+     "year": "1977"
+    },
+    {
+     "key": "10.1016/j.techfore.2016.08.019_bb0180",
+     "series-title": "Technical report, NBER Working Paper No. 18949",
+     "article-title": "Manufacturing decline, housing booms, and non-employment",
+     "author": "Charles",
+     "year": "2013"
+    },
+    {
+     "key": "10.1016/j.techfore.2016.08.019_bb0185",
+     "series-title": "Robotics and Automation (ICRA), 2012 IEEE International Conference on",
+     "first-page": "4525",
+     "article-title": "Practice makes perfect? Managing and leveraging visual experiences for lifelong navigation",
+     "author": "Churchill",
+     "year": "2012"
+    },
+    {
+     "key": "10.1016/j.techfore.2016.08.019_bb0190",
+     "series-title": "Cisco visual networking index",
+     "year": "2012"
+    },
+    {
+     "key": "10.1016/j.techfore.2016.08.019_bb0195",
+     "series-title": "A Farewell to Alms: A Brief Economic History of the World",
+     "author": "Clark",
+     "year": "2008"
+    },
+    {
+     "key": "10.1016/j.techfore.2016.08.019_bb0200",
+     "doi-asserted-by": "crossref",
+     "first-page": "479",
+     "DOI": "10.1146/annurev-med-051210-114650",
+     "article-title": "Wireless technology in disease management and medicine",
+     "volume": "63",
+     "author": "Clifford",
+     "year": "2012",
+     "journal-title": "Annu. Rev. Med."
+    },
+    {
+     "key": "10.1016/j.techfore.2016.08.019_bb0205",
+     "doi-asserted-by": "crossref",
+     "first-page": "193",
+     "DOI": "10.1109/TBME.2012.2208459",
+     "article-title": "Gaussian processes for personalised e-health monitoring with wearable sensors",
+     "volume": "60",
+     "author": "Clifton",
+     "year": "2012",
+     "journal-title": "IEEE Trans. Biomed. Eng."
+    },
+    {
+     "key": "10.1016/j.techfore.2016.08.019_bb0210",
+     "article-title": "The robot will see you now",
+     "author": "Cohn",
+     "year": "2013"
+    },
+    {
+     "key": "10.1016/j.techfore.2016.08.019_bb0215",
+     "series-title": "Before the Computer: IBM, NCR, Burroughs, and Remington Rand and the Industry They Created, 1865–1956",
+     "author": "Cortada",
+     "year": "2000"
+    },
+    {
+     "issue": "17",
+     "key": "10.1016/j.techfore.2016.08.019_bb0220",
+     "doi-asserted-by": "crossref",
+     "first-page": "6889",
+     "DOI": "10.1073/pnas.1018033108",
+     "article-title": "Extraneous factors in judicial decisions",
+     "volume": "108",
+     "author": "Danziger",
+     "year": "2011",
+     "journal-title": "Proc. Natl. Acad. Sci."
+    },
+    {
+     "issue": "3",
+     "key": "10.1016/j.techfore.2016.08.019_bb0225",
+     "doi-asserted-by": "crossref",
+     "first-page": "819",
+     "DOI": "10.2307/2118365",
+     "article-title": "Gross job creation, gross job destruction, and employment reallocation",
+     "volume": "107",
+     "author": "Davis",
+     "year": "1992",
+     "journal-title": "Q. J. Econ."
+    },
+    {
+     "key": "10.1016/j.techfore.2016.08.019_bb0230",
+     "series-title": "Proceedings of the 30th International Conference on Machine Learning, number arXiv:1206.1846 [stat.ML], Cambridge, UK",
+     "article-title": "Structure discovery in nonparametric regression through compositional kernel search",
+     "author": "Duvenaud",
+     "year": "2013"
+    },
+    {
+     "key": "10.1016/j.techfore.2016.08.019_bb0235",
+     "doi-asserted-by": "crossref",
+     "first-page": "684",
+     "DOI": "10.1017/S0022050700021124",
+     "article-title": "Craft guilds, apprenticeship, and technological change in preindustrial Europe",
+     "volume": "58",
+     "author": "Epstein",
+     "year": "1998",
+     "journal-title": "J. Econ. Hist."
+    },
+    {
+     "key": "10.1016/j.techfore.2016.08.019_bb0240",
+     "doi-asserted-by": "crossref",
+     "first-page": "625",
+     "DOI": "10.1017/S0022050700021100",
+     "article-title": "Pessimism perpetuated: real wages and the standard of living in Britain during and after the industrial revolution",
+     "volume": "58",
+     "author": "Feinstein",
+     "year": "1998",
+     "journal-title": "J. Econ. Hist."
+    },
+    {
+     "key": "10.1016/j.techfore.2016.08.019_bb0245",
+     "series-title": "The 4th Annual International Conference organized by the Electrical Engineering/Electronics, Computer, Telecommunication and Information Technology (ECTI) Association, Chiang Rai, Thailand, May 9â",
+     "first-page": "2007",
+     "article-title": "Social robotics: integrating advances in engineering and computer science",
+     "volume": "vol. 12",
+     "author": "Ge",
+     "year": "2007"
+    },
+    {
+     "key": "10.1016/j.techfore.2016.08.019_bb0250",
+     "series-title": "NBER Working Paper No. 5202",
+     "article-title": "The decline of non-competing groups: changes in the premium to education, 1890 to 1940",
+     "author": "Goldin",
+     "year": "1995"
+    },
+    {
+     "issue": "3",
+     "key": "10.1016/j.techfore.2016.08.019_bb0255",
+     "doi-asserted-by": "crossref",
+     "first-page": "693",
+     "DOI": "10.1162/003355398555720",
+     "article-title": "The origins of technology-skill complementarity",
+     "volume": "113",
+     "author": "Goldin",
+     "year": "1998",
+     "journal-title": "Q. J. Econ."
+    },
+    {
+     "key": "10.1016/j.techfore.2016.08.019_bb0260",
+     "series-title": "The Race Between Education and Technology",
+     "author": "Goldin",
+     "year": "2009"
+    },
+    {
+     "issue": "4",
+     "key": "10.1016/j.techfore.2016.08.019_bb0265",
+     "doi-asserted-by": "crossref",
+     "first-page": "741",
+     "DOI": "10.1017/S0022050700028321",
+     "article-title": "Women, children, and industrialization in the early republic: evidence from the manufacturing censuses",
+     "volume": "42",
+     "author": "Goldin",
+     "year": "1982",
+     "journal-title": "J. Econ. Hist."
+    },
+    {
+     "issue": "1",
+     "key": "10.1016/j.techfore.2016.08.019_bb0270",
+     "doi-asserted-by": "crossref",
+     "first-page": "118",
+     "DOI": "10.1162/rest.89.1.118",
+     "article-title": "Lousy and lovely jobs: the rising polarization of work in Britain",
+     "volume": "89",
+     "author": "Goos",
+     "year": "2007",
+     "journal-title": "Rev. Econ. Stat."
+    },
+    {
+     "issue": "2",
+     "key": "10.1016/j.techfore.2016.08.019_bb0275",
+     "doi-asserted-by": "crossref",
+     "first-page": "58",
+     "DOI": "10.1257/aer.99.2.58",
+     "article-title": "Job polarization in Europe",
+     "volume": "99",
+     "author": "Goos",
+     "year": "2009",
+     "journal-title": "Am. Econ. Rev."
+    },
+    {
+     "key": "10.1016/j.techfore.2016.08.019_bb0280",
+     "series-title": "NBER Working Paper No. 18315",
+     "article-title": "Is US economic growth over? Faltering innovation confronts the six headwinds",
+     "author": "Gordon",
+     "year": "2012"
+    },
+    {
+     "key": "10.1016/j.techfore.2016.08.019_bb0285",
+     "doi-asserted-by": "crossref",
+     "DOI": "10.1016/j.eeh.2013.04.002",
+     "article-title": "Taking technology to task: the skill content of technological change in early twentieth century united states",
+     "author": "Gray",
+     "year": "2013",
+     "journal-title": "Explor. Econ. Hist."
+    },
+    {
+     "key": "10.1016/j.techfore.2016.08.019_bb0290",
+     "doi-asserted-by": "crossref",
+     "DOI": "10.1109/MSPEC.2008.4547508",
+     "article-title": "Three engineers, hundreds of robots, one warehouse",
+     "author": "Guizzo",
+     "year": "2008",
+     "journal-title": "IEEE Spectr."
+    },
+    {
+     "key": "10.1016/j.techfore.2016.08.019_bb0295",
+     "article-title": "How Google's self-driving car works",
+     "author": "Guizzo",
+     "year": "2011"
+    },
+    {
+     "key": "10.1016/j.techfore.2016.08.019_bb0300",
+     "series-title": "American and British Technology in the Nineteenth Century: The Search for Labour-saving Inventions",
+     "author": "Habakkuk",
+     "year": "1962"
+    },
+    {
+     "key": "10.1016/j.techfore.2016.08.019_bb0305",
+     "series-title": "Proceedings of the 24th International Conference on Software Engineering",
+     "first-page": "291",
+     "article-title": "Tracking down software bugs using automatic anomaly detection",
+     "author": "Hangal",
+     "year": "2002"
+    },
+    {
+     "key": "10.1016/j.techfore.2016.08.019_bb0310",
+     "series-title": "Technical Report",
+     "article-title": "Economic growth given machine intelligence",
+     "author": "Hanson",
+     "year": "2001"
+    },
+    {
+     "issue": "2",
+     "key": "10.1016/j.techfore.2016.08.019_bb0315",
+     "doi-asserted-by": "crossref",
+     "first-page": "70",
+     "DOI": "10.1145/2076450.2076469",
+     "article-title": "Programming by optimization",
+     "volume": "55",
+     "author": "Hoos",
+     "year": "2012",
+     "journal-title": "Commun. ACM"
+    },
+    {
+     "issue": "3",
+     "key": "10.1016/j.techfore.2016.08.019_bb0320",
+     "doi-asserted-by": "crossref",
+     "first-page": "963",
+     "DOI": "10.1257/aer.104.3.963",
+     "article-title": "When the levee breaks: labor mobility and economic development in the American south",
+     "volume": "104",
+     "author": "Hornbeck",
+     "year": "2013",
+     "journal-title": "Am. Econ. Rev."
+    },
+    {
+     "key": "10.1016/j.techfore.2016.08.019_bb0325",
+     "series-title": "From the American System to Mass Production, 1800–1932: The Development of Manufacturing Technology in the United States",
+     "volume": "vol. 4",
+     "author": "Hounshell",
+     "year": "1985"
+    },
+    {
+     "issue": "1",
+     "key": "10.1016/j.techfore.2016.08.019_bb0330",
+     "doi-asserted-by": "crossref",
+     "first-page": "35",
+     "DOI": "10.1016/j.labeco.2004.04.005",
+     "article-title": "Returns to skill",
+     "volume": "13",
+     "author": "Ingram",
+     "year": "2006",
+     "journal-title": "Labour Econ."
+    },
+    {
+     "key": "10.1016/j.techfore.2016.08.019_bb0335",
+     "series-title": "Technical Report, NBER Working Paper No. 18334",
+     "article-title": "The trend is the cycle: job polarization and jobless recoveries",
+     "author": "Jaimovich",
+     "year": "2012"
+    },
+    {
+     "issue": "3",
+     "key": "10.1016/j.techfore.2016.08.019_bb0340",
+     "doi-asserted-by": "crossref",
+     "first-page": "513",
+     "DOI": "10.1017/S0022050700034483",
+     "article-title": "The resolution of the labor-scarcity paradox",
+     "volume": "45",
+     "author": "James",
+     "year": "1985",
+     "journal-title": "J. Econ. Hist."
+    },
+    {
+     "key": "10.1016/j.techfore.2016.08.019_bb0345",
+     "series-title": "Brookings Trade Forum",
+     "first-page": "75",
+     "article-title": "Tradable services: understanding the scope and impact of services offshoring [with comments and discussion]",
+     "author": "Jensen",
+     "year": "2005"
+    },
+    {
+     "key": "10.1016/j.techfore.2016.08.019_bb0350",
+     "series-title": "Labor in the New Economy",
+     "first-page": "309",
+     "article-title": "Measuring tradable services and the task content of offshorable services jobs",
+     "author": "Jensen",
+     "year": "2010"
+    },
+    {
+     "key": "10.1016/j.techfore.2016.08.019_bb0355",
+     "series-title": "Judgment Under Uncertainty",
+     "author": "Kahneman",
+     "year": "1982"
+    },
+    {
+     "key": "10.1016/j.techfore.2016.08.019_bb0360",
+     "series-title": "Technical Report, NBER Working Paper No. 18752",
+     "article-title": "Technical change and the relative demand for skilled labor: the United States in historical perspective",
+     "author": "Katz",
+     "year": "2013"
+    },
+    {
+     "issue": "1",
+     "key": "10.1016/j.techfore.2016.08.019_bb0365",
+     "doi-asserted-by": "crossref",
+     "first-page": "35",
+     "DOI": "10.2307/2118323",
+     "article-title": "Changes in relative wages, 1963–1987: supply and demand factors",
+     "volume": "107",
+     "author": "Katz",
+     "year": "1992",
+     "journal-title": "Q. J. Econ."
+    },
+    {
+     "key": "10.1016/j.techfore.2016.08.019_bb0370",
+     "first-page": "177",
+     "article-title": "Technology in the age of the scientific revolution, 1500–1700",
+     "volume": "2",
+     "author": "Kellenbenz",
+     "year": "1974",
+     "journal-title": "Fontana Econ. Hist. Eur."
+    },
+    {
+     "key": "10.1016/j.techfore.2016.08.019_bb0375",
+     "first-page": "358",
+     "article-title": "Economic possibilities for our grandchildren (1930)",
+     "author": "Keynes",
+     "year": "1933"
+    },
+    {
+     "issue": "2",
+     "key": "10.1016/j.techfore.2016.08.019_bb0380",
+     "doi-asserted-by": "crossref",
+     "first-page": "181",
+     "DOI": "10.1109/TSE.2007.70773",
+     "article-title": "Classifying software changes: clean or buggy?",
+     "volume": "34",
+     "author": "Kim",
+     "year": "2008",
+     "journal-title": "IEEE Trans. Softw. Eng."
+    },
+    {
+     "issue": "5",
+     "key": "10.1016/j.techfore.2016.08.019_bb0385",
+     "doi-asserted-by": "crossref",
+     "first-page": "533",
+     "DOI": "10.1243/09544100JAERO414",
+     "article-title": "Probabilistic approach to the condition monitoring of aerospace engines",
+     "volume": "223",
+     "author": "King",
+     "year": "2009",
+     "journal-title": "Proc. Inst. Mech. Eng. Part G J. Aerosp. Eng."
+    },
+    {
+     "issue": "1",
+     "key": "10.1016/j.techfore.2016.08.019_bb0390",
+     "doi-asserted-by": "crossref",
+     "first-page": "33",
+     "DOI": "10.2307/2118494",
+     "article-title": "How computers have changed the wage structure: evidence from microdata, 1984–1989",
+     "volume": "108",
+     "author": "Krueger",
+     "year": "1993",
+     "journal-title": "Q. J. Econ."
+    },
+    {
+     "key": "10.1016/j.techfore.2016.08.019_bb0395",
+     "series-title": "The New Division of Labor: How Computers are Creating the Next Job Market",
+     "author": "Levy",
+     "year": "2004"
+    },
+    {
+     "issue": "1",
+     "key": "10.1016/j.techfore.2016.08.019_bb0400",
+     "doi-asserted-by": "crossref",
+     "first-page": "94",
+     "DOI": "10.1016/0014-4983(83)90044-X",
+     "article-title": "Reinterpreting Britain's social tables, 1688–1913",
+     "volume": "20",
+     "author": "Lindert",
+     "year": "1983",
+     "journal-title": "Explor. Econ. Hist."
+    },
+    {
+     "issue": "2",
+     "key": "10.1016/j.techfore.2016.08.019_bb0405",
+     "doi-asserted-by": "crossref",
+     "first-page": "156",
+     "DOI": "10.1108/14714171211215921",
+     "article-title": "Evolution of large-scale industrialisation and service innovation in Japanese prefabrication industry",
+     "volume": "12",
+     "author": "Linner",
+     "year": "2012",
+     "journal-title": "Constr. Innov. Inf. Process. Manag."
+    },
+    {
+     "key": "10.1016/j.techfore.2016.08.019_bb0410",
+     "series-title": "ACM SIGSOFT Software Engineering Notes",
+     "first-page": "296",
+     "article-title": "Dynamine: finding common error patterns by mining software revision histories",
+     "volume": "vol. 30",
+     "author": "Livshits",
+     "year": "2005"
+    },
+    {
+     "issue": "1",
+     "key": "10.1016/j.techfore.2016.08.019_bb0415",
+     "article-title": "Biased technical change, scale, and factor substitution in American industry, 1850–1919",
+     "volume": "46",
+     "author": "Louis",
+     "year": "1986",
+     "journal-title": "J. Econ. Hist."
+    },
+    {
+     "issue": "2",
+     "key": "10.1016/j.techfore.2016.08.019_bb0420",
+     "doi-asserted-by": "crossref",
+     "first-page": "188",
+     "DOI": "10.1016/0022-0531(74)90106-9",
+     "article-title": "Equilibrium search and unemployment",
+     "volume": "7",
+     "author": "Lucas",
+     "year": "1974",
+     "journal-title": "J. Econ. Theory"
+    },
+    {
+     "key": "10.1016/j.techfore.2016.08.019_bb0425",
+     "series-title": "Technical Report, SmartAction Case Study of Canadian Automobile Association Saskatchewan",
+     "article-title": "Roadside assistance customers benefit from smart support during peak and after hours",
+     "year": "2012"
+    },
+    {
+     "key": "10.1016/j.techfore.2016.08.019_bb0430",
+     "series-title": "Technical Report, Case study of Fanuc Robotics Europe S.A",
+     "article-title": "68 robots perform farmer's work",
+     "year": "2012"
+    },
+    {
+     "key": "10.1016/j.techfore.2016.08.019_bb0435",
+     "series-title": "Technical Report",
+     "article-title": "World robotics 2012",
+     "year": "2012"
+    },
+    {
+     "key": "10.1016/j.techfore.2016.08.019_bb0440",
+     "series-title": "Technical Report",
+     "article-title": "An economy that works: job creation and America's future",
+     "year": "2011"
+    },
+    {
+     "key": "10.1016/j.techfore.2016.08.019_bb0445",
+     "series-title": "Technical Report",
+     "article-title": "Disruptive technologies: advances that will transform life, business, and the global economy",
+     "year": "2013"
+    },
+    {
+     "key": "10.1016/j.techfore.2016.08.019_bb0450",
+     "series-title": "The Industrial Revolution in the Eighteenth Century: An Outline of the Beginnings of the Modern Factory System in England",
+     "author": "Mantoux",
+     "year": "2006"
+    },
+    {
+     "key": "10.1016/j.techfore.2016.08.019_bb0455",
+     "first-page": "1",
+     "article-title": "Introduction to wages and labor markets in the United States, 1820–1860",
+     "author": "Margo",
+     "year": "2000"
+    },
+    {
+     "key": "10.1016/j.techfore.2016.08.019_bb0460",
+     "article-title": "Armies of expensive lawyers replaced by cheaper software",
+     "author": "Markoff",
+     "year": "2011",
+     "journal-title": "N.Y. Times"
+    },
+    {
+     "key": "10.1016/j.techfore.2016.08.019_bb0465",
+     "article-title": "Skilled work, without the worker",
+     "author": "Markoff",
+     "year": "2012",
+     "journal-title": "N.Y. Times"
+    },
+    {
+     "key": "10.1016/j.techfore.2016.08.019_bb0470",
+     "series-title": "Intelligent Transportation Systems (ITSC), 2012 15th International IEEE Conference on",
+     "first-page": "927",
+     "article-title": "Can priors be trusted? Learning to anticipate roadworks",
+     "author": "Mathibela",
+     "year": "2012"
+    },
+    {
+     "key": "10.1016/j.techfore.2016.08.019_bb0475",
+     "series-title": "Technical Report,NBER Working Paper No. 18715",
+     "article-title": "Task specialization in US cities from 1880–2000",
+     "author": "Michaels",
+     "year": "2013"
+    },
+    {
+     "key": "10.1016/j.techfore.2016.08.019_bb0480",
+     "article-title": "AI that picks stocks better than the pros",
+     "author": "Mims",
+     "year": "2010",
+     "journal-title": "MIT Technol. Rev."
+    },
+    {
+     "key": "10.1016/j.techfore.2016.08.019_bb0485",
+     "series-title": "Proceedings of the Seventeenth conference on Uncertainty in Artificial Intelligence",
+     "first-page": "362",
+     "article-title": "Expectation propagation for approximate Bayesian inference",
+     "author": "Minka",
+     "year": "2001"
+    },
+    {
+     "key": "10.1016/j.techfore.2016.08.019_bb0490",
+     "series-title": "The Lever of Riches: Technological Creativity and Economic Progress",
+     "author": "Mokyr",
+     "year": "1990"
+    },
+    {
+     "key": "10.1016/j.techfore.2016.08.019_bb0495",
+     "first-page": "39",
+     "article-title": "The political economy of technological change",
+     "author": "Mokyr",
+     "year": "1998",
+     "journal-title": "Technol. Revolutions Eur."
+    },
+    {
+     "key": "10.1016/j.techfore.2016.08.019_bb0500",
+     "series-title": "Technical Report, NBER Working Paper No. 6638",
+     "article-title": "Wages, skills, and technology in the United States and Canada",
+     "author": "Murphy",
+     "year": "1998"
+    },
+    {
+     "key": "10.1016/j.techfore.2016.08.019_bb0505",
+     "series-title": "Machine Learning: A Probabilistic Perspective",
+     "author": "Murphy",
+     "year": "2012"
+    },
+    {
+     "key": "10.1016/j.techfore.2016.08.019_bb0510",
+     "first-page": "72",
+     "article-title": "Coal mining and utilization",
+     "volume": "3",
+     "author": "Nef",
+     "year": "1957",
+     "journal-title": "Hist. Technol."
+    },
+    {
+     "issue": "1",
+     "key": "10.1016/j.techfore.2016.08.019_bb0515",
+     "doi-asserted-by": "crossref",
+     "first-page": "128",
+     "DOI": "10.1017/S0022050707000058",
+     "article-title": "Two centuries of productivity growth in computing",
+     "volume": "67",
+     "author": "Nordhaus",
+     "year": "2007",
+     "journal-title": "J. Econ. Hist."
+    },
+    {
+     "issue": "04",
+     "key": "10.1016/j.techfore.2016.08.019_bb0520",
+     "doi-asserted-by": "crossref",
+     "first-page": "803",
+     "DOI": "10.1017/S0022050700009451",
+     "article-title": "Constitutions and commitment: the evolution of institutions governing public choice in seventeenth-century England",
+     "volume": "49",
+     "author": "North",
+     "year": "1989",
+     "journal-title": "J. Econ. Hist."
+    },
+    {
+     "issue": "2",
+     "key": "10.1016/j.techfore.2016.08.019_bb0525",
+     "doi-asserted-by": "crossref",
+     "first-page": "286",
+     "DOI": "10.1111/j.1468-0289.2004.00279.x",
+     "article-title": "Guilds, efficiency, and social capital: evidence from German proto-industry",
+     "volume": "57",
+     "author": "Ogilvie",
+     "year": "2004",
+     "journal-title": "Econ. Hist. Rev."
+    },
+    {
+     "key": "10.1016/j.techfore.2016.08.019_bb0530",
+     "series-title": "Offshoring and the Polarization of the US Labor Market. Technical Report, Mimeo, Georgetown University",
+     "author": "Oldenski",
+     "year": "2012"
+    },
+    {
+     "key": "10.1016/j.techfore.2016.08.019_bb0535",
+     "series-title": "Twenty-Sixth AAAI Conference on Artificial Intelligence (AAAI-12)",
+     "article-title": "Prediction and fault detection of environmental signals with uncharacterised faults",
+     "author": "Osborne",
+     "year": "2012"
+    },
+    {
+     "key": "10.1016/j.techfore.2016.08.019_bb0540",
+     "series-title": "A comprehensive survey of data mining-based fraud detection research",
+     "author": "Phua",
+     "year": "2010"
+    },
+    {
+     "issue": "1",
+     "key": "10.1016/j.techfore.2016.08.019_bb0545",
+     "doi-asserted-by": "crossref",
+     "first-page": "11",
+     "DOI": "10.1109/T-AFFC.2010.10",
+     "article-title": "Affective computing: from laughter to IEEE",
+     "volume": "1",
+     "author": "Picard",
+     "year": "2010",
+     "journal-title": "IEEE Trans. Affect. Comput."
+    },
+    {
+     "key": "10.1016/j.techfore.2016.08.019_bb0550",
+     "series-title": "Equilibrium Unemployment Theory",
+     "author": "Pissarides",
+     "year": "2000"
+    },
+    {
+     "issue": "4",
+     "key": "10.1016/j.techfore.2016.08.019_bb0555",
+     "doi-asserted-by": "crossref",
+     "first-page": "269",
+     "DOI": "10.1007/s10032-009-0098-4",
+     "article-title": "Markov models for offline handwriting recognition: a survey",
+     "volume": "12",
+     "author": "Plötz",
+     "year": "2009",
+     "journal-title": "Int. J. Doc. Anal. Recognit. (IJDAR)"
+    },
+    {
+     "key": "10.1016/j.techfore.2016.08.019_bb0560",
+     "first-page": "3011",
+     "article-title": "Gaussian processes for machine learning (GPML) toolbox",
+     "volume": "11",
+     "author": "Rasmussen",
+     "year": "2010",
+     "journal-title": "J. Mach. Learn. Res."
+    },
+    {
+     "key": "10.1016/j.techfore.2016.08.019_bb0565",
+     "series-title": "Gaussian Processes for Machine Learning",
+     "author": "Rasmussen",
+     "year": "2006"
+    },
+    {
+     "key": "10.1016/j.techfore.2016.08.019_bb0570",
+     "series-title": "The Principles of Political Economy and Taxation",
+     "author": "Ricardo",
+     "year": "1819"
+    },
+    {
+     "key": "10.1016/j.techfore.2016.08.019_bb0575",
+     "series-title": "A Roadmap for US Robotics. From Internet to Robotics",
+     "year": "2013"
+    },
+    {
+     "issue": "2",
+     "key": "10.1016/j.techfore.2016.08.019_bb0580",
+     "doi-asserted-by": "crossref",
+     "first-page": "135",
+     "DOI": "10.1093/oxfordjournals.oep.a041827",
+     "article-title": "Some thoughts on the distribution of earnings",
+     "volume": "3",
+     "author": "Roy",
+     "year": "1951",
+     "journal-title": "Oxf. Econ. Pap."
+    },
+    {
+     "key": "10.1016/j.techfore.2016.08.019_bb0585",
+     "series-title": "Autotestcon, 2007 IEEE",
+     "first-page": "646",
+     "article-title": "An integrated approach to battery health monitoring using Bayesian regression and state estimation",
+     "author": "Saha",
+     "year": "2007"
+    },
+    {
+     "key": "10.1016/j.techfore.2016.08.019_bb0590",
+     "series-title": "Technical Report",
+     "article-title": "Whole brain emulation: a roadmap, technical report 2008-3",
+     "author": "Sandberg",
+     "year": "2008"
+    },
+    {
+     "key": "10.1016/j.techfore.2016.08.019_bb0595",
+     "series-title": "Blueprint for Affective Computing: A Sourcebook and Manual",
+     "author": "Scherer",
+     "year": "2010"
+    },
+    {
+     "key": "10.1016/j.techfore.2016.08.019_bb0600",
+     "series-title": "Capitalism, Socialism and Democracy",
+     "author": "Schumpeter",
+     "year": "1962"
+    },
+    {
+     "key": "10.1016/j.techfore.2016.08.019_bb0605",
+     "article-title": "As data floods in, massive open online courses evolve",
+     "author": "Simonite",
+     "year": "2013",
+     "journal-title": "MIT Technol. Rev."
+    },
+    {
+     "key": "10.1016/j.techfore.2016.08.019_bb0610",
+     "article-title": "Google seeks world of instant translations",
+     "author": "Tanner",
+     "year": "2007",
+     "journal-title": "Reuters"
+    },
+    {
+     "key": "10.1016/j.techfore.2016.08.019_bb0615",
+     "series-title": "How much information? 2003",
+     "year": "2003"
+    },
+    {
+     "key": "10.1016/j.techfore.2016.08.019_bb0620",
+     "series-title": "Thirteenth Annual Report of the Commissioner of Labor",
+     "year": "1899"
+    },
+    {
+     "issue": "2",
+     "key": "10.1016/j.techfore.2016.08.019_bb0625",
+     "first-page": "155",
+     "article-title": "Autonomous vehicle control systems - a review of decision making",
+     "volume": "225",
+     "author": "Veres",
+     "year": "2011",
+     "journal-title": "Proc. Inst. Mech. Eng. Part I J. Syst. Control Eng."
+    },
+    {
+     "key": "10.1016/j.techfore.2016.08.019_bb0630",
+     "series-title": "American Inequality: A Macroeconomic History",
+     "volume": "Vol. 53",
+     "author": "Williamson",
+     "year": "1980"
+    },
+    {
+     "key": "10.1016/j.techfore.2016.08.019_bb0635",
+     "series-title": "Building Intelligent Interactive Tutors: Student-centered Strategies for Revolutionizing e-Learning",
+     "author": "Woolf",
+     "year": "2010"
+    }
+   ],
+   "container-title": [
+    "Technological Forecasting and Social Change"
+   ],
+   "original-title": [],
+   "language": "en",
+   "link": [
+    {
+     "URL": "https://api.elsevier.com/content/article/PII:S0040162516302244?httpAccept=text/plain",
+     "content-type": "text/plain",
+     "content-version": "vor",
+     "intended-application": "text-mining"
+    },
+    {
+     "URL": "https://api.elsevier.com/content/article/PII:S0040162516302244?httpAccept=text/xml",
+     "content-type": "text/xml",
+     "content-version": "vor",
+     "intended-application": "text-mining"
+    }
+   ],
+   "deposited": {
+    "date-parts": [
+     [
+      2025,
+      9,
+      22
+     ]
+    ],
+    "date-time": "2025-09-22T13:43:17Z",
+    "timestamp": 1758548597000
+   },
+   "score": 1,
+   "resource": {
+    "primary": {
+     "URL": "https://linkinghub.elsevier.com/retrieve/pii/S0040162516302244"
+    }
+   },
+   "subtitle": [],
+   "short-title": [],
+   "issued": {
+    "date-parts": [
+     [
+      2017,
+      1
+     ]
+    ]
+   },
+   "references-count": 127,
+   "alternative-id": [
+    "S0040162516302244"
+   ],
+   "URL": "https://doi.org/10.1016/j.techfore.2016.08.019",
+   "relation": {},
+   "ISSN": [
+    "0040-1625"
+   ],
+   "issn-type": [
+    {
+     "value": "0040-1625",
+     "type": "print"
+    }
+   ],
+   "subject": [],
+   "published": {
+    "date-parts": [
+     [
+      2017,
+      1
+     ]
+    ]
+   },
+   "assertion": [
+    {
+     "value": "Elsevier",
+     "name": "publisher",
+     "label": "This article is maintained by"
+    },
+    {
+     "value": "The future of employment: How susceptible are jobs to computerisation?",
+     "name": "articletitle",
+     "label": "Article Title"
+    },
+    {
+     "value": "Technological Forecasting and Social Change",
+     "name": "journaltitle",
+     "label": "Journal Title"
+    },
+    {
+     "value": "https://doi.org/10.1016/j.techfore.2016.08.019",
+     "name": "articlelink",
+     "label": "CrossRef DOI link to publisher maintained version"
+    },
+    {
+     "value": "article",
+     "name": "content_type",
+     "label": "Content Type"
+    },
+    {
+     "value": "© 2016 Published by Elsevier Inc.",
+     "name": "copyright",
+     "label": "Copyright"
+    }
+   ]
+  }
+ }
+}

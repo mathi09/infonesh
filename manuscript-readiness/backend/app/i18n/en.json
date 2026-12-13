@@ -1,0 +1,1483 @@
+{
+  "app": {
+    "name": "Manuscript Readiness Checker (working name)"
+  },
+  "auth": {
+    "required": "Please sign in to continue.",
+    "admin_only": "Only a Master Admin can do this.",
+    "bad_origin": "This request came from another website and was refused.",
+    "rate_limited": "Too many attempts. Please wait about {minutes} minute(s) and try again.",
+    "invalid_email": "Enter a valid email address.",
+    "invalid_locale": "That language is not available.",
+    "password_too_short": "The password must have at least {minimum} characters.",
+    "password_too_long": "The password must have at most 256 characters.",
+    "password_is_email": "The password must not be your email address.",
+    "password_too_simple": "The password needs more variety: use at least 4 different characters.",
+    "bad_credentials": "The email or password is not correct.",
+    "account_disabled": "This account has been disabled. Contact the system administrator.",
+    "email_not_verified": "Please verify your email address first. Use the link in the email we sent, or ask for a new one.",
+    "token_invalid": "This link is not valid or has expired. Ask for a new one.",
+    "current_password_wrong": "The current password is not correct."
+  },
+  "upload": {
+    "too_large": "The file is larger than {max_mb} MB.",
+    "macro_rejected": "Macro-enabled Word files (.docm, .dotm or files containing macros) are not accepted. Save the manuscript as a normal .docx file.",
+    "wrong_type": "Only .docx, .pdf, .tex files and LaTeX projects as .zip are accepted.",
+    "not_a_docx": "This file is not a valid .docx document.",
+    "archive_too_large": "The .docx file expands to an unusually large size and was refused for safety.",
+    "parse_failed": "The document could not be read. Open it in Word, save it again as .docx or PDF, and retry.",
+    "not_a_pdf": "This file is not a valid PDF document.",
+    "pdf_encrypted": "This PDF is protected with a password. Remove the password and upload it again.",
+    "pdf_no_text": "This PDF has no text layer (it may be a scanned image). Text recognition (OCR) is not available. Upload the .docx version, or a PDF saved from your word processor.",
+    "pdf_too_many_pages": "The PDF has more than {max_pages} pages.",
+    "latex_not_tex": "This .tex file does not look like LaTeX source (no \\documentclass, \\begin{document} or \\section).",
+    "latex_no_main": "No main .tex file was found in the .zip. The main file must contain \\documentclass and \\begin{document}.",
+    "latex_bad_archive": "The .zip file was refused for safety: it is damaged, encrypted, very large when unpacked, or contains paths outside the project folder."
+  },
+  "manuscript": {
+    "not_found": "Manuscript not found.",
+    "deleted": "This manuscript has been deleted. Its content is no longer available.",
+    "unknown_section_kind": "Unknown section type: {kind}.",
+    "cleaned_latex_not_available": "A cleaned copy is not available for LaTeX uploads. Remove the author block, \\thanks notes and the pdfauthor setting in the source instead."
+  },
+  "profile": {
+    "not_found": "Journal profile not found.",
+    "shared_admin_only": "Only the Master Admin can publish a profile to the shared library.",
+    "not_owner": "Only the owner of this profile can change it.",
+    "invalid": "The profile is not valid: {detail}"
+  },
+  "prior_paper": {
+    "not_found": "Paper not found."
+  },
+  "run": {
+    "not_found": "Review run not found.",
+    "notice_required": "Please confirm that you have read the notice before starting the review.",
+    "no_journals": "Select at least one journal profile.",
+    "too_many_journals": "You can select at most {max} journals for one review.",
+    "manuscript_deleted": "The manuscript was deleted before the review could run.",
+    "failed": "The review could not be completed. The error has been logged.",
+    "not_finished": "The review has not finished yet.",
+    "target_not_found": "This journal is not part of the review.",
+    "issue_not_found": "Issue not found.",
+    "ignore_reason_required": "Give a reason when you mark an issue as Ignored.",
+    "unknown_article_type": "Unknown article type: {value}.",
+    "unknown_language": "Unknown report language: {value}."
+  },
+  "module": {
+    "failed": "This check failed with an internal error. The rest of the report is still valid."
+  },
+  "sections": {
+    "title": "Title",
+    "front_matter": "Front matter (authors, affiliations)",
+    "abstract": "Abstract",
+    "keywords": "Keywords",
+    "highlights": "Highlights",
+    "introduction": "Introduction",
+    "literature_review": "Literature review",
+    "methodology": "Methodology",
+    "results": "Results / Findings",
+    "discussion": "Discussion",
+    "implications": "Implications",
+    "limitations": "Limitations",
+    "conclusion": "Conclusion",
+    "references": "References",
+    "appendix": "Appendix",
+    "declarations": "Declarations",
+    "funding": "Funding statement",
+    "conflict_of_interest": "Conflict of interest statement",
+    "data_availability": "Data availability statement",
+    "ethics_approval": "Ethics approval statement",
+    "informed_consent": "Informed consent statement",
+    "author_contributions": "Author contributions (CRediT)",
+    "acknowledgements": "Acknowledgements",
+    "ai_use": "Generative AI use declaration",
+    "other": "Other section",
+    "body": "Main text",
+    "metadata": "Document properties",
+    "none": "Not a heading"
+  },
+  "kinds": {
+    "figure": "figure",
+    "table": "table",
+    "comments": "comments",
+    "revisions": "tracked changes"
+  },
+  "metadata_fields": {
+    "author": "Author",
+    "last_modified_by": "Last modified by",
+    "company": "Company",
+    "manager": "Manager"
+  },
+  "languages": {
+    "en": "English",
+    "ms": "Bahasa Melayu"
+  },
+  "citation_styles": {
+    "author_date": "author-date citations",
+    "numeric": "numbered citations",
+    "unknown": "an unclear citation style"
+  },
+  "citation_styles_expected": {
+    "author-date": "author-date citations",
+    "numeric": "numbered citations"
+  },
+  "categories": {
+    "journal_compliance": "Journal Compliance",
+    "structure_formatting": "Structure and Formatting",
+    "references_citations": "References and Citations",
+    "theory_argument": "Theory and Argument",
+    "methodology_analysis": "Methodology and Analysis",
+    "writing_quality": "Writing Quality",
+    "integrity_ethics": "Integrity and Ethics",
+    "journal_fit": "Journal Fit"
+  },
+  "category_status": {
+    "scored": "Scored",
+    "partial": "Partly checked, not scored yet",
+    "not_available": "Not available yet",
+    "not_checked": "Not checked (needs the AI review)"
+  },
+  "severity": {
+    "Critical": "Critical",
+    "Major": "Major",
+    "Minor": "Minor",
+    "Suggestion": "Suggestion"
+  },
+  "certainty": {
+    "Confirmed": "Confirmed",
+    "Check": "Check",
+    "Unverified": "Unverified"
+  },
+  "evidence": {
+    "Rule": "Rule",
+    "Database": "Database",
+    "AI": "AI"
+  },
+  "status": {
+    "Open": "Open",
+    "Fixed": "Fixed",
+    "Ignored": "Ignored"
+  },
+  "compliance": {
+    "pass": "Pass",
+    "check": "Check",
+    "fail": "Fail",
+    "not_provided": "Not provided",
+    "not_applicable": "Not applicable"
+  },
+  "requirements": {
+    "word_limit": "Word limit",
+    "abstract_length": "Abstract length",
+    "structured_abstract": "Structured abstract",
+    "title_length": "Title length",
+    "keywords": "Keywords",
+    "highlights": "Highlights",
+    "graphical_abstract": "Graphical abstract",
+    "required_declarations": "Required declarations",
+    "required_sections": "Required sections",
+    "citation_type": "Citation type",
+    "reference_style": "Reference style",
+    "spelling": "Spelling (US or UK)",
+    "blind_review": "Blind review readiness"
+  },
+  "modules": {
+    "A01": "A1 Structure detection",
+    "A02": "A2 Length checks",
+    "A03": "A3 Abstract structure",
+    "A04": "A4 Required sections and declarations",
+    "A05": "A5 Citation and reference cross-check",
+    "A06": "A6 Reference list consistency",
+    "A07": "A7 Reference statistics",
+    "A08": "A8 Figures and tables",
+    "A09": "A9 Acronyms",
+    "A10": "A10 Numeric consistency",
+    "A11": "A11 Spelling variant",
+    "A12": "A12 Style: overused phrasing",
+    "A13": "A13 Blind review readiness",
+    "A14": "A14 Duplication and overlap with your uploaded papers",
+    "B1": "B1 Reference parsing",
+    "B2": "B2 Crossref verification",
+    "B3": "B3 Retraction check",
+    "B4": "B4 OpenAlex fallback",
+    "C1": "C1 Title",
+    "C2": "C2 Abstract",
+    "C3": "C3 Introduction",
+    "C4": "C4 Literature review and theory",
+    "C5": "C5 Methodology",
+    "C6": "C6 Results",
+    "C7": "C7 Discussion",
+    "C8": "C8 Conclusion",
+    "C9": "C9 Golden Thread alignment",
+    "C10": "C10 Journal fit",
+    "C11": "C11 Contribution clarity",
+    "C12": "C12 Language and academic writing",
+    "C13": "C13 Simulated peer review",
+    "journal_refresh": "Refresh journal guidelines"
+  },
+  "progress": {
+    "queued": "Waiting",
+    "running": "Running",
+    "done": "Done",
+    "failed": "Failed",
+    "not_available": "Not available yet",
+    "not_checked": "Not checked",
+    "not_applicable": "Not applicable"
+  },
+  "article_types": {
+    "quantitative": "Quantitative empirical",
+    "qualitative": "Qualitative empirical",
+    "mixed_methods": "Mixed methods",
+    "conceptual": "Conceptual paper",
+    "systematic_review": "Systematic literature review",
+    "bibliometric": "Bibliometric analysis",
+    "case_study": "Case study"
+  },
+  "features": {
+    "multi_journal_comparison": "Multi-journal comparison table",
+    "indexing_checks": "Indexing, metrics and legitimacy checks",
+    "reference_verification": "Reference verification (Crossref, OpenAlex)",
+    "retraction_check": "Retraction check",
+    "reference_charts": "Reference statistics charts",
+    "ai_review": "AI content review (C1 to C13)",
+    "golden_thread": "Golden Thread alignment matrix",
+    "journal_fit": "Journal fit",
+    "simulated_reviews": "Simulated peer reviews",
+    "annotated_docx": "Annotated .docx with Word comments",
+    "report_docx_pdf": "Report export as .docx and .pdf",
+    "version_comparison": "Version comparison",
+    "presubmission_checklist": "Pre-submission checklist"
+  },
+  "report": {
+    "not_provided": "Not provided",
+    "range": "{low} to {high}",
+    "not_available_yet": "Not available yet",
+    "not_checked_until_phase2": "Not checked (indexing checks arrive in Phase 2)",
+    "stale_profile": "This profile was last verified more than 12 months ago. Check it against the journal's current guidelines.",
+    "source": {
+      "manual": "Entered manually by a user",
+      "mixed": "Mixed sources: see each field"
+    },
+    "score_explanation": "Each category starts at 100. Every open issue deducts points by severity (Critical 25, Major 10, Minor 3, Suggestion 0). Issues marked Check deduct half; Unverified issues deduct nothing. An AI finding counts with the weight of its rubric criterion. At most three issues with the same rule count in each category. The overall score is the weighted average of the categories that were checked in this run; a category that needs the AI review is left out when the AI review did not run. Weights and deductions are set in config/scoring.yaml.",
+    "heuristic_notice": "The readiness score is a heuristic for preparation. It is not a probability of acceptance.",
+    "notice_similarity": "This system is not a plagiarism checker and not an AI-text detector. Similarity checking requires iThenticate or Turnitin.",
+    "notice_style": "The A12 check is a style check only (overused phrasing). It says nothing about who or what wrote the text.",
+    "notice_rules_only": "Reference verification uses Crossref and OpenAlex. AI findings are the model's judgement: each one quotes the manuscript, and a finding whose quote could not be found is marked Unverified and does not change the score.",
+    "notice_suggestions": "Suggestions are limited to the sentence or paragraph quoted. Accept or ignore each one as you see fit.",
+    "content_purged_issue": "The manuscript was deleted, so the quoted text and details of this finding are no longer available.",
+    "pre_run_notice": "Your manuscript is stored encrypted and only you can open it. It is deleted automatically after {days} days, or immediately when you press Delete now.",
+    "simulated_review_label": "Simulated review for self-assessment. Not a prediction of the editor's decision.",
+    "field_check_label": "Check: {field}",
+    "pre_run_refs_on": "To verify your references, their details (authors, year, title, journal and DOI) are sent to Crossref and OpenAlex. No other manuscript text is sent to them.",
+    "pre_run_refs_off": "Reference verification is not set up on this server, so no reference details are sent anywhere.",
+    "pre_run_ai_on": "Manuscript text, without the reference list, is sent to the AI provider ({provider}, model {model}) for the content review (C1 to C13). Reference entries that the rules cannot read are also sent, to split them into fields.",
+    "pre_run_ai_off": "No manuscript text is sent to an AI provider.",
+    "page_n": "page {n}"
+  },
+  "issues": {
+    "A01": {
+      "no_title": {
+        "title": "Title not detected",
+        "problem": "The system could not find the manuscript title.",
+        "why": "Without a detected title, title length checks cannot run, and editors expect a clear title at the top of the file.",
+        "fix": "Put the title in the first paragraph and apply the Word style \"Title\", or correct the structure on the manuscript page."
+      },
+      "no_abstract": {
+        "title": "Abstract not detected",
+        "problem": "No section headed Abstract (or Abstrak) was found.",
+        "why": "Almost every journal requires an abstract. Missing abstracts are a common reason for desk rejection.",
+        "fix": "Add an abstract with the heading \"Abstract\", or mark the existing heading as Abstract on the manuscript page."
+      },
+      "no_references": {
+        "title": "Reference list not detected",
+        "problem": "No section headed References (or Rujukan) was found.",
+        "why": "Citation checks and reference statistics depend on the reference list.",
+        "fix": "Add a heading \"References\" above the list, or mark the existing heading on the manuscript page."
+      },
+      "expected_section_missing": {
+        "title": "Expected section not found",
+        "problem": "No {section} section was detected. This section is usually expected for this article type.",
+        "why": "Reviewers look for this section. It may also be present under a heading the system did not recognise.",
+        "fix": "Add the section, or if it exists under another heading, mark that heading as {section} on the manuscript page."
+      },
+      "no_heading_styles": {
+        "title": "Word heading styles not used",
+        "problem": "The headings in this document do not use Word heading styles (Heading 1, Heading 2).",
+        "why": "Journals' production systems and this checker rely on heading styles. Detection was done from heading text only, which is less reliable.",
+        "fix": "Apply Heading 1 to main section headings and Heading 2 to sub-headings."
+      },
+      "low_confidence": {
+        "title": "Structure detection is uncertain",
+        "problem": "The structure was detected with low confidence ({confidence}%). Some checks may have used the wrong sections.",
+        "why": "Section-based checks (abstract, declarations, numeric consistency) depend on correct section boundaries.",
+        "fix": "Check the detected sections on the manuscript page and correct any heading that was labelled wrongly. When an AI provider is configured, headings are labelled with AI help in this case."
+      },
+      "ai_headings": {
+        "title": "Headings were labelled with AI help",
+        "problem": "Rule-based structure detection had low confidence, so the AI provider labelled {count} headings for this review.",
+        "why": "Section-based checks (abstract, declarations, numeric consistency) depend on correct section boundaries.",
+        "fix": "Check the detected sections on the manuscript page and confirm or correct the labels. Word heading styles (Heading 1, Heading 2) make detection reliable without AI."
+      },
+      "latex_missing_input": {
+        "title": "Included LaTeX file missing",
+        "problem": "The manuscript includes {file} with \\input or \\include, but that file was not in the upload, so its text was not checked.",
+        "why": "The report only covers the text it could read. Sections in the missing file are absent from every check.",
+        "fix": "Upload the whole project as a .zip file (for example, the source download from Overleaf), or upload the file with the missing text included."
+      }
+    },
+    "A02": {
+      "total_over_max": {
+        "title": "Over the journal's word limit",
+        "problem": "The manuscript has {count_range} words counted under the journal's rules. The limit is {limit} words.",
+        "why": "Exceeding the word limit is a frequent desk-reject trigger.",
+        "fix": "Shorten the manuscript to {limit} words or fewer. If the count is a range, confirm in the guidelines which parts (references, tables, abstract, appendices) count towards the limit."
+      },
+      "total_under_min": {
+        "title": "Under the journal's minimum length",
+        "problem": "The manuscript has {count_range} words counted under the journal's rules. The minimum is {limit} words.",
+        "why": "Some journals return manuscripts that are below their minimum length.",
+        "fix": "Check whether the manuscript fits this journal's article type, or develop the argument further."
+      },
+      "abstract_over_max": {
+        "title": "Abstract over the word limit",
+        "problem": "The abstract has {count} words. The limit is {limit} words ({over} over).",
+        "why": "Submission systems often refuse abstracts above the limit.",
+        "fix": "Cut the abstract to {limit} words or fewer."
+      },
+      "title_words_over": {
+        "title": "Title too long (words)",
+        "problem": "The title has {count} words. The limit is {limit}.",
+        "why": "Journals with a title limit may return the manuscript.",
+        "fix": "Shorten the title to {limit} words or fewer while keeping the key constructs and context."
+      },
+      "title_chars_over": {
+        "title": "Title too long (characters)",
+        "problem": "The title has {count} characters. The limit is {limit}.",
+        "why": "Journals with a title limit may return the manuscript.",
+        "fix": "Shorten the title to {limit} characters or fewer."
+      },
+      "keywords_missing": {
+        "title": "Keywords not found",
+        "problem": "No keywords were detected. The journal asks for at least {min}.",
+        "why": "Keywords are required at submission and are used for indexing.",
+        "fix": "Add a line starting \"Keywords:\" below the abstract."
+      },
+      "keywords_too_few": {
+        "title": "Too few keywords",
+        "problem": "{count} keywords were found. The journal asks for at least {min}.",
+        "why": "The submission system may refuse the manuscript.",
+        "fix": "Add keywords until there are at least {min}."
+      },
+      "keywords_too_many": {
+        "title": "Too many keywords",
+        "problem": "{count} keywords were found. The journal allows at most {max}.",
+        "why": "The submission system may refuse the manuscript.",
+        "fix": "Reduce the keywords to {max} or fewer."
+      },
+      "highlights_missing": {
+        "title": "Highlights not found",
+        "problem": "The journal profile says highlights are required, but no Highlights section was detected.",
+        "why": "Journals that require highlights usually ask for them as a separate file or section at submission.",
+        "fix": "Prepare highlights as the journal describes. If you supply them as a separate file, mark this issue as Ignored with that reason."
+      },
+      "highlights_count": {
+        "title": "Number of highlights outside the journal's range",
+        "problem": "{count} highlights were found. The journal asks for between {min} and {max}.",
+        "why": "The submission system may refuse highlights outside the range.",
+        "fix": "Adjust the number of highlight points."
+      },
+      "highlight_too_long": {
+        "title": "Highlight too long",
+        "problem": "This highlight has {count} characters. The limit is {limit} characters, including spaces.",
+        "why": "Highlights above the character limit are usually returned for correction.",
+        "fix": "Shorten this highlight to {limit} characters or fewer."
+      },
+      "graphical_abstract_reminder": {
+        "title": "Graphical abstract required",
+        "problem": "The journal profile says a graphical abstract is required. This cannot be checked inside the manuscript file.",
+        "why": "A missing graphical abstract can delay or block submission.",
+        "fix": "Prepare the graphical abstract as a separate file, following the journal's specifications."
+      }
+    },
+    "A03": {
+      "structured_abstract_missing": {
+        "title": "Structured abstract missing",
+        "problem": "The journal requires a structured abstract with these headings: {headings}. None of them were found in the abstract.",
+        "why": "A missing structured abstract is a common desk-reject trigger for journals that require one.",
+        "fix": "Rewrite the abstract under the required headings, in the journal's order."
+      },
+      "heading_missing": {
+        "title": "Structured abstract heading missing",
+        "problem": "The required abstract heading \"{heading}\" was not found.",
+        "why": "Journals that use structured abstracts expect every heading to be present.",
+        "fix": "Add the heading \"{heading}\" with its content in the abstract."
+      },
+      "heading_order": {
+        "title": "Structured abstract headings out of order",
+        "problem": "The heading \"{heading}\" should come after \"{expected_after}\".",
+        "why": "The journal publishes the abstract headings in a fixed order.",
+        "fix": "Reorder the abstract headings to match the journal's order."
+      }
+    },
+    "A04": {
+      "declaration_missing": {
+        "title": "Required declaration missing",
+        "problem": "The journal requires this declaration, but it was not found: {section}.",
+        "why": "Missing declarations delay submission and can lead to desk rejection.",
+        "fix": "Add this declaration before the reference list: {section}. Follow the journal's wording if it provides a template."
+      },
+      "section_missing": {
+        "title": "Required section missing",
+        "problem": "The journal requires this section, but it was not found: {section}.",
+        "why": "Editors check for required sections during the initial screening.",
+        "fix": "Add the {section} section, or mark the existing heading as {section} on the manuscript page."
+      }
+    },
+    "A05": {
+      "year_mismatch": {
+        "title": "Citation year does not match the reference list",
+        "problem": "The citation \"{citation}\" does not match the year in the reference list ({listed_years}). It appears {occurrences} time(s).",
+        "why": "Year mismatches make it hard for readers to find the source and suggest copying errors.",
+        "fix": "Correct the year in the citation or in the reference entry."
+      },
+      "author_spelling_mismatch": {
+        "title": "Author name spelled differently",
+        "problem": "The citation \"{citation}\" spells the author as \"{cited}\", but the reference list has \"{listed}\".",
+        "why": "Spelling mismatches look careless and can break automatic reference linking.",
+        "fix": "Use the same spelling in the citation and the reference list."
+      },
+      "citation_without_reference": {
+        "title": "Cited work missing from the reference list",
+        "problem": "The citation \"{citation}\" has no matching entry in the reference list. It appears {occurrences} time(s).",
+        "why": "Every cited work must be listed. Reviewers notice missing references quickly.",
+        "fix": "Add the full reference to the list, or correct the citation if it refers to a listed work."
+      },
+      "reference_not_cited": {
+        "title": "Reference not cited in the text",
+        "problem": "This reference is not cited anywhere in the text: \"{reference}\".",
+        "why": "Most styles require every listed reference to be cited.",
+        "fix": "Cite the reference where it supports the argument, or remove it from the list."
+      },
+      "et_al_misuse": {
+        "title": "\"et al.\" used for one or two authors",
+        "problem": "The citation \"{citation}\" uses \"et al.\", but the reference has only {listed_authors} author(s).",
+        "why": "Author-date styles such as APA 7 and Harvard name both authors of a two-author work.",
+        "fix": "Name all authors in this citation."
+      },
+      "second_author_missing": {
+        "title": "Second author missing from the citation",
+        "problem": "The citation \"{citation}\" names one author, but the reference has two. The second author is {second}.",
+        "why": "For two-author works, both names should appear in every citation.",
+        "fix": "Add the second author's surname to the citation."
+      },
+      "et_al_required": {
+        "title": "\"et al.\" expected",
+        "problem": "The citation \"{citation}\" lists every author of a work with {listed_authors} authors.",
+        "why": "APA 7 uses the first author plus \"et al.\" for works with three or more authors, from the first citation.",
+        "fix": "Shorten the citation to the first author followed by \"et al.\"."
+      },
+      "duplicate_reference": {
+        "title": "Duplicate reference entry",
+        "problem": "This entry appears to duplicate another entry in the reference list: \"{reference}\".",
+        "why": "Duplicates make the list look unchecked and can confuse citation counts.",
+        "fix": "Keep one entry and remove the duplicate."
+      },
+      "ambiguous_year_suffix": {
+        "title": "Same author and year without a/b suffix",
+        "problem": "{author} has more than one reference from {year} without the suffixes a, b and so on.",
+        "why": "Readers cannot tell which work a citation refers to.",
+        "fix": "Add year suffixes (for example {year}a and {year}b) in both the list and the citations."
+      },
+      "no_citations_detected": {
+        "title": "No in-text citations detected",
+        "problem": "The reference list has entries, but no in-text citations were recognised.",
+        "why": "Either the citations use an unusual format or the cross-check could not run.",
+        "fix": "Check that citations follow an author-date or numbered style the journal accepts."
+      },
+      "latex_bib_missing": {
+        "title": "Bibliography file missing",
+        "problem": "The manuscript uses {files}, but that file was not in the upload, so the reference list and citations could not be checked.",
+        "why": "Without the .bib file the reference list is empty, and every citation is unresolved.",
+        "fix": "Upload the whole project as a .zip file with the .bib file included."
+      },
+      "latex_undefined_citation": {
+        "title": "Citation key not in the bibliography",
+        "problem": "The citation key \"{key}\" has no entry in the bibliography, so LaTeX prints a question mark or the bare key.",
+        "why": "An unresolved citation is visible to the editor and reviewers.",
+        "fix": "Add the entry to the .bib file or correct the key, then compile the paper again and check the log for undefined citations."
+      }
+    },
+    "A06": {
+      "citation_type_mismatch": {
+        "title": "Citation style does not match the journal",
+        "problem": "The journal expects {expected} ({style}), but the manuscript uses {found}.",
+        "why": "Converting citation style is required before submission and affects the whole manuscript.",
+        "fix": "Convert citations and the reference list to the journal's style, ideally with a reference manager."
+      },
+      "order_alphabetical": {
+        "title": "Reference list not in alphabetical order",
+        "problem": "This entry should come before the entry for {previous}.",
+        "why": "Author-date styles list references alphabetically by first author.",
+        "fix": "Sort the reference list alphabetically by the first author's surname."
+      },
+      "order_numeric": {
+        "title": "Numbered reference list out of order",
+        "problem": "Entry number {found} is in position {expected}.",
+        "why": "Numbered lists must run in sequence.",
+        "fix": "Renumber the reference list."
+      },
+      "order_citation_sequence": {
+        "title": "Numbered citations not in order of first appearance",
+        "problem": "Reference {number} is cited before reference {expected} has appeared.",
+        "why": "Vancouver, IEEE and similar styles number references in the order they are first cited.",
+        "fix": "Renumber the references in order of first citation, ideally with a reference manager."
+      },
+      "doi_format_mixed": {
+        "title": "DOIs written in different formats",
+        "problem": "The reference list mixes DOI formats: {formats}.",
+        "why": "Inconsistent formatting suggests the list was not checked.",
+        "fix": "Write every DOI in one format, as the journal's style requires."
+      },
+      "doi_format_style": {
+        "title": "DOI format does not follow the style",
+        "problem": "{count} DOI(s) are not written as https://doi.org/... as {style} requires.",
+        "why": "APA 7 presents DOIs as https://doi.org/ links.",
+        "fix": "Rewrite these DOIs in the https://doi.org/ form."
+      },
+      "doi_missing": {
+        "title": "Journal article without a DOI",
+        "problem": "This reference looks like a journal article but has no DOI: \"{reference}\".",
+        "why": "Many styles require a DOI when one exists.",
+        "fix": "Check whether the article has a DOI and add it if it does."
+      },
+      "year_format_mixed": {
+        "title": "Year written in different formats",
+        "problem": "The reference list writes the year in different ways: {formats}.",
+        "why": "Inconsistent formatting suggests the list was not checked.",
+        "fix": "Use one year format throughout the list."
+      },
+      "ampersand_mixed": {
+        "title": "\"&\" and \"and\" both used before the last author",
+        "problem": "Some entries use \"&\" and others use \"and\" before the last author.",
+        "why": "Inconsistent formatting suggests the list was not checked.",
+        "fix": "Use the form the journal's style requires in every entry."
+      },
+      "missing_year": {
+        "title": "Reference without a year",
+        "problem": "No year was found in this reference.",
+        "why": "Author-date styles need the year to match citations to references.",
+        "fix": "Add the year, or \"n.d.\" if the work is undated."
+      },
+      "et_al_in_list": {
+        "title": "\"et al.\" in the reference list",
+        "problem": "This entry uses \"et al.\" in place of the author names.",
+        "why": "APA 7 lists up to 20 authors in the reference list.",
+        "fix": "List the authors in full as the style requires."
+      },
+      "latex_generated_list": {
+        "title": "Reference list layout comes from the bibliography style",
+        "problem": "The reference list was written out from your .bib file. Its layout in the compiled paper is set by the bibliography style ({style}), so the layout checks were not run.",
+        "why": "Problems in the .bib data, such as missing DOIs or years, are still reported. Punctuation, ordering and DOI format depend on the style file.",
+        "fix": "Use the bibliography style or template the journal provides, and check the compiled reference list against the journal's examples."
+      }
+    },
+    "A07": {
+      "low_recent": {
+        "title": "Few recent references",
+        "problem": "{pct}% of references are from the last {years} years. Your threshold is {limit}%.",
+        "why": "Reviewers often check whether the literature is current.",
+        "fix": "Check whether recent studies on the topic are missing."
+      },
+      "too_few_references": {
+        "title": "Fewer references than your threshold",
+        "problem": "The list has {count} references. Your threshold is {limit}.",
+        "why": "A short reference list can suggest a thin review of the literature.",
+        "fix": "Check whether key literature is missing."
+      },
+      "high_self_citation": {
+        "title": "Self-citation above your threshold",
+        "problem": "{pct}% of references include one of the authors you entered. Your threshold is {limit}%.",
+        "why": "Editors watch for excessive self-citation.",
+        "fix": "Keep the self-citations that are needed for the argument."
+      }
+    },
+    "A08": {
+      "numbering_duplicate": {
+        "title": "Figure or table number used twice",
+        "problem": "{label} is numbered the same as an earlier caption.",
+        "why": "Duplicate numbers make cross-references ambiguous.",
+        "fix": "Renumber the figures or tables in sequence."
+      },
+      "numbering_gap": {
+        "title": "Figure or table numbering out of sequence",
+        "problem": "{label} appears where {kind} {expected} was expected.",
+        "why": "Numbers must run in sequence in the order of appearance.",
+        "fix": "Renumber the captions and update the text references."
+      },
+      "not_cited": {
+        "title": "Figure or table never cited in the text",
+        "problem": "{label} is not mentioned anywhere in the text.",
+        "why": "Every figure and table should be referred to in the text.",
+        "fix": "Refer to {label} where the text discusses it, or remove it."
+      },
+      "cited_after": {
+        "title": "Figure or table first cited after it appears",
+        "problem": "{label} is first mentioned in the text after the place where it appears.",
+        "why": "Many journals ask that figures and tables appear after their first mention.",
+        "fix": "Mention {label} before it appears, or move it after the first mention."
+      },
+      "cited_missing": {
+        "title": "Text refers to a figure or table that does not exist",
+        "problem": "The text refers to {kind} {number}, but no caption with that number was found.",
+        "why": "Broken cross-references confuse reviewers.",
+        "fix": "Correct the number in the text or add the missing {kind}."
+      },
+      "caption_missing": {
+        "title": "Caption missing",
+        "problem": "A {kind} without a caption was found here.",
+        "why": "Each figure and table needs a numbered caption.",
+        "fix": "Add a numbered caption such as \"Table 1. ...\" or \"Figure 1. ...\"."
+      },
+      "latex_undefined_ref": {
+        "title": "Cross-reference to an undefined label",
+        "problem": "The label \"{label}\" is referred to with \\ref or a similar command but is never defined, so LaTeX prints ??.",
+        "why": "\"??\" in the compiled paper looks careless to the editor.",
+        "fix": "Add the missing \\label or correct its name, then compile twice and check the log for undefined references."
+      }
+    },
+    "A09": {
+      "undefined": {
+        "title": "Acronym not defined",
+        "problem": "The acronym {acronym} is used {uses} time(s) but never defined.",
+        "why": "Readers outside the field may not know the term.",
+        "fix": "Write the full form followed by ({acronym}) at its first use."
+      },
+      "defined_after_use": {
+        "title": "Acronym used before it is defined",
+        "problem": "{acronym} is used here before its definition.",
+        "why": "The definition should come at the first use.",
+        "fix": "Move the definition of {acronym} to its first use."
+      },
+      "defined_twice": {
+        "title": "Acronym defined more than once",
+        "problem": "{acronym} is defined {count} times in the main text.",
+        "why": "Define each acronym once (the abstract may define it separately).",
+        "fix": "Keep the first definition and use {acronym} alone afterwards."
+      },
+      "long_form_after_definition": {
+        "title": "Full form used after the acronym was defined",
+        "problem": "\"{long_form}\" is written out {count} time(s) after {acronym} was defined.",
+        "why": "Switching between forms reads as inconsistent.",
+        "fix": "Use {acronym} after the definition, unless the full form is needed for clarity."
+      }
+    },
+    "A10": {
+      "sample_size_mismatch": {
+        "title": "Sample size differs between abstract and body",
+        "problem": "The abstract reports {abstract_value}, but the methods or results report {other_values}.",
+        "why": "Inconsistent numbers undermine confidence in the analysis.",
+        "fix": "Check which value is correct and use it everywhere."
+      },
+      "response_rate_mismatch": {
+        "title": "Response rate differs between abstract and body",
+        "problem": "The abstract reports {abstract_value}%, but the methods or results report {other_values}.",
+        "why": "Inconsistent numbers undermine confidence in the analysis.",
+        "fix": "Check which value is correct and use it everywhere."
+      },
+      "r2_mismatch": {
+        "title": "R² differs between abstract and body",
+        "problem": "The abstract reports R² = {abstract_value}, but the results report {other_values}.",
+        "why": "Inconsistent numbers undermine confidence in the analysis.",
+        "fix": "Check which value is correct and use it everywhere."
+      },
+      "hypotheses_count_mismatch": {
+        "title": "Number of hypotheses does not match",
+        "problem": "The text states {stated} hypotheses, but {found} distinct hypothesis labels were found.",
+        "why": "A mismatch suggests a hypothesis was added or dropped without updating the text.",
+        "fix": "Check the hypothesis count and labels throughout the manuscript."
+      },
+      "hypothesis_label_mismatch": {
+        "title": "Hypothesis not found in another section",
+        "problem": "{label} does not appear in the {missing_in} section.",
+        "why": "Each hypothesis should be developed in the literature review and tested in the results.",
+        "fix": "Develop {label} with argument and citations, or report its test result."
+      }
+    },
+    "A11": {
+      "variant_against_preference": {
+        "title": "Spelling does not follow the journal's preference",
+        "problem": "\"{word}\" is used {count} time(s). The journal prefers {preference} spelling (\"{suggestion}\").",
+        "why": "Journals ask for consistent spelling in their chosen variety of English.",
+        "fix": "Change \"{word}\" to \"{suggestion}\"."
+      },
+      "mixed_variants": {
+        "title": "US and UK spelling mixed",
+        "problem": "\"{word}\" appears {count} time(s), while the manuscript mostly uses the other variety (\"{other}\"). US forms: {us_count}; UK forms: {uk_count}.",
+        "why": "Mixed spelling reads as unedited.",
+        "fix": "Choose one variety and apply it throughout. Here: \"{other}\"."
+      },
+      "bm_english_not_italic": {
+        "title": "English term not in italics",
+        "problem": "The English term \"{term}\" is not italicised ({count} time(s)).",
+        "why": "In Bahasa Melayu academic writing, foreign terms are usually italicised.",
+        "fix": "Italicise \"{term}\", or use the Bahasa Melayu equivalent if one exists."
+      }
+    },
+    "A12": {
+      "stock_phrase": {
+        "title": "Style: overused phrasing",
+        "problem": "The phrase \"{phrase}\" appears {count} time(s).",
+        "why": "This is a style check only. Overused phrases weaken academic prose. It does not indicate who or what wrote the text.",
+        "fix": "Say the point directly in plainer words."
+      },
+      "em_dash_density": {
+        "title": "Style: heavy use of em dashes",
+        "problem": "The manuscript has {count} em dashes ({rate} per 1,000 words). The style threshold is {limit}.",
+        "why": "This is a style check only. Frequent dashes break the flow of academic sentences.",
+        "fix": "Replace most dashes with commas, colons, brackets or separate sentences."
+      }
+    },
+    "A13": {
+      "author_name_in_text": {
+        "title": "Author name visible in a double-blind manuscript",
+        "problem": "The author name \"{name}\" appears in the manuscript.",
+        "why": "The journal uses double-blind review. Visible identity is a common reason for return.",
+        "fix": "Remove the name, or replace it with \"[Author]\" as the journal instructs."
+      },
+      "email_in_text": {
+        "title": "Email address in a double-blind manuscript",
+        "problem": "An email address appears in the manuscript.",
+        "why": "Contact details reveal the author's identity.",
+        "fix": "Move contact details to the separate title page."
+      },
+      "orcid_in_text": {
+        "title": "ORCID in a double-blind manuscript",
+        "problem": "An ORCID identifier appears in the manuscript.",
+        "why": "An ORCID reveals the author's identity.",
+        "fix": "Move the ORCID to the title page."
+      },
+      "affiliation_in_text": {
+        "title": "Affiliation in a double-blind manuscript",
+        "problem": "An institutional affiliation appears in the front matter, acknowledgements or footnotes.",
+        "why": "Affiliations can reveal the author's identity.",
+        "fix": "Move affiliations to the title page, or anonymise them."
+      },
+      "grant_number": {
+        "title": "Grant number in a double-blind manuscript",
+        "problem": "A grant reference number appears in the manuscript.",
+        "why": "Grant numbers can be traced to named investigators.",
+        "fix": "Anonymise the grant number until acceptance, as the journal instructs."
+      },
+      "self_identifying_phrase": {
+        "title": "Self-identifying phrase",
+        "problem": "The phrase \"{phrase}\" may reveal the authors' identity.",
+        "why": "Phrases such as \"our previous study\" let reviewers identify the authors.",
+        "fix": "Refer to your earlier work in the third person, for example \"Author (2021) found\"."
+      },
+      "metadata_identity": {
+        "title": "Author identity in the file's properties",
+        "problem": "The document property \"{field}\" contains \"{value}\".",
+        "why": "Reviewers can see Word file properties. They reveal identity in double-blind review.",
+        "fix": "Download the cleaned copy from the manuscript page, or remove personal information in Word (File, Info, Check for Issues, Inspect Document)."
+      },
+      "comment_or_revision_author": {
+        "title": "Names in comments or tracked changes",
+        "problem": "The file contains {kind} by: {names}.",
+        "why": "Comments and tracked changes show the reviewer who edited the file.",
+        "fix": "Accept or reject all tracked changes and delete all comments before submission, or use the cleaned copy."
+      },
+      "metadata_identity_pdf": {
+        "title": "Author identity in the PDF's document information",
+        "problem": "The PDF document information field \"{field}\" contains \"{value}\".",
+        "why": "Anyone who opens the PDF can see its document properties. They reveal identity in double-blind review.",
+        "fix": "Download the cleaned copy (it removes the document information, XMP metadata and comment author names), or remove personal information before making the PDF (in Word: File, Info, Check for Issues, Inspect Document) and save it again."
+      },
+      "comment_or_revision_author_pdf": {
+        "title": "Names in PDF comments",
+        "problem": "The PDF contains {kind} by: {names}.",
+        "why": "The author of each comment is shown to anyone who opens the PDF.",
+        "fix": "Delete the comments, or make the PDF again from a version without comments."
+      },
+      "metadata_identity_latex": {
+        "title": "Author identity in the PDF settings of the LaTeX source",
+        "problem": "The source sets the PDF property \"{field}\" to \"{value}\" (for example with \\hypersetup).",
+        "why": "The compiled PDF carries this property, and anyone who opens it can see it. It reveals identity in double-blind review.",
+        "fix": "Remove pdfauthor and similar settings from \\hypersetup or the hyperref options before compiling the anonymous version."
+      }
+    },
+    "A14": {
+      "duplicate_paragraph": {
+        "title": "Repeated paragraph",
+        "problem": "This paragraph repeats an earlier paragraph (first in: {first_section}).",
+        "why": "Repetition lengthens the manuscript and reads as unedited.",
+        "fix": "Keep the paragraph once."
+      },
+      "duplicate_sentence": {
+        "title": "Repeated sentence",
+        "problem": "This sentence repeats an earlier one (first in: {first_section}).",
+        "why": "Repetition lengthens the manuscript and reads as unedited.",
+        "fix": "Keep the sentence once, or rephrase the second use."
+      },
+      "overlap_prior_paper": {
+        "title": "Overlap with your uploaded papers",
+        "problem": "{count} passage(s) overlap with your uploaded paper \"{paper}\". This passage is one of them.",
+        "why": "Reusing your own published wording (text recycling) can raise questions from editors. This is not a plagiarism check.",
+        "fix": "Rewrite the overlapping passage in new words, or quote and cite the earlier paper."
+      }
+    },
+    "B2": {
+      "not_found": {
+        "title": "Not found in Crossref or OpenAlex",
+        "problem": "Not found in Crossref or OpenAlex: please check this reference.",
+        "why": "A reference that cannot be traced may have an error in the title, authors or year, or may not exist in the form cited. Editors and reviewers do check references.",
+        "fix": "Compare this reference with the original source and correct any details. If the work is genuine but not indexed (for example a book, report or local journal), no change is needed."
+      },
+      "not_found_doi_unregistered": {
+        "title": "Not found in Crossref or OpenAlex",
+        "problem": "Not found in Crossref or OpenAlex: please check this reference. The DOI given ({doi}) is not registered in either database.",
+        "why": "A reference that cannot be traced, with a DOI that does not resolve, is very likely to contain an error.",
+        "fix": "Find the original publication and copy its details and DOI from the publisher's page."
+      },
+      "not_found_doi_other_work": {
+        "title": "Not found in Crossref or OpenAlex",
+        "problem": "Not found in Crossref or OpenAlex: please check this reference. The DOI given ({doi}) belongs to a different work.",
+        "why": "A DOI that leads to another paper sends readers to the wrong source.",
+        "fix": "Find the original publication and copy its details and DOI from the publisher's page."
+      },
+      "doi_incorrect": {
+        "title": "DOI belongs to a different work",
+        "problem": "The DOI in this reference ({doi}) belongs to a different work. {source} lists this reference under DOI {found_doi}.",
+        "why": "A wrong DOI sends readers and reviewers to the wrong paper.",
+        "fix": "Confirm the DOI on the publisher's page and correct it."
+      },
+      "doi_incorrect_unregistered": {
+        "title": "DOI not registered",
+        "problem": "The DOI in this reference ({doi}) is not registered in Crossref or OpenAlex. {source} lists this reference under DOI {found_doi}.",
+        "why": "A DOI that does not resolve leaves readers and reviewers without a working link.",
+        "fix": "Confirm the DOI on the publisher's page and correct it."
+      },
+      "minor_mismatch": {
+        "title": "Reference details differ from {source}",
+        "problem": "This reference matches a record in {source}, but some details differ: {differences}.",
+        "why": "Small errors in the year, volume, pages or author names make a reference harder to trace.",
+        "fix": "Compare the reference with the original publication and correct what is wrong. Databases can also be wrong: keep your version if it matches the published work."
+      },
+      "doi_missing": {
+        "title": "DOI found for this reference",
+        "problem": "This reference has no DOI. {source} lists the DOI {found_doi} for it.",
+        "why": "Most journals ask for DOIs where they exist, and a DOI makes the reference easy to trace.",
+        "fix": "Confirm that the DOI belongs to the work you cited, then add it in the format your journal's style requires."
+      }
+    },
+    "B3": {
+      "retracted": {
+        "title": "Cited work has been retracted",
+        "problem": "{via} records a retraction for this work ({notice}, {date}; notice DOI {notice_doi}).",
+        "why": "Citing retracted work as valid evidence weakens the manuscript and is a common reviewer concern.",
+        "fix": "Remove the citation or replace it with sound work. If you cite it on purpose, for example to discuss the retraction, say so in the text and cite the retraction notice as well."
+      },
+      "retracted_no_notice": {
+        "title": "Cited work has been retracted",
+        "problem": "{via} marks this work as retracted.",
+        "why": "Citing retracted work as valid evidence weakens the manuscript and is a common reviewer concern.",
+        "fix": "Check the publisher's page for the retraction notice. Remove the citation or replace it with sound work, or explain in the text why you cite it."
+      },
+      "expression_of_concern": {
+        "title": "Expression of concern on a cited work",
+        "problem": "{via} records an expression of concern for this work ({notice}, {date}; notice DOI {notice_doi}).",
+        "why": "An expression of concern means the publisher has doubts about the work's reliability.",
+        "fix": "Read the notice and decide whether to keep relying on this work. If you keep it, consider acknowledging the concern in the text."
+      }
+    },
+    "ai": {
+      "finding": {
+        "title": "{criterion_label}",
+        "problem": "{problem}",
+        "why": "{why}",
+        "fix": "{fix}"
+      }
+    }
+  },
+  "ai": {
+    "not_configured": "The AI provider is not configured (model or API key missing), so this step did not run.",
+    "auth_failed": "The AI provider did not accept the API key.",
+    "model_not_found": "The AI model named in the settings was not found.",
+    "rate_limited": "The AI provider is busy right now. Try again in a few minutes.",
+    "bad_request": "The AI provider could not process this request.",
+    "unavailable": "The AI provider could not be reached.",
+    "refused": "The AI provider declined this request.",
+    "output_truncated": "The AI answer was cut off before it finished.",
+    "invalid_output": "The AI answer did not have the expected structure.",
+    "provider_not_available": "This AI provider is not available yet.",
+    "error": "The AI step failed.",
+    "quota_exceeded": "Your monthly AI limit has been reached, so the AI content review did not run. The Master Admin can raise the limit.",
+    "no_scope_text": "The journal profile has no aims and scope text, so journal fit was not assessed. Add the text to the profile and run the review again.",
+    "not_applicable_article_type": "This check does not apply to the selected article type."
+  },
+  "connector": {
+    "no_contact_email": "The journal connector is not set up yet: the contact email (CONTACT_EMAIL) is missing in the server settings.",
+    "failed": "The journal connector stopped because of an error. You can paste the guidelines instead.",
+    "refresh_failed": "Some journals could not be refreshed. The review used their last saved profile.",
+    "job_not_found": "This connection job was not found.",
+    "manual_too_short": "Paste at least 20 words of the journal's guidelines.",
+    "manual_too_long": "The text is too long (limit {max_chars} characters).",
+    "manual_file_type": "Upload the guidelines as .pdf, .html, .txt or .docx.",
+    "manual_file_unreadable": "No text could be read from this file.",
+    "template_not_found": "This template was not found.",
+    "status": {
+      "connected": "Connected to the journal's official sources",
+      "partial": "Connected in part (some pages could not be read)",
+      "not_accessible": "Could not access automatically",
+      "manual": "Entered by hand",
+      "pasted": "Guidelines text supplied by the user",
+      "template": "Template: confirm against the journal's current guidelines",
+      "pending": "Retrieving guidelines"
+    }
+  },
+  "journal": {
+    "query_too_short": "Type at least 3 characters of the journal title, or an ISSN."
+  },
+  "notification": {
+    "not_found": "This notice was not found."
+  },
+  "indexing": {
+    "status": {
+      "listed": "Listed",
+      "not_listed": "Not listed",
+      "not_checked": "Not checked",
+      "error": "Could not check"
+    },
+    "reason": {
+      "no_api_key": "No API key configured",
+      "no_key": "No API key configured",
+      "no_list_file": "List file not loaded",
+      "clarivate_api_not_available": "No Clarivate API is used yet. Load the Master Journal List file instead.",
+      "not_connected": "This profile was not built from the journal's official sources",
+      "bad_json": "The source returned an unreadable answer"
+    }
+  },
+  "legit": {
+    "scopus_discontinued": "This journal appears in Elsevier's list of titles discontinued from Scopus.",
+    "openalex_suspected_hijacked": "OpenAlex marks this journal as a suspected hijacked journal.",
+    "rw_hijacked": "This journal appears in the Retraction Watch Hijacked Journal Checker ({details}).",
+    "homepage_mismatch": "The website you reached ({reached}) is not the homepage recorded in official sources ({official}). Make sure you are on the journal's real website."
+  },
+  "comparison": {
+    "notice": "This comparison ranks the effort needed to prepare your manuscript for each journal, and scope fit. It does not estimate the chance of acceptance.",
+    "effort_explanation": "Each change needed earns points (set in config/comparison.yaml). Low: up to {low} points. Medium: up to {medium}. High: more than {medium}. A change that depends on a requirement marked Check counts at {factor} of its points.",
+    "effort": {
+      "Low": "Low",
+      "Medium": "Medium",
+      "High": "High"
+    },
+    "change": {
+      "cut_words": "Cut at least {n} words (limit {limit})",
+      "add_words": "Add at least {n} words (minimum {limit})",
+      "shorten_abstract": "Shorten the abstract by at least {n} words (limit {limit})",
+      "convert_structured_abstract": "Convert the abstract to the structured format",
+      "fix_abstract_headings": "Correct the structured abstract headings",
+      "shorten_title": "Shorten the title",
+      "adjust_keywords": "Change the number of keywords to fit the journal's limit",
+      "add_highlights": "Add highlights",
+      "fix_highlights": "Correct the highlights (number or length)",
+      "add_graphical_abstract": "Add a graphical abstract",
+      "add_declaration": "Add: {name}",
+      "add_section": "Add section: {name}",
+      "change_citation_type": "Change from {found} to {expected}",
+      "follow_reference_style": "Format the references in {style}",
+      "change_spelling": "Use {to} spelling throughout",
+      "anonymise": "Remove author identity for double-blind review",
+      "fix_requirement": "Meet this requirement: {requirement}"
+    },
+    "scope_fit": "Scope fit"
+  },
+  "profile_fields": {
+    "word_limit": {
+      "min": "Minimum length (words)",
+      "max": "Maximum length (words)",
+      "counts_references": "Word limit includes references",
+      "counts_tables": "Word limit includes tables",
+      "counts_abstract": "Word limit includes the abstract",
+      "counts_appendices": "Word limit includes appendices",
+      "counts_captions": "Word limit includes captions",
+      "counts_footnotes": "Word limit includes footnotes",
+      "counts_declarations": "Word limit includes declarations"
+    },
+    "title": {
+      "max_words": "Title: maximum words",
+      "max_characters": "Title: maximum characters"
+    },
+    "abstract": {
+      "max_words": "Abstract: maximum words",
+      "structured": "Structured abstract required",
+      "required_headings": "Structured abstract headings"
+    },
+    "keywords": {
+      "min": "Keywords: minimum",
+      "max": "Keywords: maximum"
+    },
+    "highlights": {
+      "required": "Highlights required",
+      "min_items": "Highlights: minimum items",
+      "max_items": "Highlights: maximum items",
+      "max_characters_each": "Highlights: maximum characters each"
+    },
+    "graphical_abstract_required": "Graphical abstract required",
+    "required_sections": "Required sections",
+    "required_declarations": "Required declarations",
+    "reference_style": "Reference style",
+    "citation_type": "In-text citation type",
+    "spelling": "Spelling (US or UK)",
+    "peer_review_type": "Peer review type",
+    "article_types_accepted": "Article types accepted",
+    "ai_use_policy_text": "Policy on generative AI use",
+    "aims_and_scope_text": "Aims and scope",
+    "other_rules": "Other rules"
+  },
+  "refcheck": {
+    "title": "Reference verification",
+    "intro": "Each reference was looked up in Crossref and, when not found there, in OpenAlex. Only reference details (authors, year, title, source, DOI) were sent, never manuscript text.",
+    "not_found_label": "Not found in Crossref or OpenAlex: please check this reference",
+    "difference": "{field}: reference \"{reference}\", database \"{database}\"",
+    "status": {
+      "verified": "Verified",
+      "minor_mismatch": "Minor mismatch",
+      "doi_missing": "DOI missing",
+      "not_found": "Not found",
+      "not_checked": "Not checked"
+    },
+    "field": {
+      "title": "Title",
+      "year": "Year",
+      "first_author": "First author",
+      "source": "Journal or source",
+      "volume": "Volume",
+      "issue": "Issue",
+      "first_page": "Pages",
+      "doi": "DOI"
+    },
+    "reason": {
+      "no_contact_email": "Not checked: no contact email is set for this system (CONTACT_EMAIL), so Crossref and OpenAlex were not queried.",
+      "unparsed": "Not checked: the reference could not be split into author, year and title.",
+      "over_limit": "Not checked: the reference list is longer than the configured maximum.",
+      "crossref_rate_limited": "Not checked: Crossref asked the system to slow down. Run the review again later.",
+      "crossref_unreachable": "Not checked: Crossref could not be reached.",
+      "crossref_error": "Not checked: Crossref returned an error.",
+      "openalex_rate_limited": "Not checked: OpenAlex asked the system to slow down. Run the review again later.",
+      "openalex_unreachable": "Not checked: OpenAlex could not be reached.",
+      "openalex_error": "Not checked: OpenAlex returned an error.",
+      "failed": "Not checked: the verification step failed. The rest of the report is complete."
+    },
+    "some_not_checked": "Some references could not be checked. Run the review again later.",
+    "found_in": "Found in",
+    "method": {
+      "doi": "by DOI",
+      "search": "by title and author"
+    },
+    "closest": "Closest record (for information)",
+    "retraction": {
+      "retracted": "Retracted",
+      "expression_of_concern": "Expression of concern",
+      "corrected": "Correction published"
+    },
+    "record_retrieved": "Retrieved {date}",
+    "ai_not_configured": "Some references could not be fully read by the rules. No AI provider is configured, so they were looked up with the fields the rules could read.",
+    "grobid_unreachable": "The GROBID service set in GROBID_URL could not be reached, so it did not help read the reference list. The rules (and the AI, if configured) were used.",
+    "grobid_error": "The GROBID service gave an answer that could not be used, so it did not help read the reference list. The rules (and the AI, if configured) were used.",
+    "found_in_source": "Found in {source}",
+    "doi_problem": {
+      "not_registered": "The DOI in this reference is not registered with Crossref or OpenAlex.",
+      "different_work": "The DOI in this reference belongs to a different work."
+    },
+    "unavailable": {
+      "purged": "The manuscript was deleted, so the reference results were deleted with it.",
+      "not_run": "This review was run before reference verification was added. Run the review again to check the references."
+    }
+  },
+  "ai_report": {
+    "title": "AI content review",
+    "notice": "These findings are the model's judgement (evidence type AI). Each one quotes the manuscript. A finding whose quote could not be found in the manuscript is marked Unverified and does not change the score.",
+    "not_run": "The AI content review did not run: {reason}",
+    "unlocated_unverified": "{n} AI findings are marked Unverified because their quote could not be found in the manuscript.",
+    "unlocated_discard": "{n} AI findings were left out because their quote could not be found in the manuscript.",
+    "usage": "AI use for this review: {calls} requests, {tokens_in} input tokens, {tokens_out} output tokens. Estimated cost: {cost}.",
+    "cost_not_configured": "not available, because AI prices are not set",
+    "suggested_rewrite": "Suggested wording (accept or ignore it)",
+    "other_criterion": "Other",
+    "prompt_version": "Prompt {version}",
+    "unverified_quote": "Quote not found in the manuscript",
+    "checklists": "Method checklists used",
+    "provider": "AI provider",
+    "golden_thread": {
+      "title": "Golden Thread alignment matrix",
+      "intro": "Each row follows one line of argument from the problem to the conclusion. Red marks a missing step or a broken link between two steps.",
+      "summary": "Lines of argument traced: {rows}. Missing steps: {missing}. Broken links: {broken}.",
+      "empty": "The model did not return a matrix.",
+      "legend_clear": "Clear step, linked to the next",
+      "legend_weak": "Weak step or weak link",
+      "legend_missing": "Missing step or broken link",
+      "stage": {
+        "problem": "Problem",
+        "gap": "Gap",
+        "research_question": "Research question",
+        "objective": "Objective",
+        "hypothesis": "Hypothesis or proposition",
+        "method": "Method",
+        "result": "Result",
+        "discussion": "Discussion",
+        "conclusion": "Conclusion"
+      },
+      "status": {
+        "clear": "Clear",
+        "weak": "Weak",
+        "missing": "Missing",
+        "not_applicable": "Not applicable",
+        "not_assessed": "Not assessed"
+      },
+      "link": {
+        "linked": "Linked",
+        "weak": "Weak link",
+        "broken": "Broken link",
+        "none": ""
+      }
+    },
+    "fit": {
+      "title": "Journal fit",
+      "level": {
+        "Strong": "Strong fit",
+        "Moderate": "Moderate fit",
+        "Weak": "Weak fit"
+      },
+      "reasons": "Reasons",
+      "matched": "Scope phrases matched",
+      "none_matched": "No phrase from the aims and scope was matched.",
+      "dropped": "Phrases left out because they are not in the journal's aims and scope text: {n}.",
+      "source": "Aims and scope from {url}, retrieved {date}",
+      "source_manual": "Aims and scope entered by hand in the journal profile",
+      "notice": "Fit compares the manuscript with the journal's stated aims and scope. It is not a prediction of acceptance."
+    },
+    "contribution": {
+      "title": "Contribution clarity",
+      "stated_yes": "The contribution is stated explicitly.",
+      "stated_no": "The contribution is not stated explicitly.",
+      "beyond_yes": "The contribution goes beyond the study's setting.",
+      "beyond_no": "The contribution rests mainly on the study's setting (for example, that the study is set in Malaysia).",
+      "where": "Where it is stated"
+    },
+    "simulated": {
+      "title": "Simulated peer review",
+      "editor": "Editor desk screen",
+      "reviewer_1": "Reviewer 1: theory and contribution",
+      "reviewer_2": "Reviewer 2: method and analysis",
+      "risk": "Desk-reject risk",
+      "risk_level": {
+        "Low": "Low",
+        "Medium": "Medium",
+        "High": "High"
+      },
+      "reasons": "Reasons",
+      "summary": "Summary",
+      "major": "Major comments",
+      "minor": "Minor comments"
+    }
+  },
+  "export": {
+    "title": "Submission Readiness Report",
+    "footer": "{system}. Generated {date}. A heuristic self-assessment, not a prediction of acceptance.",
+    "journal": "Journal",
+    "article_type": "Article type",
+    "manuscript_version": "Manuscript version",
+    "review_finished": "Review finished",
+    "profile_version": "Journal profile version",
+    "review_id": "Review",
+    "config": "Configuration",
+    "purged": "The manuscript was deleted. Quotes and text from it are no longer in this report.",
+    "not_provided": "Not provided",
+    "not_checked": "Not checked",
+    "yes": "Yes",
+    "no": "No",
+    "score_title": "Submission Readiness Score",
+    "overall_score": "Overall score: {score} of 100",
+    "category": "Category",
+    "weight": "Weight",
+    "status": "Status",
+    "score": "Score",
+    "open_issues": "Open issues",
+    "fix_first_title": "Fix before submitting",
+    "fix_first_none": "No likely desk-reject trigger was found.",
+    "why": "Why it matters",
+    "fix": "Suggested fix",
+    "rewrite": "Suggested wording",
+    "ignore_reason": "Reason for ignoring",
+    "prompt_version": "Prompt",
+    "requirement_source": "Requirement from {url}, retrieved {date}",
+    "journal_title": "Journal",
+    "publisher": "Publisher",
+    "homepage": "Homepage",
+    "peer_review": "Peer review",
+    "reference_style": "Reference style",
+    "last_verified": "Profile last verified",
+    "profile_source": "Profile source",
+    "indexing": "Indexing",
+    "index": "Index",
+    "source": "Source",
+    "metrics": "Metrics",
+    "metric": "Metric",
+    "value": "Value",
+    "year": "Year",
+    "open_access_line": "Open access: {oa}. Listed in DOAJ: {doaj}.",
+    "guideline_pages": "Guideline pages used",
+    "page": "Page",
+    "page_type": "Type",
+    "retrieved": "Retrieved",
+    "fields_check": "Requirements marked Check (confirm them against the journal's guidelines): {fields}",
+    "compliance_title": "Journal requirements",
+    "requirement": "Requirement",
+    "journal_value": "Journal requires",
+    "result": "Result",
+    "ai_title": "AI content review",
+    "ai_not_run": "The AI review did not run.",
+    "ai_provider": "AI provider",
+    "checklists": "Method checklists used",
+    "golden_thread_title": "Golden Thread alignment matrix",
+    "link_to_next": "Link to the next step: {link}",
+    "contribution_title": "Contribution clarity",
+    "fit_title": "Journal fit",
+    "scope_phrases": "Scope phrases matched: {phrases}",
+    "issues_title": "Issues ({n})",
+    "no_issues": "No issues were found.",
+    "references_title": "Reference verification",
+    "reference": "Reference",
+    "details": "Details",
+    "references_all_verified": "Every reference that was checked was verified.",
+    "reference_stats_title": "Reference statistics",
+    "total_references": "Total references",
+    "recent": "Published in the last {years} years ({from_year} to {to_year})",
+    "self_citations": "Self-citations",
+    "target_journal_refs": "References from the target journal",
+    "reference_type": "Type",
+    "count": "Count",
+    "reference_types": {
+      "journal_articles": "Journal articles",
+      "books": "Books and chapters",
+      "web_sources": "Web sources",
+      "preprints": "Preprints",
+      "other": "Other"
+    },
+    "simulated_title": "Simulated peer review",
+    "major_comments": "Major comments",
+    "minor_comments": "Minor comments",
+    "checklist_title": "Pre-submission checklist",
+    "comparison_title": "Journal comparison",
+    "scope_fit": "Scope fit",
+    "compliance": "Requirements",
+    "changes": "Changes needed",
+    "effort": "Revision effort",
+    "no_changes": "None",
+    "comment_unverified": "Unverified: the quoted passage could not be found in the manuscript.",
+    "comment_journal": "Journal: {journal}",
+    "comment_shortened": "(shortened; see the full report)",
+    "general_comment_title": "Readiness Checker: findings about the whole manuscript, or without a place in the text ({journal})",
+    "manuscript_deleted": "The manuscript has been deleted, so a copy with comments cannot be made. The report can still be downloaded.",
+    "docx_only": "Word comments can only be added to a .docx manuscript. For a PDF, download the manuscript with notes; for LaTeX, download the report.",
+    "values": {
+      "min": "min",
+      "max": "max",
+      "max_words": "max words",
+      "max_characters": "max characters",
+      "structured": "structured",
+      "required_headings": "headings",
+      "required": "required",
+      "min_items": "min items",
+      "max_items": "max items",
+      "max_characters_each": "max characters each",
+      "counts_references": "counts references",
+      "counts_tables": "counts tables",
+      "counts_abstract": "counts abstract",
+      "counts_appendices": "counts appendices",
+      "counts_captions": "counts captions",
+      "counts_footnotes": "counts footnotes",
+      "counts_declarations": "counts declarations",
+      "is_oa": "open access",
+      "in_doaj": "in DOAJ",
+      "apc_note": "APC"
+    },
+    "method": {
+      "manual": "Entered by hand",
+      "auto_extracted": "Extracted from the journal's pages",
+      "template": "Publisher template",
+      "database": "Database"
+    },
+    "confidence": "confidence {c}",
+    "confirmed": "confirmed by you",
+    "pdf_only": "PDF notes can only be added to a PDF manuscript. For a .docx, download the manuscript with Word comments."
+  },
+  "checklist": {
+    "title": "Pre-submission checklist",
+    "intro": "Things to prepare before you submit. Tick each item when it is done. The system fills in what it found in the manuscript; it never invents content such as reviewer names.",
+    "done": "Done",
+    "note": "Note",
+    "progress": "{done} of {total} done",
+    "status": {
+      "prepare": "To prepare",
+      "found": "Found in the manuscript",
+      "not_found": "Not found in the manuscript",
+      "missing": "Required by the journal, not found",
+      "review": "Check permissions",
+      "none_marked": "No caption marks a reused figure or table",
+      "not_applicable": "No figures or tables"
+    },
+    "required": {
+      "yes": "Required by the journal profile for {journal}.",
+      "not_listed": "The journal profile for {journal} does not list this as required. Check the submission instructions.",
+      "unknown": "The journal profile does not say whether this is required. Check the submission instructions.",
+      "cover_letter": "Most journals ask for a cover letter. Check the submission instructions.",
+      "permissions": "Needed for any figure or table taken or adapted from another work."
+    },
+    "unavailable": {
+      "content_deleted": "The manuscript was deleted, so the checklist cannot be worked out.",
+      "not_recorded": "The checklist was not recorded for this review. Run the review again to see it."
+    },
+    "items": {
+      "cover_letter": {
+        "label": "Cover letter",
+        "guidance": "Points to cover, taken from your manuscript and this report:"
+      },
+      "suggested_reviewers": {
+        "label": "Suggested reviewers",
+        "guidance": "If the journal asks for suggested reviewers, prepare names, affiliations and institutional emails of experts in your topic.",
+        "no_names": "Choose people with no conflict of interest: not co-authors, colleagues or supervisors. This system does not suggest names."
+      },
+      "orcid": {
+        "label": "ORCID iD",
+        "guidance": "Most journals ask each author for an ORCID iD in the submission system.",
+        "blind_warning": "This journal uses double-blind review. An ORCID iD in the manuscript file can reveal who you are. Give it in the submission system instead."
+      },
+      "credit": {
+        "label": "Author contributions (CRediT)",
+        "guidance": "State each author's role using the CRediT roles (for example Conceptualization, Methodology, Writing - original draft)."
+      },
+      "data_availability": {
+        "label": "Data availability statement",
+        "guidance": "Say where the data can be found, or why they cannot be shared."
+      },
+      "ai_disclosure": {
+        "label": "Generative AI use disclosure",
+        "guidance": "Follow the journal's AI policy. Say whether and how generative AI tools were used in writing or analysis."
+      },
+      "figure_permissions": {
+        "label": "Permissions for reused figures and tables",
+        "guidance": "For any figure or table taken or adapted from another work, get permission from the copyright holder where needed and credit the source.",
+        "reused": "{label}: \"{quote}\"",
+        "more": "{n} more figures or tables with a source line."
+      }
+    },
+    "cover": {
+      "journal_and_type": "Name the journal and the article type: {journal}, {article_type}.",
+      "fit_matched": "Explain why the manuscript fits the journal. The journal-fit review matched these phrases of the aims and scope: {phrases}.",
+      "fit_unknown": "Explain why the manuscript fits the journal's aims and scope. No journal-fit assessment is available, so compare it yourself.",
+      "contribution_quoted": "State the contribution in one or two sentences. Where the manuscript states it:",
+      "contribution": "State the contribution in one or two sentences.",
+      "originality": "Confirm that the manuscript is original, has not been published, and is not under review elsewhere.",
+      "approval": "Confirm that all authors have approved the submission.",
+      "funding_conflicts": "Mention funding and any conflicts of interest, as stated in the manuscript.",
+      "anonymised": "Say that the manuscript file has been anonymised for double-blind review.",
+      "ai_use": "Mention any use of generative AI, consistent with the declaration in the manuscript."
+    },
+    "unknown_item": "Unknown checklist item: {value}"
+  },
+  "versions": {
+    "notice": "This compares two reviews. A lower number of issues means the checks found fewer problems; it does not predict the editor's decision.",
+    "summary": "Fixed: {fixed}. Still open: {still_open}. New: {new}.",
+    "fixed": "Fixed",
+    "still_open": "Still open",
+    "new": "New",
+    "score": "Score",
+    "earlier": "Earlier review",
+    "later": "Later review",
+    "profile_changed": "The journal's requirements changed between the two reviews (profile version {before} to {after}). Some differences may come from the journal, not from your changes.",
+    "config_changed": "The checking rules were changed between the two reviews. Some differences may come from that.",
+    "different_manuscripts": "These reviews are of files that were not uploaded as versions of the same manuscript.",
+    "content_deleted": "One of the manuscripts was deleted, so quotes are missing for its issues.",
+    "same_review": "Choose two different reviews.",
+    "no_common_journal": "The two reviews have no journal in common, so they cannot be compared."
+  },
+  "email": {
+    "footer": "{app}\n{url}\nYou receive this email because an account uses this address.",
+    "verify": {
+      "subject": "{app}: confirm your email address",
+      "body": "Please confirm your email address by opening this link:\n\n{url}\n\nThe link works for {hours} hours. If you did not create an account, ignore this email."
+    },
+    "reset": {
+      "subject": "{app}: reset your password",
+      "body": "To choose a new password, open this link:\n\n{url}\n\nThe link works for {minutes} minutes and only once. If you did not ask for this, ignore this email; your password stays the same."
+    },
+    "account_exists": {
+      "subject": "{app}: sign-up attempt with your address",
+      "body": "Someone tried to create an account with this email address, but you already have one. If it was you, sign in, or reset your password here:\n\n{url}\n\nIf it was not you, ignore this email."
+    },
+    "password_changed": {
+      "subject": "{app}: your password was changed",
+      "body": "The password of your account was changed and your other browsers were signed out. If you did not do this, reset your password at once and contact the system administrator."
+    },
+    "profile_changed": {
+      "subject": "{app}: guidelines changed for {journal}",
+      "body": "The author guidelines of {journal} changed since you last reviewed a manuscript against this journal. Changed requirements: {fields}.\n\nSee the changes and run your review again here:\n\n{url}\n\nYou can switch these emails off on the Settings page."
+    }
+  },
+  "admin": {
+    "user_not_found": "User not found.",
+    "bad_role": "Unknown role.",
+    "not_on_self": "You cannot change your own role or disable your own account.",
+    "last_admin": "At least one active Master Admin must remain.",
+    "list_bad_type": "Upload a .csv, .tsv, .txt or .xlsx file ({allowed}).",
+    "list_too_large": "The file is larger than {mb} MB.",
+    "bad_date": "Enter the date as YYYY-MM-DD.",
+    "list_format": "The file could not be read as this list: {detail}",
+    "list_unknown_type": "Unknown list type: {list_type}.",
+    "list_not_found": "List not found.",
+    "config_unknown": "There is no configuration file named {name}.",
+    "config_yaml": "The YAML text has an error near line {line}: {detail}",
+    "config_not_mapping": "The file must contain a YAML mapping (key: value pairs) at the top level.",
+    "config_invalid": "The configuration did not load with this change, so nothing was saved: {detail}",
+    "settings": {
+      "unknown": "Unknown setting: {setting}.",
+      "invalid_text": "{setting}: use one line of at most 500 characters.",
+      "invalid_email": "{setting}: enter a valid email address.",
+      "invalid_choice": "{setting}: choose one of {choices}.",
+      "invalid_number": "{setting}: enter a number.",
+      "out_of_range": "{setting}: enter a value from {minimum} to {maximum}."
+    }
+  },
+  "batch": {
+    "untitled": "Untitled batch",
+    "status": {
+      "queued": "Waiting",
+      "running": "Running",
+      "done": "Done",
+      "failed": "Failed"
+    },
+    "notice_ranking": "This table compares how ready each manuscript is for submission to this journal. It is a heuristic, not a judgement of quality and not the chance of acceptance.",
+    "col": {
+      "manuscript": "Manuscript",
+      "status": "Status",
+      "overall": "Readiness score",
+      "fix_first": "Fix before submitting",
+      "compliance_fail": "Requirements failed",
+      "compliance_check": "Requirements to check",
+      "issue": "Issue",
+      "module": "Module",
+      "severity": "Severity",
+      "manuscripts_with": "Manuscripts with this issue",
+      "occurrences": "Times found",
+      "rule_code": "Rule code"
+    },
+    "common_sheet": "Shared issues",
+    "common_title": "Issues found in several manuscripts",
+    "not_found": "This batch was not found.",
+    "empty": "Add at least one manuscript to the batch.",
+    "too_many": "A batch can hold at most {max} manuscripts.",
+    "over_hourly_limit": "This batch has {n} manuscripts, but at most {max} reviews can start in one hour. Split it into smaller batches.",
+    "duplicate_manuscript": "The same manuscript is in the batch twice.",
+    "text_too_long": "Names and labels can be at most {max} characters."
+  }
+}

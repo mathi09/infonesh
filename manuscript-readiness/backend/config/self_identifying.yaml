@@ -1,0 +1,16 @@
+# A13 blind review: phrases and patterns that can reveal the authors.
+phrases:
+  en: [our previous study, our previous studies, our earlier study, our earlier work, our previous work,
+       our previous research, in our prior work, as we have shown elsewhere, as we reported previously,
+       our own previous study]
+  ms: [kajian kami sebelum ini, kajian kami yang lepas, penyelidikan kami terdahulu, kajian terdahulu kami,
+       seperti yang kami laporkan sebelum ini]
+# Searched only in the title page, acknowledgements and footnotes
+affiliation_terms: [Universiti, University, Faculty of, Fakulti, School of, Pusat Pengajian, Department of,
+                    Jabatan, Institute of, Institut, College of, Kolej]
+# Grant numbers (searched everywhere except the reference list)
+grant_patterns:
+  - "(?i)\\b(?:grant|geran)\\s+(?:no\\.?|number|nombor|code|kod)\\s*[:#]?\\s*[A-Z0-9][A-Z0-9/\\-.]{3,}"
+  - "\\b(?:FRGS|PRGS|TRGS|LRGS|RACER|FRGS-RACER)\\b[/\\-][A-Z0-9/\\-]+"
+  - "(?i)\\bS/O\\s*(?:code|kod)?\\s*[:#]?\\s*\\d{3,}"
+  - "\\b[A-Z]{2,}(?:/[A-Z0-9]+){3,}\\b"

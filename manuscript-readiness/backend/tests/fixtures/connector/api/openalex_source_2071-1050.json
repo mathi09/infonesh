@@ -1,0 +1,57 @@
+{
+ "id": "https://openalex.org/S10134376",
+ "issn_l": "2071-1050",
+ "issn": [
+  "2071-1050"
+ ],
+ "display_name": "Sustainability",
+ "host_organization": "https://openalex.org/P4310310987",
+ "host_organization_name": "Multidisciplinary Digital Publishing Institute",
+ "works_count": 112250,
+ "oa_works_count": 112248,
+ "cited_by_count": 3391372,
+ "is_oa": true,
+ "is_in_doaj": false,
+ "is_in_doaj_since_year": null,
+ "is_high_oa_rate": true,
+ "is_high_oa_rate_since_year": null,
+ "is_in_scielo": false,
+ "is_ojs": false,
+ "is_preprint_repository": false,
+ "is_core": true,
+ "is_suspected_hijacked": false,
+ "listed_in": [
+  "anvur-class-a",
+  "anvur-scientific",
+  "cwts-core",
+  "poland-100",
+  "russia-white-list-1",
+  "vabb-shw"
+ ],
+ "oa_flip_year": null,
+ "first_publication_year": 2001,
+ "last_publication_year": 2026,
+ "ids": {
+  "openalex": "https://openalex.org/S10134376",
+  "issn_l": "2071-1050",
+  "issn": [
+   "2071-1050"
+  ],
+  "mag": "10134376",
+  "wikidata": "https://www.wikidata.org/entity/Q15813953"
+ },
+ "homepage_url": "http://www.mdpi.com/journal/sustainability",
+ "apc_prices": [
+  {
+   "price": 2400,
+   "currency": "CHF"
+  }
+ ],
+ "apc_usd": 2896,
+ "country_code": "CH",
+ "societies": [],
+ "alternate_titles": [],
+ "type": "journal",
+ "updated_date": "2026-12-10T14:59:42",
+ "created_date": "2016-06-24T00:00:00"
+}

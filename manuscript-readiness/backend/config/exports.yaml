@@ -1,0 +1,35 @@
+# Report and manuscript exports (Phase 5). Starting values for the owner to adjust.
+
+annotated_docx:
+  # Which issues become Word comments. Fixed and Ignored issues are left out unless listed here.
+  statuses: [Open]
+  # Unverified AI findings (quote not found in the manuscript) have no place to anchor. They are listed in the
+  # comment on the first paragraph together with findings about the whole manuscript.
+  include_unverified: true
+  # Comment author and initials shown in Word.
+  author: "Readiness Checker"
+  initials: "RC"
+  # A comment longer than this many characters is shortened, with a pointer to the full report.
+  max_comment_characters: 1500
+
+report:
+  # Reference rows listed in the Word and PDF report. Verified references are counted, not listed.
+  list_reference_statuses: [not_found, doi_missing, minor_mismatch, not_checked]
+  max_reference_rows: 300
+  # Characters of each reference shown in the table.
+  reference_characters: 220
+
+pdf:
+  # Fonts are looked up in PDF_FONT_DIR, then in these folders. DejaVu Sans covers the characters used in English
+  # and Bahasa Melayu and the symbols in the Golden Thread matrix. Without it, Helvetica is used and symbols are
+  # written as words.
+  font_dirs:
+    - /usr/share/fonts/truetype/dejavu
+    - /usr/share/fonts/dejavu
+    - /usr/local/share/fonts
+    - /Library/Fonts
+    - C:/Windows/Fonts
+  regular: DejaVuSans.ttf
+  bold: DejaVuSans-Bold.ttf
+  italic: DejaVuSans-Oblique.ttf
+  page_size: A4

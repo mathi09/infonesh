@@ -1,0 +1,160 @@
+# Method checklists used by C5 (Methodology) and C6 (Results). Editable by the Master Admin.
+#
+# A checklist is chosen by article type (`article_types`) and by words found in the methodology and results
+# (`detect`, case-insensitive). Several can apply (for example a mixed-methods paper with PLS-SEM and thematic
+# analysis). Thresholds are starting values from common methods texts. ⚠ VERIFY each threshold against the
+# source you cite in your own papers (for PLS-SEM: Hair, Hult, Ringle and Sarstedt, A Primer on PLS-SEM, 3rd ed.,
+# 2022) before relying on it.
+
+pls_sem:
+  name: {en: PLS-SEM, ms: PLS-SEM}
+  article_types: [quantitative, mixed_methods]
+  detect: [pls-sem, "pls sem", smartpls, "partial least squares", warppls]
+  items:
+    - id: loadings
+      en: Indicator loadings reported; 0.708 or above (lower loadings justified if kept)
+      ms: Pemberat penunjuk dilaporkan; 0.708 atau lebih (pemberat lebih rendah dijustifikasikan jika dikekalkan)
+    - id: reliability
+      en: Internal consistency reliability (Cronbach's alpha, rho_A, composite reliability) between 0.70 and 0.95
+      ms: Kebolehpercayaan ketekalan dalaman (alfa Cronbach, rho_A, kebolehpercayaan komposit) antara 0.70 dan 0.95
+    - id: ave
+      en: Convergent validity, AVE of 0.50 or above
+      ms: Kesahan konvergen, AVE 0.50 atau lebih
+    - id: htmt
+      en: Discriminant validity with HTMT, below 0.85 (or below 0.90 for conceptually similar constructs)
+      ms: Kesahan diskriminan dengan HTMT, kurang daripada 0.85 (atau kurang daripada 0.90 bagi konstruk yang hampir serupa)
+    - id: vif
+      en: Collinearity (VIF) in the structural model, ideally below 3 (below 5 acceptable)
+      ms: Kolineariti (VIF) dalam model struktur, sebaiknya kurang daripada 3 (kurang daripada 5 boleh diterima)
+    - id: bootstrapping
+      en: Path coefficients with bootstrapping (number of subsamples stated, for example 10,000), t or p values and confidence intervals
+      ms: Pekali laluan dengan bootstrapping (bilangan subsampel dinyatakan, contohnya 10,000), nilai t atau p dan selang keyakinan
+    - id: r2
+      en: R² for each endogenous construct
+      ms: R² bagi setiap konstruk endogen
+    - id: f2
+      en: Effect sizes f² (0.02 small, 0.15 medium, 0.35 large)
+      ms: Saiz kesan f² (0.02 kecil, 0.15 sederhana, 0.35 besar)
+    - id: q2_plspredict
+      en: Predictive relevance, Q² above 0 or PLSpredict compared with the linear model benchmark
+      ms: Relevan ramalan, Q² melebihi 0 atau PLSpredict dibandingkan dengan penanda aras model linear
+
+cb_sem:
+  name: {en: CB-SEM, ms: CB-SEM}
+  article_types: [quantitative, mixed_methods]
+  detect: [cb-sem, amos, lisrel, "covariance-based", "covariance based", mplus, lavaan]
+  items:
+    - id: fit_indices
+      en: Model fit reported with chi-square and its df, CFI and TLI (0.90 or above; 0.95 or above preferred), RMSEA (0.08 or below) and SRMR (0.08 or below)
+      ms: Kesepadanan model dilaporkan dengan khi kuasa dua dan df, CFI dan TLI (0.90 atau lebih; 0.95 atau lebih lebih baik), RMSEA (0.08 atau kurang) dan SRMR (0.08 atau kurang)
+    - id: loadings
+      en: Standardised loadings (0.50 or above; 0.70 or above preferred)
+      ms: Pemberat piawai (0.50 atau lebih; 0.70 atau lebih lebih baik)
+    - id: reliability_validity
+      en: Composite reliability of 0.70 or above and AVE of 0.50 or above
+      ms: Kebolehpercayaan komposit 0.70 atau lebih dan AVE 0.50 atau lebih
+    - id: discriminant
+      en: Discriminant validity (Fornell-Larcker or HTMT)
+      ms: Kesahan diskriminan (Fornell-Larcker atau HTMT)
+    - id: structural_paths
+      en: Standardised path coefficients with significance, and R²
+      ms: Pekali laluan piawai berserta signifikan, dan R²
+    - id: invariance
+      en: Measurement invariance tested when groups are compared
+      ms: Ketakvariansan pengukuran diuji apabila kumpulan dibandingkan
+
+regression:
+  name: {en: Regression, ms: Regresi}
+  article_types: [quantitative, mixed_methods]
+  detect: [regression]
+  items:
+    - id: assumptions
+      en: Assumptions checked (normality of residuals, linearity, homoscedasticity, independence)
+      ms: Andaian diperiksa (kenormalan reja, kelinearan, kehomoskedastisan, ketakbersandaran)
+    - id: multicollinearity
+      en: Multicollinearity checked (VIF below 5, or below 10 at most)
+      ms: Multikolineariti diperiksa (VIF kurang daripada 5, atau kurang daripada 10 paling tinggi)
+    - id: coefficients
+      en: Coefficients (unstandardised and standardised), standard errors, p values and confidence intervals
+      ms: Pekali (tidak piawai dan piawai), ralat piawai, nilai p dan selang keyakinan
+    - id: model_fit
+      en: R², adjusted R² and the F test
+      ms: R², R² terlaras dan ujian F
+    - id: sample_size
+      en: Sample size adequate for the number of predictors
+      ms: Saiz sampel mencukupi bagi bilangan peramal
+
+thematic:
+  name: {en: Thematic analysis, ms: Analisis tematik}
+  article_types: [qualitative, mixed_methods, case_study]
+  detect: [thematic, "semi-structured", "in-depth interview", nvivo, atlas.ti, "focus group", "temu bual"]
+  items:
+    - id: sampling_saturation
+      en: Sampling and how the number of participants was decided (saturation or information power)
+      ms: Persampelan dan bagaimana bilangan peserta ditentukan (ketepuan atau kuasa maklumat)
+    - id: data_collection
+      en: Interview or data collection procedure, duration, language and recording
+      ms: Prosedur temu bual atau pengumpulan data, tempoh, bahasa dan rakaman
+    - id: analysis_steps
+      en: Analysis steps described (for example the six phases of Braun and Clarke), with the software used
+      ms: Langkah analisis diterangkan (contohnya enam fasa Braun dan Clarke), berserta perisian yang digunakan
+    - id: trustworthiness
+      en: Trustworthiness (credibility, transferability, dependability, confirmability)
+      ms: Kebolehpercayaan kualitatif (kredibiliti, kebolehpindahan, kebolehharapan, kebolehsahan)
+    - id: reflexivity
+      en: Researcher reflexivity and positionality
+      ms: Refleksiviti dan kedudukan penyelidik
+    - id: quotations
+      en: Themes supported by participant quotations with participant codes
+      ms: Tema disokong oleh petikan peserta berserta kod peserta
+
+slr_prisma:
+  name: {en: Systematic review (PRISMA 2020), ms: Sorotan sistematik (PRISMA 2020)}
+  article_types: [systematic_review]
+  detect: [prisma, "systematic review", "systematic literature review", "sorotan literatur sistematik"]
+  items:
+    - id: protocol
+      en: Protocol and registration (for example PROSPERO or OSF), or a statement that none exists
+      ms: Protokol dan pendaftaran (contohnya PROSPERO atau OSF), atau kenyataan bahawa tiada
+    - id: sources_dates
+      en: Databases searched and the date of the last search
+      ms: Pangkalan data yang dicari dan tarikh carian terakhir
+    - id: search_strings
+      en: Full search strings for at least one database
+      ms: Rentetan carian penuh bagi sekurang-kurangnya satu pangkalan data
+    - id: eligibility
+      en: Inclusion and exclusion criteria
+      ms: Kriteria kemasukan dan pengecualian
+    - id: screening
+      en: Screening process with counts at each stage and a PRISMA flow diagram; number of reviewers
+      ms: Proses saringan dengan bilangan pada setiap peringkat dan rajah aliran PRISMA; bilangan penilai
+    - id: quality_appraisal
+      en: Quality or risk-of-bias appraisal of included studies
+      ms: Penilaian kualiti atau risiko bias kajian yang dimasukkan
+    - id: synthesis
+      en: Data extraction and synthesis method
+      ms: Kaedah pengekstrakan data dan sintesis
+
+bibliometric:
+  name: {en: Bibliometric analysis, ms: Analisis bibliometrik}
+  article_types: [bibliometric]
+  detect: [bibliometric, vosviewer, biblioshiny, bibliometrix, "co-citation", "bibliographic coupling", citespace]
+  items:
+    - id: database_query
+      en: Database (for example Scopus or Web of Science), full query and date of retrieval
+      ms: Pangkalan data (contohnya Scopus atau Web of Science), pertanyaan penuh dan tarikh capaian
+    - id: filters
+      en: Filters (years, document types, languages, subject areas) and the final number of documents
+      ms: Penapis (tahun, jenis dokumen, bahasa, bidang subjek) dan bilangan akhir dokumen
+    - id: cleaning
+      en: Data cleaning (author name variants, keyword merging, duplicates)
+      ms: Pembersihan data (variasi nama pengarang, penggabungan kata kunci, pendua)
+    - id: software_thresholds
+      en: Software and version, and the thresholds used for maps (for example minimum occurrences)
+      ms: Perisian dan versi, serta ambang yang digunakan untuk peta (contohnya bilangan kemunculan minimum)
+    - id: analyses
+      en: Performance analysis and science mapping both reported and interpreted
+      ms: Analisis prestasi dan pemetaan sains dilaporkan dan ditafsirkan
+    - id: limitations
+      en: Limitations of a single database or a single query
+      ms: Batasan satu pangkalan data atau satu pertanyaan

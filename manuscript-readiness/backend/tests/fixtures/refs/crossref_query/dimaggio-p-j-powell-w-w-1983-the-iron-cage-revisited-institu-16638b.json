@@ -1,0 +1,269 @@
+{
+ "request": {
+  "url": "https://api.crossref.org/works",
+  "params": {
+   "query.bibliographic": "DiMaggio 1983 The iron cage revisited: Institutional isomorphism and collective rationality in organizational fields American Sociological Review",
+   "rows": "5",
+   "select": "DOI,title,author,issued,published-print,published-online,container-title,type,volume,issue,page,publisher,updated-by,score"
+  },
+  "retrieved_at": "2026-12-11T00:41:46+00:00"
+ },
+ "status": 200,
+ "body": {
+  "status": "ok",
+  "message-type": "work-list",
+  "message-version": "1.0.0",
+  "message": {
+   "facets": {},
+   "total-results": 618400,
+   "items": [
+    {
+     "publisher": "SAGE Publications",
+     "issue": "2",
+     "published-print": {
+      "date-parts": [
+       [
+        1983,
+        4
+       ]
+      ]
+     },
+     "DOI": "10.2307/2095101",
+     "type": "journal-article",
+     "page": "147",
+     "title": [
+      "The Iron Cage Revisited: Institutional Isomorphism and Collective Rationality in Organizational Fields"
+     ],
+     "volume": "48",
+     "author": [
+      {
+       "given": "Paul J.",
+       "family": "DiMaggio",
+       "sequence": "first",
+       "affiliation": [],
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Walter W.",
+       "family": "Powell",
+       "sequence": "additional",
+       "affiliation": [],
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "container-title": [
+      "American Sociological Review"
+     ],
+     "score": 108.471725,
+     "issued": {
+      "date-parts": [
+       [
+        1983,
+        4
+       ]
+      ]
+     }
+    },
+    {
+     "publisher": "Routledge",
+     "published-print": {
+      "date-parts": [
+       [
+        2016,
+        12,
+        5
+       ]
+      ]
+     },
+     "DOI": "10.4324/9781315247533-34",
+     "type": "book-chapter",
+     "page": "517-530",
+     "title": [
+      "'The Iron Cage Revisited: Institutional Isomorphism and Collective Rationality in Organizational Fields', American Sociological Review, 48, pp. 147-60."
+     ],
+     "container-title": [
+      "Organizational Sociology"
+     ],
+     "score": 93.72058,
+     "issued": {
+      "date-parts": [
+       [
+        2016,
+        12,
+        5
+       ]
+      ]
+     }
+    },
+    {
+     "publisher": "Academia.edu",
+     "DOI": "10.20935/al1647",
+     "type": "journal-article",
+     "title": [
+      "SUMMARY OF JOURNAL PAPER: The Iron Cage Revisited: Institutional Isomorphism and Collective Rationality in Organizational Fields. DiMaggio, P. and W. Powell (1983)"
+     ],
+     "author": [
+      {
+       "given": "Imane",
+       "family": "Ben Bouzid",
+       "sequence": "first",
+       "affiliation": [],
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      }
+     ],
+     "published-online": {
+      "date-parts": [
+       [
+        2022,
+        2,
+        4
+       ]
+      ]
+     },
+     "container-title": [
+      "Academia Letters"
+     ],
+     "score": 87.51765,
+     "issued": {
+      "date-parts": [
+       [
+        2022,
+        2,
+        4
+       ]
+      ]
+     }
+    },
+    {
+     "publisher": "Springer Fachmedien Wiesbaden",
+     "published-print": {
+      "date-parts": [
+       [
+        2017
+       ]
+      ]
+     },
+     "DOI": "10.1007/978-3-658-08184-3_17",
+     "type": "book-chapter",
+     "page": "195-200",
+     "title": [
+      "Paul J. DiMaggio und Walter W. Powell: The Iron Cage Revisited: Institutional Isomorphism and Collective Rationality in Organizational Fields"
+     ],
+     "author": [
+      {
+       "given": "Georg",
+       "family": "Krücken",
+       "sequence": "first",
+       "affiliation": [],
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "published-online": {
+      "date-parts": [
+       [
+        2016,
+        10,
+        8
+       ]
+      ]
+     },
+     "container-title": [
+      "Schlüsselwerke der Wirtschaftssoziologie"
+     ],
+     "score": 82.69322,
+     "issued": {
+      "date-parts": [
+       [
+        2016,
+        10,
+        8
+       ]
+      ]
+     }
+    },
+    {
+     "publisher": "Princeton University Press",
+     "published-print": {
+      "date-parts": [
+       [
+        2004,
+        12,
+        31
+       ]
+      ]
+     },
+     "DOI": "10.1515/9780691229270-005",
+     "type": "book-chapter",
+     "page": "111-134",
+     "title": [
+      "Chapter 4 THE IRON CAGE REVISITED: INSTITUTIONAL ISOMORPHISM AND COLLECTIVE RATIONALITY IN ORGANIZATIONAL FIELDS"
+     ],
+     "author": [
+      {
+       "given": "Paul J.",
+       "family": "Dimaggio",
+       "sequence": "first",
+       "affiliation": [],
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Walter W.",
+       "family": "Powell",
+       "sequence": "additional",
+       "affiliation": [],
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "container-title": [
+      "The New Economic Sociology"
+     ],
+     "score": 82.68707,
+     "issued": {
+      "date-parts": [
+       [
+        2004,
+        12,
+        31
+       ]
+      ]
+     }
+    }
+   ],
+   "items-per-page": 5,
+   "query": {
+    "start-index": 0,
+    "search-terms": null
+   }
+  }
+ }
+}

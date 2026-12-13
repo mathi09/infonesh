@@ -1,0 +1,15 @@
+# Before the first certificate: answer the ACME challenge only. The system itself is served over HTTPS.
+server {
+    listen 80;
+    server_name ${DOMAIN};
+    server_tokens off;
+
+    location /.well-known/acme-challenge/ {
+        root /var/www/certbot;
+    }
+
+    location / {
+        default_type text/plain;
+        return 503 "HTTPS is being set up for this site. See docs/deployment.md, step 6.\n";
+    }
+}

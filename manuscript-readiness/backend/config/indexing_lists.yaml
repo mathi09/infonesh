@@ -1,0 +1,36 @@
+# Indexing and legitimacy lists the Master Admin uploads (Section 6.2). Load a file with:
+#   python -m app.cli load-index-file --type <list type> --file <path> [--source-note "..."] [--file-date YYYY-MM-DD]
+# Only the latest file of each type is used. A journal is matched by ISSN (any column listed under issn_columns).
+#
+# ⚠ VERIFY: the column names below are what each file is expected to contain. None of these files could be
+# downloaded while this was written (SCImago answered 403, the Master Journal List needs a sign-in, the
+# Scopus discontinued list was not found, the Retraction Watch checker is a Google Sheet). Check the headers
+# of the file you download and correct the lists here before loading it. Column matching ignores case.
+# Also check each provider's terms of use before showing these values to other users of the system.
+
+lists:
+  sjr:
+    label: SCImago Journal Rank (SJR) file
+    where: 'https://www.scimagojr.com/journalrank.php (download link on that page) ⚠ VERIFY location and terms'
+    delimiter: ';'
+    issn_columns: [Issn, ISSN]
+    title_columns: [Title]
+    keep_columns: [SJR, SJR Best Quartile, Categories, Publisher, Country, Coverage]
+  wos_mjl:
+    label: Web of Science Master Journal List file
+    where: 'https://mjl.clarivate.com (sign-in needed for downloads) ⚠ VERIFY location, account and terms'
+    issn_columns: [ISSN, eISSN, E-ISSN]
+    title_columns: [Journal title, Journal Title, Title]
+    keep_columns: [Web of Science Core Collection, Collection, Edition, Web of Science Categories, Publisher name, Publisher]
+  scopus_discontinued:
+    label: Titles discontinued from Scopus
+    where: 'Elsevier Scopus content pages ⚠ VERIFY where Elsevier currently publishes this list'
+    issn_columns: [Print ISSN, E-ISSN, ISSN, EISSN]
+    title_columns: [Title, Source Title]
+    keep_columns: [Publisher, Year of discontinuation, Discontinued, Reason, Reason for discontinuation]
+  rw_hijacked:
+    label: Retraction Watch Hijacked Journal Checker
+    where: 'https://retractionwatch.com/the-retraction-watch-hijacked-journal-checker/ ⚠ VERIFY availability and terms'
+    issn_columns: [ISSN, ISSN (print), ISSN (online), eISSN]
+    title_columns: [Authentic Journal Title, Journal title, Title]
+    keep_columns: [Hijacked Journal URL, Hijacked URL, Authentic Journal URL, Date added]

@@ -1,0 +1,12 @@
+# Version comparison (Section 3 step 7, Section 8). Starting values for the owner to adjust.
+#
+# An issue in the earlier review and an issue in the later review count as the same issue when:
+#   1. their fingerprints are equal (same check, same quoted text, same details), or
+#   2. they come from the same check (rule code) and their quotes are similar (fuzzy score at least
+#      quote_similarity), for example after a small edit to the sentence, or
+#   3. they come from the same check, neither has a quote, and they are in the same section
+#      (for example "abstract over the word limit" with a different word count).
+quote_similarity: 85
+
+# A score change smaller than this is shown as "no change".
+score_change_threshold: 0.5

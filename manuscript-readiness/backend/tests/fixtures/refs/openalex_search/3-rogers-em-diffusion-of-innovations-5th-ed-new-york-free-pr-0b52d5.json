@@ -1,0 +1,505 @@
+{
+ "request": {
+  "url": "https://api.openalex.org/works",
+  "params": {
+   "filter": "title.search:Diffusion of innovations",
+   "per_page": "5",
+   "select": "id,doi,title,publication_year,authorships,primary_location,type,biblio,is_retracted"
+  },
+  "retrieved_at": "2026-12-11T00:43:14+00:00"
+ },
+ "status": 200,
+ "body": {
+  "meta": {
+   "count": 7486,
+   "db_response_time_ms": 144,
+   "page": 1,
+   "per_page": 5,
+   "groups_count": null,
+   "x_query": {
+    "oql": "get works with (Diffusion of innovations) in the title",
+    "x_new_oql": "get works with (Diffusion of innovations) in the title",
+    "oqo": {
+     "get_rows": "works",
+     "filter_rows": [
+      {
+       "column_id": "display_name.search",
+       "value": "Diffusion of innovations",
+       "operator": "has"
+      }
+     ]
+    },
+    "url": "/works?filter=display_name.search:Diffusion of innovations&per_page=5",
+    "order": "best matches first",
+    "order_default": true
+   },
+   "cost_usd": 0.001
+  },
+  "results": [
+   {
+    "id": "https://openalex.org/W3209581649",
+    "doi": null,
+    "title": "Diffusion of Innovations 5th",
+    "publication_year": 2003,
+    "authorships": [
+     {
+      "author_position": "first",
+      "author": {
+       "id": "https://openalex.org/A5038727864",
+       "display_name": "Everett M. Rogers",
+       "type": null,
+       "orcid": null,
+       "observed_orcids": []
+      },
+      "acted_on_behalf_of": [],
+      "institutions": [],
+      "countries": [],
+      "is_corresponding": true,
+      "contributor_roles": [],
+      "raw_author_name": "Everett M. Rogers",
+      "raw_affiliation_strings": [],
+      "raw_orcid": null,
+      "affiliations": []
+     }
+    ],
+    "primary_location": {
+     "id": "mag:3209581649",
+     "doi": null,
+     "is_oa": false,
+     "landing_page_url": "http://elib.ipa.government.bg:8080/xmlui/handle/123456789/173",
+     "pdf_url": null,
+     "source": {
+      "id": "https://openalex.org/S4306463303",
+      "display_name": "Free Press eBooks",
+      "issn_l": null,
+      "issn": null,
+      "is_oa": false,
+      "is_in_doaj": false,
+      "is_core": false,
+      "is_suspected_hijacked": false,
+      "listed_in": [],
+      "host_organization": null,
+      "host_organization_name": null,
+      "host_organization_lineage": [],
+      "host_organization_lineage_names": [],
+      "type": "ebook platform"
+     },
+     "license": null,
+     "license_id": null,
+     "version": null,
+     "is_accepted": false,
+     "is_published": false,
+     "raw_source_name": "Free Press eBooks",
+     "raw_type": null
+    },
+    "type": "book",
+    "biblio": {
+     "volume": null,
+     "issue": null,
+     "first_page": null,
+     "last_page": null
+    },
+    "is_retracted": false
+   },
+   {
+    "id": "https://openalex.org/W1990513740",
+    "doi": "https://doi.org/10.4324/9780203710753-35",
+    "title": "Diffusion of Innovations 1",
+    "publication_year": 2019,
+    "authorships": [
+     {
+      "author_position": "first",
+      "author": {
+       "id": "https://openalex.org/A5038727864",
+       "display_name": "Everett M. Rogers",
+       "type": null,
+       "orcid": null,
+       "observed_orcids": []
+      },
+      "acted_on_behalf_of": [],
+      "institutions": [],
+      "countries": [],
+      "is_corresponding": true,
+      "contributor_roles": [],
+      "raw_author_name": "Everett M. Rogers",
+      "raw_affiliation_strings": [],
+      "raw_orcid": null,
+      "affiliations": []
+     },
+     {
+      "author_position": "middle",
+      "author": {
+       "id": null,
+       "display_name": "Arvind Singhal",
+       "type": null,
+       "orcid": null,
+       "observed_orcids": []
+      },
+      "acted_on_behalf_of": [],
+      "institutions": [],
+      "countries": [],
+      "is_corresponding": false,
+      "contributor_roles": [],
+      "raw_author_name": "Arvind Singhal",
+      "raw_affiliation_strings": [],
+      "raw_orcid": null,
+      "affiliations": []
+     },
+     {
+      "author_position": "last",
+      "author": {
+       "id": null,
+       "display_name": "Margaret M. Quinlan",
+       "type": null,
+       "orcid": null,
+       "observed_orcids": []
+      },
+      "acted_on_behalf_of": [],
+      "institutions": [],
+      "countries": [],
+      "is_corresponding": false,
+      "contributor_roles": [],
+      "raw_author_name": "Margaret M. Quinlan",
+      "raw_affiliation_strings": [],
+      "raw_orcid": null,
+      "affiliations": []
+     }
+    ],
+    "primary_location": {
+     "id": "doi:10.4324/9780203710753-35",
+     "doi": "https://doi.org/10.4324/9780203710753-35",
+     "is_oa": false,
+     "landing_page_url": "https://doi.org/10.4324/9780203710753-35",
+     "pdf_url": null,
+     "source": {
+      "id": "https://openalex.org/S4306463855",
+      "display_name": "Routledge eBooks",
+      "issn_l": null,
+      "issn": null,
+      "is_oa": false,
+      "is_in_doaj": false,
+      "is_core": false,
+      "is_suspected_hijacked": false,
+      "listed_in": [],
+      "host_organization": "https://openalex.org/P4310319847",
+      "host_organization_name": "Routledge",
+      "host_organization_lineage": [
+       "https://openalex.org/P4310319847",
+       "https://openalex.org/P4310320547",
+       "https://openalex.org/P4310320449"
+      ],
+      "host_organization_lineage_names": [
+       "Routledge",
+       "Taylor & Francis",
+       "Informa"
+      ],
+      "type": "ebook platform"
+     },
+     "license": null,
+     "license_id": null,
+     "version": "publishedVersion",
+     "is_accepted": true,
+     "is_published": true,
+     "raw_source_name": "An Integrated Approach to Communication Theory and Research",
+     "raw_type": "book-chapter"
+    },
+    "type": "book-chapter",
+    "biblio": {
+     "volume": null,
+     "issue": null,
+     "first_page": "415",
+     "last_page": "434"
+    },
+    "is_retracted": false
+   },
+   {
+    "id": "https://openalex.org/W4253668592",
+    "doi": "https://doi.org/10.1097/01.gim.0000061743.67794.c4",
+    "title": "Diffusion of innovations",
+    "publication_year": 2003,
+    "authorships": [
+     {
+      "author_position": "first",
+      "author": {
+       "id": "https://openalex.org/A5064286839",
+       "display_name": "Thomas William Valente",
+       "type": null,
+       "orcid": "https://orcid.org/0000-0002-8824-5816",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-8824-5816"
+       ]
+      },
+      "acted_on_behalf_of": [],
+      "institutions": [
+       {
+        "id": "https://openalex.org/I1174212",
+        "display_name": "University of Southern California",
+        "ror": "https://ror.org/03taz7m60",
+        "country_code": "US",
+        "type": "education",
+        "lineage": [
+         "https://openalex.org/I1174212"
+        ]
+       }
+      ],
+      "countries": [
+       "US"
+      ],
+      "is_corresponding": true,
+      "contributor_roles": [],
+      "raw_author_name": "Thomas W. Valente",
+      "raw_affiliation_strings": [
+       "School of Medicine, University of Southern California, Alhambra"
+      ],
+      "raw_orcid": null,
+      "affiliations": [
+       {
+        "raw_affiliation_string": "School of Medicine, University of Southern California, Alhambra",
+        "institution_ids": [
+         "https://openalex.org/I1174212"
+        ]
+       }
+      ]
+     }
+    ],
+    "primary_location": {
+     "id": "doi:10.1097/01.gim.0000061743.67794.c4",
+     "doi": "https://doi.org/10.1097/01.gim.0000061743.67794.c4",
+     "is_oa": false,
+     "landing_page_url": "https://doi.org/10.1097/01.gim.0000061743.67794.c4",
+     "pdf_url": null,
+     "source": {
+      "id": "https://openalex.org/S187186932",
+      "display_name": "Genetics in Medicine",
+      "issn_l": "1098-3600",
+      "issn": [
+       "1098-3600",
+       "1530-0366"
+      ],
+      "is_oa": false,
+      "is_in_doaj": false,
+      "is_core": true,
+      "is_suspected_hijacked": false,
+      "listed_in": [
+       "cwts-core",
+       "dongbi-a",
+       "doyens",
+       "jufo-3",
+       "ki-jl-2",
+       "medline",
+       "norway-1",
+       "poland-200",
+       "russia-white-list-1",
+       "vabb-shw"
+      ],
+      "host_organization": "https://openalex.org/P4310320990",
+      "host_organization_name": "Elsevier BV",
+      "host_organization_lineage": [
+       "https://openalex.org/P4310320990"
+      ],
+      "host_organization_lineage_names": [
+       "Elsevier BV"
+      ],
+      "type": "journal"
+     },
+     "license": null,
+     "license_id": null,
+     "version": "publishedVersion",
+     "is_accepted": true,
+     "is_published": true,
+     "raw_source_name": "Genetics in Medicine",
+     "raw_type": "journal-article"
+    },
+    "type": "editorial",
+    "biblio": {
+     "volume": "5",
+     "issue": "2",
+     "first_page": "69",
+     "last_page": "69"
+    },
+    "is_retracted": false
+   },
+   {
+    "id": "https://openalex.org/W3088839650",
+    "doi": "https://doi.org/10.1002/9781119011071.iemp0137",
+    "title": "Diffusion of Innovation",
+    "publication_year": 2020,
+    "authorships": [
+     {
+      "author_position": "first",
+      "author": {
+       "id": "https://openalex.org/A5076665836",
+       "display_name": "José Alberto García Avilés",
+       "type": null,
+       "orcid": "https://orcid.org/0000-0001-7854-3476",
+       "observed_orcids": [
+        "https://orcid.org/0000-0001-7854-3476"
+       ]
+      },
+      "acted_on_behalf_of": [],
+      "institutions": [
+       {
+        "id": "https://openalex.org/I111262870",
+        "display_name": "Universitat de Miguel Hernández d'Elx",
+        "ror": "https://ror.org/01azzms13",
+        "country_code": "ES",
+        "type": "education",
+        "lineage": [
+         "https://openalex.org/I111262870"
+        ]
+       }
+      ],
+      "countries": [
+       "ES"
+      ],
+      "is_corresponding": true,
+      "contributor_roles": [],
+      "raw_author_name": "José A. García‐Avilés",
+      "raw_affiliation_strings": [
+       "Miguel Hernández University, Spain"
+      ],
+      "raw_orcid": null,
+      "affiliations": [
+       {
+        "raw_affiliation_string": "Miguel Hernández University, Spain",
+        "institution_ids": [
+         "https://openalex.org/I111262870"
+        ]
+       }
+      ]
+     }
+    ],
+    "primary_location": {
+     "id": "doi:10.1002/9781119011071.iemp0137",
+     "doi": "https://doi.org/10.1002/9781119011071.iemp0137",
+     "is_oa": false,
+     "landing_page_url": "https://doi.org/10.1002/9781119011071.iemp0137",
+     "pdf_url": null,
+     "source": {
+      "id": "https://openalex.org/S4306464293",
+      "display_name": "Wiley eBooks",
+      "issn_l": null,
+      "issn": null,
+      "is_oa": false,
+      "is_in_doaj": false,
+      "is_core": false,
+      "is_suspected_hijacked": false,
+      "listed_in": [],
+      "host_organization": "https://openalex.org/P4310320595",
+      "host_organization_name": "Wiley",
+      "host_organization_lineage": [
+       "https://openalex.org/P4310320595"
+      ],
+      "host_organization_lineage_names": [
+       "Wiley"
+      ],
+      "type": "ebook platform"
+     },
+     "license": null,
+     "license_id": null,
+     "version": "publishedVersion",
+     "is_accepted": true,
+     "is_published": true,
+     "raw_source_name": "The International Encyclopedia of Media Psychology",
+     "raw_type": "other"
+    },
+    "type": "reference-entry",
+    "biblio": {
+     "volume": null,
+     "issue": null,
+     "first_page": "1",
+     "last_page": "8"
+    },
+    "is_retracted": false
+   },
+   {
+    "id": "https://openalex.org/W2605968929",
+    "doi": "https://doi.org/10.2307/1235767",
+    "title": "Diffusion of Innovations",
+    "publication_year": 1963,
+    "authorships": [
+     {
+      "author_position": "first",
+      "author": {
+       "id": "https://openalex.org/A5113930775",
+       "display_name": "Bernard F. Stanton",
+       "type": null,
+       "orcid": null,
+       "observed_orcids": []
+      },
+      "acted_on_behalf_of": [],
+      "institutions": [],
+      "countries": [],
+      "is_corresponding": false,
+      "contributor_roles": [],
+      "raw_author_name": "B. F. Stanton",
+      "raw_affiliation_strings": [],
+      "raw_orcid": null,
+      "affiliations": []
+     },
+     {
+      "author_position": "last",
+      "author": {
+       "id": "https://openalex.org/A5038727864",
+       "display_name": "Everett M. Rogers",
+       "type": null,
+       "orcid": null,
+       "observed_orcids": []
+      },
+      "acted_on_behalf_of": [],
+      "institutions": [],
+      "countries": [],
+      "is_corresponding": false,
+      "contributor_roles": [],
+      "raw_author_name": "Everett M. Rogers",
+      "raw_affiliation_strings": [],
+      "raw_orcid": null,
+      "affiliations": []
+     }
+    ],
+    "primary_location": {
+     "id": "doi:10.2307/1235767",
+     "doi": "https://doi.org/10.2307/1235767",
+     "is_oa": false,
+     "landing_page_url": "https://doi.org/10.2307/1235767",
+     "pdf_url": null,
+     "source": {
+      "id": "https://openalex.org/S4210189675",
+      "display_name": "Journal of Farm Economics",
+      "issn_l": "1071-1031",
+      "issn": [
+       "1071-1031",
+       "2163-6257"
+      ],
+      "is_oa": false,
+      "is_in_doaj": false,
+      "is_core": false,
+      "is_suspected_hijacked": false,
+      "listed_in": [],
+      "host_organization": null,
+      "host_organization_name": null,
+      "host_organization_lineage": [],
+      "host_organization_lineage_names": [],
+      "type": "journal"
+     },
+     "license": null,
+     "license_id": null,
+     "version": "publishedVersion",
+     "is_accepted": true,
+     "is_published": true,
+     "raw_source_name": "Journal of Farm Economics",
+     "raw_type": "journal-article"
+    },
+    "type": "article",
+    "biblio": {
+     "volume": "45",
+     "issue": "4",
+     "first_page": "898",
+     "last_page": null
+    },
+    "is_retracted": false
+   }
+  ],
+  "group_by": []
+ }
+}

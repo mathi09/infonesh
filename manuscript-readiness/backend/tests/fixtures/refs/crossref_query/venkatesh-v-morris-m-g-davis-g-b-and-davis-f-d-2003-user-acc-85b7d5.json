@@ -1,0 +1,376 @@
+{
+ "request": {
+  "url": "https://api.crossref.org/works",
+  "params": {
+   "query.bibliographic": "Venkatesh 2003 User acceptance of information technology: toward a unified view MIS Quarterly",
+   "rows": "5",
+   "select": "DOI,title,author,issued,published-print,published-online,container-title,type,volume,issue,page,publisher,updated-by,score"
+  },
+  "retrieved_at": "2026-12-11T00:44:34+00:00"
+ },
+ "status": 200,
+ "body": {
+  "status": "ok",
+  "message-type": "work-list",
+  "message-version": "1.0.0",
+  "message": {
+   "facets": {},
+   "total-results": 749214,
+   "items": [
+    {
+     "publisher": "MIS Quarterly",
+     "issue": "3",
+     "published-print": {
+      "date-parts": [
+       [
+        2003,
+        9,
+        1
+       ]
+      ]
+     },
+     "DOI": "10.2307/30036540",
+     "type": "journal-article",
+     "page": "425-478",
+     "title": [
+      "User Acceptance of Information Technology: Toward A Unified View1"
+     ],
+     "volume": "27",
+     "author": [
+      {
+       "given": "Viswanath",
+       "family": "Venkatesh",
+       "sequence": "first",
+       "affiliation": [
+        {
+         "name": "Robert H. Smith School of Business, University of Maryland, Van Munching Hall, College Park, MD 20742, U.S.A."
+        }
+       ],
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Michael G.",
+       "family": "Morris",
+       "sequence": "additional",
+       "affiliation": [
+        {
+         "name": "McIntire School of Commerce, University of Virginia, Monroe Hall, Charlottesville, VA 22903-2493, U.S.A."
+        }
+       ],
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Gordon B.",
+       "family": "Davis",
+       "sequence": "additional",
+       "affiliation": [
+        {
+         "name": "Carlson School of Management, University of Minnesota, 321 19th Avenue South, Minneapolis, MN 55455, U.S.A."
+        }
+       ],
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Fred D.",
+       "family": "Davis",
+       "sequence": "additional",
+       "affiliation": [
+        {
+         "name": "Sam M. Walton College of Business, University of Arkansas, Fayetteville, AR 72701-1201, U.S.A."
+        }
+       ],
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "published-online": {
+      "date-parts": [
+       [
+        2003,
+        9,
+        1
+       ]
+      ]
+     },
+     "container-title": [
+      "MIS Quarterly"
+     ],
+     "score": 65.718994,
+     "issued": {
+      "date-parts": [
+       [
+        2003,
+        9,
+        1
+       ]
+      ]
+     }
+    },
+    {
+     "publisher": "MIS Quarterly",
+     "issue": "1",
+     "published-print": {
+      "date-parts": [
+       [
+        2012,
+        3,
+        1
+       ]
+      ]
+     },
+     "DOI": "10.2307/41410412",
+     "type": "journal-article",
+     "page": "157-178",
+     "title": [
+      "Consumer Acceptance and Use of Information Technology: Extending the Unified Theory of Acceptance and Use of Technology1"
+     ],
+     "volume": "36",
+     "author": [
+      {
+       "given": "Viswanath",
+       "family": "Venkatesh",
+       "sequence": "first",
+       "affiliation": [
+        {
+         "name": "Sam M. Walton College of Business, University of Arkansas, Fayetteville, AR 72701 U.S.A."
+        }
+       ],
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "James Y. L.",
+       "family": "Thong",
+       "sequence": "additional",
+       "affiliation": [
+        {
+         "name": "Department of ISOM, Hong Kong University of Science and Technology, Clear Water Bay, Kowloon, Hong Kong"
+        }
+       ],
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Xin",
+       "family": "Xu",
+       "sequence": "additional",
+       "affiliation": [
+        {
+         "name": "Department of Management and Marketing, Hong Kong Polytechnic University, Hung Hom, Kowloon, Hong Kong"
+        }
+       ],
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "published-online": {
+      "date-parts": [
+       [
+        2012,
+        3,
+        1
+       ]
+      ]
+     },
+     "container-title": [
+      "MIS Quarterly"
+     ],
+     "score": 46.964016,
+     "issued": {
+      "date-parts": [
+       [
+        2012,
+        3,
+        1
+       ]
+      ]
+     }
+    },
+    {
+     "publisher": "MIS Quarterly",
+     "issue": "3",
+     "published-print": {
+      "date-parts": [
+       [
+        1989,
+        9,
+        1
+       ]
+      ]
+     },
+     "DOI": "10.2307/249008",
+     "type": "journal-article",
+     "page": "319-340",
+     "title": [
+      "Perceived Usefulness, Perceived Ease of Use, and User Acceptance of Information Technology"
+     ],
+     "volume": "13",
+     "author": [
+      {
+       "given": "Fred D.",
+       "family": "Davis",
+       "sequence": "first",
+       "affiliation": [
+        {
+         "name": "Computer and Information Systems, Graduate School of Business Administration, University of Michigan, Ann Arbor, Michigan 48109"
+        }
+       ],
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "published-online": {
+      "date-parts": [
+       [
+        1989,
+        9,
+        1
+       ]
+      ]
+     },
+     "container-title": [
+      "MIS Quarterly"
+     ],
+     "score": 39.331886,
+     "issued": {
+      "date-parts": [
+       [
+        1989,
+        9,
+        1
+       ]
+      ]
+     }
+    },
+    {
+     "publisher": "MIS Quarterly",
+     "issue": "4",
+     "published-print": {
+      "date-parts": [
+       [
+        2004,
+        12,
+        1
+       ]
+      ]
+     },
+     "DOI": "10.2307/25148660",
+     "type": "journal-article",
+     "page": "695-704",
+     "title": [
+      "User Acceptance of Hedonic Information Systems1"
+     ],
+     "volume": "28",
+     "author": [
+      {
+       "given": "Hans",
+       "family": "van der Heijden",
+       "sequence": "first",
+       "affiliation": [
+        {
+         "name": "School of Management, University of Surrey, Guildford GU2 7XH, United Kingdom"
+        }
+       ],
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "published-online": {
+      "date-parts": [
+       [
+        2004,
+        12,
+        1
+       ]
+      ]
+     },
+     "container-title": [
+      "MIS Quarterly"
+     ],
+     "score": 38.068512,
+     "issued": {
+      "date-parts": [
+       [
+        2004,
+        12,
+        1
+       ]
+      ]
+     }
+    },
+    {
+     "publisher": "MIS Quarterly",
+     "issue": "4",
+     "published-print": {
+      "date-parts": [
+       [
+        2003
+       ]
+      ]
+     },
+     "DOI": "10.2307/30036544",
+     "type": "journal-article",
+     "title": [
+      "Volume Information"
+     ],
+     "volume": "27",
+     "container-title": [
+      "MIS Quarterly"
+     ],
+     "score": 37.302532,
+     "issued": {
+      "date-parts": [
+       [
+        2003
+       ]
+      ]
+     }
+    }
+   ],
+   "items-per-page": 5,
+   "query": {
+    "start-index": 0,
+    "search-terms": null
+   }
+  }
+ }
+}

@@ -1,0 +1,25 @@
+{
+ "status": "ok",
+ "message-type": "journal",
+ "message-version": "1.0.0",
+ "message": {
+  "last-status-check-time": 1796851444088,
+  "publisher": "Wiley (John Wiley & Sons)",
+  "title": "Strategic Management Journal",
+  "subjects": [],
+  "ISSN": [
+   "0143-2095",
+   "1097-0266"
+  ],
+  "issn-type": [
+   {
+    "type": "print",
+    "value": "0143-2095"
+   },
+   {
+    "type": "electronic",
+    "value": "1097-0266"
+   }
+  ]
+ }
+}

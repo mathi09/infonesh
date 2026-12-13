@@ -1,0 +1,228 @@
+{
+ "request": {
+  "url": "https://api.crossref.org/works",
+  "params": {
+   "query.bibliographic": "Frey 2017 The future of employment: how susceptible are jobs to computerisation? Technol Forecast Soc Change",
+   "rows": "5",
+   "select": "DOI,title,author,issued,published-print,published-online,container-title,type,volume,issue,page,publisher,updated-by,score"
+  },
+  "retrieved_at": "2026-12-11T00:43:12+00:00"
+ },
+ "status": 200,
+ "body": {
+  "status": "ok",
+  "message-type": "work-list",
+  "message-version": "1.0.0",
+  "message": {
+   "facets": {},
+   "total-results": 316407,
+   "items": [
+    {
+     "publisher": "Elsevier BV",
+     "published-print": {
+      "date-parts": [
+       [
+        2017,
+        1
+       ]
+      ]
+     },
+     "DOI": "10.1016/j.techfore.2016.08.019",
+     "type": "journal-article",
+     "page": "254-280",
+     "title": [
+      "The future of employment: How susceptible are jobs to computerisation?"
+     ],
+     "volume": "114",
+     "author": [
+      {
+       "given": "Carl Benedikt",
+       "family": "Frey",
+       "sequence": "first",
+       "affiliation": [],
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Michael A.",
+       "family": "Osborne",
+       "sequence": "additional",
+       "affiliation": [],
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "container-title": [
+      "Technological Forecasting and Social Change"
+     ],
+     "score": 67.326004,
+     "issued": {
+      "date-parts": [
+       [
+        2017,
+        1
+       ]
+      ]
+     }
+    },
+    {
+     "DOI": "10.2139/ssrn.2995283",
+     "title": [
+      "Automation, Computerisation and Future Employment In Singapore"
+     ],
+     "author": [
+      {
+       "given": "King Fuei",
+       "family": "Lee",
+       "sequence": "first",
+       "affiliation": [],
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2016
+       ]
+      ]
+     },
+     "container-title": [
+      "SSRN Electronic Journal"
+     ],
+     "type": "journal-article",
+     "publisher": "Elsevier BV",
+     "score": 31.598751
+    },
+    {
+     "publisher": "The IFS",
+     "DOI": "10.1920/re.ifs.2026.0032",
+     "type": "report",
+     "title": [
+      "How does private pension saving change for workers moving from employee jobs into self-employment?"
+     ],
+     "author": [
+      {
+       "ORCID": "https://orcid.org/0000-0001-7863-8096",
+       "authenticated-orcid": false,
+       "given": "Jonathan",
+       "family": "Cribb",
+       "sequence": "first",
+       "affiliation": [],
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "ORCID": "https://orcid.org/0000-0002-2356-7347",
+       "authenticated-orcid": false,
+       "given": "Laurence",
+       "family": "O'Brien",
+       "sequence": "additional",
+       "affiliation": [],
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "published-online": {
+      "date-parts": [
+       [
+        2026,
+        6,
+        11
+       ]
+      ]
+     },
+     "score": 30.721397,
+     "issued": {
+      "date-parts": [
+       [
+        2026,
+        6,
+        11
+       ]
+      ]
+     }
+    },
+    {
+     "publisher": "Praeger Publishers",
+     "published-print": {
+      "date-parts": [
+       [
+        2013
+       ]
+      ]
+     },
+     "DOI": "10.5040/9798400655227.ch-007",
+     "type": "other",
+     "page": "97-116",
+     "title": [
+      "Future Jobs at the Grassroots"
+     ],
+     "container-title": [
+      "Future Jobs"
+     ],
+     "score": 30.449648,
+     "issued": {
+      "date-parts": [
+       [
+        2013
+       ]
+      ]
+     }
+    },
+    {
+     "publisher": "Praeger Publishers",
+     "published-print": {
+      "date-parts": [
+       [
+        2013
+       ]
+      ]
+     },
+     "DOI": "10.5040/9798400655227.ch-001",
+     "type": "other",
+     "page": "3-12",
+     "title": [
+      "The “Good Jobs”"
+     ],
+     "container-title": [
+      "Future Jobs"
+     ],
+     "score": 29.507692,
+     "issued": {
+      "date-parts": [
+       [
+        2013
+       ]
+      ]
+     }
+    }
+   ],
+   "items-per-page": 5,
+   "query": {
+    "start-index": 0,
+    "search-terms": null
+   }
+  }
+ }
+}

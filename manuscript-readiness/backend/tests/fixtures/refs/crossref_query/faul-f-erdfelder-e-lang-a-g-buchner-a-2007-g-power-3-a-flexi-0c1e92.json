@@ -1,0 +1,331 @@
+{
+ "request": {
+  "url": "https://api.crossref.org/works",
+  "params": {
+   "query.bibliographic": "Faul 2007 G*Power 3: A flexible statistical power analysis program for the social, behavioral, and biomedical sciences Behavior Research Methods",
+   "rows": "5",
+   "select": "DOI,title,author,issued,published-print,published-online,container-title,type,volume,issue,page,publisher,updated-by,score"
+  },
+  "retrieved_at": "2026-12-11T00:41:51+00:00"
+ },
+ "status": 200,
+ "body": {
+  "status": "ok",
+  "message-type": "work-list",
+  "message-version": "1.0.0",
+  "message": {
+   "facets": {},
+   "total-results": 719600,
+   "items": [
+    {
+     "publisher": "Springer Science and Business Media LLC",
+     "issue": "2",
+     "published-print": {
+      "date-parts": [
+       [
+        2007,
+        5
+       ]
+      ]
+     },
+     "DOI": "10.3758/bf03193146",
+     "type": "journal-article",
+     "page": "175-191",
+     "title": [
+      "G*Power 3: A flexible statistical power analysis program for the social, behavioral, and biomedical sciences"
+     ],
+     "volume": "39",
+     "author": [
+      {
+       "given": "Franz",
+       "family": "Faul",
+       "sequence": "first",
+       "affiliation": [],
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Edgar",
+       "family": "Erdfelder",
+       "sequence": "additional",
+       "affiliation": [],
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Albert-Georg",
+       "family": "Lang",
+       "sequence": "additional",
+       "affiliation": [],
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Axel",
+       "family": "Buchner",
+       "sequence": "additional",
+       "affiliation": [],
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "container-title": [
+      "Behavior Research Methods"
+     ],
+     "score": 80.34936,
+     "issued": {
+      "date-parts": [
+       [
+        2007,
+        5
+       ]
+      ]
+     }
+    },
+    {
+     "publisher": "Springer Science and Business Media LLC",
+     "issue": "1",
+     "published-print": {
+      "date-parts": [
+       [
+        1996,
+        3
+       ]
+      ]
+     },
+     "DOI": "10.3758/bf03203630",
+     "type": "journal-article",
+     "page": "1-11",
+     "title": [
+      "GPOWER: A general power analysis program"
+     ],
+     "volume": "28",
+     "author": [
+      {
+       "given": "Edgar",
+       "family": "Erdfelder",
+       "sequence": "first",
+       "affiliation": [],
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Franz",
+       "family": "Faul",
+       "sequence": "additional",
+       "affiliation": [],
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Axel",
+       "family": "Buchner",
+       "sequence": "additional",
+       "affiliation": [],
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "container-title": [
+      "Behavior Research Methods, Instruments, &amp; Computers"
+     ],
+     "score": 45.403244,
+     "issued": {
+      "date-parts": [
+       [
+        1996,
+        3
+       ]
+      ]
+     }
+    },
+    {
+     "publisher": "Routledge",
+     "published-print": {
+      "date-parts": [
+       [
+        2013,
+        11,
+        7
+       ]
+      ]
+     },
+     "DOI": "10.4324/9780203127698-9",
+     "type": "book-chapter",
+     "page": "33-70",
+     "title": [
+      "Statistical Power"
+     ],
+     "container-title": [
+      "Statistical Power Analysis for the Social and Behavioral Sciences"
+     ],
+     "score": 44.091133,
+     "issued": {
+      "date-parts": [
+       [
+        2013,
+        11,
+        7
+       ]
+      ]
+     }
+    },
+    {
+     "publisher": "Springer Science and Business Media LLC",
+     "issue": "4",
+     "published-print": {
+      "date-parts": [
+       [
+        2009,
+        11
+       ]
+      ]
+     },
+     "DOI": "10.3758/brm.41.4.1149",
+     "type": "journal-article",
+     "page": "1149-1160",
+     "title": [
+      "Statistical power analyses using G*Power 3.1: Tests for correlation and regression analyses"
+     ],
+     "volume": "41",
+     "author": [
+      {
+       "given": "Franz",
+       "family": "Faul",
+       "sequence": "first",
+       "affiliation": [],
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Edgar",
+       "family": "Erdfelder",
+       "sequence": "additional",
+       "affiliation": [],
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Axel",
+       "family": "Buchner",
+       "sequence": "additional",
+       "affiliation": [],
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Albert-Georg",
+       "family": "Lang",
+       "sequence": "additional",
+       "affiliation": [],
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "container-title": [
+      "Behavior Research Methods"
+     ],
+     "score": 44.063885,
+     "issued": {
+      "date-parts": [
+       [
+        2009,
+        11
+       ]
+      ]
+     }
+    },
+    {
+     "publisher": "Routledge",
+     "DOI": "10.4324/9780203127698",
+     "type": "book",
+     "title": [
+      "Statistical Power Analysis for the Social and Behavioral Sciences"
+     ],
+     "author": [
+      {
+       "given": "Xiaofeng Steven",
+       "family": "Liu",
+       "sequence": "first",
+       "affiliation": [],
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "published-online": {
+      "date-parts": [
+       [
+        2013,
+        11,
+        7
+       ]
+      ]
+     },
+     "score": 42.021683,
+     "issued": {
+      "date-parts": [
+       [
+        2013,
+        11,
+        7
+       ]
+      ]
+     }
+    }
+   ],
+   "items-per-page": 5,
+   "query": {
+    "start-index": 0,
+    "search-terms": null
+   }
+  }
+ }
+}

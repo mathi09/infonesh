@@ -1,0 +1,159 @@
+# Submission Readiness Score. A heuristic for preparation, not an acceptance probability.
+# category score = 100 - sum(deduction x certainty factor), floor 0.
+# Each rule code counts at most `max_counted_per_rule_code` times per category.
+# Overall score = weighted mean of the categories marked "scored" in this phase.
+weights:
+  journal_compliance: 20
+  structure_formatting: 10
+  references_citations: 15
+  theory_argument: 15
+  methodology_analysis: 15
+  writing_quality: 10
+  integrity_ethics: 10
+  journal_fit: 5
+deductions: {Critical: 25, Major: 10, Minor: 3, Suggestion: 0}
+certainty_factor: {Confirmed: 1.0, Check: 0.5, Unverified: 0.0}
+max_counted_per_rule_code: 3
+# scored = included in overall; partial = shown but not in overall; not_available = not built
+category_status:
+  journal_compliance: scored
+  structure_formatting: scored
+  references_citations: scored
+  writing_quality: scored
+  integrity_ethics: scored
+  methodology_analysis: scored
+  theory_argument: scored
+  journal_fit: scored
+# A category that depends on AI modules. When none of the listed modules ran (no AI provider, a failure, the
+# module does not apply), the category takes the status given in `if_not_run` and is left out of the overall score.
+category_requires:
+  theory_argument: {modules: [C2, C3, C4, C7, C8, C9, C11], if_not_run: not_checked}
+  methodology_analysis: {modules: [C5, C6], if_not_run: partial}
+  journal_fit: {modules: [C10], if_not_run: not_checked}
+
+# Category of each rule code (longest matching prefix wins)
+rule_categories:
+  A01: structure_formatting
+  A02: journal_compliance
+  A03: journal_compliance
+  A04: journal_compliance
+  A04.declaration_missing.ethics_approval: integrity_ethics
+  A04.declaration_missing.informed_consent: integrity_ethics
+  A04.declaration_missing.conflict_of_interest: integrity_ethics
+  A04.declaration_missing.ai_use: integrity_ethics
+  A05: references_citations
+  A06: references_citations
+  A06.citation_type_mismatch: journal_compliance
+  A07: references_citations
+  A08: structure_formatting
+  A09: writing_quality
+  A10: methodology_analysis
+  A11: writing_quality
+  A11.variant_against_preference: journal_compliance
+  A12: writing_quality
+  A13: integrity_ethics
+  A14: integrity_ethics
+  B2: references_citations
+  B3: integrity_ethics
+  # Phase 4: AI modules (evidence type AI). C13 (simulated review) gives reports, not issues.
+  C1: writing_quality
+  C2: theory_argument
+  C3: theory_argument
+  C4: theory_argument
+  C5: methodology_analysis
+  C6: methodology_analysis
+  C7: theory_argument
+  C8: theory_argument
+  C9: theory_argument
+  C10: journal_fit
+  C11: theory_argument
+  C12: writing_quality
+
+# Severity of each rule code (longest matching prefix wins). Critical items appear in "Fix before submitting".
+severities:
+  A01.no_title: Minor
+  A01.no_abstract: Major
+  A01.no_references: Major
+  A01.expected_section_missing: Minor
+  A01.low_confidence: Minor
+  A01.no_heading_styles: Suggestion
+  A01.ai_headings: Suggestion
+  A01.latex_missing_input: Major
+  A02.total_over_max: Critical
+  A02.total_under_min: Major
+  A02.abstract_over_max: Major
+  A02.title_words_over: Minor
+  A02.title_chars_over: Minor
+  A02.keywords_missing: Major
+  A02.keywords_too_few: Minor
+  A02.keywords_too_many: Minor
+  A02.highlights_missing: Major
+  A02.highlights_count: Minor
+  A02.highlight_too_long: Minor
+  A02.graphical_abstract_reminder: Suggestion
+  A03.structured_abstract_missing: Critical
+  A03.heading_missing: Major
+  A03.heading_order: Major
+  A04.declaration_missing: Critical
+  A04.section_missing: Major
+  A05.citation_without_reference: Major
+  A05.year_mismatch: Major
+  A05.author_spelling_mismatch: Major
+  A05.reference_not_cited: Minor
+  A05.et_al_misuse: Minor
+  A05.et_al_required: Minor
+  A05.second_author_missing: Minor
+  A05.duplicate_reference: Minor
+  A05.ambiguous_year_suffix: Minor
+  A05.no_citations_detected: Minor
+  A05.latex_bib_missing: Major
+  A05.latex_undefined_citation: Major
+  A06.citation_type_mismatch: Major
+  A06.order_alphabetical: Minor
+  A06.order_numeric: Minor
+  A06.order_citation_sequence: Minor
+  A06.doi_format_mixed: Minor
+  A06.doi_format_style: Minor
+  A06.doi_missing: Minor
+  A06.year_format_mixed: Minor
+  A06.ampersand_mixed: Minor
+  A06.missing_year: Minor
+  A06.et_al_in_list: Minor
+  A06.latex_generated_list: Suggestion
+  A07: Minor
+  A08: Minor
+  A08.latex_undefined_ref: Major
+  A09.undefined: Minor
+  A09.defined_after_use: Minor
+  A09.defined_twice: Minor
+  A09.long_form_after_definition: Suggestion
+  A10.sample_size_mismatch: Major
+  A10.response_rate_mismatch: Minor
+  A10.r2_mismatch: Minor
+  A10.hypotheses_count_mismatch: Major
+  A10.hypothesis_label_mismatch: Minor
+  A11.variant_against_preference: Minor
+  A11.mixed_variants: Minor
+  A11.bm_english_not_italic: Suggestion
+  A12: Suggestion
+  A13.author_name_in_text: Critical
+  A13.email_in_text: Critical
+  A13.orcid_in_text: Critical
+  A13.affiliation_in_text: Critical
+  A13.metadata_identity: Critical
+  A13.comment_or_revision_author: Critical
+  A13.grant_number: Major
+  A13.self_identifying_phrase: Major
+  A14: Minor
+  # Phase 3: reference verification (Database evidence). A missing journal article is a strong signal, because
+  # Crossref and OpenAlex cover nearly all journal articles. Books, chapters and reports are often not indexed, so a
+  # missing one is listed for the author to check without lowering the score.
+  B2.not_found: Major
+  B2.not_found_other: Suggestion
+  B2.doi_incorrect: Major
+  B2.minor_mismatch: Minor
+  B2.doi_missing: Minor
+  B3.retracted: Major
+  B3.expression_of_concern: Minor
+  # AI findings (C1 to C12) carry the severity the model gave (Major, Minor or Suggestion), capped by
+  # severity_ceiling in ai_review.yaml, so they have no entry here.

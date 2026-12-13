@@ -1,0 +1,211 @@
+{
+ "request": {
+  "url": "https://api.crossref.org/works",
+  "params": {
+   "query.bibliographic": "Ajzen 1991 The theory of planned behavior Organizational Behavior and Human Decision Processes",
+   "rows": "5",
+   "select": "DOI,title,author,issued,published-print,published-online,container-title,type,volume,issue,page,publisher,updated-by,score"
+  },
+  "retrieved_at": "2026-12-11T00:41:32+00:00"
+ },
+ "status": 200,
+ "body": {
+  "status": "ok",
+  "message-type": "work-list",
+  "message-version": "1.0.0",
+  "message": {
+   "facets": {},
+   "total-results": 1497505,
+   "items": [
+    {
+     "publisher": "Elsevier BV",
+     "issue": "2",
+     "published-print": {
+      "date-parts": [
+       [
+        1991,
+        12
+       ]
+      ]
+     },
+     "DOI": "10.1016/0749-5978(91)90020-t",
+     "type": "journal-article",
+     "page": "179-211",
+     "title": [
+      "The theory of planned behavior"
+     ],
+     "volume": "50",
+     "author": [
+      {
+       "given": "Icek",
+       "family": "Ajzen",
+       "sequence": "first",
+       "affiliation": [],
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "container-title": [
+      "Organizational Behavior and Human Decision Processes"
+     ],
+     "score": 81.8538,
+     "issued": {
+      "date-parts": [
+       [
+        1991,
+        12
+       ]
+      ]
+     }
+    },
+    {
+     "publisher": "Elsevier BV",
+     "issue": "2",
+     "published-print": {
+      "date-parts": [
+       [
+        1991,
+        12
+       ]
+      ]
+     },
+     "DOI": "10.1016/0749-5978(91)90022-l",
+     "type": "journal-article",
+     "page": "248-287",
+     "title": [
+      "Social cognitive theory of self-regulation"
+     ],
+     "volume": "50",
+     "author": [
+      {
+       "given": "Albert",
+       "family": "Bandura",
+       "sequence": "first",
+       "affiliation": [],
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "container-title": [
+      "Organizational Behavior and Human Decision Processes"
+     ],
+     "score": 56.609035,
+     "issued": {
+      "date-parts": [
+       [
+        1991,
+        12
+       ]
+      ]
+     }
+    },
+    {
+     "publisher": "Elsevier BV",
+     "issue": "1",
+     "published-print": {
+      "date-parts": [
+       [
+        1991,
+        2
+       ]
+      ]
+     },
+     "DOI": "10.1016/0749-5978(91)90001-a",
+     "type": "journal-article",
+     "page": "i",
+     "title": [
+      "Editorial Board"
+     ],
+     "volume": "48",
+     "container-title": [
+      "Organizational Behavior and Human Decision Processes"
+     ],
+     "score": 55.401882,
+     "issued": {
+      "date-parts": [
+       [
+        1991,
+        2
+       ]
+      ]
+     }
+    },
+    {
+     "publisher": "Elsevier BV",
+     "issue": "1",
+     "published-print": {
+      "date-parts": [
+       [
+        1991,
+        10
+       ]
+      ]
+     },
+     "DOI": "10.1016/0749-5978(91)90030-w",
+     "type": "journal-article",
+     "page": "i",
+     "title": [
+      "Editorial Board"
+     ],
+     "volume": "50",
+     "container-title": [
+      "Organizational Behavior and Human Decision Processes"
+     ],
+     "score": 55.373394,
+     "issued": {
+      "date-parts": [
+       [
+        1991,
+        10
+       ]
+      ]
+     }
+    },
+    {
+     "publisher": "Elsevier BV",
+     "issue": "1",
+     "published-print": {
+      "date-parts": [
+       [
+        1991,
+        6
+       ]
+      ]
+     },
+     "DOI": "10.1016/0749-5978(91)90038-u",
+     "type": "journal-article",
+     "page": "i",
+     "title": [
+      "Editorial Board"
+     ],
+     "volume": "49",
+     "container-title": [
+      "Organizational Behavior and Human Decision Processes"
+     ],
+     "score": 55.314857,
+     "issued": {
+      "date-parts": [
+       [
+        1991,
+        6
+       ]
+      ]
+     }
+    }
+   ],
+   "items-per-page": 5,
+   "query": {
+    "start-index": 0,
+    "search-terms": null
+   }
+  }
+ }
+}

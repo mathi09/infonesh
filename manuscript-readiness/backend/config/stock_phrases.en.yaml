@@ -1,0 +1,36 @@
+# A12 "Style: overused phrasing" (English). A style check only, not an AI-text detector.
+# Starter list drafted for the owner's review. Matching ignores case and curly/straight apostrophes.
+label: "Style: overused phrasing"
+phrases:
+  - delve into
+  - delves into
+  - delving into
+  - in today's fast-paced world
+  - it is important to note
+  - it is worth noting
+  - plays a pivotal role
+  - play a pivotal role
+  - playing a pivotal role
+  - a testament to
+  - navigate the complexities
+  - navigating the complexities
+  - shed light on
+  - sheds light on
+  - shedding light on
+  - in the realm of
+  - ever-evolving
+  - ever-changing landscape
+  - rich tapestry
+  - intricate interplay
+  - underscores the importance
+  - underscore the importance
+  - a myriad of
+  - a plethora of
+  - pave the way
+  - paves the way
+  - harness the power
+  - unlock the potential
+  - game-changer
+  - in the digital age
+  - serves as a cornerstone
+  - multifaceted nature

@@ -1,0 +1,1400 @@
+{
+ "request": {
+  "url": "https://api.crossref.org/works/10.1108/EBR-11-2018-0203",
+  "params": {},
+  "retrieved_at": "2026-12-11T00:32:58+00:00"
+ },
+ "status": 200,
+ "body": {
+  "status": "ok",
+  "message-type": "work",
+  "message-version": "1.0.0",
+  "message": {
+   "indexed": {
+    "date-parts": [
+     [
+      2026,
+      12,
+      10
+     ]
+    ],
+    "date-time": "2026-12-10T12:35:19Z",
+    "timestamp": 1796906119770,
+    "version": "4.11.3"
+   },
+   "reference-count": 128,
+   "publisher": "Emerald",
+   "issue": "1",
+   "license": [
+    {
+     "start": {
+      "date-parts": [
+       [
+        2019,
+        1,
+        14
+       ]
+      ],
+      "date-time": "2019-01-14T00:00:00Z",
+      "timestamp": 1547424000000
+     },
+     "content-version": "tdm",
+     "delay-in-days": 0,
+     "URL": "https://www.emerald.com/insight/site-policies"
+    }
+   ],
+   "content-domain": {
+    "domain": [],
+    "crossmark-restriction": false
+   },
+   "short-container-title": [
+    "EBR"
+   ],
+   "published-print": {
+    "date-parts": [
+     [
+      2019,
+      1,
+      14
+     ]
+    ]
+   },
+   "abstract": "<jats:sec>\n                    <jats:title content-type=\"abstract-subheading\">Purpose</jats:title>\n                    <jats:p>The purpose of this paper is to provide a comprehensive, yet concise, overview of the considerations and metrics required for partial least squares structural equation modeling (PLS-SEM) analysis and result reporting. Preliminary considerations are summarized first, including reasons for choosing PLS-SEM, recommended sample size in selected contexts, distributional assumptions, use of secondary data, statistical power and the need for goodness-of-fit testing. Next, the metrics as well as the rules of thumb that should be applied to assess the PLS-SEM results are covered. Besides presenting established PLS-SEM evaluation criteria, the overview includes the following new guidelines: PLSpredict (i.e., a novel approach for assessing a model’s out-of-sample prediction), metrics for model comparisons, and several complementary methods for checking the results’ robustness.</jats:p>\n                  </jats:sec>\n                  <jats:sec>\n                    <jats:title content-type=\"abstract-subheading\">Design/methodology/approach</jats:title>\n                    <jats:p>This paper provides an overview of previously and recently proposed metrics as well as rules of thumb for evaluating the research results based on the application of PLS-SEM.</jats:p>\n                  </jats:sec>\n                  <jats:sec>\n                    <jats:title content-type=\"abstract-subheading\">Findings</jats:title>\n                    <jats:p>Most of the previously applied metrics for evaluating PLS-SEM results are still relevant. Nevertheless, scholars need to be knowledgeable about recently proposed metrics (e.g. model comparison criteria) and methods (e.g. endogeneity assessment, latent class analysis and PLSpredict), and when and how to apply them to extend their analyses.</jats:p>\n                  </jats:sec>\n                  <jats:sec>\n                    <jats:title content-type=\"abstract-subheading\">Research limitations/implications</jats:title>\n                    <jats:p>Methodological developments associated with PLS-SEM are rapidly emerging. The metrics reported in this paper are useful for current applications, but must always be up to date with the latest developments in the PLS-SEM method.</jats:p>\n                  </jats:sec>\n                  <jats:sec>\n                    <jats:title content-type=\"abstract-subheading\">Originality/value</jats:title>\n                    <jats:p>In light of more recent research and methodological developments in the PLS-SEM domain, guidelines for the method’s use need to be continuously extended and updated. This paper is the most current and comprehensive summary of the PLS-SEM method and the metrics applied to assess its solutions.</jats:p>\n                  </jats:sec>",
+   "DOI": "10.1108/ebr-11-2018-0203",
+   "type": "journal-article",
+   "created": {
+    "date-parts": [
+     [
+      2018,
+      12,
+      19
+     ]
+    ],
+    "date-time": "2018-12-19T19:07:32Z",
+    "timestamp": 1545246452000
+   },
+   "page": "2-24",
+   "source": "Crossref",
+   "is-referenced-by-count": 25309,
+   "title": [
+    "When to use and how to report the results of PLS-SEM"
+   ],
+   "prefix": "10.1108",
+   "volume": "31",
+   "author": [
+    {
+     "given": "Joseph F.",
+     "family": "Hair",
+     "sequence": "first",
+     "affiliation": [],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "given": "Jeffrey J.",
+     "family": "Risher",
+     "sequence": "additional",
+     "affiliation": [],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "given": "Marko",
+     "family": "Sarstedt",
+     "sequence": "additional",
+     "affiliation": [],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "given": "Christian M.",
+     "family": "Ringle",
+     "sequence": "additional",
+     "affiliation": [],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    }
+   ],
+   "member": "140",
+   "reference": [
+    {
+     "issue": "3",
+     "key": "key2020092517143246000_ref001",
+     "doi-asserted-by": "crossref",
+     "first-page": "1001",
+     "DOI": "10.25300/MISQ/2018/13587",
+     "article-title": "Statistical inference with PLSc using bootstrap confidence intervals",
+     "volume": "42",
+     "year": "2018",
+     "journal-title": "MIS Quarterly"
+    },
+    {
+     "issue": "11/12",
+     "key": "key2020092517143246000_ref002",
+     "first-page": "1011",
+     "article-title": "Why PLS-SEM is suitable for complex modelling? An empirical illustration in big data analytics quality",
+     "volume": "28",
+     "year": "2017",
+     "journal-title": "Production Planning and Control"
+    },
+    {
+     "key": "key2020092517143246000_ref003",
+     "volume-title": "Applying Partial Least Squares in Tourism and Hospitality Research",
+     "year": "2018"
+    },
+    {
+     "issue": "1",
+     "key": "key2020092517143246000_ref004",
+     "doi-asserted-by": "crossref",
+     "first-page": "514",
+     "DOI": "10.1108/IJCHM-10-2016-0568",
+     "article-title": "An assessment of the use of partial least squares structural equation modeling (PLS-SEM) in hospitality research",
+     "volume": "30",
+     "year": "2018",
+     "journal-title": "International Journal of Contemporary Hospitality Management"
+    },
+    {
+     "key": "key2020092517143246000_ref005",
+     "volume-title": "Partial Least Squares Structural Equation Modeling: Recent Advances in Banking and Finance",
+     "year": "2018"
+    },
+    {
+     "issue": "3",
+     "key": "key2020092517143246000_ref006",
+     "doi-asserted-by": "crossref",
+     "first-page": "285",
+     "DOI": "10.1177/1476127008094339",
+     "article-title": "Controlling for endogeneity with instrumental variables in strategic management research",
+     "volume": "6",
+     "year": "2008",
+     "journal-title": "Strategic Organization"
+    },
+    {
+     "issue": "2",
+     "key": "key2020092517143246000_ref008",
+     "doi-asserted-by": "crossref",
+     "first-page": "1",
+     "DOI": "10.47263/JASEM.2(2)01",
+     "article-title": "Estimating moderating effects in PLS-SEM and PLSc-SEM: interaction term generation*data treatment",
+     "volume": "2",
+     "year": "2018",
+     "journal-title": "Journal of Applied Structural Equation Modeling"
+    },
+    {
+     "issue": "3",
+     "key": "key2020092517143246000_ref007",
+     "doi-asserted-by": "crossref",
+     "first-page": "665",
+     "DOI": "10.25300/MISQ/2013/37.3.01",
+     "article-title": "Discovering unobserved heterogeneity in structural equation models to avert validity threats",
+     "volume": "37",
+     "year": "2013",
+     "journal-title": "MIS Quarterly"
+    },
+    {
+     "issue": "4",
+     "key": "key2020092517143246000_ref039a",
+     "doi-asserted-by": "crossref",
+     "first-page": "643",
+     "DOI": "10.1007/s11002-014-9299-9",
+     "article-title": "How collinearity affects mixture regression results",
+     "volume": "26",
+     "year": "2015",
+     "journal-title": "Marketing Letters"
+    },
+    {
+     "issue": "1",
+     "key": "key2020092517143246000_ref009",
+     "doi-asserted-by": "crossref",
+     "first-page": "3",
+     "DOI": "10.1037/1082-989X.5.1.3",
+     "article-title": "A tetrad test for causal indicators",
+     "volume": "5",
+     "year": "2000",
+     "journal-title": "Psychological Methods"
+    },
+    {
+     "key": "key2020092517143246000_ref010",
+     "first-page": "139",
+     "article-title": "The robustness of LISREL modeling revisited",
+     "volume-title": "Structural Equation Modeling: Present and Future",
+     "year": "2001",
+     "edition": "Eds"
+    },
+    {
+     "key": "key2020092517143246000_ref011",
+     "first-page": "689",
+     "article-title": "Interpretation of formative measurement in information systems research",
+     "volume-title": "MIS Quarterly",
+     "year": "2009"
+    },
+    {
+     "issue": "11",
+     "key": "key2020092517143246000_ref012",
+     "doi-asserted-by": "crossref",
+     "first-page": "3192",
+     "DOI": "10.1108/IJCHM-10-2017-0649",
+     "article-title": "Convergent validity assessment of formatively measured constructs in PLS-SEM: on using single-item versus multi-item measures in redundancy analyses",
+     "volume": "30",
+     "year": "2018",
+     "journal-title": "International Journal of Contemporary Hospitality Management"
+    },
+    {
+     "key": "key2020092517143246000_ref013",
+     "first-page": "295",
+     "article-title": "The partial least squares approach to structural equation modeling",
+     "volume-title": "Modern Methods for Business Research",
+     "year": "1998",
+     "edition": "Ed."
+    },
+    {
+     "key": "key2020092517143246000_ref014",
+     "volume-title": "PLS-Graph 3.0",
+     "year": "2003"
+    },
+    {
+     "key": "key2020092517143246000_ref015",
+     "first-page": "655",
+     "article-title": "How to write up and report PLS analyses",
+     "volume-title": "Handbook of Partial Least Squares: Concepts, Methods and Applications (Springer Handbooks of Computational Statistics Series)",
+     "year": "2010",
+     "edition": "Eds"
+    },
+    {
+     "key": "key2020092517143246000_ref016",
+     "first-page": "171",
+     "article-title": "A permutation based procedure for multi-group PLS analysis: results of tests of differences on simulated data and a cross cultural analysis of the sourcing of information system services between Germany and the USA",
+     "volume-title": "Handbook of Partial Least Squares: Concepts, Methods and Applications (Springer Handbooks of Computational Statistics Series)",
+     "year": "2010",
+     "edition": "Eds"
+    },
+    {
+     "issue": "2",
+     "key": "key2020092517143246000_ref017",
+     "doi-asserted-by": "crossref",
+     "first-page": "347",
+     "DOI": "10.1111/j.2044-8317.1991.tb00966.x",
+     "article-title": "Scaled test statistics and robust standard errors for Non-Normal data in covariance structure analysis: a monte carlo study",
+     "volume": "44",
+     "year": "1991",
+     "journal-title": "British Journal of Mathematical and Statistical Psychology"
+    },
+    {
+     "key": "key2020092517143246000_ref018",
+     "volume-title": "Sampling Techniques",
+     "year": "1977"
+    },
+    {
+     "key": "key2020092517143246000_ref019",
+     "volume-title": "Statistical Power Analysis for the Behavioral Sciences: Lawrence Erlbaum Associates",
+     "year": "1988"
+    },
+    {
+     "key": "key2020092517143246000_ref020",
+     "first-page": "35",
+     "article-title": "Predictions from partial least squares models",
+     "volume-title": "Applying Partial Least Squares in Tourism and Hospitality Research",
+     "year": "2018",
+     "edition": "Eds"
+    },
+    {
+     "issue": "3",
+     "key": "key2020092517143246000_ref021",
+     "doi-asserted-by": "crossref",
+     "first-page": "434",
+     "DOI": "10.1007/s11747-011-0300-3",
+     "article-title": "Guidelines for choosing between multi-item and single-item scales for construct measurement: a predictive validity perspective",
+     "volume": "40",
+     "year": "2012",
+     "journal-title": "Journal of the Academy of Marketing Science"
+    },
+    {
+     "issue": "2",
+     "key": "key2020092517143246000_ref022",
+     "doi-asserted-by": "crossref",
+     "first-page": "269",
+     "DOI": "10.1509/jmkr.38.2.269.18845",
+     "article-title": "Index construction with formative indicators: an alternative to scale development",
+     "volume": "38",
+     "year": "2001",
+     "journal-title": "Journal of Marketing Research"
+    },
+    {
+     "issue": "2",
+     "key": "key2020092517143246000_ref023",
+     "doi-asserted-by": "crossref",
+     "first-page": "297",
+     "DOI": "10.25300/MISQ/2015/39.2.02",
+     "article-title": "Consistent partial least squares path modeling",
+     "volume": "39",
+     "year": "2015",
+     "journal-title": "MIS Quarterly"
+    },
+    {
+     "issue": "6",
+     "key": "key2020092517143246000_ref024",
+     "doi-asserted-by": "crossref",
+     "first-page": "695",
+     "DOI": "10.1177/0047287515569779",
+     "article-title": "Using partial least squares structural equation modeling in tourism research: a review of past research and recommendations for future applications",
+     "volume": "55",
+     "year": "2016",
+     "journal-title": "Journal of Travel Research"
+    },
+    {
+     "key": "key2020092517143246000_ref025",
+     "doi-asserted-by": "crossref",
+     "first-page": "153",
+     "DOI": "10.1007/978-3-319-64069-3_7",
+     "article-title": "Predictive path modeling through PLS and other component-based approaches: methodological issues and performance evaluation",
+     "volume-title": "Partial Least Squares Path Modeling: Basic Concepts, Methodological Issues and Applications",
+     "year": "2017"
+    },
+    {
+     "issue": "3",
+     "key": "key2020092517143246000_ref026",
+     "doi-asserted-by": "crossref",
+     "first-page": "196",
+     "DOI": "10.1177/109467050133001",
+     "article-title": "Do we really need multiple-item measures in service research?",
+     "volume": "3",
+     "year": "2001",
+     "journal-title": "Journal of Service Research"
+    },
+    {
+     "issue": "397",
+     "key": "key2020092517143246000_ref027",
+     "doi-asserted-by": "crossref",
+     "first-page": "171",
+     "DOI": "10.1080/01621459.1987.10478410",
+     "article-title": "Better bootstrap confidence intervals",
+     "volume": "82",
+     "year": "1987",
+     "journal-title": "Journal of the American Statistical Association"
+    },
+    {
+     "issue": "4",
+     "key": "key2020092517143246000_ref028",
+     "doi-asserted-by": "crossref",
+     "first-page": "440",
+     "DOI": "10.1177/002224378201900406",
+     "article-title": "Two structural equation models: LISREL and PLS applied to consumer exit-voice theory",
+     "volume": "19",
+     "year": "1982",
+     "journal-title": "Journal of Marketing Research"
+    },
+    {
+     "issue": "1",
+     "key": "key2020092517143246000_ref029",
+     "doi-asserted-by": "crossref",
+     "first-page": "39",
+     "DOI": "10.1177/002224378101800104",
+     "article-title": "Evaluating structural equation models with unobservable variables and measurement error",
+     "volume": "18",
+     "year": "1981",
+     "journal-title": "Journal of Marketing Research"
+    },
+    {
+     "key": "key2020092517143246000_ref030",
+     "article-title": "Heuristics versus statistics in discriminant validity testing: a comparison of four procedures",
+     "volume-title": "Internet Research",
+     "year": "2019"
+    },
+    {
+     "key": "key2020092517143246000_ref031",
+     "volume-title": "Partial Least Squares Regression and Structural Equation Models",
+     "year": "2016"
+    },
+    {
+     "issue": "1",
+     "key": "key2020092517143246000_ref032",
+     "doi-asserted-by": "crossref",
+     "first-page": "101",
+     "DOI": "10.1093/biomet/61.1.101",
+     "article-title": "A predictive approach to the random effects model",
+     "volume": "61",
+     "year": "1974",
+     "journal-title": "Biometrika"
+    },
+    {
+     "issue": "1",
+     "key": "key2020092517143246000_ref033",
+     "doi-asserted-by": "crossref",
+     "first-page": "55",
+     "DOI": "10.2307/2526135",
+     "article-title": "Estimating regression models of finite but unknown order",
+     "volume": "22",
+     "year": "1981",
+     "journal-title": "International Economic Review"
+    },
+    {
+     "issue": "3",
+     "key": "key2020092517143246000_ref034",
+     "doi-asserted-by": "crossref",
+     "first-page": "981",
+     "DOI": "10.2307/41703490",
+     "article-title": "Does PLS have advantages for small sample size or non-normal data?",
+     "volume": "36",
+     "year": "2012",
+     "journal-title": "MIS Quarterly"
+    },
+    {
+     "key": "key2020092517143246000_ref035",
+     "doi-asserted-by": "crossref",
+     "first-page": "691",
+     "DOI": "10.1007/978-3-540-32827-8_30",
+     "article-title": "Evaluation of structural equation models using the partial least squares (PLS) Approach",
+     "volume-title": "Handbook of Partial Least Squares: Concepts, Methods and Applications (Springer Handbooks of Computational Statistics Series)",
+     "year": "2010"
+    },
+    {
+     "issue": "12",
+     "key": "key2020092517143246000_ref036",
+     "doi-asserted-by": "crossref",
+     "first-page": "1238",
+     "DOI": "10.1016/j.jbusres.2008.01.012",
+     "article-title": "Confirmatory tetrad analysis in PLS path modeling",
+     "volume": "61",
+     "year": "2008",
+     "journal-title": "Journal of Business Research"
+    },
+    {
+     "issue": "3",
+     "key": "key2020092517143246000_ref037",
+     "doi-asserted-by": "crossref",
+     "first-page": "243",
+     "DOI": "10.1007/BF03396655",
+     "article-title": "Capturing customer heterogeneity using a finite mixture PLS approach",
+     "volume": "54",
+     "year": "2002",
+     "journal-title": "Schmalenbach Business Review"
+    },
+    {
+     "key": "key2020092517143246000_ref039",
+     "volume-title": "A Primer on Partial Least Squares Structural Equation Modeling (PLS-SEM)",
+     "year": "2017"
+    },
+    {
+     "issue": "5",
+     "key": "key2020092517143246000_ref041",
+     "doi-asserted-by": "crossref",
+     "first-page": "616",
+     "DOI": "10.1007/s11747-017-0517-x",
+     "article-title": "Mirror, Mirror on the wall: a comparative evaluation of composite-based structural equation modeling methods",
+     "volume": "45",
+     "year": "2017",
+     "journal-title": "Journal of the Academy of Marketing Science"
+    },
+    {
+     "issue": "2",
+     "key": "key2020092517143246000_ref042",
+     "doi-asserted-by": "crossref",
+     "first-page": "139",
+     "DOI": "10.2753/MTP1069-6679190202",
+     "article-title": "PLS-SEM: indeed a silver bullet",
+     "volume": "19",
+     "year": "2011",
+     "journal-title": "Journal of Marketing Theory and Practice"
+    },
+    {
+     "issue": "1/2",
+     "key": "key2020092517143246000_ref043",
+     "first-page": "1",
+     "article-title": "Partial least squares structural equation modeling: rigorous applications, better results and higher acceptance",
+     "volume": "46",
+     "year": "2013",
+     "journal-title": "Long Range Planning"
+    },
+    {
+     "issue": "2",
+     "key": "key2020092517143246000_ref044",
+     "doi-asserted-by": "crossref",
+     "first-page": "106",
+     "DOI": "10.1108/EBR-10-2013-0128",
+     "article-title": "Partial least squares structural equation modeling (PLS-SEM): an emerging tool in business research",
+     "volume": "26",
+     "year": "2014",
+     "journal-title": "European Business Review"
+    },
+    {
+     "issue": "1",
+     "key": "key2020092517143246000_ref045",
+     "doi-asserted-by": "crossref",
+     "first-page": "63",
+     "DOI": "10.1108/EBR-09-2015-0094",
+     "article-title": "Identifying and treating unobserved heterogeneity with FIMIX-PLS: part I – method",
+     "volume": "28",
+     "year": "2016",
+     "journal-title": "European Business Review"
+    },
+    {
+     "issue": "5/6",
+     "key": "key2020092517143246000_ref046",
+     "first-page": "320",
+     "article-title": "The use of partial least squares structural equation modeling in strategic management research: a review of past practices and recommendations for future applications",
+     "volume": "45",
+     "year": "2012",
+     "journal-title": "Long Range Planning"
+    },
+    {
+     "key": "key2020092517143246000_ref047",
+     "article-title": "Rethinking some of the rethinking of partial least squares",
+     "year": "2019",
+     "journal-title": "European Journal of Marketing"
+    },
+    {
+     "key": "key2020092517143246000_ref048",
+     "volume-title": "Advanced Issues in Partial Least Squares Structural Equation Modeling (PLS-SEM)",
+     "year": "2018"
+    },
+    {
+     "issue": "3",
+     "key": "key2020092517143246000_ref049",
+     "doi-asserted-by": "crossref",
+     "first-page": "414",
+     "DOI": "10.1007/s11747-011-0261-6",
+     "article-title": "An assessment of the use of partial least squares structural equation modeling in marketing research",
+     "volume": "40",
+     "year": "2012",
+     "journal-title": "Journal of the Academy of Marketing Science"
+    },
+    {
+     "issue": "2",
+     "key": "key2020092517143246000_ref050",
+     "doi-asserted-by": "crossref",
+     "first-page": "182",
+     "DOI": "10.1177/1094428114526928",
+     "article-title": "Common beliefs and reality about partial least squares: comments on Rönkkö and Evermann (2013)",
+     "volume": "17",
+     "year": "2014",
+     "journal-title": "Organizational Research Methods"
+    },
+    {
+     "key": "key2020092517143246000_ref051",
+     "doi-asserted-by": "crossref",
+     "first-page": "713",
+     "DOI": "10.1007/978-3-540-32827-8_31",
+     "article-title": "Testing moderating effects in PLS path models: an illustration of available procedures",
+     "volume-title": "Handbook of Partial Least Squares: Concepts, Methods and Applications (Springer Handbooks of Computational Statistics Series)",
+     "year": "2010"
+    },
+    {
+     "issue": "1",
+     "key": "key2020092517143246000_ref052",
+     "first-page": "1",
+     "article-title": "Using PLS path modeling in new technology research: Updated guidelines",
+     "volume": "116",
+     "year": "2016",
+     "journal-title": "Industrial Management and Data Systems"
+    },
+    {
+     "key": "key2020092517143246000_ref053",
+     "first-page": "19",
+     "article-title": "Partial least squares path modeling: updated guidelines",
+     "volume-title": "Partial Least Squares Structural Equation Modeling: Basic Concepts, Methodological Issues and Applications",
+     "year": "2017"
+    },
+    {
+     "issue": "1",
+     "key": "key2020092517143246000_ref054",
+     "doi-asserted-by": "crossref",
+     "first-page": "115",
+     "DOI": "10.1007/s11747-014-0403-8",
+     "article-title": "A new criterion for assessing discriminant validity in variance-based structural equation modeling",
+     "volume": "43",
+     "year": "2015",
+     "journal-title": "Journal of the Academy of Marketing Science"
+    },
+    {
+     "issue": "3",
+     "key": "key2020092517143246000_ref055",
+     "doi-asserted-by": "crossref",
+     "first-page": "405",
+     "DOI": "10.1108/IMR-09-2014-0304",
+     "article-title": "Testing measurement invariance of composites using partial least squares",
+     "volume": "33",
+     "year": "2016",
+     "journal-title": "International Marketing Review"
+    },
+    {
+     "key": "key2020092517143246000_ref056",
+     "first-page": "277",
+     "article-title": "The use of partial least squares path modeling in international marketing",
+     "volume-title": "Advances in International Marketing",
+     "year": "2009",
+     "edition": "Eds"
+    },
+    {
+     "issue": "2",
+     "key": "key2020092517143246000_ref057",
+     "doi-asserted-by": "crossref",
+     "first-page": "565",
+     "DOI": "10.1007/s00180-012-0317-1",
+     "article-title": "Goodness-of-fit indices for partial least squares path modeling",
+     "volume": "28",
+     "year": "2013",
+     "journal-title": "Computational Statistics"
+    },
+    {
+     "issue": "2",
+     "key": "key2020092517143246000_ref058",
+     "doi-asserted-by": "crossref",
+     "first-page": "154",
+     "DOI": "10.1016/S0148-2963(01)00299-5",
+     "article-title": "Assessing the validity of secondary data proxies for marketing constructs",
+     "volume": "57",
+     "year": "2004",
+     "journal-title": "Journal of Business Research"
+    },
+    {
+     "issue": "3",
+     "key": "key2020092517143246000_ref059",
+     "doi-asserted-by": "crossref",
+     "first-page": "1",
+     "DOI": "10.1509/jim.17.0151",
+     "article-title": "Addressing endogeneity in international marketing applications of partial least squares structural equation modeling",
+     "volume": "26",
+     "year": "2018",
+     "journal-title": "Journal of International Marketing"
+    },
+    {
+     "issue": "2",
+     "key": "key2020092517143246000_ref0110a",
+     "doi-asserted-by": "crossref",
+     "first-page": "231",
+     "DOI": "10.2308/TAR-9706165833",
+     "article-title": "The choice of performance measures in annual bonus contracts",
+     "volume": "72",
+     "year": "1997",
+     "journal-title": "Accounting Review"
+    },
+    {
+     "issue": "4",
+     "key": "key2020092517143246000_ref060",
+     "doi-asserted-by": "crossref",
+     "first-page": "409",
+     "DOI": "10.1007/BF02291366",
+     "article-title": "Simultaneous factor analysis in several populations",
+     "volume": "36",
+     "year": "1971",
+     "journal-title": "Psychometrika"
+    },
+    {
+     "key": "key2020092517143246000_ref061",
+     "first-page": "255",
+     "article-title": "A general method for estimating a linear structural equation system",
+     "volume-title": "Structural Equation Models in the Social Sciences",
+     "year": "1973"
+    },
+    {
+     "issue": "4",
+     "key": "key2020092517143246000_ref062",
+     "doi-asserted-by": "crossref",
+     "first-page": "259",
+     "DOI": "10.1016/j.pursup.2015.04.005",
+     "article-title": "A structured review of partial least squares in supply chain management research",
+     "volume": "21",
+     "year": "2015",
+     "journal-title": "Journal of Purchasing and Supply Management"
+    },
+    {
+     "key": "key2020092517143246000_ref063",
+     "article-title": "Methodological research on partial least squares structural equation modeling (PLS-SEM): an analysis based on social network approaches",
+     "volume-title": "Internet Research",
+     "year": "2019"
+    },
+    {
+     "issue": "1",
+     "key": "key2020092517143246000_ref064",
+     "doi-asserted-by": "crossref",
+     "first-page": "227",
+     "DOI": "10.1111/isj.12131",
+     "article-title": "Minimum sample size estimation in PLS-SEM: the inverse square root and gamma-exponential methods",
+     "volume": "28",
+     "year": "2018",
+     "journal-title": "Information Systems Journal"
+    },
+    {
+     "key": "key2020092517143246000_ref065",
+     "doi-asserted-by": "crossref",
+     "first-page": "53",
+     "DOI": "10.1108/978-1-78756-699-620181004",
+     "article-title": "PLS path modeling in hospitality and tourism research: the golden age and days of future Past",
+     "volume-title": "Applying Partial Least Squares in Tourism and Hospitality Research",
+     "year": "2018"
+    },
+    {
+     "key": "key2020092517143246000_ref066",
+     "volume-title": "Latent Variable Path Modeling with Partial Least Squares",
+     "year": "1989"
+    },
+    {
+     "key": "key2020092517143246000_ref067",
+     "first-page": "31",
+     "article-title": "You write, but others read: common methodological misunderstandings in PLS and related methods",
+     "volume-title": "New Perspectives in Partial Least Squares and Related Methods",
+     "year": "2013"
+    },
+    {
+     "key": "key2020092517143246000_ref068",
+     "first-page": "171",
+     "article-title": "Foreword: a critical look at partial least squares modeling",
+     "volume-title": "MIS Quarterly",
+     "year": "2009"
+    },
+    {
+     "key": "key2020092517143246000_ref069",
+     "first-page": "717",
+     "article-title": "When imprecise statistical statements become problematic: a response to Goodhue, Lewis, and Thompson",
+     "volume-title": "MIS Quarterly",
+     "year": "2012"
+    },
+    {
+     "key": "key2020092517143246000_ref070",
+     "first-page": "III",
+     "article-title": "PLS: a silver bullet?",
+     "volume-title": "MIS Quarterly",
+     "year": "2006"
+    },
+    {
+     "issue": "3",
+     "key": "key2020092517143246000_ref039aa",
+     "doi-asserted-by": "crossref",
+     "first-page": "268",
+     "DOI": "10.1177/002224379102800302",
+     "article-title": "Collinearity, power, and interpretation of multiple regression analysis",
+     "volume": "28",
+     "year": "1991",
+     "journal-title": "Journal of Marketing Research"
+    },
+    {
+     "issue": "13",
+     "key": "key2020092517143246000_ref071",
+     "doi-asserted-by": "crossref",
+     "first-page": "2305",
+     "DOI": "10.1080/03610921003778225",
+     "article-title": "Partial least squares (PLS) methods: origins, evolution, and application to social sciences",
+     "volume": "40",
+     "year": "2011",
+     "journal-title": "Communications in Statistics – Theory and Methods"
+    },
+    {
+     "key": "key2020092517143246000_ref072",
+     "first-page": "219",
+     "article-title": "Applying Multi-group analysis in PLS-SEM: a step-by-step process",
+     "volume-title": "Partial Least Squares Structural Equation Modeling: Basic Concepts, Methodological Issues and Applications",
+     "year": "2017"
+    },
+    {
+     "issue": "2",
+     "key": "key2020092517143246000_ref073",
+     "doi-asserted-by": "crossref",
+     "first-page": "208",
+     "DOI": "10.1108/EBR-09-2015-0095",
+     "article-title": "Identifying and treating unobserved heterogeneity with FIMIX-PLS: part II – a case study",
+     "volume": "28",
+     "year": "2016",
+     "journal-title": "European Business Review"
+    },
+    {
+     "issue": "3",
+     "key": "key2020092517143246000_ref074",
+     "first-page": "1",
+     "article-title": "semPLS: structural equation modeling using partial least squares",
+     "volume": "48",
+     "year": "2012",
+     "journal-title": "Journal of Statistical Software"
+    },
+    {
+     "key": "key2020092517143246000_ref075",
+     "doi-asserted-by": "crossref",
+     "first-page": "19",
+     "DOI": "10.1016/j.acclit.2016.09.003",
+     "article-title": "The use of partial least squares structural equation modelling (PLS-SEM) in management accounting research: Directions for future theory development",
+     "volume": "37",
+     "year": "2016",
+     "journal-title": "Journal of Accounting Literature"
+    },
+    {
+     "issue": "9",
+     "key": "key2020092517143246000_ref076",
+     "first-page": "1849",
+     "article-title": "Mediation analysis in partial least squares path modeling: Helping researchers discuss more sophisticated models",
+     "volume": "119",
+     "year": "2016",
+     "journal-title": "Industrial Management and Data Systems"
+    },
+    {
+     "issue": "4",
+     "key": "key2020092517143246000_ref077",
+     "doi-asserted-by": "crossref",
+     "first-page": "557",
+     "DOI": "10.1207/S15328007SEM0704_3",
+     "article-title": "The performance of ML, GLS, and WLS estimation in structural equation modeling under conditions of misspecification and nonnormality",
+     "volume": "7",
+     "year": "2000",
+     "journal-title": "Structural Equation Modeling: A Multidisciplinary Journal"
+    },
+    {
+     "issue": "4",
+     "key": "key2020092517143246000_ref078",
+     "doi-asserted-by": "crossref",
+     "first-page": "567",
+     "DOI": "10.1287/mksc.1120.0718",
+     "article-title": "Handling endogenous regressors by joint estimation using copulas",
+     "volume": "31",
+     "year": "2012",
+     "journal-title": "Marketing Science"
+    },
+    {
+     "issue": "6",
+     "key": "key2020092517143246000_ref079",
+     "doi-asserted-by": "crossref",
+     "first-page": "467",
+     "DOI": "10.1016/j.jom.2012.06.002",
+     "article-title": "Using partial least squares in operations management research: a practical guideline and summary of past research",
+     "volume": "30",
+     "year": "2012",
+     "journal-title": "Journal of Operations Management"
+    },
+    {
+     "issue": "2",
+     "key": "key2020092517143246000_ref080",
+     "doi-asserted-by": "crossref",
+     "first-page": "10",
+     "DOI": "10.1145/3229335.3229337",
+     "article-title": "Haters gonna hate”: PLS and information systems research",
+     "volume": "49",
+     "year": "2018",
+     "journal-title": "ACM SIGMIS Database: The DATABASE for Advances in Information Systems"
+    },
+    {
+     "issue": "4",
+     "key": "key2020092517143246000_ref081",
+     "doi-asserted-by": "crossref",
+     "first-page": "509",
+     "DOI": "10.1007/s11747-011-0247-4",
+     "article-title": "On the value relevance of customer satisfaction. Multiple drivers and multiple markets",
+     "volume": "40",
+     "year": "2012",
+     "journal-title": "Journal of the Academy of Marketing Science"
+    },
+    {
+     "key": "key2020092517143246000_ref082",
+     "volume-title": "Partial Least Squares Structural Equation Modeling (PLS-SEM) Using SmartPLS 3.0: An Updated and Practical Guide to Statistical Analysis",
+     "year": "2016"
+    },
+    {
+     "issue": "2",
+     "key": "key2020092517143246000_ref083",
+     "doi-asserted-by": "crossref",
+     "first-page": "350",
+     "DOI": "10.1111/j.2517-6161.1969.tb00796.x",
+     "article-title": "Tests for specification errors in classical linear least-squares regression analysis",
+     "volume": "31",
+     "year": "1969",
+     "journal-title": "Journal of the Royal Statistical Society. Series B (Methodological)"
+    },
+    {
+     "issue": "3",
+     "key": "key2020092517143246000_ref084",
+     "first-page": "238",
+     "article-title": "Editorial: partial least squares (PLS) in hospitality and tourism research",
+     "volume": "9",
+     "year": "2018",
+     "journal-title": "Journal of Hospitality and Tourism Technology"
+    },
+    {
+     "issue": "4",
+     "key": "key2020092517143246000_ref085",
+     "doi-asserted-by": "crossref",
+     "first-page": "332",
+     "DOI": "10.1016/j.ijresmar.2009.08.001",
+     "article-title": "An empirical comparison of the efficacy of covariance-based and variance-based SEM",
+     "volume": "26",
+     "year": "2009",
+     "journal-title": "International Journal of Research in Marketing"
+    },
+    {
+     "issue": "6",
+     "key": "key2020092517143246000_ref086",
+     "doi-asserted-by": "crossref",
+     "first-page": "589",
+     "DOI": "10.1016/j.emj.2016.08.001",
+     "article-title": "European management research using partial least squares structural equation modeling (PLS-SEM): editorial",
+     "volume": "34",
+     "year": "2016",
+     "journal-title": "European Management Journal"
+    },
+    {
+     "issue": "3",
+     "key": "key2020092517143246000_ref087",
+     "first-page": "376",
+     "article-title": "A critical look at the use of SEM in international business research",
+     "volume": "33",
+     "year": "2015",
+     "journal-title": "International Marketing Review"
+    },
+    {
+     "issue": "5/6",
+     "key": "key2020092517143246000_ref088",
+     "first-page": "341",
+     "article-title": "Rethinking partial least squares path modeling: in praise of simple methods",
+     "volume": "45",
+     "year": "2012",
+     "journal-title": "Long Range Planning"
+    },
+    {
+     "key": "key2020092517143246000_ref089",
+     "first-page": "81",
+     "article-title": "Partial least squares path modeling",
+     "volume-title": "Structural Equation Modeling. A Second Course",
+     "year": "2013",
+     "edition": "2 ed"
+    },
+    {
+     "issue": "1",
+     "key": "key2020092517143246000_ref090",
+     "doi-asserted-by": "crossref",
+     "first-page": "2800",
+     "DOI": "10.1016/j.jbusres.2012.08.005",
+     "article-title": "Comment on improper use of endogenous formative variables",
+     "volume": "67",
+     "year": "2014",
+     "journal-title": "Journal of Business Research"
+    },
+    {
+     "issue": "3",
+     "key": "key2020092517143246000_ref091",
+     "doi-asserted-by": "crossref",
+     "first-page": "161",
+     "DOI": "10.1016/j.lrp.2014.02.003",
+     "article-title": "Rethinking partial least squares path modeling: breaking chains and forging ahead",
+     "volume": "47",
+     "year": "2014",
+     "journal-title": "Long Range Planning"
+    },
+    {
+     "issue": "6",
+     "key": "key2020092517143246000_ref092",
+     "doi-asserted-by": "crossref",
+     "first-page": "598",
+     "DOI": "10.1016/j.emj.2016.05.006",
+     "article-title": "Choosing PLS path modeling as analytical method in european management research: a realist perspective",
+     "volume": "34",
+     "year": "2016",
+     "journal-title": "European Management Journal"
+    },
+    {
+     "issue": "3",
+     "key": "key2020092517143246000_ref095",
+     "doi-asserted-by": "crossref",
+     "first-page": "4",
+     "DOI": "10.15358/0344-1369-2017-3-4",
+     "article-title": "On comparing results from CB-SEM and PLS-SEM. Five perspectives and five recommendations",
+     "volume": "39",
+     "year": "2017",
+     "journal-title": "Marketing Zfp"
+    },
+    {
+     "issue": "9",
+     "key": "key2020092517143246000_ref096",
+     "doi-asserted-by": "crossref",
+     "first-page": "1865",
+     "DOI": "10.1108/IMDS-10-2015-0449",
+     "article-title": "Gain more insight from your PLS-SEM results: the Importance-Performance map analysis",
+     "volume": "116",
+     "year": "2016",
+     "journal-title": "Industrial Management and Data Systems"
+    },
+    {
+     "key": "key2020092517143246000_ref097",
+     "article-title": "Partial least squares structural equation modeling in HRM research",
+     "year": "2019",
+     "journal-title": "The International Journal of Human Resource Management"
+    },
+    {
+     "key": "key2020092517143246000_ref098",
+     "doi-asserted-by": "crossref",
+     "first-page": "19",
+     "DOI": "10.1007/978-1-4419-1280-0_2",
+     "article-title": "Response-based segmentation using finite mixture partial least squares: theoretical foundations and an application to american customer satisfaction index data",
+     "volume": "8",
+     "year": "2010",
+     "journal-title": "Annals of Information Systems"
+    },
+    {
+     "issue": "1",
+     "key": "key2020092517143246000_ref099",
+     "doi-asserted-by": "crossref",
+     "first-page": "iii",
+     "DOI": "10.2307/41410402",
+     "article-title": "A critical look at the use of PLS-SEM in MIS quarterly",
+     "volume": "36",
+     "year": "2012",
+     "journal-title": "MIS Quarterly"
+    },
+    {
+     "key": "key2020092517143246000_ref0100",
+     "volume-title": "SmartPLS 3",
+     "year": "2015"
+    },
+    {
+     "key": "key2020092517143246000_ref0101",
+     "volume-title": "SmartPLS 2",
+     "year": "2005"
+    },
+    {
+     "key": "key2020092517143246000_ref0102",
+     "first-page": "193",
+     "article-title": "Variance-based structural equation modeling: guidelines for using partial least squares in information systems research",
+     "volume-title": "Research Methodologies, Innovations and Philosophies in Software Systems Engineering and Information Systems",
+     "year": "2012",
+     "edition": "Eds"
+    },
+    {
+     "key": "key2020092517143246000_ref0107",
+     "volume-title": "A Concise Guide to Market Research: The Process, Data, and Methods Using IBM SPSS Statistics",
+     "year": "2019"
+    },
+    {
+     "key": "key2020092517143246000_ref0109",
+     "article-title": "Partial least squares structural equation modeling",
+     "volume-title": "Handbook of Market Research",
+     "year": "2017",
+     "edition": "Eds"
+    },
+    {
+     "key": "key2020092517143246000_ref0110",
+     "first-page": "197",
+     "article-title": "Treating unobserved heterogeneity in PLS-SEM: a multi-method approach",
+     "volume-title": "Partial Least Squares Structural Equation Modeling: Basic Concepts, Methodological Issues and Applications",
+     "year": "2017",
+     "edition": "Eds"
+    },
+    {
+     "issue": "1",
+     "key": "key2020092517143246000_ref0103",
+     "doi-asserted-by": "crossref",
+     "first-page": "34",
+     "DOI": "10.1007/BF03396886",
+     "article-title": "Uncovering and treating unobserved heterogeneity with FIMIX-PLS: which model selection criterion provides an appropriate number of segments?",
+     "volume": "63",
+     "year": "2011",
+     "journal-title": "Schmalenbach Business Review"
+    },
+    {
+     "issue": "4",
+     "key": "key2020092517143246000_ref0104",
+     "doi-asserted-by": "crossref",
+     "first-page": "650",
+     "DOI": "10.1080/02650487.2017.1348329",
+     "article-title": "The use of sampling methods in advertising research: A gap between theory and practice",
+     "volume": "37",
+     "year": "2018",
+     "journal-title": "International Journal of Advertising"
+    },
+    {
+     "issue": "8",
+     "key": "key2020092517143246000_ref0105",
+     "doi-asserted-by": "crossref",
+     "first-page": "3159",
+     "DOI": "10.1016/j.jbusres.2015.12.004",
+     "article-title": "Selecting single items to measure doubly-concrete constructs: a cautionary tale",
+     "volume": "69",
+     "year": "2016",
+     "journal-title": "Journal of Business Research"
+    },
+    {
+     "issue": "3",
+     "key": "key2020092517143246000_ref0111",
+     "doi-asserted-by": "crossref",
+     "first-page": "154",
+     "DOI": "10.1016/j.lrp.2014.02.007",
+     "article-title": "On the emancipation of PLS-SEM: a commentary on Rigdon (2012)",
+     "volume": "47",
+     "year": "2014",
+     "journal-title": "Long Range Planning"
+    },
+    {
+     "issue": "10",
+     "key": "key2020092517143246000_ref0106",
+     "doi-asserted-by": "crossref",
+     "first-page": "3998",
+     "DOI": "10.1016/j.jbusres.2016.06.007",
+     "article-title": "Estimation issues with PLS and CBSEM: where the bias lies!",
+     "volume": "69",
+     "year": "2016",
+     "journal-title": "Journal of Business Research"
+    },
+    {
+     "key": "key2020092517143246000_ref0108",
+     "volume-title": "Structural model robustness checks in PLS-SEMTourism Economics",
+     "year": "2019"
+    },
+    {
+     "issue": "2",
+     "key": "key2020092517143246000_ref0112",
+     "doi-asserted-by": "crossref",
+     "first-page": "461",
+     "DOI": "10.1214/aos/1176344136",
+     "article-title": "Estimating the dimensions of a model",
+     "volume": "6",
+     "year": "1978",
+     "journal-title": "The Annals of Statistics"
+    },
+    {
+     "key": "key2020092517143246000_ref0113",
+     "article-title": "PLS-Based model selection: The role of alternative explanations in information systems research",
+     "year": "2019",
+     "journal-title": "Journal of the Association for Information Systems"
+    },
+    {
+     "key": "key2020092517143246000_ref0114",
+     "article-title": "Prediction-oriented model selection in partial least squares path modeling",
+     "volume-title": "Decision Sciences",
+     "year": "2019"
+    },
+    {
+     "key": "key2020092517143246000_ref0115",
+     "article-title": "Editorial: internet research using Partial Least squares Structural equation modeling (PLS-SEM)",
+     "volume-title": "Internet Research",
+     "year": "2019"
+    },
+    {
+     "issue": "3",
+     "key": "key2020092517143246000_ref0116",
+     "doi-asserted-by": "crossref",
+     "first-page": "289",
+     "DOI": "10.1214/10-STS330",
+     "article-title": "To explain or to predict?",
+     "volume": "25",
+     "year": "2010",
+     "journal-title": "Statistical Science"
+    },
+    {
+     "issue": "3",
+     "key": "key2020092517143246000_ref0117",
+     "doi-asserted-by": "crossref",
+     "first-page": "553",
+     "DOI": "10.2307/23042796",
+     "article-title": "Predictive analytics in information systems research",
+     "volume": "35",
+     "year": "2011",
+     "journal-title": "MIS Quarterly"
+    },
+    {
+     "issue": "10",
+     "key": "key2020092517143246000_ref0118",
+     "doi-asserted-by": "crossref",
+     "first-page": "4552",
+     "DOI": "10.1016/j.jbusres.2016.03.049",
+     "article-title": "The elephant in the room: evaluating the predictive performance of PLS models",
+     "volume": "69",
+     "year": "2016",
+     "journal-title": "Journal of Business Research"
+    },
+    {
+     "key": "key2020092517143246000_ref0119",
+     "doi-asserted-by": "crossref",
+     "unstructured": "Shmueli, G., Sarstedt, M., Hair, J.F., Cheah, J.-H., Ting, H., Vaithilingam, S. and Ringle, C.M. (2019), “Predictive model assessment in PLS-SEM: guidelines for using PLSpredict”, Working Paper.",
+     "DOI": "10.1108/EJM-02-2019-0189"
+    },
+    {
+     "issue": "1",
+     "key": "key2020092517143246000_ref0120",
+     "doi-asserted-by": "crossref",
+     "first-page": "5",
+     "DOI": "10.1177/1059601108329198",
+     "article-title": "Silver bullet or voodoo statistics? A primer for using the partial least squares data analytic technique in Group and Organization Research",
+     "volume": "34",
+     "year": "2009",
+     "journal-title": "Group and Organization Research. Group and Organization Management"
+    },
+    {
+     "issue": "2",
+     "key": "key2020092517143246000_ref0121",
+     "doi-asserted-by": "crossref",
+     "first-page": "111",
+     "DOI": "10.1111/j.2517-6161.1974.tb00994.x",
+     "article-title": "Cross-validatory choice and assessment of statistical predictions",
+     "volume": "36",
+     "year": "1974",
+     "journal-title": "Journal of the Royal Statistical Society"
+    },
+    {
+     "key": "key2020092517143246000_ref0122",
+     "doi-asserted-by": "crossref",
+     "first-page": "972",
+     "DOI": "10.1016/j.jclepro.2018.06.226",
+     "article-title": "Framing the triple bottom line approach: direct and mediation effects between economic, social and environmental elements",
+     "volume": "197",
+     "year": "2018",
+     "journal-title": "Journal of Cleaner Production"
+    },
+    {
+     "issue": "1",
+     "key": "key2020092517143246000_ref0123",
+     "doi-asserted-by": "crossref",
+     "first-page": "159",
+     "DOI": "10.1016/j.csda.2004.03.005",
+     "article-title": "PLS path modeling",
+     "volume": "48",
+     "year": "2005",
+     "journal-title": "Computational Statistics and Data Analysis"
+    },
+    {
+     "issue": "1",
+     "key": "key2020092517143246000_ref0124",
+     "doi-asserted-by": "crossref",
+     "first-page": "119",
+     "DOI": "10.1007/s11747-015-0455-4",
+     "article-title": "Discriminant validity testing in marketing: an analysis, causes for concern, and proposed remedies",
+     "volume": "44",
+     "year": "2016",
+     "journal-title": "Journal of the Academy of Marketing Science"
+    },
+    {
+     "key": "key2020092517143246000_ref0125",
+     "first-page": "23",
+     "article-title": "Partial least squares path analysis. Structural equation models: from paths to networks",
+     "year": "2015"
+    },
+    {
+     "key": "key2020092517143246000_ref0126",
+     "doi-asserted-by": "crossref",
+     "first-page": "73",
+     "DOI": "10.1016/j.paid.2014.09.008",
+     "article-title": "Testing complex models with small sample sizes: a historical overview and empirical demonstration of what partial least squares (PLS) can offer differential psychology",
+     "volume": "84",
+     "year": "2015",
+     "journal-title": "Personality and Individual Differences"
+    },
+    {
+     "key": "key2020092517143246000_ref0127",
+     "first-page": "307",
+     "article-title": "Path models with latent variables: The NIPALS approach",
+     "volume-title": "Quantitative Sociology: International Perspectives on Mathematical and Statistical Modeling",
+     "year": "1975",
+     "edition": "Eds"
+    },
+    {
+     "key": "key2020092517143246000_ref0128",
+     "first-page": "1",
+     "article-title": "Soft modeling: the basic design and some extensions",
+     "volume-title": "Systems under Indirect Observations: Part II",
+     "year": "1982",
+     "edition": "Eds"
+    },
+    {
+     "key": "key2020092517143246000_ref0129",
+     "first-page": "581",
+     "article-title": "Partial least squares",
+     "volume-title": "Encyclopedia of Statistical Sciences",
+     "year": "1985",
+     "edition": "Eds"
+    }
+   ],
+   "container-title": [
+    "European Business Review"
+   ],
+   "original-title": [],
+   "language": "en",
+   "link": [
+    {
+     "URL": "https://www.emerald.com/insight/content/doi/10.1108/EBR-11-2018-0203/full/xml",
+     "content-type": "application/xml",
+     "content-version": "vor",
+     "intended-application": "text-mining"
+    },
+    {
+     "URL": "https://www.emerald.com/insight/content/doi/10.1108/EBR-11-2018-0203/full/html",
+     "content-type": "unspecified",
+     "content-version": "vor",
+     "intended-application": "similarity-checking"
+    }
+   ],
+   "deposited": {
+    "date-parts": [
+     [
+      2026,
+      4,
+      4
+     ]
+    ],
+    "date-time": "2026-04-04T17:01:20Z",
+    "timestamp": 1775322080000
+   },
+   "score": 1,
+   "resource": {
+    "primary": {
+     "URL": "http://www.emerald.com/ebr/article/31/1/2-24/50197"
+    }
+   },
+   "subtitle": [],
+   "short-title": [],
+   "issued": {
+    "date-parts": [
+     [
+      2019,
+      1,
+      14
+     ]
+    ]
+   },
+   "references-count": 128,
+   "journal-issue": {
+    "issue": "1",
+    "published-print": {
+     "date-parts": [
+      [
+       2019,
+       1,
+       14
+      ]
+     ]
+    }
+   },
+   "alternative-id": [
+    "10.1108/EBR-11-2018-0203"
+   ],
+   "URL": "https://doi.org/10.1108/ebr-11-2018-0203",
+   "relation": {},
+   "ISSN": [
+    "0955-534X"
+   ],
+   "issn-type": [
+    {
+     "value": "0955-534X",
+     "type": "print"
+    }
+   ],
+   "subject": [],
+   "published": {
+    "date-parts": [
+     [
+      2019,
+      1,
+      14
+     ]
+    ]
+   }
+  }
+ }
+}

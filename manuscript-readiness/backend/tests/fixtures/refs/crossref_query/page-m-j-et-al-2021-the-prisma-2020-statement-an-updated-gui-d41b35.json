@@ -1,0 +1,383 @@
+{
+ "request": {
+  "url": "https://api.crossref.org/works",
+  "params": {
+   "query.bibliographic": "Page 2021 The PRISMA 2020 statement: an updated guideline for reporting systematic reviews BMJ",
+   "rows": "5",
+   "select": "DOI,title,author,issued,published-print,published-online,container-title,type,volume,issue,page,publisher,updated-by,score"
+  },
+  "retrieved_at": "2026-12-11T00:44:15+00:00"
+ },
+ "status": 200,
+ "body": {
+  "status": "ok",
+  "message-type": "work-list",
+  "message-version": "1.0.0",
+  "message": {
+   "facets": {},
+   "total-results": 816012,
+   "items": [
+    {
+     "publisher": "Elsevier BV",
+     "published-print": {
+      "date-parts": [
+       [
+        2020,
+        5
+       ]
+      ]
+     },
+     "DOI": "10.1016/j.jval.2020.04.1154",
+     "type": "journal-article",
+     "page": "S312-S313",
+     "title": [
+      "PNS154 THE PRISMA 2020 STATEMENT: DEVELOPMENT OF AND KEY CHANGES IN AN UPDATED GUIDELINE FOR REPORTING SYSTEMATIC REVIEWS AND META-ANALYSES"
+     ],
+     "volume": "23",
+     "author": [
+      {
+       "given": "J.",
+       "family": "Tetzlaff",
+       "sequence": "first",
+       "affiliation": [],
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "M.",
+       "family": "Page",
+       "sequence": "additional",
+       "affiliation": [],
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "D.",
+       "family": "Moher",
+       "sequence": "additional",
+       "affiliation": [],
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "container-title": [
+      "Value in Health"
+     ],
+     "score": 57.525566,
+     "issued": {
+      "date-parts": [
+       [
+        2020,
+        5
+       ]
+      ]
+     }
+    },
+    {
+     "DOI": "10.7717/peerj.20819/supp-1",
+     "title": [
+      "Supplemental Information 1: PRISMA (Preferred Reporting Items for Systematic Reviews and Meta-Analysis 2020 statement)"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        null
+       ]
+      ]
+     },
+     "type": "component",
+     "publisher": "PeerJ",
+     "score": 48.750393
+    },
+    {
+     "DOI": "10.31222/osf.io/jb4dx",
+     "title": [
+      "Updating guidance for reporting systematic reviews: development of the PRISMA 2020 statement"
+     ],
+     "author": [
+      {
+       "given": "Matthew James",
+       "family": "Page",
+       "sequence": "first",
+       "affiliation": [],
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Joanne",
+       "family": "McKenzie",
+       "sequence": "additional",
+       "affiliation": [],
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "ORCID": "https://orcid.org/0000-0003-4427-0128",
+       "authenticated-orcid": true,
+       "given": "Patrick",
+       "family": "Bossuyt",
+       "sequence": "additional",
+       "affiliation": [],
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Isabelle",
+       "family": "Boutron",
+       "sequence": "additional",
+       "affiliation": [],
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "ORCID": "https://orcid.org/0000-0001-5210-8548",
+       "authenticated-orcid": true,
+       "given": "Tammy",
+       "family": "Hoffmann",
+       "sequence": "additional",
+       "affiliation": [],
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "cindy",
+       "family": "mulrow",
+       "sequence": "additional",
+       "affiliation": [],
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Larissa",
+       "family": "Shamseer",
+       "sequence": "additional",
+       "affiliation": [],
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "ORCID": "https://orcid.org/0000-0003-0787-5363",
+       "authenticated-orcid": true,
+       "given": "Jennifer",
+       "family": "Tetzlaff",
+       "sequence": "additional",
+       "affiliation": [],
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "ORCID": "https://orcid.org/0000-0003-2434-4206",
+       "authenticated-orcid": true,
+       "given": "David",
+       "family": "Moher",
+       "sequence": "additional",
+       "affiliation": [],
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2020,
+        9,
+        14
+       ]
+      ]
+     },
+     "type": "posted-content",
+     "publisher": "Center for Open Science",
+     "score": 45.56437
+    },
+    {
+     "publisher": "Elsevier BV",
+     "published-print": {
+      "date-parts": [
+       [
+        2021,
+        9
+       ]
+      ]
+     },
+     "DOI": "10.1016/j.jad.2021.05.035",
+     "type": "journal-article",
+     "page": "56-57",
+     "title": [
+      "Updated reporting guidance for systematic reviews: Introducing PRISMA 2020 to readers of the Journal of Affective Disorders"
+     ],
+     "volume": "292",
+     "author": [
+      {
+       "ORCID": "https://orcid.org/0000-0003-3534-1641",
+       "authenticated-orcid": false,
+       "given": "Joanne E",
+       "family": "McKenzie",
+       "sequence": "first",
+       "affiliation": [],
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      },
+      {
+       "given": "Sarah E",
+       "family": "Hetrick",
+       "sequence": "additional",
+       "affiliation": [],
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      },
+      {
+       "given": "Matthew J",
+       "family": "Page",
+       "sequence": "additional",
+       "affiliation": [],
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      }
+     ],
+     "container-title": [
+      "Journal of Affective Disorders"
+     ],
+     "score": 44.802963,
+     "issued": {
+      "date-parts": [
+       [
+        2021,
+        9
+       ]
+      ]
+     }
+    },
+    {
+     "publisher": "Ovid Technologies (Wolters Kluwer Health)",
+     "issue": "5",
+     "DOI": "10.11124/jbies-21-00112",
+     "type": "journal-article",
+     "page": "906-908",
+     "title": [
+      "PRISMA 2020: a reporting guideline for the next generation of systematic reviews"
+     ],
+     "volume": "19",
+     "author": [
+      {
+       "given": "Sue E.",
+       "family": "Brennan",
+       "sequence": "first",
+       "affiliation": [
+        {
+         "name": "School of Public Health and Preventive Medicine, Monash University, Melbourne, VIC, Australia"
+        }
+       ],
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Zachary",
+       "family": "Munn",
+       "sequence": "additional",
+       "affiliation": [
+        {
+         "name": "JBI, Faculty of Health and Medical Sciences, The University of Adelaide, Adelaide, SA, Australia"
+        }
+       ],
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "published-online": {
+      "date-parts": [
+       [
+        2021,
+        5
+       ]
+      ]
+     },
+     "container-title": [
+      "JBI Evidence Synthesis"
+     ],
+     "score": 44.713226,
+     "issued": {
+      "date-parts": [
+       [
+        2021,
+        5
+       ]
+      ]
+     }
+    }
+   ],
+   "items-per-page": 5,
+   "query": {
+    "start-index": 0,
+    "search-terms": null
+   }
+  }
+ }
+}

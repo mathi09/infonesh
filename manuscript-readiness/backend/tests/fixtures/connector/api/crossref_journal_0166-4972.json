@@ -1,0 +1,20 @@
+{
+ "status": "ok",
+ "message-type": "journal",
+ "message-version": "1.0.0",
+ "message": {
+  "last-status-check-time": 1796851599439,
+  "publisher": "Elsevier",
+  "title": "Technovation",
+  "subjects": [],
+  "ISSN": [
+   "0166-4972"
+  ],
+  "issn-type": [
+   {
+    "type": "print",
+    "value": "0166-4972"
+   }
+  ]
+ }
+}

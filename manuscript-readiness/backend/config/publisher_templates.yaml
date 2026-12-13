@@ -1,0 +1,48 @@
+# Publisher templates (Section 6.6). Used only when the connector could not read a journal's guidelines
+# and the user has no text to paste. Every value is shown as "Template: confirm against the journal's
+# current guidelines", carries Low confidence, and so can only produce "Check" findings, never "Fail".
+#
+# Values are included only where a current publisher page was read. A template without values still gives
+# the profile's field structure, so the user can fill it in from the journal's own guide.
+
+templates:
+  elsevier:
+    label: Elsevier-style
+    values:
+      highlights.min_items: 3
+      highlights.max_items: 5
+      highlights.max_characters_each: 85
+    source:
+      url: 'https://www.elsevier.com/researcher/author/tools-and-resources/highlights'
+      checked: '2026-12-10'
+      sentence: 'Highlights consist of three to five (three to four for Cell Press articles) bullet points. Each Highlight can be no more than 85 characters, including spaces.'
+      note: 'The same page says highlights are not part of editorial consideration and are not required until the final files stage. Whether a journal asks for them at submission differs by journal.'
+
+  emerald:
+    label: Emerald-style
+    values:
+      abstract.structured: true
+      abstract.required_headings: [Purpose, Design/methodology/approach, Findings, Research limitations/implications, Practical implications, Social implications, Originality/value]
+      abstract.max_words: 250
+    source:
+      url: null
+      checked: null
+      sentence: null
+      note: '⚠ NOT VERIFIED. These are the headings and length given in the system specification. Emerald''s pages refused automated access on 2026-12-10, so they could not be checked. Confirm against the journal''s author guidelines; some headings are optional in Emerald journals.'
+
+  springer_nature: {label: Springer Nature-style, values: {}, source: {note: 'Structure only: requirements differ between Springer Nature journals.'}}
+  taylor_francis: {label: Taylor & Francis-style, values: {}, source: {note: 'Structure only: requirements differ between Taylor & Francis journals.'}}
+  wiley: {label: Wiley-style, values: {}, source: {note: 'Structure only: requirements differ between Wiley journals.'}}
+  sage: {label: SAGE-style, values: {}, source: {note: 'Structure only: requirements differ between SAGE journals.'}}
+  mdpi: {label: MDPI-style, values: {}, source: {note: 'Structure only: read the journal''s Instructions for Authors page.'}}
+  ieee: {label: IEEE-style, values: {}, source: {note: 'Structure only: read the journal''s author information on the IEEE Author Center.'}}
+  generic_apa7:
+    label: Generic APA 7
+    values:
+      reference_style: APA 7th edition
+      citation_type: author-date
+    source:
+      url: null
+      checked: null
+      sentence: null
+      note: 'A template for journals that use APA 7. It sets only the reference style and citation type.'

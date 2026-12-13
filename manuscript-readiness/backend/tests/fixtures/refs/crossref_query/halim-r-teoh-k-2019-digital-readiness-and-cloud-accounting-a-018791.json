@@ -1,0 +1,393 @@
+{
+ "request": {
+  "url": "https://api.crossref.org/works",
+  "params": {
+   "query.bibliographic": "Halim 2019 Digital readiness and cloud accounting adoption among Malaysian microenterprises Journal of Asian Small Business Studies",
+   "rows": "5",
+   "select": "DOI,title,author,issued,published-print,published-online,container-title,type,volume,issue,page,publisher,updated-by,score"
+  },
+  "retrieved_at": "2026-12-11T00:42:56+00:00"
+ },
+ "status": 200,
+ "body": {
+  "status": "ok",
+  "message-type": "work-list",
+  "message-version": "1.0.0",
+  "message": {
+   "facets": {},
+   "total-results": 965493,
+   "items": [
+    {
+     "publisher": "IEEE",
+     "published-print": {
+      "date-parts": [
+       [
+        2024,
+        12,
+        17
+       ]
+      ]
+     },
+     "DOI": "10.1109/icicyta64807.2024.10912832",
+     "type": "proceedings-article",
+     "page": "1106-1111",
+     "title": [
+      "Exploring Cloud Accounting Adoption Readiness Among Indonesian Small-Medium Enterprises"
+     ],
+     "author": [
+      {
+       "given": "Anderes",
+       "family": "Gui",
+       "sequence": "first",
+       "affiliation": [
+        {
+         "name": "School of Information Systems, Bina Nusantara University,Jakarta,Indonesia"
+        }
+       ],
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      },
+      {
+       "given": "Kevin",
+       "family": "Sierrano",
+       "sequence": "additional",
+       "affiliation": [
+        {
+         "name": "School of Information Systems, Bina Nusantara University,Jakarta,Indonesia"
+        }
+       ],
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      },
+      {
+       "given": "Dea",
+       "family": "Novantia",
+       "sequence": "additional",
+       "affiliation": [
+        {
+         "name": "School of Information Systems, Bina Nusantara University,Jakarta,Indonesia"
+        }
+       ],
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      },
+      {
+       "given": "Trinity",
+       "family": "Loren",
+       "sequence": "additional",
+       "affiliation": [
+        {
+         "name": "School of Information Systems, Bina Nusantara University,Jakarta,Indonesia"
+        }
+       ],
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      },
+      {
+       "given": "Ridho Bramulya",
+       "family": "Ikhsan",
+       "sequence": "additional",
+       "affiliation": [
+        {
+         "name": "School of Information Systems, Bina Nusantara University,Jakarta,Indonesia"
+        }
+       ],
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      },
+      {
+       "given": "Erwin",
+       "family": "Halim",
+       "sequence": "additional",
+       "affiliation": [
+        {
+         "name": "School of Information Systems, Bina Nusantara University,Jakarta,Indonesia"
+        }
+       ],
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      }
+     ],
+     "container-title": [
+      "2024 International Conference on Intelligent Cybernetics Technology &amp;amp; Applications (ICICyTA)"
+     ],
+     "score": 44.8757,
+     "issued": {
+      "date-parts": [
+       [
+        2024,
+        12,
+        17
+       ]
+      ]
+     }
+    },
+    {
+     "publisher": "Human Resources Management Academic Research Society (HRMARS)",
+     "issue": "8",
+     "DOI": "10.6007/ijarbss/v16-i8/28575",
+     "type": "journal-article",
+     "title": [
+      "Accounting Information System Adoption, Internal Controls and Cybersecurity Readiness among Malaysian SMEs: Evidence from Three Multiple Case Studies"
+     ],
+     "volume": "16",
+     "author": [
+      {
+       "given": "Yanti",
+       "family": "Lumat",
+       "sequence": "first",
+       "affiliation": [],
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "published-online": {
+      "date-parts": [
+       [
+        2026,
+        8,
+        11
+       ]
+      ]
+     },
+     "container-title": [
+      "International Journal of Academic Research in Business and Social Sciences"
+     ],
+     "score": 41.698387,
+     "issued": {
+      "date-parts": [
+       [
+        2026,
+        8,
+        11
+       ]
+      ]
+     }
+    },
+    {
+     "publisher": "Penerbit Universiti Kebangsaan Malaysia (UKM Press)",
+     "issue": "1",
+     "published-print": {
+      "date-parts": [
+       [
+        2019
+       ]
+      ]
+     },
+     "DOI": "10.17576/ajag-2019-12-07",
+     "type": "journal-article",
+     "page": "1-14",
+     "title": [
+      "Effect of Internationalisation on Balanced Scorecard among Malaysian Small and Medium Enterprises"
+     ],
+     "volume": "12",
+     "published-online": {
+      "date-parts": [
+       [
+        2019
+       ]
+      ]
+     },
+     "container-title": [
+      "Asian Journal of Accounting and Governance"
+     ],
+     "score": 38.10486,
+     "issued": {
+      "date-parts": [
+       [
+        2019
+       ]
+      ]
+     }
+    },
+    {
+     "publisher": "IEEE",
+     "published-print": {
+      "date-parts": [
+       [
+        2019,
+        10
+       ]
+      ]
+     },
+     "DOI": "10.1109/oi.2019.8908236",
+     "type": "proceedings-article",
+     "page": "312-319",
+     "title": [
+      "Facilitated Adoption of Accounting Information Systems: A First Step to Digital Transformation in Township Microenterprises"
+     ],
+     "author": [
+      {
+       "given": "Raphael",
+       "family": "Kamanga",
+       "sequence": "first",
+       "affiliation": [],
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      },
+      {
+       "given": "Patricia Margaret",
+       "family": "Alexandra",
+       "sequence": "additional",
+       "affiliation": [],
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      }
+     ],
+     "container-title": [
+      "2019 Open Innovations (OI)"
+     ],
+     "score": 37.22311,
+     "issued": {
+      "date-parts": [
+       [
+        2019,
+        10
+       ]
+      ]
+     }
+    },
+    {
+     "publisher": "AMH International Conferences and Seminars Organizing LLC",
+     "issue": "1(I)SI",
+     "DOI": "10.22610/imbr.v15i1(i)si.3396",
+     "type": "journal-article",
+     "page": "164-175",
+     "title": [
+      "Accelerating digital talent readiness in Malaysian banking sector: A study on technology adoption through the intention to use customer-focused digital solutions"
+     ],
+     "volume": "15",
+     "author": [
+      {
+       "given": "Nur Hazlinda Azleen",
+       "family": "Abdul Halim",
+       "sequence": "first",
+       "affiliation": [
+        {
+         "name": "Arshad Ayub Graduate Business School, Universiti Teknologi MARA, 40450 Shah Alam, Selangor, Malaysia"
+        }
+       ],
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Mohamed Ainuddin",
+       "family": "Mohamed Azlan",
+       "sequence": "additional",
+       "affiliation": [
+        {
+         "name": "Arshad Ayub Graduate Business School, Universiti Teknologi MARA, 40450 Shah Alam, Selangor, Malaysia"
+        }
+       ],
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Muhammad Nur Ammeerul",
+       "family": "Nor Adzhar",
+       "sequence": "additional",
+       "affiliation": [
+        {
+         "name": "Arshad Ayub Graduate Business School, Universiti Teknologi MARA, 40450 Shah Alam, Selangor, Malaysia"
+        }
+       ],
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Norashikin",
+       "family": "Hussein",
+       "sequence": "additional",
+       "affiliation": [
+        {
+         "name": "Arshad Ayub Graduate Business School, Universiti Teknologi MARA, 40450 Shah Alam, Selangor, Malaysia; Faculty of Business Management, Universiti Teknologi MARA, 42300 Puncak Alam, Selangor, Malaysia"
+        }
+       ],
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "published-online": {
+      "date-parts": [
+       [
+        2023,
+        5,
+        14
+       ]
+      ]
+     },
+     "container-title": [
+      "Information Management and Business Review"
+     ],
+     "score": 35.819733,
+     "issued": {
+      "date-parts": [
+       [
+        2023,
+        5,
+        14
+       ]
+      ]
+     }
+    }
+   ],
+   "items-per-page": 5,
+   "query": {
+    "start-index": 0,
+    "search-terms": null
+   }
+  }
+ }
+}

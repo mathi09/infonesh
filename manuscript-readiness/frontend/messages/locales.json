@@ -1,0 +1,7 @@
+[
+  { "code": "en", "name": "English" },
+  { "code": "ms", "name": "Bahasa Melayu" },
+  { "code": "zh", "name": "中文（简体）", "draft": true },
+  { "code": "ta", "name": "தமிழ்", "draft": true },
+  { "code": "ar", "name": "العربية", "dir": "rtl", "draft": true }
+]

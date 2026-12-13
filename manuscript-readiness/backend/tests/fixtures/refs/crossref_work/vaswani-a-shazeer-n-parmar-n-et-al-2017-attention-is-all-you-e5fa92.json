@@ -1,0 +1,9 @@
+{
+ "request": {
+  "url": "https://api.crossref.org/works/10.48550/arXiv.1706.03762",
+  "params": {},
+  "retrieved_at": "2026-12-11T00:36:26+00:00"
+ },
+ "status": 404,
+ "body": "Resource not found."
+}

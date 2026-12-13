@@ -1,0 +1,196 @@
+{
+ "request": {
+  "url": "https://api.crossref.org/works/10.1037/0021-9010.88.5.879",
+  "params": {},
+  "retrieved_at": "2026-12-11T00:33:18+00:00"
+ },
+ "status": 200,
+ "body": {
+  "status": "ok",
+  "message-type": "work",
+  "message-version": "1.0.0",
+  "message": {
+   "indexed": {
+    "date-parts": [
+     [
+      2026,
+      12,
+      10
+     ]
+    ],
+    "date-time": "2026-12-10T12:46:43Z",
+    "timestamp": 1796906803943,
+    "version": "4.11.3"
+   },
+   "reference-count": 0,
+   "publisher": "American Psychological Association (APA)",
+   "issue": "5",
+   "content-domain": {
+    "domain": [],
+    "crossmark-restriction": false
+   },
+   "short-container-title": [
+    "Journal of Applied Psychology"
+   ],
+   "DOI": "10.1037/0021-9010.88.5.879",
+   "type": "journal-article",
+   "created": {
+    "date-parts": [
+     [
+      2003,
+      9,
+      29
+     ]
+    ],
+    "date-time": "2003-09-29T22:17:33Z",
+    "timestamp": 1064873853000
+   },
+   "page": "879-903",
+   "source": "Crossref",
+   "is-referenced-by-count": 74771,
+   "title": [
+    "Common method biases in behavioral research: A critical review of the literature and recommended remedies."
+   ],
+   "prefix": "10.1037",
+   "volume": "88",
+   "author": [
+    {
+     "given": "Philip M.",
+     "family": "Podsakoff",
+     "sequence": "first",
+     "affiliation": [],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "given": "Scott B.",
+     "family": "MacKenzie",
+     "sequence": "additional",
+     "affiliation": [],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "ORCID": "https://orcid.org/0000-0002-2622-7831",
+     "authenticated-orcid": false,
+     "given": "Jeong-Yeon",
+     "family": "Lee",
+     "sequence": "additional",
+     "affiliation": [],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "given": "Nathan P.",
+     "family": "Podsakoff",
+     "sequence": "additional",
+     "affiliation": [],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    }
+   ],
+   "member": "15",
+   "published-online": {
+    "date-parts": [
+     [
+      2003
+     ]
+    ]
+   },
+   "container-title": [
+    "Journal of Applied Psychology"
+   ],
+   "original-title": [],
+   "language": "en",
+   "link": [
+    {
+     "URL": "http://psycnet.apa.org/journals/apl/88/5/879.pdf",
+     "content-type": "unspecified",
+     "content-version": "vor",
+     "intended-application": "similarity-checking"
+    }
+   ],
+   "deposited": {
+    "date-parts": [
+     [
+      2024,
+      2,
+      6
+     ]
+    ],
+    "date-time": "2024-02-06T15:33:08Z",
+    "timestamp": 1707233588000
+   },
+   "score": 1,
+   "resource": {
+    "primary": {
+     "URL": "https://doi.apa.org/doi/10.1037/0021-9010.88.5.879"
+    }
+   },
+   "subtitle": [],
+   "short-title": [],
+   "issued": {
+    "date-parts": [
+     [
+      2003
+     ]
+    ]
+   },
+   "references-count": 0,
+   "journal-issue": {
+    "issue": "5",
+    "published-online": {
+     "date-parts": [
+      [
+       2003
+      ]
+     ]
+    }
+   },
+   "alternative-id": [
+    "2003-08045-010",
+    "14516251"
+   ],
+   "URL": "https://doi.org/10.1037/0021-9010.88.5.879",
+   "relation": {},
+   "ISSN": [
+    "1939-1854",
+    "0021-9010"
+   ],
+   "issn-type": [
+    {
+     "value": "1939-1854",
+     "type": "electronic"
+    },
+    {
+     "value": "0021-9010",
+     "type": "print"
+    }
+   ],
+   "subject": [],
+   "published": {
+    "date-parts": [
+     [
+      2003
+     ]
+    ]
+   }
+  }
+ }
+}

@@ -1,0 +1,466 @@
+{
+ "request": {
+  "url": "https://api.crossref.org/works",
+  "params": {
+   "query.bibliographic": "Donthu 2021 How to conduct a bibliometric analysis: an overview and guidelines Journal of Business Research",
+   "rows": "5",
+   "select": "DOI,title,author,issued,published-print,published-online,container-title,type,volume,issue,page,publisher,updated-by,score"
+  },
+  "retrieved_at": "2026-12-11T00:44:07+00:00"
+ },
+ "status": 200,
+ "body": {
+  "status": "ok",
+  "message-type": "work-list",
+  "message-version": "1.0.0",
+  "message": {
+   "facets": {},
+   "total-results": 1941120,
+   "items": [
+    {
+     "publisher": "Elsevier BV",
+     "published-print": {
+      "date-parts": [
+       [
+        2021,
+        9
+       ]
+      ]
+     },
+     "DOI": "10.1016/j.jbusres.2021.04.070",
+     "type": "journal-article",
+     "page": "285-296",
+     "title": [
+      "How to conduct a bibliometric analysis: An overview and guidelines"
+     ],
+     "volume": "133",
+     "author": [
+      {
+       "given": "Naveen",
+       "family": "Donthu",
+       "sequence": "first",
+       "affiliation": [],
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Satish",
+       "family": "Kumar",
+       "sequence": "additional",
+       "affiliation": [],
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Debmalya",
+       "family": "Mukherjee",
+       "sequence": "additional",
+       "affiliation": [],
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Nitesh",
+       "family": "Pandey",
+       "sequence": "additional",
+       "affiliation": [],
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Weng Marc",
+       "family": "Lim",
+       "sequence": "additional",
+       "affiliation": [],
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "container-title": [
+      "Journal of Business Research"
+     ],
+     "score": 63.23982,
+     "issued": {
+      "date-parts": [
+       [
+        2021,
+        9
+       ]
+      ]
+     }
+    },
+    {
+     "publisher": "Elsevier BV",
+     "published-print": {
+      "date-parts": [
+       [
+        2024,
+        9
+       ]
+      ]
+     },
+     "DOI": "10.1016/j.jbusres.2024.114760",
+     "type": "journal-article",
+     "page": "114760",
+     "title": [
+      "How to combine and clean bibliometric data and use bibliometric tools synergistically: Guidelines using metaverse research"
+     ],
+     "volume": "182",
+     "author": [
+      {
+       "given": "Weng Marc",
+       "family": "Lim",
+       "sequence": "first",
+       "affiliation": [],
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Satish",
+       "family": "Kumar",
+       "sequence": "additional",
+       "affiliation": [],
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "ORCID": "https://orcid.org/0000-0002-8525-3159",
+       "authenticated-orcid": false,
+       "given": "Naveen",
+       "family": "Donthu",
+       "sequence": "additional",
+       "affiliation": [],
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "container-title": [
+      "Journal of Business Research"
+     ],
+     "score": 44.68096,
+     "issued": {
+      "date-parts": [
+       [
+        2024,
+        9
+       ]
+      ]
+     }
+    },
+    {
+     "publisher": "Elsevier BV",
+     "published-print": {
+      "date-parts": [
+       [
+        2022,
+        9
+       ]
+      ]
+     },
+     "DOI": "10.1016/j.jbusres.2022.04.042",
+     "type": "journal-article",
+     "page": "101-115",
+     "title": [
+      "Guidelines for advancing theory and practice through bibliometric research"
+     ],
+     "volume": "148",
+     "author": [
+      {
+       "given": "Debmalya",
+       "family": "Mukherjee",
+       "sequence": "first",
+       "affiliation": [],
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Weng Marc",
+       "family": "Lim",
+       "sequence": "additional",
+       "affiliation": [],
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Satish",
+       "family": "Kumar",
+       "sequence": "additional",
+       "affiliation": [],
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Naveen",
+       "family": "Donthu",
+       "sequence": "additional",
+       "affiliation": [],
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "container-title": [
+      "Journal of Business Research"
+     ],
+     "score": 38.656975,
+     "issued": {
+      "date-parts": [
+       [
+        2022,
+        9
+       ]
+      ]
+     }
+    },
+    {
+     "publisher": "Elsevier BV",
+     "published-print": {
+      "date-parts": [
+       [
+        2021,
+        3
+       ]
+      ]
+     },
+     "DOI": "10.1016/j.jbusres.2020.12.015",
+     "type": "journal-article",
+     "page": "295-313",
+     "title": [
+      "Value of special issues in the journal of business research: A bibliometric analysis"
+     ],
+     "volume": "125",
+     "author": [
+      {
+       "given": "Muhammad Asif",
+       "family": "Khan",
+       "sequence": "first",
+       "affiliation": [],
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Debidutta",
+       "family": "Pattnaik",
+       "sequence": "additional",
+       "affiliation": [],
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Rohail",
+       "family": "Ashraf",
+       "sequence": "additional",
+       "affiliation": [],
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Imtiaz",
+       "family": "Ali",
+       "sequence": "additional",
+       "affiliation": [],
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Satish",
+       "family": "Kumar",
+       "sequence": "additional",
+       "affiliation": [],
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Naveen",
+       "family": "Donthu",
+       "sequence": "additional",
+       "affiliation": [],
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "container-title": [
+      "Journal of Business Research"
+     ],
+     "score": 37.51471,
+     "issued": {
+      "date-parts": [
+       [
+        2021,
+        3
+       ]
+      ]
+     }
+    },
+    {
+     "publisher": "Elsevier BV",
+     "published-print": {
+      "date-parts": [
+       [
+        2021,
+        10
+       ]
+      ]
+     },
+     "DOI": "10.1016/j.jbusres.2021.07.015",
+     "type": "journal-article",
+     "page": "758-773",
+     "title": [
+      "Mapping the electronic word-of-mouth (eWOM) research: A systematic review and bibliometric analysis"
+     ],
+     "volume": "135",
+     "author": [
+      {
+       "given": "Naveen",
+       "family": "Donthu",
+       "sequence": "first",
+       "affiliation": [],
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Satish",
+       "family": "Kumar",
+       "sequence": "additional",
+       "affiliation": [],
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Neeraj",
+       "family": "Pandey",
+       "sequence": "additional",
+       "affiliation": [],
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Nitesh",
+       "family": "Pandey",
+       "sequence": "additional",
+       "affiliation": [],
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Akanksha",
+       "family": "Mishra",
+       "sequence": "additional",
+       "affiliation": [],
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "container-title": [
+      "Journal of Business Research"
+     ],
+     "score": 37.4625,
+     "issued": {
+      "date-parts": [
+       [
+        2021,
+        10
+       ]
+      ]
+     }
+    }
+   ],
+   "items-per-page": 5,
+   "query": {
+    "start-index": 0,
+    "search-terms": null
+   }
+  }
+ }
+}
