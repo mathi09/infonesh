@@ -1,36 +1,3 @@
-# Secrets and local settings: never commit these
-.env
-*.env
-!.env.example
-
-# Local data (manuscripts are confidential, even in development)
-backend/dev.db
-backend/*.db
-backend/storage/
-backend/tests/fixtures/generated/
-
-# Python
-__pycache__/
-*.py[cod]
-.venv/
-*.egg-info/
-.pytest_cache/
-.ruff_cache/
-.mypy_cache/
-
-# Node / Next.js
-frontend/node_modules/
-frontend/.next/
-frontend/out/
-frontend/tsconfig.tsbuildinfo
-frontend/next-env.d.ts
-
-# Editors and OS
-.DS_Store
-.idea/
-.vscode/
-
-# Entries that were already in this repository (a Joomla site template), kept unchanged.
 /.gitignore
 /.htaccess
 /administrator/cache/*

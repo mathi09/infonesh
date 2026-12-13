@@ -21,6 +21,8 @@ This system is not a plagiarism checker and not an AI-text detector. Similarity 
 
 ## Quick start (SQLite, no Redis)
 
+The system sits in the `manuscript-readiness` folder of the repository. Run every command in this guide from that folder, not from the repository root.
+
 ```bash
 make setup
 ```

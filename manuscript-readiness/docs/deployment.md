@@ -60,12 +60,18 @@ getent hosts readiness.example.org
 
 ## 4. Get the code
 
+The system sits in the `manuscript-readiness` folder of the repository. Clone the repository to `/opt/readiness-repo`, then make `/opt/manuscript-readiness` a link to that folder, so every path in this guide works as written:
+
 ```bash
-sudo mkdir -p /opt/manuscript-readiness && sudo chown "$USER" /opt/manuscript-readiness
+sudo mkdir -p /opt/readiness-repo && sudo chown "$USER" /opt/readiness-repo
 ```
 
 ```bash
-git clone <your repository URL> /opt/manuscript-readiness
+git clone <your repository URL> /opt/readiness-repo
+```
+
+```bash
+sudo ln -s /opt/readiness-repo/manuscript-readiness /opt/manuscript-readiness
 ```
 
 ## 5. Configure

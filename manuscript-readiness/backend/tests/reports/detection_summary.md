@@ -1,6 +1,6 @@
 # Planted-error detection summary
 
-Generated 2026-12-12 by the pytest run. Synthetic manuscripts only.
+Generated 2026-12-13 by the pytest run. Synthetic manuscripts only.
 
 Each planted error is applied on its own to the clean manuscript. Reference lookups use saved Crossref and
 OpenAlex answers (tests/fixtures/refs), so no test calls the live APIs.
