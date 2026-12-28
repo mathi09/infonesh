@@ -1,0 +1,28 @@
+# Reference verification (B2 to B6). Starting values for the owner to adjust.
+verification:
+  candidates: 5                # records asked for per search
+  title_match: 90              # title similarity (0-100) for "same work" when found by search
+  title_same: 95               # at or above this, the titles count as identical (no title difference shown)
+  title_doi_record: 70         # a DOI's record is the cited work if its title is at least this similar...
+  year_tolerance: 1            # ...years may differ by this much and still be the same work (online vs print)
+  cache_days: 7                # answers are reused for this long; retraction status is re-checked after it
+  max_references: 300          # longer lists are checked up to this number
+  openalex_fallback: true      # look in OpenAlex when Crossref has no match
+
+# Wording rule (Section 5 B6): never "fabricated". Not found means "please check this reference".
+# Severity of each finding is in scoring.yaml (B2.*, B3.*).
+retraction_types: [retraction, partial_retraction, withdrawal, removal]
+concern_types: [expression_of_concern]
+correction_types: [correction, erratum, corrigendum, addendum, clarification]
+
+# B1 reference parsing. Entries the rules read with confidence below the threshold go to the AI fallback, when an AI
+# provider is configured. Every value the AI returns must appear in the entry (fuzzy score below), or it is dropped.
+parsing:
+  ai_fallback_below: 0.6
+  ai_batch_size: 20
+  ai_field_match: 90
+
+# Cached API answers (reference and journal lookups) older than this are deleted by the nightly job.
+# Answers are reused for `verification.cache_days`; older rows are never read again.
+cache:
+  purge_after_days: 30

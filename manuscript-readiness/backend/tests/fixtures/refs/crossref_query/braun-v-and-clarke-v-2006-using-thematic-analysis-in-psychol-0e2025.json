@@ -1,0 +1,354 @@
+{
+ "request": {
+  "url": "https://api.crossref.org/works",
+  "params": {
+   "query.bibliographic": "Braun 2006 Using thematic analysis in psychology Qualitative Research in Psychology",
+   "rows": "5",
+   "select": "DOI,title,author,issued,published-print,published-online,container-title,type,volume,issue,page,publisher,updated-by,score"
+  },
+  "retrieved_at": "2026-12-11T00:43:56+00:00"
+ },
+ "status": 200,
+ "body": {
+  "status": "ok",
+  "message-type": "work-list",
+  "message-version": "1.0.0",
+  "message": {
+   "facets": {},
+   "total-results": 24441427,
+   "items": [
+    {
+     "publisher": "Informa UK Limited",
+     "issue": "2",
+     "published-print": {
+      "date-parts": [
+       [
+        2006,
+        1
+       ]
+      ]
+     },
+     "DOI": "10.1191/1478088706qp063oa",
+     "type": "journal-article",
+     "page": "77-101",
+     "title": [
+      "Using thematic analysis in psychology"
+     ],
+     "volume": "3",
+     "author": [
+      {
+       "given": "Virginia",
+       "family": "Braun",
+       "sequence": "first",
+       "affiliation": [
+        {
+         "name": "University of Auckland"
+        }
+       ],
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Victoria",
+       "family": "Clarke",
+       "sequence": "additional",
+       "affiliation": [
+        {
+         "name": "University of the West of England"
+        }
+       ],
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "published-online": {
+      "date-parts": [
+       [
+        2008,
+        7,
+        21
+       ]
+      ]
+     },
+     "container-title": [
+      "Qualitative Research in Psychology"
+     ],
+     "score": 60.62932,
+     "issued": {
+      "date-parts": [
+       [
+        2006,
+        1
+       ]
+      ]
+     }
+    },
+    {
+     "publisher": "SAGE Publications Ltd",
+     "published-print": {
+      "date-parts": [
+       [
+        2021
+       ]
+      ]
+     },
+     "DOI": "10.4135/9781036232078.n9",
+     "type": "book-chapter",
+     "title": [
+      "Thematic Analysis"
+     ],
+     "author": [
+      {
+       "given": "Virginia",
+       "family": "Braun",
+       "sequence": "first",
+       "affiliation": [],
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Victoria",
+       "family": "Clarke",
+       "sequence": "additional",
+       "affiliation": [],
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "container-title": [
+      "Analysing Qualitative Data in Psychology"
+     ],
+     "score": 47.486633,
+     "issued": {
+      "date-parts": [
+       [
+        2021
+       ]
+      ]
+     }
+    },
+    {
+     "publisher": "American Psychological Association (APA)",
+     "issue": "1",
+     "DOI": "10.1037/qup0000196",
+     "type": "journal-article",
+     "page": "3-26",
+     "title": [
+      "Conceptual and design thinking for thematic analysis."
+     ],
+     "volume": "9",
+     "author": [
+      {
+       "ORCID": "https://orcid.org/0000-0002-3435-091X",
+       "authenticated-orcid": false,
+       "given": "Virginia",
+       "family": "Braun",
+       "sequence": "first",
+       "affiliation": [],
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "ORCID": "https://orcid.org/0000-0001-9405-7363",
+       "authenticated-orcid": false,
+       "given": "Victoria",
+       "family": "Clarke",
+       "sequence": "additional",
+       "affiliation": [],
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "published-online": {
+      "date-parts": [
+       [
+        2022,
+        2
+       ]
+      ]
+     },
+     "container-title": [
+      "Qualitative Psychology"
+     ],
+     "score": 46.197903,
+     "issued": {
+      "date-parts": [
+       [
+        2022,
+        2
+       ]
+      ]
+     }
+    },
+    {
+     "publisher": "Informa UK Limited",
+     "DOI": "10.1080/14780887.2026.2703494",
+     "type": "journal-article",
+     "page": "1-37",
+     "title": [
+      "Two decades of research on Braun and Clarke’s thematic analysis: a bibliometric mapping and research agenda"
+     ],
+     "author": [
+      {
+       "ORCID": "https://orcid.org/0000-0003-2651-0896",
+       "authenticated-orcid": false,
+       "given": "Kymbat",
+       "family": "Yessenbekova",
+       "sequence": "first",
+       "affiliation": [
+        {
+         "name": "Nazarbayev University",
+         "place": [
+          "Astana, Kazakhstan"
+         ]
+        }
+       ],
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "ORCID": "https://orcid.org/0000-0001-7513-9689",
+       "authenticated-orcid": false,
+       "given": "Anas",
+       "family": "Hajar",
+       "sequence": "additional",
+       "affiliation": [
+        {
+         "name": "Nazarbayev University",
+         "place": [
+          "Astana, Kazakhstan"
+         ]
+        }
+       ],
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "published-online": {
+      "date-parts": [
+       [
+        2026,
+        7,
+        14
+       ]
+      ]
+     },
+     "container-title": [
+      "Qualitative Research in Psychology"
+     ],
+     "score": 45.973305,
+     "issued": {
+      "date-parts": [
+       [
+        2026,
+        7,
+        14
+       ]
+      ]
+     }
+    },
+    {
+     "publisher": "SAGE Publications Ltd",
+     "published-print": {
+      "date-parts": [
+       [
+        2024
+       ]
+      ]
+     },
+     "DOI": "10.4135/9781036232764.n8",
+     "type": "book-chapter",
+     "title": [
+      "Thematic Analysis: A Reflexive Approach"
+     ],
+     "author": [
+      {
+       "given": "Virginia",
+       "family": "Braun",
+       "sequence": "first",
+       "affiliation": [],
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Victoria",
+       "family": "Clarke",
+       "sequence": "additional",
+       "affiliation": [],
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Nikki",
+       "family": "Hayfield",
+       "sequence": "additional",
+       "affiliation": [],
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "container-title": [
+      "Qualitative Psychology: A Practical Guide to Research Methods"
+     ],
+     "score": 45.36192,
+     "issued": {
+      "date-parts": [
+       [
+        2024
+       ]
+      ]
+     }
+    }
+   ],
+   "items-per-page": 5,
+   "query": {
+    "start-index": 0,
+    "search-terms": null
+   }
+  }
+ }
+}

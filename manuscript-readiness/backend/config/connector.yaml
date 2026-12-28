@@ -1,0 +1,78 @@
+# Journal connector settings (Section 6.3 of the specification). Editable by the Master Admin.
+
+crawler:
+  max_depth: 2            # links followed from the official homepage
+  max_pages: 15           # pages fetched per journal, linked documents included
+  max_linked_documents: 4 # PDF or Word guideline files per journal (they count towards max_pages)
+
+# Link text (or URL words) that lead to author guidelines. Matching ignores case and extra spaces.
+guideline_link_terms:
+  en:
+    - guide for authors
+    - guide for author
+    - author guidelines
+    - author guideline
+    - authors guidelines
+    - instructions for authors
+    - instructions for author
+    - information for authors
+    - author instructions
+    - submission guidelines
+    - submission guideline
+    - manuscript guidelines
+    - manuscript preparation
+    - preparing your manuscript
+    - for authors
+    - submissions
+    - author information
+    - style guide
+    - template
+  ms:
+    - panduan penulis
+    - panduan kepada penulis
+    - arahan kepada penulis
+    - arahan penulis
+    - garis panduan penulis
+    - garis panduan penyerahan
+    - panduan penyerahan
+    - penyerahan manuskrip
+    - maklumat untuk penulis
+    - templat
+
+aims_link_terms:
+  en: [aims and scope, aims & scope, aim and scope, focus and scope, about the journal, about this journal, journal information]
+  ms: [matlamat dan skop, objektif dan skop, fokus dan skop, tentang jurnal, mengenai jurnal]
+
+# Pages the guide points to on the same domain that hold further rules (they count towards max_pages).
+policy_link_terms:
+  en: [reference style, referencing, citation style, publication ethics, ethics, editorial policies, artificial intelligence, generative ai, ai policy, peer review, open access, article processing charge, declarations]
+  ms: [gaya rujukan, rujukan, etika penerbitan, etika, dasar editorial, kecerdasan buatan, penilaian rakan sebaya, akses terbuka, caj pemprosesan artikel]
+
+# Words in a URL path that suggest a guideline page even when the link text says little.
+guideline_url_words: [guide-for-authors, author-guidelines, authorguidelines, instructions, submission-guidelines, submissions, forauthors, for-authors, author-instructions, panduan]
+
+# A page is treated as a bot challenge, CAPTCHA or login wall when these markers appear.
+# The connector then stops for that journal and offers the manual route. It never tries to get past them.
+block_markers:
+  challenge_titles: ["just a moment", "attention required", "access denied", "please wait", "checking your browser", "security check", "verifying you are human", "one more step"]
+  challenge_html: ["_cf_chl_opt", "cf-challenge", "cf_chl_", "challenge-form", "px-captcha", "perimeterx", "distil_r_captcha", "ddos-guard", "incapsula", "_incapsula_resource", "akamai-bot", "sec-if-cpt"]
+  captcha_html: ["g-recaptcha", "h-captcha", "hcaptcha.com/captcha", "recaptcha/api2/anchor", "captcha-delivery", "geo.captcha-delivery.com"]
+  login_url_words: [login, signin, sign-in, sso, idp, shibboleth, wayf, auth/realms]
+  login_html: ['type="password"', "type='password'"]
+  # A page with real content (more visible text than this) is not a challenge even if a passive bot script is present.
+  min_visible_text_for_real_page: 2500
+
+# robots.txt is read once per host and kept for this long.
+robots_cache_hours: 24
+
+# Requirement extraction (Section 6.4)
+extraction:
+  source_match_threshold: 90   # how closely a reported source sentence must match the page text (0-100)
+  max_chars_per_page: 60000    # text sent to the AI per page
+  max_chars_total: 150000      # text sent to the AI per journal
+
+# Re-fetch before a review (Section 6.5). A profile fetched within this many minutes is not fetched again,
+# so connecting a journal and then starting the review does not read the same pages twice.
+refresh_before_run:
+  enabled: true
+  skip_if_fetched_within_minutes: 60

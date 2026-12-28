@@ -1,0 +1,398 @@
+{
+ "request": {
+  "url": "https://api.crossref.org/works",
+  "params": {
+   "query.bibliographic": "Henseler 2015 A new criterion for assessing discriminant validity in variance-based structural equation modeling Journal of the Academy of Marketing Science",
+   "rows": "5",
+   "select": "DOI,title,author,issued,published-print,published-online,container-title,type,volume,issue,page,publisher,updated-by,score"
+  },
+  "retrieved_at": "2026-12-11T00:42:16+00:00"
+ },
+ "status": 200,
+ "body": {
+  "status": "ok",
+  "message-type": "work-list",
+  "message-version": "1.0.0",
+  "message": {
+   "facets": {},
+   "total-results": 151568,
+   "items": [
+    {
+     "publisher": "Springer Science and Business Media LLC",
+     "issue": "1",
+     "published-print": {
+      "date-parts": [
+       [
+        2015,
+        1
+       ]
+      ]
+     },
+     "DOI": "10.1007/s11747-014-0403-8",
+     "type": "journal-article",
+     "page": "115-135",
+     "title": [
+      "A new criterion for assessing discriminant validity in variance-based structural equation modeling"
+     ],
+     "volume": "43",
+     "author": [
+      {
+       "given": "Jörg",
+       "family": "Henseler",
+       "sequence": "first",
+       "affiliation": [],
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Christian M.",
+       "family": "Ringle",
+       "sequence": "additional",
+       "affiliation": [],
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Marko",
+       "family": "Sarstedt",
+       "sequence": "additional",
+       "affiliation": [],
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "published-online": {
+      "date-parts": [
+       [
+        2014,
+        8,
+        22
+       ]
+      ]
+     },
+     "container-title": [
+      "Journal of the Academy of Marketing Science"
+     ],
+     "score": 82.65668,
+     "issued": {
+      "date-parts": [
+       [
+        2014,
+        8,
+        22
+       ]
+      ]
+     }
+    },
+    {
+     "publisher": "Emerald",
+     "issue": "12",
+     "published-print": {
+      "date-parts": [
+       [
+        2021,
+        11,
+        10
+       ]
+      ]
+     },
+     "DOI": "10.1108/imds-02-2021-0082",
+     "type": "journal-article",
+     "page": "2637-2650",
+     "title": [
+      "HTMT2–an improved criterion for assessing discriminant validity in structural equation modeling"
+     ],
+     "volume": "121",
+     "author": [
+      {
+       "ORCID": "https://orcid.org/0000-0002-5337-8870",
+       "authenticated-orcid": false,
+       "given": "Ellen",
+       "family": "Roemer",
+       "sequence": "first",
+       "affiliation": [],
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "ORCID": "https://orcid.org/0000-0002-2110-9086",
+       "authenticated-orcid": false,
+       "given": "Florian",
+       "family": "Schuberth",
+       "sequence": "additional",
+       "affiliation": [],
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "ORCID": "https://orcid.org/0000-0002-9736-3048",
+       "authenticated-orcid": false,
+       "given": "Jörg",
+       "family": "Henseler",
+       "sequence": "additional",
+       "affiliation": [],
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "published-online": {
+      "date-parts": [
+       [
+        2021,
+        9,
+        3
+       ]
+      ]
+     },
+     "container-title": [
+      "Industrial Management &amp; Data Systems"
+     ],
+     "score": 60.06003,
+     "issued": {
+      "date-parts": [
+       [
+        2021,
+        9,
+        3
+       ]
+      ]
+     }
+    },
+    {
+     "publisher": "MDPI AG",
+     "issue": "4",
+     "DOI": "10.3390/nu16040550",
+     "type": "journal-article",
+     "page": "550",
+     "title": [
+      "Assessing Discriminant Validity through Structural Equation Modeling: The Case of Eating Compulsivity"
+     ],
+     "volume": "16",
+     "author": [
+      {
+       "ORCID": "https://orcid.org/0000-0001-5999-858X",
+       "authenticated-orcid": false,
+       "given": "Anna",
+       "family": "Panzeri",
+       "sequence": "first",
+       "affiliation": [
+        {
+         "name": "Department of General Psychology, University of Padua, 35131 Padova, Italy"
+        }
+       ],
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "ORCID": "https://orcid.org/0000-0003-2633-9822",
+       "authenticated-orcid": false,
+       "given": "Gianluca",
+       "family": "Castelnuovo",
+       "sequence": "additional",
+       "affiliation": [
+        {
+         "name": "Clinical Psychology Research Laboratory, IRCCS Istituto Auxologico Italiano, San Giuseppe Hospital, 28824 Verbania, Italy"
+        },
+        {
+         "name": "Department of Psychology, Catholic University of Milan, 20123 Milan, Italy"
+        }
+       ],
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "ORCID": "https://orcid.org/0000-0002-7580-544X",
+       "authenticated-orcid": false,
+       "given": "Andrea",
+       "family": "Spoto",
+       "sequence": "additional",
+       "affiliation": [
+        {
+         "name": "Department of General Psychology, University of Padua, 35131 Padova, Italy"
+        }
+       ],
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "published-online": {
+      "date-parts": [
+       [
+        2024,
+        2,
+        16
+       ]
+      ]
+     },
+     "container-title": [
+      "Nutrients"
+     ],
+     "score": 43.043648,
+     "issued": {
+      "date-parts": [
+       [
+        2024,
+        2,
+        16
+       ]
+      ]
+     }
+    },
+    {
+     "publisher": "Springer International Publishing",
+     "published-print": {
+      "date-parts": [
+       [
+        2015
+       ]
+      ]
+     },
+     "DOI": "10.1007/978-3-319-10951-0_184",
+     "type": "book-chapter",
+     "page": "496-496",
+     "title": [
+      "Performance of Two Procedures for Assessing Discriminant Validity: Model Comparisons Versus Confidence Intervals"
+     ],
+     "author": [
+      {
+       "given": "George R.",
+       "family": "Franke",
+       "sequence": "first",
+       "affiliation": [],
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "published-online": {
+      "date-parts": [
+       [
+        2014,
+        10,
+        13
+       ]
+      ]
+     },
+     "container-title": [
+      "Developments in Marketing Science: Proceedings of the Academy of Marketing Science",
+      "Ideas in Marketing: Finding the New and Polishing the Old"
+     ],
+     "score": 42.296696,
+     "issued": {
+      "date-parts": [
+       [
+        2014,
+        10,
+        13
+       ]
+      ]
+     }
+    },
+    {
+     "publisher": "Informa UK Limited",
+     "issue": "1",
+     "published-print": {
+      "date-parts": [
+       [
+        2017,
+        1,
+        2
+       ]
+      ]
+     },
+     "DOI": "10.1080/00913367.2017.1281780",
+     "type": "journal-article",
+     "page": "178-192",
+     "title": [
+      "Bridging Design and Behavioral Research With Variance-Based Structural Equation Modeling"
+     ],
+     "volume": "46",
+     "author": [
+      {
+       "given": "Jörg",
+       "family": "Henseler",
+       "sequence": "first",
+       "affiliation": [
+        {
+         "name": "University of Twente, Enschede, the Netherlands, and Universidade Nova de Lisboa, Lisboa, Portugal"
+        }
+       ],
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "published-online": {
+      "date-parts": [
+       [
+        2017,
+        2,
+        7
+       ]
+      ]
+     },
+     "container-title": [
+      "Journal of Advertising"
+     ],
+     "score": 41.857346,
+     "issued": {
+      "date-parts": [
+       [
+        2017,
+        1,
+        2
+       ]
+      ]
+     }
+    }
+   ],
+   "items-per-page": 5,
+   "query": {
+    "start-index": 0,
+    "search-terms": null
+   }
+  }
+ }
+}

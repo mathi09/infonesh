@@ -1,0 +1,25 @@
+{
+ "status": "ok",
+ "message-type": "journal",
+ "message-version": "1.0.0",
+ "message": {
+  "last-status-check-time": 1791251767689,
+  "publisher": "Univ. of Malaya",
+  "title": "Malaysian Journal of Library & Information Science",
+  "subjects": [],
+  "ISSN": [
+   "1394-6234",
+   "1394-6234"
+  ],
+  "issn-type": [
+   {
+    "type": "print",
+    "value": "1394-6234"
+   },
+   {
+    "type": "electronic",
+    "value": "1394-6234"
+   }
+  ]
+ }
+}

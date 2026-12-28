@@ -1,0 +1,29 @@
+# Multi-journal comparison (Section 8). Ranks preparation effort and scope fit, not the chance of acceptance.
+#
+# Each change needed for a journal earns effort points. The total sets the effort label:
+#   points <= low_max: Low; points <= medium_max: Medium; above: High.
+# Changes that come only from Medium or Low confidence requirements ("Check") count at check_factor.
+# These are starting values for the owner to adjust.
+
+effort:
+  low_max: 2
+  medium_max: 5
+  check_factor: 0.5
+  points:
+    cut_words: {per_words: 500, max: 4}   # 1 point per 500 words to cut (rounded up), at most 4
+    add_words: {per_words: 500, max: 4}
+    shorten_abstract: 1
+    convert_structured_abstract: 2
+    fix_abstract_headings: 1
+    shorten_title: 1
+    adjust_keywords: 1
+    add_highlights: 1
+    fix_highlights: 1
+    add_graphical_abstract: 2
+    add_declaration: 1
+    add_section: 2
+    change_citation_type: 4
+    follow_reference_style: 2
+    change_spelling: 2
+    anonymise: 1
+    fix_requirement: 1

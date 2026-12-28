@@ -1,0 +1,9 @@
+# Sections A1 expects to find, per article type (abstract and references are always expected).
+expected_sections:
+  quantitative: [introduction, literature_review, methodology, results, discussion, conclusion]
+  qualitative: [introduction, literature_review, methodology, results, discussion, conclusion]
+  mixed_methods: [introduction, literature_review, methodology, results, discussion, conclusion]
+  conceptual: [introduction, conclusion]
+  systematic_review: [introduction, methodology, results, discussion, conclusion]
+  bibliometric: [introduction, methodology, results, discussion, conclusion]
+  case_study: [introduction, methodology, discussion, conclusion]

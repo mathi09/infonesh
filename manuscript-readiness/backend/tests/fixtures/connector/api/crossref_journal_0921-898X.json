@@ -1,0 +1,25 @@
+{
+ "status": "ok",
+ "message-type": "journal",
+ "message-version": "1.0.0",
+ "message": {
+  "last-status-check-time": 1796851709412,
+  "publisher": "Springer-Verlag",
+  "title": "Small Business Economics",
+  "subjects": [],
+  "ISSN": [
+   "0921-898X",
+   "1573-0913"
+  ],
+  "issn-type": [
+   {
+    "type": "print",
+    "value": "0921-898X"
+   },
+   {
+    "type": "electronic",
+    "value": "1573-0913"
+   }
+  ]
+ }
+}

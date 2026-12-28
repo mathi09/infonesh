@@ -1,0 +1,25 @@
+{
+ "status": "ok",
+ "message-type": "journal",
+ "message-version": "1.0.0",
+ "message": {
+  "last-status-check-time": 1796851793947,
+  "publisher": "Informa UK (Taylor & Francis)",
+  "title": "Technology Analysis and Strategic Management",
+  "subjects": [],
+  "ISSN": [
+   "0953-7325",
+   "1465-3990"
+  ],
+  "issn-type": [
+   {
+    "type": "print",
+    "value": "0953-7325"
+   },
+   {
+    "type": "electronic",
+    "value": "1465-3990"
+   }
+  ]
+ }
+}

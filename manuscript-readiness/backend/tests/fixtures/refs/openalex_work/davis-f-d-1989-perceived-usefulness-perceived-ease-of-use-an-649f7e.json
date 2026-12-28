@@ -1,0 +1,14 @@
+{
+ "request": {
+  "url": "https://api.openalex.org/works/doi:10.2307/249009",
+  "params": {
+   "select": "id,doi,title,publication_year,authorships,primary_location,type,biblio,is_retracted"
+  },
+  "retrieved_at": "2026-12-11T00:36:34+00:00"
+ },
+ "status": 404,
+ "body": {
+  "error": "Not Found",
+  "message": "Work doi:10.2307/249009 not found"
+ }
+}

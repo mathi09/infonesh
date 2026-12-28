@@ -1,0 +1,67 @@
+{
+ "id": "https://openalex.org/S154533451",
+ "issn_l": "0018-9391",
+ "issn": [
+  "0018-9391",
+  "1558-0040"
+ ],
+ "display_name": "IEEE Transactions on Engineering Management",
+ "host_organization": "https://openalex.org/P4310319808",
+ "host_organization_name": "Institute of Electrical and Electronics Engineers",
+ "works_count": 6180,
+ "oa_works_count": 1223,
+ "cited_by_count": 203057,
+ "is_oa": false,
+ "is_in_doaj": false,
+ "is_in_doaj_since_year": null,
+ "is_high_oa_rate": false,
+ "is_high_oa_rate_since_year": null,
+ "is_in_scielo": false,
+ "is_ojs": false,
+ "is_preprint_repository": false,
+ "is_core": true,
+ "is_suspected_hijacked": false,
+ "listed_in": [
+  "abdc-a",
+  "anvur-class-a",
+  "anvur-scientific",
+  "cwts-core",
+  "fnege-2",
+  "jufo-1",
+  "norway-1",
+  "poland-70",
+  "russia-white-list-1",
+  "vabb-shw"
+ ],
+ "oa_flip_year": null,
+ "first_publication_year": 1963,
+ "last_publication_year": 2026,
+ "ids": {
+  "openalex": "https://openalex.org/S154533451",
+  "issn_l": "0018-9391",
+  "issn": [
+   "0018-9391",
+   "1558-0040"
+  ],
+  "mag": "154533451",
+  "wikidata": "https://www.wikidata.org/entity/Q15760101"
+ },
+ "homepage_url": "http://ieeexplore.ieee.org/xpl/RecentIssue.jsp?punumber=17",
+ "apc_prices": [
+  {
+   "price": 2645,
+   "currency": "USD"
+  }
+ ],
+ "apc_usd": 2645,
+ "country_code": "US",
+ "societies": [],
+ "alternate_titles": [
+  "Engineering management",
+  "Transactions on engineering management",
+  "Institute of Electrical and Electronics Engineers transactions on engineering management"
+ ],
+ "type": "journal",
+ "updated_date": "2026-12-10T14:59:42",
+ "created_date": "2016-06-24T00:00:00"
+}

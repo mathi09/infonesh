@@ -1,0 +1,245 @@
+{
+ "request": {
+  "url": "https://api.crossref.org/works",
+  "params": {
+   "query.bibliographic": "Rogers 2003 Diffusion of innovations",
+   "rows": "5",
+   "select": "DOI,title,author,issued,published-print,published-online,container-title,type,volume,issue,page,publisher,updated-by,score"
+  },
+  "retrieved_at": "2026-12-11T00:45:17+00:00"
+ },
+ "status": 200,
+ "body": {
+  "status": "ok",
+  "message-type": "work-list",
+  "message-version": "1.0.0",
+  "message": {
+   "facets": {},
+   "total-results": 2998257,
+   "items": [
+    {
+     "publisher": "Springer Netherlands",
+     "published-print": {
+      "date-parts": [
+       [
+        1993
+       ]
+      ]
+     },
+     "DOI": "10.1007/978-94-011-1771-5_2",
+     "type": "book-chapter",
+     "page": "9-24",
+     "title": [
+      "The Diffusion of Innovations Model"
+     ],
+     "author": [
+      {
+       "given": "Everett M.",
+       "family": "Rogers",
+       "sequence": "first",
+       "affiliation": [],
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "container-title": [
+      "Diffusion and Use of Geographic Information Technologies"
+     ],
+     "score": 25.623169,
+     "issued": {
+      "date-parts": [
+       [
+        1993
+       ]
+      ]
+     }
+    },
+    {
+     "publisher": "Oxford University Press",
+     "published-print": {
+      "date-parts": [
+       [
+        2003,
+        8,
+        14
+       ]
+      ]
+     },
+     "DOI": "10.1093/oso/9780195159509.003.0011",
+     "type": "book-chapter",
+     "title": [
+      "Diffusion Networks"
+     ],
+     "author": [
+      {
+       "given": "Everett",
+       "family": "Rogers",
+       "sequence": "first",
+       "affiliation": [],
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "published-online": {
+      "date-parts": [
+       [
+        2020,
+        11,
+        12
+       ]
+      ]
+     },
+     "container-title": [
+      "Networks in the Knowledge Economy"
+     ],
+     "score": 24.995193,
+     "issued": {
+      "date-parts": [
+       [
+        2003,
+        8,
+        14
+       ]
+      ]
+     }
+    },
+    {
+     "publisher": "SAGE Publications India Pvt Ltd",
+     "published-print": {
+      "date-parts": [
+       [
+        2006
+       ]
+      ]
+     },
+     "DOI": "10.4135/9788132113775.n3",
+     "type": "book-chapter",
+     "page": "61-82",
+     "title": [
+      "Communication Network Analysis and the Diffusion of Innovations"
+     ],
+     "author": [
+      {
+       "given": "Thomas W.",
+       "family": "Valente",
+       "sequence": "first",
+       "affiliation": [],
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "container-title": [
+      "Communication of Innovations: A Journey with Ev Rogers"
+     ],
+     "score": 24.964273,
+     "issued": {
+      "date-parts": [
+       [
+        2006
+       ]
+      ]
+     }
+    },
+    {
+     "DOI": "10.2139/ssrn.6823200",
+     "title": [
+      "The Perceptual Threshold Problem: Why Rogers' Diffusion Curve Fails for Metacognitively Complex Innovations"
+     ],
+     "author": [
+      {
+       "ORCID": "https://orcid.org/0009-0006-1751-6283",
+       "authenticated-orcid": true,
+       "given": "Patrick",
+       "family": "Anderson",
+       "sequence": "first",
+       "affiliation": [],
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2026
+       ]
+      ]
+     },
+     "type": "posted-content",
+     "publisher": "Elsevier BV",
+     "score": 24.911976
+    },
+    {
+     "publisher": "Springer Fachmedien Wiesbaden",
+     "published-print": {
+      "date-parts": [
+       [
+        2026
+       ]
+      ]
+     },
+     "DOI": "10.1007/978-3-658-50422-9_10",
+     "type": "book-chapter",
+     "page": "139-156",
+     "title": [
+      "Diffusion Theory: Diffusion of Innovations – by Everett M. Rogers (1962)"
+     ],
+     "author": [
+      {
+       "given": "Cornelia",
+       "family": "Wolf",
+       "sequence": "first",
+       "affiliation": [],
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "published-online": {
+      "date-parts": [
+       [
+        2026,
+        5,
+        1
+       ]
+      ]
+     },
+     "container-title": [
+      "Key works: Theories in communication studies"
+     ],
+     "score": 24.750515,
+     "issued": {
+      "date-parts": [
+       [
+        2026
+       ]
+      ]
+     }
+    }
+   ],
+   "items-per-page": 5,
+   "query": {
+    "start-index": 0,
+    "search-terms": null
+   }
+  }
+ }
+}

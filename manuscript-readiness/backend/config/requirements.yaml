@@ -1,0 +1,59 @@
+# Journal compliance layer: each requirement links a profile field to the rule codes that test it.
+# Result per requirement: pass | check | fail | not_provided | not_applicable.
+requirements:
+  word_limit:
+    field: word_limit
+    present_if: [word_limit.max, word_limit.min]
+    rules: [A02.total_over_max, A02.total_under_min]
+  abstract_length:
+    field: abstract.max_words
+    present_if: [abstract.max_words]
+    rules: [A02.abstract_over_max]
+  structured_abstract:
+    field: abstract.structured
+    present_if: [abstract.structured]
+    applies_if: {abstract.structured: true}
+    rules: [A03]
+  title_length:
+    field: title
+    present_if: [title.max_words, title.max_characters]
+    rules: [A02.title_words_over, A02.title_chars_over]
+  keywords:
+    field: keywords
+    present_if: [keywords.min, keywords.max]
+    rules: [A02.keywords_missing, A02.keywords_too_few, A02.keywords_too_many]
+  highlights:
+    field: highlights
+    present_if: [highlights.required]
+    applies_if: {highlights.required: true}
+    rules: [A02.highlights_missing, A02.highlights_count, A02.highlight_too_long]
+  graphical_abstract:
+    field: graphical_abstract_required
+    present_if: [graphical_abstract_required]
+    applies_if: {graphical_abstract_required: true}
+    rules: [A02.graphical_abstract_reminder]
+  required_declarations:
+    field: required_declarations
+    present_if: [required_declarations]
+    rules: [A04.declaration_missing]
+  required_sections:
+    field: required_sections
+    present_if: [required_sections]
+    rules: [A04.section_missing]
+  citation_type:
+    field: citation_type
+    present_if: [citation_type]
+    rules: [A06.citation_type_mismatch]
+  reference_style:
+    field: reference_style
+    present_if: [reference_style]
+    rules: [A06.doi_format_style, A06.et_al_in_list, A05.et_al_required]
+  spelling:
+    field: spelling
+    present_if: [spelling]
+    rules: [A11.variant_against_preference]
+  blind_review:
+    field: peer_review_type
+    present_if: [peer_review_type]
+    applies_if: {peer_review_type: double-blind}
+    rules: [A13]

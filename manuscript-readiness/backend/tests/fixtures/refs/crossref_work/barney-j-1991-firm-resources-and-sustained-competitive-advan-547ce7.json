@@ -1,0 +1,682 @@
+{
+ "request": {
+  "url": "https://api.crossref.org/works/10.1177/014920639101700108",
+  "params": {},
+  "retrieved_at": "2026-12-11T00:32:26+00:00"
+ },
+ "status": 200,
+ "body": {
+  "status": "ok",
+  "message-type": "work",
+  "message-version": "1.0.0",
+  "message": {
+   "indexed": {
+    "date-parts": [
+     [
+      2026,
+      12,
+      10
+     ]
+    ],
+    "date-time": "2026-12-10T12:16:55Z",
+    "timestamp": 1796905015834,
+    "version": "4.11.3"
+   },
+   "reference-count": 83,
+   "publisher": "SAGE Publications",
+   "issue": "1",
+   "license": [
+    {
+     "start": {
+      "date-parts": [
+       [
+        1991,
+        3,
+        1
+       ]
+      ],
+      "date-time": "1991-03-01T00:00:00Z",
+      "timestamp": 667785600000
+     },
+     "content-version": "tdm",
+     "delay-in-days": 0,
+     "URL": "https://journals.sagepub.com/page/policies/text-and-data-mining-license"
+    }
+   ],
+   "content-domain": {
+    "domain": [],
+    "crossmark-restriction": false
+   },
+   "short-container-title": [
+    "Journal of Management"
+   ],
+   "published-print": {
+    "date-parts": [
+     [
+      1991,
+      3
+     ]
+    ]
+   },
+   "abstract": "<jats:p>Understanding sources of sustained competitive advantage has become a major area of research in strategic management. Building on the assumptions that strategic resources are heterogeneously distributed acrossfirms and that these differences are stable over time, this article examines the link betweenfirm resources and sustained competitive advantage. Four empirical indicators of the potential of firm resources to generate sustained competitive advantage-value, rareness, imitability, and substitutability-are discussed. The model is applied by analyzing the potential of severalfirm resourcesfor generating sustained competitive advantages. The article concludes by examining implications of this firm resource model of sustained competitive advantage for other business disciplines.</jats:p>",
+   "DOI": "10.1177/014920639101700108",
+   "type": "journal-article",
+   "created": {
+    "date-parts": [
+     [
+      2006,
+      3,
+      24
+     ]
+    ],
+    "date-time": "2006-03-24T13:29:13Z",
+    "timestamp": 1143206953000
+   },
+   "page": "99-120",
+   "source": "Crossref",
+   "is-referenced-by-count": 40261,
+   "title": [
+    "Firm Resources and Sustained Competitive Advantage"
+   ],
+   "prefix": "10.1177",
+   "volume": "17",
+   "author": [
+    {
+     "given": "Jay",
+     "family": "Barney",
+     "sequence": "first",
+     "affiliation": [
+      {
+       "name": "Texas A&M University"
+      }
+     ],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    }
+   ],
+   "member": "179",
+   "published-online": {
+    "date-parts": [
+     [
+      1991,
+      3,
+      1
+     ]
+    ]
+   },
+   "reference": [
+    {
+     "key": "atypb1",
+     "first-page": "388",
+     "volume": "58",
+     "author": "Alchian, A.A.",
+     "year": "1950",
+     "journal-title": "American Economic Review"
+    },
+    {
+     "key": "atypb2",
+     "volume-title": "The concept of corporate strategy.",
+     "author": "Andrews, K.R.",
+     "year": "1971"
+    },
+    {
+     "key": "atypb3",
+     "volume-title": "Corporate strategy.",
+     "author": "Ansoff, H.I.",
+     "year": "1965"
+    },
+    {
+     "key": "atypb4",
+     "doi-asserted-by": "publisher",
+     "DOI": "10.1002/smj.4250030303"
+    },
+    {
+     "key": "atypb5",
+     "unstructured": "Arthur, WB. 1983.\n                      Competing technologies and lock-in by historical small events: The dynamics of allocation under increasing returns.\n                      Unpublished manuscript, Center for Economic Policy Research, Stanford University"
+    },
+    {
+     "key": "atypb6",
+     "unstructured": "Arthur, WB. 1984a.\n                      Industry location patterns and the importance of history: Why a silicon valley?\n                      Unpublished manuscript, Center for Economic Policy Research, Stanford University."
+    },
+    {
+     "key": "atypb7",
+     "volume-title": "Options,",
+     "author": "Arthur, WB.",
+     "year": "1984"
+    },
+    {
+     "key": "atypb8",
+     "first-page": "87",
+     "volume-title": "Proceedings of a Conference on Stochastic Optimization, Kiev 1984",
+     "author": "Arthur, W.B.",
+     "year": "1984"
+    },
+    {
+     "key": "atypb9",
+     "doi-asserted-by": "publisher",
+     "DOI": "10.1016/0377-2217(87)90074-9"
+    },
+    {
+     "key": "atypb10",
+     "doi-asserted-by": "publisher",
+     "DOI": "10.4159/harvard.9780674188037"
+    },
+    {
+     "key": "atypb11",
+     "doi-asserted-by": "publisher",
+     "DOI": "10.1287/mnsc.32.10.1231"
+    },
+    {
+     "key": "atypb12",
+     "doi-asserted-by": "publisher",
+     "DOI": "10.2307/258317"
+    },
+    {
+     "key": "atypb13",
+     "doi-asserted-by": "publisher",
+     "DOI": "10.5465/amr.1986.4283938"
+    },
+    {
+     "key": "atypb14",
+     "doi-asserted-by": "publisher",
+     "DOI": "10.1002/smj.4250090708"
+    },
+    {
+     "key": "atypb15",
+     "doi-asserted-by": "publisher",
+     "DOI": "10.1287/mnsc.35.12.1511"
+    },
+    {
+     "key": "atypb16",
+     "series-title": "Strategy Group Working Paper Series",
+     "volume-title": "The context of strategic planning and the economic performance offirms.",
+     "author": "Barney, J.B.",
+     "year": "1989"
+    },
+    {
+     "key": "atypb17",
+     "doi-asserted-by": "publisher",
+     "DOI": "10.2307/258014"
+    },
+    {
+     "key": "atypb18",
+     "doi-asserted-by": "publisher",
+     "DOI": "10.1002/mde.4090110306"
+    },
+    {
+     "key": "atypb19",
+     "volume-title": "annual meeting of the Strategic Management Society",
+     "author": "Barney, J.B."
+    },
+    {
+     "key": "atypb20",
+     "volume-title": "Managing the High Technology Firm",
+     "author": "Barney, J.B.",
+     "year": "1990"
+    },
+    {
+     "key": "atypb21",
+     "volume-title": "Managerial and Decision Economics,",
+     "author": "Barney, J.B.",
+     "year": "1991"
+    },
+    {
+     "key": "atypb22",
+     "volume-title": "Contestable markets and the theory of industry structure.",
+     "author": "Baumol, WJ.",
+     "year": "1982"
+    },
+    {
+     "key": "atypb23",
+     "volume-title": "Human capital.",
+     "author": "Becker, G.S.",
+     "year": "1964"
+    },
+    {
+     "key": "atypb24",
+     "doi-asserted-by": "publisher",
+     "DOI": "10.1287/mnsc.29.12.1349"
+    },
+    {
+     "key": "atypb25",
+     "volume-title": "Stategic management of technology and innovation.",
+     "author": "Burgelman, R.",
+     "year": "1988"
+    },
+    {
+     "key": "atypb26",
+     "doi-asserted-by": "publisher",
+     "DOI": "10.2307/1885416"
+    },
+    {
+     "key": "atypb27",
+     "volume-title": "Human factors and information technology in the office.",
+     "author": "Christie, B.",
+     "year": "1985"
+    },
+    {
+     "key": "atypb28",
+     "first-page": "332",
+     "volume": "75",
+     "author": "David, PA.",
+     "year": "1985",
+     "journal-title": "American Economic Review Proceedings,"
+    },
+    {
+     "key": "atypb29",
+     "volume-title": "Organization theory and design.",
+     "author": "Daft, R.",
+     "year": "1983"
+    },
+    {
+     "key": "atypb30",
+     "doi-asserted-by": "publisher",
+     "DOI": "10.1287/mnsc.35.12.1504"
+    },
+    {
+     "key": "atypb31",
+     "doi-asserted-by": "publisher",
+     "DOI": "10.2307/256039"
+    },
+    {
+     "key": "atypb32",
+     "doi-asserted-by": "publisher",
+     "DOI": "10.2307/255932"
+    },
+    {
+     "key": "atypb33",
+     "doi-asserted-by": "publisher",
+     "DOI": "10.2307/41165268"
+    },
+    {
+     "key": "atypb34",
+     "doi-asserted-by": "publisher",
+     "DOI": "10.1002/smj.4250080404"
+    },
+    {
+     "key": "atypb35",
+     "volume-title": "Restoring our competitive edge.",
+     "author": "Hayes, R.H.",
+     "year": "1984"
+    },
+    {
+     "key": "atypb36",
+     "volume-title": "Price theory and applications",
+     "author": "Hirshliefer, J.",
+     "year": "1980",
+     "edition": "2"
+    },
+    {
+     "key": "atypb37",
+     "doi-asserted-by": "publisher",
+     "DOI": "10.1111/j.1467-6486.1986.tb00425.x"
+    },
+    {
+     "key": "atypb38",
+     "volume-title": "Strategy formulation: Analytical concepts.",
+     "author": "Hofer, C.",
+     "year": "1978"
+    },
+    {
+     "key": "atypb39",
+     "volume-title": "Information processing and decision making.",
+     "author": "Howell, WC.",
+     "year": "1982"
+    },
+    {
+     "key": "atypb40",
+     "doi-asserted-by": "publisher",
+     "DOI": "10.1002/smj.4250090503"
+    },
+    {
+     "key": "atypb41",
+     "doi-asserted-by": "crossref",
+     "first-page": "615",
+     "DOI": "10.1086/260996",
+     "volume": "89",
+     "author": "Klein, B.",
+     "year": "1981",
+     "journal-title": "Journal of Political Economy,"
+    },
+    {
+     "key": "atypb42",
+     "doi-asserted-by": "publisher",
+     "DOI": "10.1086/466922"
+    },
+    {
+     "key": "atypb43",
+     "doi-asserted-by": "publisher",
+     "DOI": "10.2307/255493"
+    },
+    {
+     "key": "atypb44",
+     "volume-title": "Business policy.",
+     "author": "Learned, E.P.",
+     "year": "1969"
+    },
+    {
+     "key": "atypb45",
+     "doi-asserted-by": "publisher",
+     "DOI": "10.1002/smj.4250010107"
+    },
+    {
+     "key": "atypb46",
+     "first-page": "41",
+     "volume": "9",
+     "author": "Lieberman, M.B.",
+     "year": "1988",
+     "journal-title": "Stategic Management Journal,"
+    },
+    {
+     "key": "atypb47",
+     "doi-asserted-by": "publisher",
+     "DOI": "10.2307/3003464"
+    },
+    {
+     "key": "atypb48",
+     "volume-title": "Corporate planning: An executive viewpoint.",
+     "author": "Lorange, P.",
+     "year": "1980"
+    },
+    {
+     "key": "atypb49",
+     "doi-asserted-by": "publisher",
+     "DOI": "10.2307/1883068"
+    },
+    {
+     "key": "atypb50",
+     "doi-asserted-by": "publisher",
+     "DOI": "10.1002/smj.4250070204"
+    },
+    {
+     "key": "atypb51",
+     "doi-asserted-by": "crossref",
+     "DOI": "10.1525/9780520314696",
+     "volume-title": "Organizational systematics: Taxonomy, evolution, and classification.",
+     "author": "McKelvey, W.",
+     "year": "1982"
+    },
+    {
+     "key": "atypb52",
+     "volume-title": "Coffin nails and corporate strategy.",
+     "author": "Miles, R.",
+     "year": "1982"
+    },
+    {
+     "key": "atypb53",
+     "doi-asserted-by": "publisher",
+     "DOI": "10.1287/mnsc.24.9.934"
+    },
+    {
+     "key": "atypb54",
+     "doi-asserted-by": "publisher",
+     "DOI": "10.2307/2393104"
+    },
+    {
+     "key": "atypb55",
+     "volume-title": "An evolutional theory of economic change.",
+     "author": "Nelson, R.",
+     "year": "1982"
+    },
+    {
+     "key": "atypb56",
+     "volume-title": "Computers and information processing in business.",
+     "author": "O'Brien, J.",
+     "year": "1983"
+    },
+    {
+     "key": "atypb57",
+     "doi-asserted-by": "publisher",
+     "DOI": "10.5465/amr.1987.4306718"
+    },
+    {
+     "key": "atypb58",
+     "volume-title": "The theory of the growth of the firm.",
+     "author": "Penrose, E.T",
+     "year": "1958"
+    },
+    {
+     "key": "atypb59",
+     "volume-title": "Complex organizations: A critical essay",
+     "author": "Perrow, C.",
+     "year": "1986",
+     "edition": "3"
+    },
+    {
+     "key": "atypb60",
+     "volume-title": "Personal knowledge: towards a post critical philosophy.",
+     "author": "Polanyi, M.",
+     "year": "1962"
+    },
+    {
+     "key": "atypb61",
+     "doi-asserted-by": "publisher",
+     "DOI": "10.5465/amr.1978.4294860"
+    },
+    {
+     "key": "atypb62",
+     "volume-title": "Competitive strategy.",
+     "author": "Porter, M.",
+     "year": "1980"
+    },
+    {
+     "key": "atypb63",
+     "doi-asserted-by": "crossref",
+     "first-page": "609",
+     "DOI": "10.2307/257639",
+     "volume": "6",
+     "author": "Porter, M.",
+     "year": "1981",
+     "journal-title": "Academy of Management Review,"
+    },
+    {
+     "key": "atypb64",
+     "volume-title": "Competitive advantage.",
+     "author": "Porter, M.",
+     "year": "1985"
+    },
+    {
+     "key": "atypb65",
+     "volume-title": "Fundamental Issues in Strategy Conference",
+     "author": "Porter, M."
+    },
+    {
+     "key": "atypb66",
+     "volume-title": "Information processing and human machine interaction.",
+     "author": "Rasmussen, J.",
+     "year": "1986"
+    },
+    {
+     "key": "atypb67",
+     "doi-asserted-by": "publisher",
+     "DOI": "10.5465/amr.1990.4308277"
+    },
+    {
+     "key": "atypb68",
+     "doi-asserted-by": "publisher",
+     "DOI": "10.1002/smj.4250070504"
+    },
+    {
+     "key": "atypb69",
+     "volume-title": "Economic essays.",
+     "author": "Ricardo, D.",
+     "year": "1966"
+    },
+    {
+     "key": "atypb70",
+     "first-page": "556",
+     "volume-title": "Competitive Strategic Management:",
+     "author": "Rumelt, R.",
+     "year": "1984"
+    },
+    {
+     "key": "atypb71",
+     "doi-asserted-by": "publisher",
+     "DOI": "10.5465/AMBPP.1981.4976488"
+    },
+    {
+     "key": "atypb72",
+     "volume-title": "Industrial market structure and economic performance",
+     "author": "Scherer, EM.",
+     "year": "1980",
+     "edition": "2"
+    },
+    {
+     "key": "atypb73",
+     "volume-title": "The theory of economic development.",
+     "author": "Schumpeter, J.",
+     "year": "1934"
+    },
+    {
+     "key": "atypb74",
+     "volume-title": "Capitalism, socialism, and democracy",
+     "author": "Schumpeter, J.",
+     "year": "1950",
+     "edition": "3"
+    },
+    {
+     "key": "atypb75",
+     "first-page": "142",
+     "volume-title": "Handbook of Organizations",
+     "author": "Stinchcombe, A.L.",
+     "year": "1965"
+    },
+    {
+     "key": "atypb76",
+     "volume-title": "Strategy formulation and implementation.",
+     "author": "Thompson, A.A.",
+     "year": "1983"
+    },
+    {
+     "key": "atypb77",
+     "volume-title": "Organizational capital: The path to higher productivity and well-being.",
+     "author": "Tomer, J.F",
+     "year": "1987"
+    },
+    {
+     "key": "atypb78",
+     "doi-asserted-by": "publisher",
+     "DOI": "10.1002/smj.4250050207"
+    },
+    {
+     "key": "atypb79",
+     "doi-asserted-by": "publisher",
+     "DOI": "10.1177/030630708901400301"
+    },
+    {
+     "key": "atypb80",
+     "volume-title": "Developing corporate character",
+     "author": "Wilkins, A.",
+     "year": "1989"
+    },
+    {
+     "key": "atypb81",
+     "volume-title": "Markets and hierarchies.",
+     "author": "Williamson, O.",
+     "year": "1975"
+    },
+    {
+     "key": "atypb82",
+     "volume-title": "The Competitive Challenge.",
+     "author": "Winter, S.",
+     "year": "1988"
+    },
+    {
+     "key": "atypb83",
+     "doi-asserted-by": "publisher",
+     "DOI": "10.2307/2094862"
+    }
+   ],
+   "container-title": [
+    "Journal of Management"
+   ],
+   "original-title": [],
+   "language": "en",
+   "link": [
+    {
+     "URL": "https://journals.sagepub.com/doi/pdf/10.1177/014920639101700108",
+     "content-type": "application/pdf",
+     "content-version": "vor",
+     "intended-application": "text-mining"
+    },
+    {
+     "URL": "https://journals.sagepub.com/doi/pdf/10.1177/014920639101700108",
+     "content-type": "unspecified",
+     "content-version": "vor",
+     "intended-application": "similarity-checking"
+    }
+   ],
+   "deposited": {
+    "date-parts": [
+     [
+      2025,
+      3,
+      1
+     ]
+    ],
+    "date-time": "2025-03-01T03:34:32Z",
+    "timestamp": 1740800072000
+   },
+   "score": 1,
+   "resource": {
+    "primary": {
+     "URL": "https://journals.sagepub.com/doi/10.1177/014920639101700108"
+    }
+   },
+   "subtitle": [],
+   "short-title": [],
+   "issued": {
+    "date-parts": [
+     [
+      1991,
+      3
+     ]
+    ]
+   },
+   "references-count": 83,
+   "journal-issue": {
+    "issue": "1",
+    "published-print": {
+     "date-parts": [
+      [
+       1991,
+       3
+      ]
+     ]
+    }
+   },
+   "alternative-id": [
+    "10.1177/014920639101700108"
+   ],
+   "URL": "https://doi.org/10.1177/014920639101700108",
+   "relation": {},
+   "ISSN": [
+    "0149-2063",
+    "1557-1211"
+   ],
+   "issn-type": [
+    {
+     "value": "0149-2063",
+     "type": "print"
+    },
+    {
+     "value": "1557-1211",
+     "type": "electronic"
+    }
+   ],
+   "subject": [],
+   "published": {
+    "date-parts": [
+     [
+      1991,
+      3
+     ]
+    ]
+   }
+  }
+ }
+}

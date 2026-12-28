@@ -1,0 +1,21 @@
+{
+  "journal_name": "International Journal of Test Information Systems (fictional test journal)",
+  "publisher": "Fictional Test Press",
+  "peer_review_type": "single-blind",
+  "article_types_accepted": ["Research article", "Review article"],
+  "word_limit": {"min": null, "max": 10000, "counts_references": false, "counts_tables": true, "counts_abstract": true,
+                 "counts_appendices": true, "counts_captions": true, "counts_footnotes": true, "counts_declarations": true},
+  "title": {"max_words": null, "max_characters": null},
+  "abstract": {"max_words": 250, "structured": false, "required_headings": []},
+  "keywords": {"min": 1, "max": 7},
+  "highlights": {"required": true, "min_items": 3, "max_items": 5, "max_characters_each": 85},
+  "graphical_abstract_required": false,
+  "required_sections": [],
+  "required_declarations": ["Declaration of competing interest", "Data availability",
+                            "CRediT authorship contribution statement", "Declaration of generative AI", "Funding"],
+  "reference_style": "Harvard",
+  "citation_type": "author-date",
+  "spelling": "any",
+  "last_verified_date": "2026-01-15",
+  "verified_by": "Test fixture (fictional journal, not a real journal's requirements)"
+}

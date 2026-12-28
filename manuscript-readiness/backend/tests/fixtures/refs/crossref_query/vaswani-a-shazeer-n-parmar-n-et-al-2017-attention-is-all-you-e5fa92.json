@@ -1,0 +1,300 @@
+{
+ "request": {
+  "url": "https://api.crossref.org/works",
+  "params": {
+   "query.bibliographic": "Vaswani 2017 Attention is all you need. arXiv. https://doi.org/10.48550/arXiv.1706.03762",
+   "rows": "5",
+   "select": "DOI,title,author,issued,published-print,published-online,container-title,type,volume,issue,page,publisher,updated-by,score"
+  },
+  "retrieved_at": "2026-12-11T00:44:43+00:00"
+ },
+ "status": 200,
+ "body": {
+  "status": "ok",
+  "message-type": "work-list",
+  "message-version": "1.0.0",
+  "message": {
+   "facets": {},
+   "total-results": 8506,
+   "items": [
+    {
+     "DOI": "10.65527/agvr3-yps31",
+     "title": [
+      "arXiv FAQs"
+     ],
+     "author": [
+      {
+       "given": "Esther",
+       "family": "Tobschall",
+       "sequence": "first",
+       "affiliation": [],
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2017,
+        8,
+        24
+       ]
+      ]
+     },
+     "type": "posted-content",
+     "publisher": "Front Matter",
+     "score": 45.0515
+    },
+    {
+     "DOI": "10.65527/d2wy3-xeq22",
+     "title": [
+      "arXiv FAQs"
+     ],
+     "author": [
+      {
+       "given": "Esther",
+       "family": "Tobschall",
+       "sequence": "first",
+       "affiliation": [],
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2017,
+        8,
+        24
+       ]
+      ]
+     },
+     "type": "posted-content",
+     "publisher": "Front Matter",
+     "score": 43.442062
+    },
+    {
+     "DOI": "10.65527/a87w5-bzb85",
+     "title": [
+      "Videos in arXiv"
+     ],
+     "author": [
+      {
+       "given": "Esther",
+       "family": "Tobschall",
+       "sequence": "first",
+       "affiliation": [],
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2017,
+        4,
+        11
+       ]
+      ]
+     },
+     "type": "posted-content",
+     "publisher": "Front Matter",
+     "score": 43.3952
+    },
+    {
+     "DOI": "10.65527/27c0n-vdh48",
+     "title": [
+      "arXiv Update September 2017"
+     ],
+     "author": [
+      {
+       "given": "Esther",
+       "family": "Tobschall",
+       "sequence": "first",
+       "affiliation": [],
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2017,
+        9,
+        5
+       ]
+      ]
+     },
+     "type": "posted-content",
+     "publisher": "Front Matter",
+     "score": 43.259895
+    },
+    {
+     "DOI": "10.65215/r5bs2d54",
+     "title": [
+      "Attention Is All You Need"
+     ],
+     "author": [
+      {
+       "given": "Ashish",
+       "family": "Vaswani",
+       "sequence": "first",
+       "affiliation": [
+        {
+         "name": "Google Brain"
+        }
+       ],
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Noam",
+       "family": "Shazeer",
+       "sequence": "additional",
+       "affiliation": [
+        {
+         "name": "Google Brain"
+        }
+       ],
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Niki",
+       "family": "Parmar",
+       "sequence": "additional",
+       "affiliation": [
+        {
+         "name": "Google Research"
+        }
+       ],
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Jakob",
+       "family": "Uszkoreit",
+       "sequence": "additional",
+       "affiliation": [
+        {
+         "name": "Google Research"
+        }
+       ],
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Llion",
+       "family": "Jones",
+       "sequence": "additional",
+       "affiliation": [
+        {
+         "name": "Google Research"
+        }
+       ],
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Aidan",
+       "family": "N.Gomez",
+       "sequence": "additional",
+       "affiliation": [
+        {
+         "name": "University of Toronto"
+        }
+       ],
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Lukasz",
+       "family": "Kaiser",
+       "sequence": "additional",
+       "affiliation": [
+        {
+         "name": "Google Brain"
+        }
+       ],
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Illia",
+       "family": "Polosukhin",
+       "sequence": "additional",
+       "affiliation": [],
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2025,
+        11,
+        13
+       ]
+      ]
+     },
+     "type": "posted-content",
+     "publisher": "Shenzhen Medical Academy of Research and Translation",
+     "score": 42.99164
+    }
+   ],
+   "items-per-page": 5,
+   "query": {
+    "start-index": 0,
+    "search-terms": null
+   }
+  }
+ }
+}

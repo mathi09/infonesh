@@ -1,0 +1,883 @@
+{
+ "request": {
+  "url": "https://api.openalex.org/works",
+  "params": {
+   "filter": "title.search:The lean startup",
+   "per_page": "5",
+   "select": "id,doi,title,publication_year,authorships,primary_location,type,biblio,is_retracted"
+  },
+  "retrieved_at": "2026-12-11T00:43:36+00:00"
+ },
+ "status": 200,
+ "body": {
+  "meta": {
+   "count": 937,
+   "db_response_time_ms": 170,
+   "page": 1,
+   "per_page": 5,
+   "groups_count": null,
+   "x_query": {
+    "oql": "get works with (The lean startup) in the title",
+    "x_new_oql": "get works with (The lean startup) in the title",
+    "oqo": {
+     "get_rows": "works",
+     "filter_rows": [
+      {
+       "column_id": "display_name.search",
+       "value": "The lean startup",
+       "operator": "has"
+      }
+     ]
+    },
+    "url": "/works?filter=display_name.search:The lean startup&per_page=5",
+    "order": "best matches first",
+    "order_default": true
+   },
+   "cost_usd": 0.001
+  },
+  "results": [
+   {
+    "id": "https://openalex.org/W2798465067",
+    "doi": null,
+    "title": "The Lean Startup",
+    "publication_year": 2011,
+    "authorships": [
+     {
+      "author_position": "first",
+      "author": {
+       "id": "https://openalex.org/A5036125849",
+       "display_name": "Eric Ries",
+       "type": null,
+       "orcid": null,
+       "observed_orcids": []
+      },
+      "acted_on_behalf_of": [],
+      "institutions": [],
+      "countries": [],
+      "is_corresponding": true,
+      "contributor_roles": [],
+      "raw_author_name": "Eric Ries",
+      "raw_affiliation_strings": [],
+      "raw_orcid": null,
+      "affiliations": []
+     }
+    ],
+    "primary_location": {
+     "id": "mag:2798465067",
+     "doi": null,
+     "is_oa": false,
+     "landing_page_url": "https://en.wikipedia.org/wiki/Lean_startup",
+     "pdf_url": null,
+     "source": null,
+     "license": null,
+     "license_id": null,
+     "version": null,
+     "is_accepted": false,
+     "is_published": false,
+     "raw_source_name": null,
+     "raw_type": null
+    },
+    "type": "book",
+    "biblio": {
+     "volume": null,
+     "issue": null,
+     "first_page": null,
+     "last_page": null
+    },
+    "is_retracted": false
+   },
+   {
+    "id": "https://openalex.org/W3001305947",
+    "doi": "https://doi.org/10.1080/00472778.2019.1659677",
+    "title": "Lean Startup: Operationalizing Lean Startup Capability and testing its performance implications",
+    "publication_year": 2019,
+    "authorships": [
+     {
+      "author_position": "first",
+      "author": {
+       "id": "https://openalex.org/A5063341644",
+       "display_name": "Rainer Harms",
+       "type": null,
+       "orcid": "https://orcid.org/0000-0002-3835-5582",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-3835-5582"
+       ]
+      },
+      "acted_on_behalf_of": [],
+      "institutions": [
+       {
+        "id": "https://openalex.org/I118501908",
+        "display_name": "National Research University Higher School of Economics",
+        "ror": "https://ror.org/055f7t516",
+        "country_code": "RU",
+        "type": "education",
+        "lineage": [
+         "https://openalex.org/I118501908"
+        ]
+       },
+       {
+        "id": "https://openalex.org/I94624287",
+        "display_name": "University of Twente",
+        "ror": "https://ror.org/006hf6230",
+        "country_code": "NL",
+        "type": "education",
+        "lineage": [
+         "https://openalex.org/I94624287"
+        ]
+       }
+      ],
+      "countries": [
+       "NL",
+       "RU"
+      ],
+      "is_corresponding": true,
+      "contributor_roles": [],
+      "raw_author_name": "Rainer Harms",
+      "raw_affiliation_strings": [
+       "BMS/NIKOS, University Twente, The Netherlands",
+       "National Research University Higher School of Economics, Moskva, Russia"
+      ],
+      "raw_orcid": "https://orcid.org/0000-0002-3835-5582",
+      "affiliations": [
+       {
+        "raw_affiliation_string": "BMS/NIKOS, University Twente, The Netherlands",
+        "institution_ids": [
+         "https://openalex.org/I94624287"
+        ]
+       },
+       {
+        "raw_affiliation_string": "National Research University Higher School of Economics, Moskva, Russia",
+        "institution_ids": [
+         "https://openalex.org/I118501908"
+        ]
+       }
+      ]
+     },
+     {
+      "author_position": "last",
+      "author": {
+       "id": "https://openalex.org/A5037770111",
+       "display_name": "Mario Schwery",
+       "type": null,
+       "orcid": null,
+       "observed_orcids": []
+      },
+      "acted_on_behalf_of": [],
+      "institutions": [
+       {
+        "id": "https://openalex.org/I94624287",
+        "display_name": "University of Twente",
+        "ror": "https://ror.org/006hf6230",
+        "country_code": "NL",
+        "type": "education",
+        "lineage": [
+         "https://openalex.org/I94624287"
+        ]
+       }
+      ],
+      "countries": [
+       "NL"
+      ],
+      "is_corresponding": false,
+      "contributor_roles": [],
+      "raw_author_name": "Mario Schwery",
+      "raw_affiliation_strings": [
+       "BMS/NIKOS, University Twente, The Netherlands"
+      ],
+      "raw_orcid": null,
+      "affiliations": [
+       {
+        "raw_affiliation_string": "BMS/NIKOS, University Twente, The Netherlands",
+        "institution_ids": [
+         "https://openalex.org/I94624287"
+        ]
+       }
+      ]
+     }
+    ],
+    "primary_location": {
+     "id": "doi:10.1080/00472778.2019.1659677",
+     "doi": "https://doi.org/10.1080/00472778.2019.1659677",
+     "is_oa": true,
+     "landing_page_url": "https://doi.org/10.1080/00472778.2019.1659677",
+     "pdf_url": "https://www.tandfonline.com/doi/pdf/10.1080/00472778.2019.1659677?needAccess=true",
+     "source": {
+      "id": "https://openalex.org/S78792899",
+      "display_name": "Journal of Small Business Management",
+      "issn_l": "0047-2778",
+      "issn": [
+       "0047-2778",
+       "0447-2778",
+       "1540-627X"
+      ],
+      "is_oa": false,
+      "is_in_doaj": false,
+      "is_core": true,
+      "is_suspected_hijacked": false,
+      "listed_in": [
+       "abdc-a",
+       "anvur-class-a",
+       "anvur-scientific",
+       "cwts-core",
+       "erih-plus",
+       "fnege-2",
+       "jufo-2",
+       "norway-2",
+       "poland-100",
+       "russia-white-list-1",
+       "vabb-shw"
+      ],
+      "host_organization": "https://openalex.org/P4310320547",
+      "host_organization_name": "Taylor & Francis",
+      "host_organization_lineage": [
+       "https://openalex.org/P4310320547",
+       "https://openalex.org/P4310320449"
+      ],
+      "host_organization_lineage_names": [
+       "Taylor & Francis",
+       "Informa"
+      ],
+      "type": "journal"
+     },
+     "license": "cc-by-nc-nd",
+     "license_id": "https://openalex.org/licenses/cc-by-nc-nd",
+     "version": "publishedVersion",
+     "is_accepted": true,
+     "is_published": true,
+     "raw_source_name": "Journal of Small Business Management",
+     "raw_type": "journal-article"
+    },
+    "type": "article",
+    "biblio": {
+     "volume": "58",
+     "issue": "1",
+     "first_page": "200",
+     "last_page": "223"
+    },
+    "is_retracted": false
+   },
+   {
+    "id": "https://openalex.org/W2885874312",
+    "doi": "https://doi.org/10.1108/md-07-2017-0663",
+    "title": "Lean Startup: a comprehensive historical review",
+    "publication_year": 2018,
+    "authorships": [
+     {
+      "author_position": "first",
+      "author": {
+       "id": "https://openalex.org/A5050205514",
+       "display_name": "Rafael Fazzi Bortolini",
+       "type": null,
+       "orcid": null,
+       "observed_orcids": []
+      },
+      "acted_on_behalf_of": [],
+      "institutions": [
+       {
+        "id": "https://openalex.org/I130442723",
+        "display_name": "Universidade Federal do Rio Grande do Sul",
+        "ror": "https://ror.org/041yk2d64",
+        "country_code": "BR",
+        "type": "education",
+        "lineage": [
+         "https://openalex.org/I130442723"
+        ]
+       }
+      ],
+      "countries": [
+       "BR"
+      ],
+      "is_corresponding": false,
+      "contributor_roles": [],
+      "raw_author_name": "Rafael Fazzi Bortolini",
+      "raw_affiliation_strings": [
+       "Department of Industrial Engineering, Universidade Federal do Rio Grande do Sul, Porto Alegre, Brazil"
+      ],
+      "raw_orcid": null,
+      "affiliations": [
+       {
+        "raw_affiliation_string": "Department of Industrial Engineering, Universidade Federal do Rio Grande do Sul, Porto Alegre, Brazil",
+        "institution_ids": [
+         "https://openalex.org/I130442723"
+        ]
+       }
+      ]
+     },
+     {
+      "author_position": "middle",
+      "author": {
+       "id": "https://openalex.org/A5084497251",
+       "display_name": "Marcelo Nogueira Cortimiglia",
+       "type": null,
+       "orcid": "https://orcid.org/0000-0002-7946-0370",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-7946-0370"
+       ]
+      },
+      "acted_on_behalf_of": [],
+      "institutions": [
+       {
+        "id": "https://openalex.org/I130442723",
+        "display_name": "Universidade Federal do Rio Grande do Sul",
+        "ror": "https://ror.org/041yk2d64",
+        "country_code": "BR",
+        "type": "education",
+        "lineage": [
+         "https://openalex.org/I130442723"
+        ]
+       }
+      ],
+      "countries": [
+       "BR"
+      ],
+      "is_corresponding": true,
+      "contributor_roles": [],
+      "raw_author_name": "Marcelo Nogueira Cortimiglia",
+      "raw_affiliation_strings": [
+       "Department of Industrial Engineering, Universidade Federal do Rio Grande do Sul, Porto Alegre, Brazil"
+      ],
+      "raw_orcid": "https://orcid.org/0000-0002-7946-0370",
+      "affiliations": [
+       {
+        "raw_affiliation_string": "Department of Industrial Engineering, Universidade Federal do Rio Grande do Sul, Porto Alegre, Brazil",
+        "institution_ids": [
+         "https://openalex.org/I130442723"
+        ]
+       }
+      ]
+     },
+     {
+      "author_position": "middle",
+      "author": {
+       "id": "https://openalex.org/A5003635735",
+       "display_name": "Ângela de Moura Ferreira Danilevicz",
+       "type": null,
+       "orcid": "https://orcid.org/0000-0003-4518-9567",
+       "observed_orcids": [
+        "https://orcid.org/0000-0003-4518-9567"
+       ]
+      },
+      "acted_on_behalf_of": [],
+      "institutions": [
+       {
+        "id": "https://openalex.org/I130442723",
+        "display_name": "Universidade Federal do Rio Grande do Sul",
+        "ror": "https://ror.org/041yk2d64",
+        "country_code": "BR",
+        "type": "education",
+        "lineage": [
+         "https://openalex.org/I130442723"
+        ]
+       }
+      ],
+      "countries": [
+       "BR"
+      ],
+      "is_corresponding": false,
+      "contributor_roles": [],
+      "raw_author_name": "Angela de Moura Ferreira Danilevicz",
+      "raw_affiliation_strings": [
+       "Department of Industrial Engineering, Universidade Federal do Rio Grande do Sul, Porto Alegre, Brazil"
+      ],
+      "raw_orcid": null,
+      "affiliations": [
+       {
+        "raw_affiliation_string": "Department of Industrial Engineering, Universidade Federal do Rio Grande do Sul, Porto Alegre, Brazil",
+        "institution_ids": [
+         "https://openalex.org/I130442723"
+        ]
+       }
+      ]
+     },
+     {
+      "author_position": "last",
+      "author": {
+       "id": "https://openalex.org/A5018081785",
+       "display_name": "Antonio Ghezzi",
+       "type": null,
+       "orcid": "https://orcid.org/0000-0002-2084-4521",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-2084-4521"
+       ]
+      },
+      "acted_on_behalf_of": [],
+      "institutions": [
+       {
+        "id": "https://openalex.org/I93860229",
+        "display_name": "Politecnico di Milano",
+        "ror": "https://ror.org/01nffqt88",
+        "country_code": "IT",
+        "type": "education",
+        "lineage": [
+         "https://openalex.org/I93860229"
+        ]
+       }
+      ],
+      "countries": [
+       "IT"
+      ],
+      "is_corresponding": false,
+      "contributor_roles": [],
+      "raw_author_name": "Antonio Ghezzi",
+      "raw_affiliation_strings": [
+       "Department of Management, Economics and Industrial Engineering, Politecnico di Milano, Milan, Italy"
+      ],
+      "raw_orcid": null,
+      "affiliations": [
+       {
+        "raw_affiliation_string": "Department of Management, Economics and Industrial Engineering, Politecnico di Milano, Milan, Italy",
+        "institution_ids": [
+         "https://openalex.org/I93860229"
+        ]
+       }
+      ]
+     }
+    ],
+    "primary_location": {
+     "id": "doi:10.1108/md-07-2017-0663",
+     "doi": "https://doi.org/10.1108/md-07-2017-0663",
+     "is_oa": false,
+     "landing_page_url": "https://doi.org/10.1108/md-07-2017-0663",
+     "pdf_url": null,
+     "source": {
+      "id": "https://openalex.org/S154010748",
+      "display_name": "Management Decision",
+      "issn_l": "0025-1747",
+      "issn": [
+       "0025-1747",
+       "1758-6070"
+      ],
+      "is_oa": false,
+      "is_in_doaj": false,
+      "is_core": true,
+      "is_suspected_hijacked": false,
+      "listed_in": [
+       "abdc-b",
+       "anvur-class-a",
+       "anvur-scientific",
+       "cwts-core",
+       "fnege-3",
+       "jufo-1",
+       "norway-1",
+       "poland-70",
+       "russia-white-list-1",
+       "vabb-shw"
+      ],
+      "host_organization": "https://openalex.org/P4310319811",
+      "host_organization_name": "Emerald Publishing Limited",
+      "host_organization_lineage": [
+       "https://openalex.org/P4310319811"
+      ],
+      "host_organization_lineage_names": [
+       "Emerald Publishing Limited"
+      ],
+      "type": "journal"
+     },
+     "license": null,
+     "license_id": null,
+     "version": "publishedVersion",
+     "is_accepted": true,
+     "is_published": true,
+     "raw_source_name": "Management Decision",
+     "raw_type": "journal-article"
+    },
+    "type": "article",
+    "biblio": {
+     "volume": "59",
+     "issue": "8",
+     "first_page": "1765",
+     "last_page": "1783"
+    },
+    "is_retracted": false
+   },
+   {
+    "id": "https://openalex.org/W4366429458",
+    "doi": "https://doi.org/10.1177/01492063231168095",
+    "title": "The Lean Startup as an Actionable Theory of Entrepreneurship",
+    "publication_year": 2023,
+    "authorships": [
+     {
+      "author_position": "first",
+      "author": {
+       "id": "https://openalex.org/A5076017649",
+       "display_name": "Steve Blank",
+       "type": null,
+       "orcid": null,
+       "observed_orcids": []
+      },
+      "acted_on_behalf_of": [],
+      "institutions": [
+       {
+        "id": "https://openalex.org/I97018004",
+        "display_name": "Stanford University",
+        "ror": "https://ror.org/00f54p054",
+        "country_code": "US",
+        "type": "education",
+        "lineage": [
+         "https://openalex.org/I97018004"
+        ]
+       }
+      ],
+      "countries": [
+       "US"
+      ],
+      "is_corresponding": false,
+      "contributor_roles": [],
+      "raw_author_name": "Steve Blank",
+      "raw_affiliation_strings": [
+       "Stanford University"
+      ],
+      "raw_orcid": null,
+      "affiliations": [
+       {
+        "raw_affiliation_string": "Stanford University",
+        "institution_ids": [
+         "https://openalex.org/I97018004"
+        ]
+       }
+      ]
+     },
+     {
+      "author_position": "last",
+      "author": {
+       "id": "https://openalex.org/A5039348000",
+       "display_name": "Jon Eckhardt",
+       "type": null,
+       "orcid": "https://orcid.org/0000-0001-6980-8903",
+       "observed_orcids": [
+        "https://orcid.org/0000-0001-6980-8903"
+       ]
+      },
+      "acted_on_behalf_of": [],
+      "institutions": [
+       {
+        "id": "https://openalex.org/I135310074",
+        "display_name": "University of Wisconsin–Madison",
+        "ror": "https://ror.org/01y2jtd41",
+        "country_code": "US",
+        "type": "education",
+        "lineage": [
+         "https://openalex.org/I135310074"
+        ]
+       }
+      ],
+      "countries": [
+       "US"
+      ],
+      "is_corresponding": true,
+      "contributor_roles": [],
+      "raw_author_name": "Jonathan T. Eckhardt",
+      "raw_affiliation_strings": [
+       "University of Wisconsin–Madison"
+      ],
+      "raw_orcid": "https://orcid.org/0000-0001-6980-8903",
+      "affiliations": [
+       {
+        "raw_affiliation_string": "University of Wisconsin–Madison",
+        "institution_ids": [
+         "https://openalex.org/I135310074"
+        ]
+       }
+      ]
+     }
+    ],
+    "primary_location": {
+     "id": "doi:10.1177/01492063231168095",
+     "doi": "https://doi.org/10.1177/01492063231168095",
+     "is_oa": false,
+     "landing_page_url": "https://doi.org/10.1177/01492063231168095",
+     "pdf_url": null,
+     "source": {
+      "id": "https://openalex.org/S122767448",
+      "display_name": "Journal of Management",
+      "issn_l": "0149-2063",
+      "issn": [
+       "0149-2063",
+       "1557-1211"
+      ],
+      "is_oa": false,
+      "is_in_doaj": false,
+      "is_core": true,
+      "is_suspected_hijacked": false,
+      "listed_in": [
+       "abdc-a-star",
+       "anvur-class-a",
+       "anvur-scientific",
+       "cwts-core",
+       "erih-plus",
+       "fnege-1",
+       "ft50",
+       "jufo-3",
+       "norway-2",
+       "poland-200",
+       "russia-white-list-1",
+       "vabb-shw"
+      ],
+      "host_organization": "https://openalex.org/P4310320017",
+      "host_organization_name": "SAGE Publishing",
+      "host_organization_lineage": [
+       "https://openalex.org/P4310320017"
+      ],
+      "host_organization_lineage_names": [
+       "SAGE Publishing"
+      ],
+      "type": "journal"
+     },
+     "license": null,
+     "license_id": null,
+     "version": "publishedVersion",
+     "is_accepted": true,
+     "is_published": true,
+     "raw_source_name": "Journal of Management",
+     "raw_type": "journal-article"
+    },
+    "type": "article",
+    "biblio": {
+     "volume": "50",
+     "issue": "8",
+     "first_page": "3012",
+     "last_page": "3034"
+    },
+    "is_retracted": false
+   },
+   {
+    "id": "https://openalex.org/W2954550564",
+    "doi": "https://doi.org/10.1016/j.lrp.2019.06.002",
+    "title": "Lean startup and the business model: Experimentation revisited",
+    "publication_year": 2019,
+    "authorships": [
+     {
+      "author_position": "first",
+      "author": {
+       "id": "https://openalex.org/A5026683520",
+       "display_name": "Teppo Felin",
+       "type": null,
+       "orcid": "https://orcid.org/0000-0003-2044-0145",
+       "observed_orcids": [
+        "https://orcid.org/0000-0003-2044-0145"
+       ]
+      },
+      "acted_on_behalf_of": [],
+      "institutions": [
+       {
+        "id": "https://openalex.org/I40120149",
+        "display_name": "University of Oxford",
+        "ror": "https://ror.org/052gg0110",
+        "country_code": "GB",
+        "type": "education",
+        "lineage": [
+         "https://openalex.org/I40120149"
+        ]
+       }
+      ],
+      "countries": [
+       "GB"
+      ],
+      "is_corresponding": true,
+      "contributor_roles": [],
+      "raw_author_name": "Teppo Felin",
+      "raw_affiliation_strings": [
+       "Saïd Business School, University of Oxford, Oxford, UK"
+      ],
+      "raw_orcid": null,
+      "affiliations": [
+       {
+        "raw_affiliation_string": "Saïd Business School, University of Oxford, Oxford, UK",
+        "institution_ids": [
+         "https://openalex.org/I40120149"
+        ]
+       }
+      ]
+     },
+     {
+      "author_position": "middle",
+      "author": {
+       "id": "https://openalex.org/A5069038720",
+       "display_name": "Alfonso Gambardella",
+       "type": null,
+       "orcid": "https://orcid.org/0000-0002-8714-5813",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-8714-5813"
+       ]
+      },
+      "acted_on_behalf_of": [],
+      "institutions": [
+       {
+        "id": "https://openalex.org/I71209653",
+        "display_name": "Bocconi University",
+        "ror": "https://ror.org/05crjpb27",
+        "country_code": "IT",
+        "type": "education",
+        "lineage": [
+         "https://openalex.org/I71209653"
+        ]
+       }
+      ],
+      "countries": [
+       "IT"
+      ],
+      "is_corresponding": false,
+      "contributor_roles": [],
+      "raw_author_name": "Alfonso Gambardella",
+      "raw_affiliation_strings": [
+       "Bocconi University, Department of Management & Technology and ICRIOS, Milan, Italy"
+      ],
+      "raw_orcid": null,
+      "affiliations": [
+       {
+        "raw_affiliation_string": "Bocconi University, Department of Management & Technology and ICRIOS, Milan, Italy",
+        "institution_ids": [
+         "https://openalex.org/I71209653"
+        ]
+       }
+      ]
+     },
+     {
+      "author_position": "middle",
+      "author": {
+       "id": "https://openalex.org/A5059686380",
+       "display_name": "Scott Stern",
+       "type": null,
+       "orcid": "https://orcid.org/0000-0003-2328-3229",
+       "observed_orcids": [
+        "https://orcid.org/0000-0003-2328-3229"
+       ]
+      },
+      "acted_on_behalf_of": [],
+      "institutions": [
+       {
+        "id": "https://openalex.org/I63966007",
+        "display_name": "Massachusetts Institute of Technology",
+        "ror": "https://ror.org/042nb2s44",
+        "country_code": "US",
+        "type": "education",
+        "lineage": [
+         "https://openalex.org/I63966007"
+        ]
+       }
+      ],
+      "countries": [
+       "US"
+      ],
+      "is_corresponding": false,
+      "contributor_roles": [],
+      "raw_author_name": "Scott Stern",
+      "raw_affiliation_strings": [
+       "MIT Sloan School, USA"
+      ],
+      "raw_orcid": null,
+      "affiliations": [
+       {
+        "raw_affiliation_string": "MIT Sloan School, USA",
+        "institution_ids": [
+         "https://openalex.org/I63966007"
+        ]
+       }
+      ]
+     },
+     {
+      "author_position": "last",
+      "author": {
+       "id": "https://openalex.org/A5051425893",
+       "display_name": "Todd R. Zenger",
+       "type": null,
+       "orcid": "https://orcid.org/0000-0002-9830-4066",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-9830-4066"
+       ]
+      },
+      "acted_on_behalf_of": [],
+      "institutions": [
+       {
+        "id": "https://openalex.org/I223532165",
+        "display_name": "University of Utah",
+        "ror": "https://ror.org/03r0ha626",
+        "country_code": "US",
+        "type": "education",
+        "lineage": [
+         "https://openalex.org/I223532165"
+        ]
+       }
+      ],
+      "countries": [
+       "US"
+      ],
+      "is_corresponding": false,
+      "contributor_roles": [],
+      "raw_author_name": "Todd Zenger",
+      "raw_affiliation_strings": [
+       "David Eccles School of Business, University of Utah, Salt Lake City, UT, USA"
+      ],
+      "raw_orcid": null,
+      "affiliations": [
+       {
+        "raw_affiliation_string": "David Eccles School of Business, University of Utah, Salt Lake City, UT, USA",
+        "institution_ids": [
+         "https://openalex.org/I223532165"
+        ]
+       }
+      ]
+     }
+    ],
+    "primary_location": {
+     "id": "doi:10.1016/j.lrp.2019.06.002",
+     "doi": "https://doi.org/10.1016/j.lrp.2019.06.002",
+     "is_oa": true,
+     "landing_page_url": "https://doi.org/10.1016/j.lrp.2019.06.002",
+     "pdf_url": "https://www.sciencedirect.com/science/article/pii/S0024630119301505/pdf",
+     "source": {
+      "id": "https://openalex.org/S9435936",
+      "display_name": "Long Range Planning",
+      "issn_l": "0024-6301",
+      "issn": [
+       "0024-6301",
+       "1873-1872"
+      ],
+      "is_oa": false,
+      "is_in_doaj": false,
+      "is_core": true,
+      "is_suspected_hijacked": false,
+      "listed_in": [
+       "abdc-a-star",
+       "anvur-class-a",
+       "anvur-scientific",
+       "cwts-core",
+       "erih-plus",
+       "fnege-1",
+       "jufo-3",
+       "norway-2",
+       "poland-140",
+       "russia-white-list-1",
+       "vabb-shw"
+      ],
+      "host_organization": "https://openalex.org/P4310320990",
+      "host_organization_name": "Elsevier BV",
+      "host_organization_lineage": [
+       "https://openalex.org/P4310320990"
+      ],
+      "host_organization_lineage_names": [
+       "Elsevier BV"
+      ],
+      "type": "journal"
+     },
+     "license": "cc-by-nc-nd",
+     "license_id": "https://openalex.org/licenses/cc-by-nc-nd",
+     "version": "publishedVersion",
+     "is_accepted": true,
+     "is_published": true,
+     "raw_source_name": "Long Range Planning",
+     "raw_type": "journal-article"
+    },
+    "type": "article",
+    "biblio": {
+     "volume": "53",
+     "issue": "4",
+     "first_page": "101889",
+     "last_page": "101889"
+    },
+    "is_retracted": false
+   }
+  ],
+  "group_by": []
+ }
+}

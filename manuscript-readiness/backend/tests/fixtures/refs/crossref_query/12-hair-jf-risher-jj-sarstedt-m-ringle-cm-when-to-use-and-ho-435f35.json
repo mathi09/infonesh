@@ -1,0 +1,432 @@
+{
+ "request": {
+  "url": "https://api.crossref.org/works",
+  "params": {
+   "query.bibliographic": "Hair 2019 When to use and how to report the results of PLS-SEM Eur Bus Rev",
+   "rows": "5",
+   "select": "DOI,title,author,issued,published-print,published-online,container-title,type,volume,issue,page,publisher,updated-by,score"
+  },
+  "retrieved_at": "2026-12-11T00:43:51+00:00"
+ },
+ "status": 200,
+ "body": {
+  "status": "ok",
+  "message-type": "work-list",
+  "message-version": "1.0.0",
+  "message": {
+   "facets": {},
+   "total-results": 583143,
+   "items": [
+    {
+     "publisher": "Emerald",
+     "issue": "1",
+     "published-print": {
+      "date-parts": [
+       [
+        2019,
+        1,
+        14
+       ]
+      ]
+     },
+     "DOI": "10.1108/ebr-11-2018-0203",
+     "type": "journal-article",
+     "page": "2-24",
+     "title": [
+      "When to use and how to report the results of PLS-SEM"
+     ],
+     "volume": "31",
+     "author": [
+      {
+       "given": "Joseph F.",
+       "family": "Hair",
+       "sequence": "first",
+       "affiliation": [],
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Jeffrey J.",
+       "family": "Risher",
+       "sequence": "additional",
+       "affiliation": [],
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Marko",
+       "family": "Sarstedt",
+       "sequence": "additional",
+       "affiliation": [],
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Christian M.",
+       "family": "Ringle",
+       "sequence": "additional",
+       "affiliation": [],
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "container-title": [
+      "European Business Review"
+     ],
+     "score": 53.902443,
+     "issued": {
+      "date-parts": [
+       [
+        2019,
+        1,
+        14
+       ]
+      ]
+     }
+    },
+    {
+     "publisher": "SAGE Publications",
+     "issue": "3",
+     "published-print": {
+      "date-parts": [
+       [
+        2019,
+        8
+       ]
+      ]
+     },
+     "DOI": "10.1016/j.ausmj.2019.05.003",
+     "type": "journal-article",
+     "page": "197-211",
+     "title": [
+      "How to Specify, Estimate, and Validate Higher-Order Constructs in PLS-SEM"
+     ],
+     "volume": "27",
+     "author": [
+      {
+       "given": "Marko",
+       "family": "Sarstedt",
+       "sequence": "first",
+       "affiliation": [
+        {
+         "name": "Otto-von-Guericke University Magdeburg, Magdeburg, Germany and Monash University Malaysia, Selangor, Malaysia"
+        }
+       ],
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "suffix": "Jr",
+       "given": "Joseph F.",
+       "family": "Hair",
+       "sequence": "additional",
+       "affiliation": [
+        {
+         "name": "University of Southern Alabama, Mobile, AL, USA"
+        }
+       ],
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Jun-Hwa",
+       "family": "Cheah",
+       "sequence": "additional",
+       "affiliation": [
+        {
+         "name": "Universiti Putra Malaysia, Serdang, Malaysia"
+        }
+       ],
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Jan-Michael",
+       "family": "Becker",
+       "sequence": "additional",
+       "affiliation": [
+        {
+         "name": "University of Cologne, Germany"
+        }
+       ],
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Christian M.",
+       "family": "Ringle",
+       "sequence": "additional",
+       "affiliation": [
+        {
+         "name": "Hamburg University of Technology (TUHH), Hamburg, Germany, and the University of Waikato, Hamilton, New Zealand"
+        }
+       ],
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "published-online": {
+      "date-parts": [
+       [
+        2019,
+        8,
+        1
+       ]
+      ]
+     },
+     "container-title": [
+      "Australasian Marketing Journal"
+     ],
+     "score": 31.066345,
+     "issued": {
+      "date-parts": [
+       [
+        2019,
+        8
+       ]
+      ]
+     }
+    },
+    {
+     "publisher": "Emerald Publishing Limited",
+     "published-print": {
+      "date-parts": [
+       [
+        2023,
+        1,
+        25
+       ]
+      ]
+     },
+     "DOI": "10.1108/978-1-80455-063-220231002",
+     "type": "book-chapter",
+     "page": "5-28",
+     "title": [
+      "Which SEM to Use and What to Report? A Comparison of CB-SEM and PLS-SEM"
+     ],
+     "author": [
+      {
+       "given": "Ahmet",
+       "family": "Usakli",
+       "sequence": "first",
+       "affiliation": [
+        {
+         "name": "Faculty of Tourism, Gazi University, Ankara, Turkey"
+        }
+       ],
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "S. Mostafa",
+       "family": "Rasoolimanesh",
+       "sequence": "additional",
+       "affiliation": [
+        {
+         "name": "Taylor's University"
+        }
+       ],
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "container-title": [
+      "Cutting Edge Research Methods in Hospitality and Tourism"
+     ],
+     "score": 30.569706,
+     "issued": {
+      "date-parts": [
+       [
+        2023,
+        1,
+        25
+       ]
+      ]
+     }
+    },
+    {
+     "publisher": "Emerald",
+     "issue": "3",
+     "published-print": {
+      "date-parts": [
+       [
+        2019,
+        6,
+        3
+       ]
+      ]
+     },
+     "DOI": "10.1108/intr-10-2018-0447",
+     "type": "journal-article",
+     "page": "398-406",
+     "title": [
+      "Internet research using partial least squares structural equation modeling (PLS-SEM)"
+     ],
+     "volume": "29",
+     "author": [
+      {
+       "given": "Wen-Lung",
+       "family": "Shiau",
+       "sequence": "first",
+       "affiliation": [],
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Marko",
+       "family": "Sarstedt",
+       "sequence": "additional",
+       "affiliation": [],
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Joseph F.",
+       "family": "Hair",
+       "sequence": "additional",
+       "affiliation": [],
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "container-title": [
+      "Internet Research"
+     ],
+     "score": 30.531847,
+     "issued": {
+      "date-parts": [
+       [
+        2019,
+        6,
+        3
+       ]
+      ]
+     }
+    },
+    {
+     "publisher": "Springer Berlin Heidelberg",
+     "published-print": {
+      "date-parts": [
+       [
+        2025
+       ]
+      ]
+     },
+     "DOI": "10.1007/978-3-662-69359-9_466",
+     "type": "book-chapter",
+     "page": "1880-1882",
+     "title": [
+      "Partial Least Squares Structural Equation Modeling (PLS-SEM): A Rapidly Emerging SEM Alternative"
+     ],
+     "author": [
+      {
+       "given": "Joseph F.",
+       "family": "Hair",
+       "sequence": "first",
+       "affiliation": [],
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Misty A.",
+       "family": "Sabol",
+       "sequence": "additional",
+       "affiliation": [],
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "published-online": {
+      "date-parts": [
+       [
+        2025,
+        6,
+        20
+       ]
+      ]
+     },
+     "container-title": [
+      "International Encyclopedia of Statistical Science"
+     ],
+     "score": 28.975822,
+     "issued": {
+      "date-parts": [
+       [
+        2025
+       ]
+      ]
+     }
+    }
+   ],
+   "items-per-page": 5,
+   "query": {
+    "start-index": 0,
+    "search-terms": null
+   }
+  }
+ }
+}

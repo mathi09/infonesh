@@ -1,0 +1,779 @@
+{
+ "request": {
+  "url": "https://api.crossref.org/works",
+  "params": {
+   "query.bibliographic": "Dwivedi 2021 Artificial intelligence (AI): multidisciplinary perspectives on emerging challenges, opportunities, and agenda for research, practice and policy International Journal of Information Management",
+   "rows": "5",
+   "select": "DOI,title,author,issued,published-print,published-online,container-title,type,volume,issue,page,publisher,updated-by,score"
+  },
+  "retrieved_at": "2026-12-11T00:44:12+00:00"
+ },
+ "status": 200,
+ "body": {
+  "status": "ok",
+  "message-type": "work-list",
+  "message-version": "1.0.0",
+  "message": {
+   "facets": {},
+   "total-results": 1500798,
+   "items": [
+    {
+     "publisher": "Elsevier BV",
+     "published-print": {
+      "date-parts": [
+       [
+        2024,
+        4
+       ]
+      ]
+     },
+     "DOI": "10.1016/j.ijinfomgt.2023.102716",
+     "type": "journal-article",
+     "page": "102716",
+     "title": [
+      "Generative artificial intelligence in marketing: Applications, opportunities, challenges, and research agenda"
+     ],
+     "volume": "75",
+     "author": [
+      {
+       "ORCID": "https://orcid.org/0000-0002-1408-4212",
+       "authenticated-orcid": false,
+       "given": "Nir",
+       "family": "Kshetri",
+       "sequence": "first",
+       "affiliation": [],
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Yogesh K.",
+       "family": "Dwivedi",
+       "sequence": "additional",
+       "affiliation": [],
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Thomas H.",
+       "family": "Davenport",
+       "sequence": "additional",
+       "affiliation": [],
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Niki",
+       "family": "Panteli",
+       "sequence": "additional",
+       "affiliation": [],
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "container-title": [
+      "International Journal of Information Management"
+     ],
+     "score": 52.9326,
+     "issued": {
+      "date-parts": [
+       [
+        2024,
+        4
+       ]
+      ]
+     }
+    },
+    {
+     "publisher": "Elsevier BV",
+     "published-print": {
+      "date-parts": [
+       [
+        2021,
+        4
+       ]
+      ]
+     },
+     "DOI": "10.1016/j.ijinfomgt.2019.08.002",
+     "type": "journal-article",
+     "page": "101994",
+     "title": [
+      "Artificial Intelligence (AI): Multidisciplinary perspectives on emerging challenges, opportunities, and agenda for research, practice and policy"
+     ],
+     "volume": "57",
+     "author": [
+      {
+       "given": "Yogesh K.",
+       "family": "Dwivedi",
+       "sequence": "first",
+       "affiliation": [],
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Laurie",
+       "family": "Hughes",
+       "sequence": "additional",
+       "affiliation": [],
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Elvira",
+       "family": "Ismagilova",
+       "sequence": "additional",
+       "affiliation": [],
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Gert",
+       "family": "Aarts",
+       "sequence": "additional",
+       "affiliation": [],
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Crispin",
+       "family": "Coombs",
+       "sequence": "additional",
+       "affiliation": [],
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Tom",
+       "family": "Crick",
+       "sequence": "additional",
+       "affiliation": [],
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Yanqing",
+       "family": "Duan",
+       "sequence": "additional",
+       "affiliation": [],
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Rohita",
+       "family": "Dwivedi",
+       "sequence": "additional",
+       "affiliation": [],
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "John",
+       "family": "Edwards",
+       "sequence": "additional",
+       "affiliation": [],
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Aled",
+       "family": "Eirug",
+       "sequence": "additional",
+       "affiliation": [],
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Vassilis",
+       "family": "Galanos",
+       "sequence": "additional",
+       "affiliation": [],
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "P. Vigneswara",
+       "family": "Ilavarasan",
+       "sequence": "additional",
+       "affiliation": [],
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Marijn",
+       "family": "Janssen",
+       "sequence": "additional",
+       "affiliation": [],
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Paul",
+       "family": "Jones",
+       "sequence": "additional",
+       "affiliation": [],
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Arpan Kumar",
+       "family": "Kar",
+       "sequence": "additional",
+       "affiliation": [],
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Hatice",
+       "family": "Kizgin",
+       "sequence": "additional",
+       "affiliation": [],
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Bianca",
+       "family": "Kronemann",
+       "sequence": "additional",
+       "affiliation": [],
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Banita",
+       "family": "Lal",
+       "sequence": "additional",
+       "affiliation": [],
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Biagio",
+       "family": "Lucini",
+       "sequence": "additional",
+       "affiliation": [],
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Rony",
+       "family": "Medaglia",
+       "sequence": "additional",
+       "affiliation": [],
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Kenneth",
+       "family": "Le Meunier-FitzHugh",
+       "sequence": "additional",
+       "affiliation": [],
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Leslie Caroline",
+       "family": "Le Meunier-FitzHugh",
+       "sequence": "additional",
+       "affiliation": [],
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Santosh",
+       "family": "Misra",
+       "sequence": "additional",
+       "affiliation": [],
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Emmanuel",
+       "family": "Mogaji",
+       "sequence": "additional",
+       "affiliation": [],
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Sujeet Kumar",
+       "family": "Sharma",
+       "sequence": "additional",
+       "affiliation": [],
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Jang Bahadur",
+       "family": "Singh",
+       "sequence": "additional",
+       "affiliation": [],
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Vishnupriya",
+       "family": "Raghavan",
+       "sequence": "additional",
+       "affiliation": [],
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Ramakrishnan",
+       "family": "Raman",
+       "sequence": "additional",
+       "affiliation": [],
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Nripendra P.",
+       "family": "Rana",
+       "sequence": "additional",
+       "affiliation": [],
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Spyridon",
+       "family": "Samothrakis",
+       "sequence": "additional",
+       "affiliation": [],
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Jak",
+       "family": "Spencer",
+       "sequence": "additional",
+       "affiliation": [],
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Kuttimani",
+       "family": "Tamilmani",
+       "sequence": "additional",
+       "affiliation": [],
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Annie",
+       "family": "Tubadji",
+       "sequence": "additional",
+       "affiliation": [],
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Paul",
+       "family": "Walton",
+       "sequence": "additional",
+       "affiliation": [],
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Michael D.",
+       "family": "Williams",
+       "sequence": "additional",
+       "affiliation": [],
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "container-title": [
+      "International Journal of Information Management"
+     ],
+     "score": 50.72961,
+     "issued": {
+      "date-parts": [
+       [
+        2021,
+        4
+       ]
+      ]
+     }
+    },
+    {
+     "publisher": "Elsevier BV",
+     "published-print": {
+      "date-parts": [
+       [
+        2020,
+        8
+       ]
+      ]
+     },
+     "DOI": "10.1016/j.ijinfomgt.2020.102104",
+     "type": "journal-article",
+     "page": "102104",
+     "title": [
+      "Artificial intelligence for sustainability: Challenges, opportunities, and a research agenda"
+     ],
+     "volume": "53",
+     "author": [
+      {
+       "given": "Rohit",
+       "family": "Nishant",
+       "sequence": "first",
+       "affiliation": [],
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Mike",
+       "family": "Kennedy",
+       "sequence": "additional",
+       "affiliation": [],
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Jacqueline",
+       "family": "Corbett",
+       "sequence": "additional",
+       "affiliation": [],
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "container-title": [
+      "International Journal of Information Management"
+     ],
+     "score": 47.254173,
+     "issued": {
+      "date-parts": [
+       [
+        2020,
+        8
+       ]
+      ]
+     }
+    },
+    {
+     "publisher": "Elsevier BV",
+     "published-print": {
+      "date-parts": [
+       [
+        2024,
+        12
+       ]
+      ]
+     },
+     "DOI": "10.1016/j.ijinfomgt.2024.102759",
+     "type": "journal-article",
+     "page": "102759",
+     "title": [
+      "The impending disruption of creative industries by generative AI: Opportunities, challenges, and research agenda"
+     ],
+     "volume": "79",
+     "author": [
+      {
+       "given": "Joseph",
+       "family": "Amankwah-Amoah",
+       "sequence": "first",
+       "affiliation": [],
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Samar",
+       "family": "Abdalla",
+       "sequence": "additional",
+       "affiliation": [],
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Emmanuel",
+       "family": "Mogaji",
+       "sequence": "additional",
+       "affiliation": [],
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Amany",
+       "family": "Elbanna",
+       "sequence": "additional",
+       "affiliation": [],
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Yogesh K.",
+       "family": "Dwivedi",
+       "sequence": "additional",
+       "affiliation": [],
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "container-title": [
+      "International Journal of Information Management"
+     ],
+     "score": 46.221878,
+     "issued": {
+      "date-parts": [
+       [
+        2024,
+        12
+       ]
+      ]
+     }
+    },
+    {
+     "publisher": "Routledge",
+     "published-print": {
+      "date-parts": [
+       [
+        2023,
+        3,
+        30
+       ]
+      ]
+     },
+     "DOI": "10.4324/9781003377085-8",
+     "type": "book-chapter",
+     "page": "202-207",
+     "title": [
+      "Conclusion: AI and HRM - Future Research Agendas"
+     ],
+     "author": [
+      {
+       "given": "Ashish",
+       "family": "Malik",
+       "sequence": "first",
+       "affiliation": [],
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Pawan",
+       "family": "Budhwar",
+       "sequence": "additional",
+       "affiliation": [],
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "container-title": [
+      "Artificial Intelligence and International HRM"
+     ],
+     "score": 45.573887,
+     "issued": {
+      "date-parts": [
+       [
+        2023,
+        3,
+        30
+       ]
+      ]
+     }
+    }
+   ],
+   "items-per-page": 5,
+   "query": {
+    "start-index": 0,
+    "search-terms": null
+   }
+  }
+ }
+}

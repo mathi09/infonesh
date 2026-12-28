@@ -1,0 +1,1126 @@
+{
+ "request": {
+  "url": "https://api.crossref.org/works/10.1016/j.jbusres.2021.04.070",
+  "params": {},
+  "retrieved_at": "2026-12-11T00:35:27+00:00"
+ },
+ "status": 200,
+ "body": {
+  "status": "ok",
+  "message-type": "work",
+  "message-version": "1.0.0",
+  "message": {
+   "indexed": {
+    "date-parts": [
+     [
+      2026,
+      12,
+      11
+     ]
+    ],
+    "date-time": "2026-12-11T00:04:11Z",
+    "timestamp": 1796947451705,
+    "version": "4.11.3"
+   },
+   "reference-count": 69,
+   "publisher": "Elsevier BV",
+   "license": [
+    {
+     "start": {
+      "date-parts": [
+       [
+        2021,
+        9,
+        1
+       ]
+      ],
+      "date-time": "2021-09-01T00:00:00Z",
+      "timestamp": 1630454400000
+     },
+     "content-version": "tdm",
+     "delay-in-days": 0,
+     "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+    },
+    {
+     "start": {
+      "date-parts": [
+       [
+        2021,
+        9,
+        1
+       ]
+      ],
+      "date-time": "2021-09-01T00:00:00Z",
+      "timestamp": 1630454400000
+     },
+     "content-version": "tdm",
+     "delay-in-days": 0,
+     "URL": "https://www.elsevier.com/legal/tdmrep-license"
+    },
+    {
+     "start": {
+      "date-parts": [
+       [
+        2021,
+        9,
+        1
+       ]
+      ],
+      "date-time": "2021-09-01T00:00:00Z",
+      "timestamp": 1630454400000
+     },
+     "content-version": "stm-asf",
+     "delay-in-days": 0,
+     "URL": "https://doi.org/10.15223/policy-017"
+    },
+    {
+     "start": {
+      "date-parts": [
+       [
+        2021,
+        9,
+        1
+       ]
+      ],
+      "date-time": "2021-09-01T00:00:00Z",
+      "timestamp": 1630454400000
+     },
+     "content-version": "stm-asf",
+     "delay-in-days": 0,
+     "URL": "https://doi.org/10.15223/policy-037"
+    },
+    {
+     "start": {
+      "date-parts": [
+       [
+        2021,
+        9,
+        1
+       ]
+      ],
+      "date-time": "2021-09-01T00:00:00Z",
+      "timestamp": 1630454400000
+     },
+     "content-version": "stm-asf",
+     "delay-in-days": 0,
+     "URL": "https://doi.org/10.15223/policy-012"
+    },
+    {
+     "start": {
+      "date-parts": [
+       [
+        2021,
+        9,
+        1
+       ]
+      ],
+      "date-time": "2021-09-01T00:00:00Z",
+      "timestamp": 1630454400000
+     },
+     "content-version": "stm-asf",
+     "delay-in-days": 0,
+     "URL": "https://doi.org/10.15223/policy-029"
+    },
+    {
+     "start": {
+      "date-parts": [
+       [
+        2021,
+        9,
+        1
+       ]
+      ],
+      "date-time": "2021-09-01T00:00:00Z",
+      "timestamp": 1630454400000
+     },
+     "content-version": "stm-asf",
+     "delay-in-days": 0,
+     "URL": "https://doi.org/10.15223/policy-004"
+    }
+   ],
+   "content-domain": {
+    "domain": [
+     "elsevier.com",
+     "sciencedirect.com"
+    ],
+    "crossmark-restriction": true
+   },
+   "short-container-title": [
+    "Journal of Business Research"
+   ],
+   "published-print": {
+    "date-parts": [
+     [
+      2021,
+      9
+     ]
+    ]
+   },
+   "DOI": "10.1016/j.jbusres.2021.04.070",
+   "type": "journal-article",
+   "created": {
+    "date-parts": [
+     [
+      2021,
+      5,
+      14
+     ]
+    ],
+    "date-time": "2021-05-14T00:03:59Z",
+    "timestamp": 1620950639000
+   },
+   "page": "285-296",
+   "update-policy": "https://doi.org/10.1016/elsevier_cm_policy",
+   "source": "Crossref",
+   "is-referenced-by-count": 14148,
+   "special_numbering": "C",
+   "title": [
+    "How to conduct a bibliometric analysis: An overview and guidelines"
+   ],
+   "prefix": "10.1016",
+   "volume": "133",
+   "author": [
+    {
+     "given": "Naveen",
+     "family": "Donthu",
+     "sequence": "first",
+     "affiliation": [],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "given": "Satish",
+     "family": "Kumar",
+     "sequence": "additional",
+     "affiliation": [],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "given": "Debmalya",
+     "family": "Mukherjee",
+     "sequence": "additional",
+     "affiliation": [],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "given": "Nitesh",
+     "family": "Pandey",
+     "sequence": "additional",
+     "affiliation": [],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "given": "Weng Marc",
+     "family": "Lim",
+     "sequence": "additional",
+     "affiliation": [],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    }
+   ],
+   "member": "78",
+   "reference": [
+    {
+     "issue": "5",
+     "key": "10.1016/j.jbusres.2021.04.070_b0005",
+     "doi-asserted-by": "crossref",
+     "first-page": "957",
+     "DOI": "10.1111/j.1467-6486.2006.00625.x",
+     "article-title": "Co-authorship in management and organizational studies: An Empirical and Network Analysis",
+     "volume": "43",
+     "author": "Acedo",
+     "year": "2006",
+     "journal-title": "Journal of Management Studies"
+    },
+    {
+     "issue": "8",
+     "key": "10.1016/j.jbusres.2021.04.070_b0010",
+     "doi-asserted-by": "crossref",
+     "first-page": "1033",
+     "DOI": "10.1002/job.719",
+     "article-title": "Best-practice recommendations for estimating interaction effects using meta-analysis",
+     "volume": "32",
+     "author": "Aguinis",
+     "year": "2011",
+     "journal-title": "Journal of Organizational Behavior"
+    },
+    {
+     "issue": "2",
+     "key": "10.1016/j.jbusres.2021.04.070_b0015",
+     "doi-asserted-by": "crossref",
+     "first-page": "306",
+     "DOI": "10.1177/1094428110375720",
+     "article-title": "Debunking myths and urban legends about meta-analysis",
+     "volume": "14",
+     "author": "Aguinis",
+     "year": "2011",
+     "journal-title": "Organizational Research Methods"
+    },
+    {
+     "key": "10.1016/j.jbusres.2021.04.070_b0020",
+     "article-title": "Mapping the expatriate literature: A bibliometric review of the field from 1998 to 2017 and identification of current research fronts",
+     "author": "Andersen",
+     "year": "2019",
+     "journal-title": "International Journal of Human Resource Management."
+    },
+    {
+     "key": "10.1016/j.jbusres.2021.04.070_b0025",
+     "doi-asserted-by": "crossref",
+     "first-page": "12",
+     "DOI": "10.1016/j.irfa.2016.04.011",
+     "article-title": "International Review of Financial Analysis coauthorship and subauthorship patterns in financial economics",
+     "volume": "46",
+     "author": "Andrikopoulos",
+     "year": "2016",
+     "journal-title": "International Review of Financial Analysis"
+    },
+    {
+     "issue": "1",
+     "key": "10.1016/j.jbusres.2021.04.070_b0030",
+     "doi-asserted-by": "crossref",
+     "first-page": "623",
+     "DOI": "10.1007/s11192-014-1329-0",
+     "article-title": "Visualizing the structure and bridges of the intellectual property management and strategy literature: A document co-citation analysis",
+     "volume": "101",
+     "author": "Appio",
+     "year": "2014",
+     "journal-title": "Scientometrics"
+    },
+    {
+     "issue": "4",
+     "key": "10.1016/j.jbusres.2021.04.070_b0035",
+     "doi-asserted-by": "crossref",
+     "first-page": "959",
+     "DOI": "10.1016/j.joi.2017.08.007",
+     "article-title": "bibliometrix: An R-tool for comprehensive science mapping analysis",
+     "volume": "11",
+     "author": "Aria",
+     "year": "2017",
+     "journal-title": "Journal of Informetrics"
+    },
+    {
+     "issue": "6",
+     "key": "10.1016/j.jbusres.2021.04.070_b0040",
+     "doi-asserted-by": "crossref",
+     "first-page": "940",
+     "DOI": "10.1016/j.indmarman.2011.06.024",
+     "article-title": "The structure and evolution of business-to-business marketing: A citation and co-citation analysis",
+     "volume": "40",
+     "author": "Backhaus",
+     "year": "2011",
+     "journal-title": "Industrial Marketing Management"
+    },
+    {
+     "issue": "11",
+     "key": "10.1016/j.jbusres.2021.04.070_b0045",
+     "doi-asserted-by": "crossref",
+     "first-page": "1495",
+     "DOI": "10.1108/MF-06-2019-0277",
+     "article-title": "A bibliometric analysis of Managerial Finance: A retrospective",
+     "volume": "46",
+     "author": "Baker",
+     "year": "2020",
+     "journal-title": "Managerial Finance"
+    },
+    {
+     "key": "10.1016/j.jbusres.2021.04.070_b0050",
+     "doi-asserted-by": "crossref",
+     "DOI": "10.1002/fut.22211",
+     "article-title": "Forty years of the Journal of Futures Markets: A bibliometric overview",
+     "author": "Baker",
+     "year": "2021",
+     "journal-title": "Journal of Futures Markets."
+    },
+    {
+     "key": "10.1016/j.jbusres.2021.04.070_b0055",
+     "article-title": "Twenty-five years of the Journal of Corporate Finance: A scientometric analysis",
+     "volume": "66",
+     "author": "Baker",
+     "year": "2020",
+     "journal-title": "Journal of Corporate Finance"
+    },
+    {
+     "issue": "January",
+     "key": "10.1016/j.jbusres.2021.04.070_b0060",
+     "doi-asserted-by": "crossref",
+     "first-page": "232",
+     "DOI": "10.1016/j.jbusres.2019.11.025",
+     "article-title": "A bibliometric analysis of board diversity: Current status, development, and future research directions",
+     "volume": "108",
+     "author": "Baker",
+     "year": "2020",
+     "journal-title": "Journal of Business Research"
+    },
+    {
+     "issue": "5–6",
+     "key": "10.1016/j.jbusres.2021.04.070_b0065",
+     "doi-asserted-by": "crossref",
+     "first-page": "373",
+     "DOI": "10.1007/BF02016680",
+     "article-title": "Toward a definition of “bibliometrics”",
+     "volume": "12",
+     "author": "Broadus",
+     "year": "1987",
+     "journal-title": "Scientometrics"
+    },
+    {
+     "issue": "4",
+     "key": "10.1016/j.jbusres.2021.04.070_b0075",
+     "doi-asserted-by": "crossref",
+     "first-page": "353",
+     "DOI": "10.2501/JAR-2020-028",
+     "article-title": "A 60-year bibliographic review of the Journal of Advertising Research: Perspectives on trends in authorship, influences, and research impact",
+     "volume": "60",
+     "author": "Brown",
+     "year": "2020",
+     "journal-title": "Journal of Advertising Research"
+    },
+    {
+     "issue": "18",
+     "key": "10.1016/j.jbusres.2021.04.070_b0080",
+     "doi-asserted-by": "crossref",
+     "first-page": "1817",
+     "DOI": "10.1080/1351847X.2020.1754873",
+     "article-title": "Twenty-five years of The European Journal of Finance (EJF): A retrospective analysis",
+     "volume": "26",
+     "author": "Burton",
+     "year": "2020",
+     "journal-title": "The European Journal of Finance"
+    },
+    {
+     "issue": "3",
+     "key": "10.1016/j.jbusres.2021.04.070_b0085",
+     "doi-asserted-by": "crossref",
+     "first-page": "437",
+     "DOI": "10.5465/amj.2011.61967812",
+     "article-title": "Business group affiliation, performance, context, and strategy: A meta-analysis",
+     "volume": "54",
+     "author": "Carney",
+     "year": "2011",
+     "journal-title": "Academy of Management Journal"
+    },
+    {
+     "issue": "3",
+     "key": "10.1016/j.jbusres.2021.04.070_b0090",
+     "doi-asserted-by": "crossref",
+     "first-page": "2071",
+     "DOI": "10.1007/s11192-015-1762-8",
+     "article-title": "Evolution of research subjects in library and information science based on keyword, bibliographical coupling, and co-citation analyses",
+     "volume": "105",
+     "author": "Chang",
+     "year": "2015",
+     "journal-title": "Scientometrics"
+    },
+    {
+     "issue": "2",
+     "key": "10.1016/j.jbusres.2021.04.070_b0095",
+     "doi-asserted-by": "crossref",
+     "first-page": "919",
+     "DOI": "10.1007/s11192-018-2889-1",
+     "article-title": "Bibliometric study of family business succession between 1939 and 2017: Mapping and analyzing authors’ networks",
+     "volume": "117",
+     "author": "Cisneros",
+     "year": "2018",
+     "journal-title": "Scientometrics"
+    },
+    {
+     "issue": "1",
+     "key": "10.1016/j.jbusres.2021.04.070_b0100",
+     "doi-asserted-by": "crossref",
+     "first-page": "178",
+     "DOI": "10.1111/j.1467-6486.2009.00899.x",
+     "article-title": "Assessing cumulative evidence within ‘macro’research: Why meta-analysis should be preferred over vote counting",
+     "volume": "48",
+     "author": "Combs",
+     "year": "2011",
+     "journal-title": "Journal of Management Studies"
+    },
+    {
+     "issue": "1",
+     "key": "10.1016/j.jbusres.2021.04.070_b0105",
+     "doi-asserted-by": "crossref",
+     "first-page": "146",
+     "DOI": "10.1016/j.joi.2010.10.002",
+     "article-title": "An approach for detecting, quantifying, and visualizing the evolution of a research field: A practical application to the Fuzzy Sets Theory field",
+     "volume": "5",
+     "author": "Cobo",
+     "year": "2011",
+     "journal-title": "Journal of Informetrics"
+    },
+    {
+     "issue": "3",
+     "key": "10.1016/j.jbusres.2021.04.070_b0110",
+     "doi-asserted-by": "crossref",
+     "first-page": "335",
+     "DOI": "10.2307/2092499",
+     "article-title": "Social structure in a group of scientists: A test of the “invisible college”",
+     "volume": "34",
+     "author": "Crane",
+     "year": "1969",
+     "journal-title": "American Sociological Review"
+    },
+    {
+     "issue": "9",
+     "key": "10.1016/j.jbusres.2021.04.070_b0115",
+     "doi-asserted-by": "crossref",
+     "first-page": "1072",
+     "DOI": "10.1002/smj.1955",
+     "article-title": "Does female representation in top management improve firm performance? A panel data investigation",
+     "volume": "33",
+     "author": "Dezső",
+     "year": "2012",
+     "journal-title": "Strategic Management Journal"
+    },
+    {
+     "issue": "11",
+     "key": "10.1016/j.jbusres.2021.04.070_b0120",
+     "doi-asserted-by": "crossref",
+     "first-page": "2229",
+     "DOI": "10.1002/asi.21171",
+     "article-title": "PageRank for ranking authors in co-citation networks",
+     "volume": "60",
+     "author": "Ding",
+     "year": "2009",
+     "journal-title": "Journal of the American Society for Information Science"
+    },
+    {
+     "key": "10.1016/j.jbusres.2021.04.070_b0125",
+     "article-title": "Mapping of Journal of Service Research themes: A 22-year review",
+     "author": "Donthu",
+     "year": "2020",
+     "journal-title": "Journal of Service Research."
+    },
+    {
+     "issue": "1",
+     "key": "10.1016/j.jbusres.2021.04.070_b0130",
+     "doi-asserted-by": "crossref",
+     "first-page": "1",
+     "DOI": "10.1016/j.jbusres.2019.10.039",
+     "article-title": "Forty-five years of Journal of Business Research: A bibliometric analysis",
+     "volume": "109",
+     "author": "Donthu",
+     "year": "2020",
+     "journal-title": "Journal of Business Research"
+    },
+    {
+     "key": "10.1016/j.jbusres.2021.04.070_b0135",
+     "doi-asserted-by": "crossref",
+     "unstructured": "Donthu, N., Kumar, S., & Pandey, N. (2020c). A retrospective evaluation of Marketing Intelligence and Planning: 1983–2019. Marketing Intelligence and Planning. Available at doi: https://doi.org/10.1108/MIP-02-2020-0066 (in press).",
+     "DOI": "10.1108/MIP-02-2020-0066"
+    },
+    {
+     "key": "10.1016/j.jbusres.2021.04.070_b0140",
+     "doi-asserted-by": "crossref",
+     "DOI": "10.1016/j.ijinfomgt.2020.102307",
+     "article-title": "Forty years of the International Journal of Information Management: A bibliometric analysis",
+     "volume": "57",
+     "author": "Donthu",
+     "year": "2021",
+     "journal-title": "International Journal of Information Management"
+    },
+    {
+     "key": "10.1016/j.jbusres.2021.04.070_b0145",
+     "doi-asserted-by": "crossref",
+     "DOI": "10.1177/1069031X211004234",
+     "article-title": "Research constituents, intellectual structure, and collaboration patterns in Journal of International Marketing: An analytical retrospective",
+     "author": "Donthu",
+     "year": "2021",
+     "journal-title": "Journal of International Marketing."
+    },
+    {
+     "key": "10.1016/j.jbusres.2021.04.070_b0150",
+     "doi-asserted-by": "crossref",
+     "DOI": "10.1108/APJML-04-2020-0216",
+     "article-title": "A retrospective overview of Asia Pacific Journal of Marketing and Logistics using a bibliometric analysis",
+     "author": "Donthu",
+     "year": "2020",
+     "journal-title": "Asia Pacific Journal of Marketing and Logistics."
+    },
+    {
+     "issue": "5",
+     "key": "10.1016/j.jbusres.2021.04.070_b0155",
+     "doi-asserted-by": "crossref",
+     "first-page": "834",
+     "DOI": "10.1002/mar.21472",
+     "article-title": "A bibliometric retrospection of marketing from the lens of psychology: Insights from Psychology & Marketing",
+     "volume": "38",
+     "author": "Donthu",
+     "year": "2021",
+     "journal-title": "Psychology & Marketing"
+    },
+    {
+     "key": "10.1016/j.jbusres.2021.04.070_b0160",
+     "article-title": "A retrospective review of the first 35 years of the International Journal of Research in Marketing",
+     "author": "Donthu",
+     "year": "2020",
+     "journal-title": "International Journal of Research in Marketing."
+    },
+    {
+     "issue": "3",
+     "key": "10.1016/j.jbusres.2021.04.070_b0165",
+     "doi-asserted-by": "crossref",
+     "first-page": "266",
+     "DOI": "10.1111/j.1467-8683.2009.00739.x",
+     "article-title": "Maturation of corporate governance research, 1993–2007: An assessment",
+     "volume": "17",
+     "author": "Durisin",
+     "year": "2009",
+     "journal-title": "Corporate Governance: An International Review"
+    },
+    {
+     "issue": "3",
+     "key": "10.1016/j.jbusres.2021.04.070_b0170",
+     "doi-asserted-by": "crossref",
+     "first-page": "1809",
+     "DOI": "10.1007/s11192-015-1645-z",
+     "article-title": "The bibliometric analysis of scholarly production: How great is the impact?",
+     "volume": "105",
+     "author": "Ellegaard",
+     "year": "2015",
+     "journal-title": "Scientometrics"
+    },
+    {
+     "issue": "6",
+     "key": "10.1016/j.jbusres.2021.04.070_b0175",
+     "doi-asserted-by": "crossref",
+     "first-page": "659",
+     "DOI": "10.1177/1046496420934541",
+     "article-title": "Mapping 50 years of Small Group Research through small group research",
+     "volume": "51",
+     "author": "Emich",
+     "year": "2020",
+     "journal-title": "Small Group Research"
+    },
+    {
+     "key": "10.1016/j.jbusres.2021.04.070_b0180",
+     "doi-asserted-by": "crossref",
+     "first-page": "101",
+     "DOI": "10.1016/j.ijpe.2015.01.003",
+     "article-title": "Green supply chain management: A review and bibliometric analysis",
+     "volume": "162",
+     "author": "Fahimnia",
+     "year": "2015",
+     "journal-title": "International Journal of Production Economics"
+    },
+    {
+     "issue": "2",
+     "key": "10.1016/j.jbusres.2021.04.070_b0185",
+     "doi-asserted-by": "crossref",
+     "first-page": "280",
+     "DOI": "10.1016/j.jwb.2017.11.003",
+     "article-title": "A systematic approach to conducting review studies: An assessment of content analysis in 25 years of IB research",
+     "volume": "53",
+     "author": "Gaur",
+     "year": "2018",
+     "journal-title": "Journal of World Business"
+    },
+    {
+     "issue": "2",
+     "key": "10.1016/j.jbusres.2021.04.070_b0190",
+     "doi-asserted-by": "crossref",
+     "first-page": "545",
+     "DOI": "10.1016/j.ipm.2012.10.001",
+     "article-title": "Facet analysis: The logical approach to knowledge organization",
+     "volume": "49",
+     "author": "Hjørland",
+     "year": "2013",
+     "journal-title": "Information Processing and Management"
+    },
+    {
+     "issue": "6",
+     "key": "10.1016/j.jbusres.2021.04.070_b0195",
+     "doi-asserted-by": "crossref",
+     "first-page": "598",
+     "DOI": "10.1108/MIP-08-2018-0325",
+     "article-title": "Intellectual structure of market orientation: A citation/co-citation analysis",
+     "volume": "37",
+     "author": "Hu",
+     "year": "2019",
+     "journal-title": "Marketing Intelligence and Planning"
+    },
+    {
+     "issue": "4",
+     "key": "10.1016/j.jbusres.2021.04.070_b0200",
+     "doi-asserted-by": "crossref",
+     "first-page": "299",
+     "DOI": "10.5465/amp.2012.0015",
+     "article-title": "Organizational ambidexterity and performance: A meta-analysis",
+     "volume": "27",
+     "author": "Junni",
+     "year": "2013",
+     "journal-title": "Academy of Management Perspectives"
+    },
+    {
+     "issue": "1",
+     "key": "10.1016/j.jbusres.2021.04.070_b0205",
+     "doi-asserted-by": "crossref",
+     "first-page": "123",
+     "DOI": "10.1002/asi.5090140103",
+     "article-title": "Bibliographic coupling between scientific articles",
+     "volume": "14",
+     "author": "Kessler",
+     "year": "1963",
+     "journal-title": "American Documentation"
+    },
+    {
+     "key": "10.1016/j.jbusres.2021.04.070_b0210",
+     "doi-asserted-by": "crossref",
+     "first-page": "295",
+     "DOI": "10.1016/j.jbusres.2020.12.015",
+     "article-title": "Value of special issues in the Journal of Business Research: A bibliometric analysis",
+     "volume": "125",
+     "author": "Khan",
+     "year": "2021",
+     "journal-title": "Journal of Business Research"
+    },
+    {
+     "issue": "1",
+     "key": "10.1016/j.jbusres.2021.04.070_b0215",
+     "doi-asserted-by": "crossref",
+     "first-page": "1",
+     "DOI": "10.1007/s10660-021-09464-1",
+     "article-title": "20 years of Electronic Commerce Research",
+     "volume": "21",
+     "author": "Kumar",
+     "year": "2021",
+     "journal-title": "Electronic Commerce Research."
+    },
+    {
+     "key": "10.1016/j.jbusres.2021.04.070_b9000",
+     "doi-asserted-by": "crossref",
+     "unstructured": "Kumar, S., Surekha, R., Lim, W. M., Mangla, S. K., & Goyal, N. (2021). What do we know about business strategy and environmental research? Insights from Business Strategy and the Environment. Business Strategy and the Environment. Available at doi: https://doi.org/10.1002/bse.2813 (in press).",
+     "DOI": "10.1002/bse.2813"
+    },
+    {
+     "issue": "4",
+     "key": "10.1016/j.jbusres.2021.04.070_b0225",
+     "doi-asserted-by": "crossref",
+     "first-page": "813",
+     "DOI": "10.1002/gsj.1376",
+     "article-title": "Behind the internationalization of family SMEs: A strategy tripod synthesis",
+     "volume": "10",
+     "author": "Lahiri",
+     "year": "2020",
+     "journal-title": "Global Strategy Journal"
+    },
+    {
+     "key": "10.1016/j.jbusres.2021.04.070_b0230",
+     "doi-asserted-by": "crossref",
+     "first-page": "534",
+     "DOI": "10.1016/j.jbusres.2020.08.051",
+     "article-title": "Home sharing in marketing and tourism at a tipping point: What do we know, how do we know, and where should we be heading?",
+     "volume": "122",
+     "author": "Lim",
+     "year": "2021",
+     "journal-title": "Journal of Business Research"
+    },
+    {
+     "issue": "April",
+     "key": "10.1016/j.jbusres.2021.04.070_b0235",
+     "doi-asserted-by": "crossref",
+     "first-page": "188",
+     "DOI": "10.1016/j.pacfin.2017.04.005",
+     "article-title": "Research in finance: A review of influential publications and a research agenda",
+     "volume": "43",
+     "author": "Linnenluecke",
+     "year": "2017",
+     "journal-title": "Pacific Basin Finance Journal"
+    },
+    {
+     "issue": "1",
+     "key": "10.1016/j.jbusres.2021.04.070_b0240",
+     "doi-asserted-by": "crossref",
+     "first-page": "127",
+     "DOI": "10.1007/s10551-018-3806-5",
+     "article-title": "A big-data approach to understanding the thematic landscape of the field of business ethics, 1982–2016",
+     "volume": "160",
+     "author": "Liu",
+     "year": "2019",
+     "journal-title": "Journal of Business Ethics"
+    },
+    {
+     "issue": "1",
+     "key": "10.1016/j.jbusres.2021.04.070_b0245",
+     "doi-asserted-by": "crossref",
+     "first-page": "135",
+     "DOI": "10.1007/s11192-014-1517-y",
+     "article-title": "Visualizing the intellectual structure and evolution of innovation systems research: A bibliometric analysis",
+     "volume": "103",
+     "author": "Liu",
+     "year": "2015",
+     "journal-title": "Scientometrics"
+    },
+    {
+     "key": "10.1016/j.jbusres.2021.04.070_b0250",
+     "doi-asserted-by": "crossref",
+     "first-page": "262",
+     "DOI": "10.1016/j.jbusres.2020.07.045",
+     "article-title": "Rising with the machines: A sociotechnical framework for bringing artificial intelligence into the organization",
+     "volume": "120",
+     "author": "Makarius",
+     "year": "2020",
+     "journal-title": "Journal of Business Research"
+    },
+    {
+     "key": "10.1016/j.jbusres.2021.04.070_b0255",
+     "doi-asserted-by": "crossref",
+     "first-page": "389",
+     "DOI": "10.1016/j.jbusres.2020.10.044",
+     "article-title": "Artificial intelligence in marketing: Topic modeling, scientometric analysis, and research agenda",
+     "volume": "124",
+     "author": "Mustak",
+     "year": "2021",
+     "journal-title": "Journal of Business Research"
+    },
+    {
+     "issue": "1",
+     "key": "10.1016/j.jbusres.2021.04.070_b0260",
+     "doi-asserted-by": "crossref",
+     "first-page": "259",
+     "DOI": "10.1146/annurev.psych.49.1.259",
+     "article-title": "Biases in the interpretation and use of research results",
+     "volume": "49",
+     "author": "MacCoun",
+     "year": "1998",
+     "journal-title": "Annual Review of Psychology"
+    },
+    {
+     "key": "10.1016/j.jbusres.2021.04.070_b0265",
+     "doi-asserted-by": "crossref",
+     "first-page": "1",
+     "DOI": "10.1007/s11747-017-0563-4",
+     "article-title": "Review articles: Purpose, process, and structure",
+     "volume": "46",
+     "author": "Palmatier",
+     "year": "2018",
+     "journal-title": "Journal of the Academy of Marketing Science"
+    },
+    {
+     "issue": "2",
+     "key": "10.1016/j.jbusres.2021.04.070_b0270",
+     "doi-asserted-by": "crossref",
+     "first-page": "483",
+     "DOI": "10.1257/jel.40.2.483",
+     "article-title": "Who talks to whom? Intra-and interdisciplinary communication of economics journals",
+     "volume": "40",
+     "author": "Pieters",
+     "year": "2002",
+     "journal-title": "Journal of Economic Literature"
+    },
+    {
+     "issue": "5",
+     "key": "10.1016/j.jbusres.2021.04.070_b0275",
+     "doi-asserted-by": "crossref",
+     "first-page": "473",
+     "DOI": "10.1002/smj.454",
+     "article-title": "The influence of management journals in the 1980s and 1990s",
+     "volume": "26",
+     "author": "Podsakoff",
+     "year": "2005",
+     "journal-title": "Strategic Management Journal"
+    },
+    {
+     "issue": "4",
+     "key": "10.1016/j.jbusres.2021.04.070_b0280",
+     "first-page": "348",
+     "article-title": "Statistical bibliography or bibliometrics?",
+     "volume": "25",
+     "author": "Pritchard",
+     "year": "1969",
+     "journal-title": "Journal of Documentation"
+    },
+    {
+     "issue": "10",
+     "key": "10.1016/j.jbusres.2021.04.070_b0285",
+     "doi-asserted-by": "crossref",
+     "first-page": "981",
+     "DOI": "10.1002/smj.397",
+     "article-title": "Changes in the intellectual structure of strategic management research: A bibliometric study of the Strategic Management Journal, 1980–2000",
+     "volume": "25",
+     "author": "Ramos-Rodrígue",
+     "year": "2004",
+     "journal-title": "Strategic Management Journal"
+    },
+    {
+     "issue": "3",
+     "key": "10.1016/j.jbusres.2021.04.070_b0290",
+     "doi-asserted-by": "crossref",
+     "first-page": "1329",
+     "DOI": "10.1007/s11192-018-2709-7",
+     "article-title": "Structure and evolution of innovation research in the last 60 years: Review and future trends in the field of business through the citations and co-citations analysis",
+     "volume": "115",
+     "author": "Rossetto",
+     "year": "2018",
+     "journal-title": "Scientometrics"
+    },
+    {
+     "issue": "2",
+     "key": "10.1016/j.jbusres.2021.04.070_b0295",
+     "doi-asserted-by": "crossref",
+     "first-page": "364",
+     "DOI": "10.1007/s11747-011-0296-8",
+     "article-title": "Knowledge structure in international marketing: A multi-method bibliometric analysis",
+     "volume": "40",
+     "author": "Samiee",
+     "year": "2012",
+     "journal-title": "Journal of the Academy of Marketing Science"
+    },
+    {
+     "issue": "July",
+     "key": "10.1016/j.jbusres.2021.04.070_b0300",
+     "doi-asserted-by": "crossref",
+     "first-page": "333",
+     "DOI": "10.1016/j.jbusres.2019.07.039",
+     "article-title": "Literature review as a research methodology: An overview and guidelines",
+     "volume": "104",
+     "author": "Snyder",
+     "year": "2019",
+     "journal-title": "Journal of Business Research"
+    },
+    {
+     "issue": "3",
+     "key": "10.1016/j.jbusres.2021.04.070_b0305",
+     "doi-asserted-by": "crossref",
+     "first-page": "171",
+     "DOI": "10.1509/jmkg.71.3.171",
+     "article-title": "The quest for citations: Drivers of article impact",
+     "volume": "71",
+     "author": "Stremersch",
+     "year": "2007",
+     "journal-title": "Journal of Marketing"
+    },
+    {
+     "issue": "3",
+     "key": "10.1016/j.jbusres.2021.04.070_b0310",
+     "doi-asserted-by": "crossref",
+     "first-page": "1195",
+     "DOI": "10.1007/s11192-016-1889-2",
+     "article-title": "Factors affecting number of citations: A comprehensive review of the literature",
+     "volume": "107",
+     "author": "Tahamtan",
+     "year": "2016",
+     "journal-title": "Scientometrics"
+    },
+    {
+     "issue": "3",
+     "key": "10.1016/j.jbusres.2021.04.070_b0315",
+     "doi-asserted-by": "crossref",
+     "first-page": "207",
+     "DOI": "10.1111/1467-8551.00375",
+     "article-title": "Towards a methodology for developing evidence-informed management knowledge by means of systematic review",
+     "volume": "14",
+     "author": "Tranfield",
+     "year": "2003",
+     "journal-title": "British Journal of Management"
+    },
+    {
+     "issue": "3",
+     "key": "10.1016/j.jbusres.2021.04.070_b0320",
+     "doi-asserted-by": "crossref",
+     "first-page": "2041",
+     "DOI": "10.1007/s11192-018-2919-z",
+     "article-title": "Bibliometric analysis of corporate governance research in German-speaking countries: Applying bibliometrics to business research using a custom-made database",
+     "volume": "117",
+     "author": "Tunger",
+     "year": "2018",
+     "journal-title": "Scientometrics"
+    },
+    {
+     "issue": "2",
+     "key": "10.1016/j.jbusres.2021.04.070_b0325",
+     "doi-asserted-by": "crossref",
+     "first-page": "523",
+     "DOI": "10.1007/s11192-009-0146-3",
+     "article-title": "Software survey: VOSviewer, a computer program for bibliometric mapping",
+     "volume": "84",
+     "author": "van Eck",
+     "year": "2010",
+     "journal-title": "Scientometrics"
+    },
+    {
+     "key": "10.1016/j.jbusres.2021.04.070_b0330",
+     "doi-asserted-by": "crossref",
+     "first-page": "253",
+     "DOI": "10.1016/j.jbusres.2020.06.057",
+     "article-title": "Investigating the emerging COVID-19 research trends in the field of business and management: A bibliometric analysis approach",
+     "volume": "118",
+     "author": "Verma",
+     "year": "2020",
+     "journal-title": "Journal of Business Research"
+    },
+    {
+     "issue": "5",
+     "key": "10.1016/j.jbusres.2021.04.070_b0335",
+     "doi-asserted-by": "crossref",
+     "first-page": "261",
+     "DOI": "10.1111/j.1742-7843.2005.pto_139.x",
+     "article-title": "Bibliometric methods: Pitfalls and possibilities",
+     "volume": "97",
+     "author": "Wallin",
+     "year": "2005",
+     "journal-title": "Basic and Clinical Pharmacology and Toxicology"
+    },
+    {
+     "issue": "5–6",
+     "key": "10.1016/j.jbusres.2021.04.070_b0340",
+     "doi-asserted-by": "crossref",
+     "first-page": "189",
+     "DOI": "10.1016/0020-0271(74)90058-8",
+     "article-title": "Bibliographic coupling: A review",
+     "volume": "10",
+     "author": "Weinberg",
+     "year": "1974",
+     "journal-title": "Information Storage and Retrieval"
+    },
+    {
+     "key": "10.1016/j.jbusres.2021.04.070_b0345",
+     "doi-asserted-by": "crossref",
+     "first-page": "160",
+     "DOI": "10.1016/j.ijpe.2018.08.003",
+     "article-title": "Supply chain finance: A systematic literature review and bibliometric analysis",
+     "volume": "204",
+     "author": "Xu",
+     "year": "2018",
+     "journal-title": "International Journal of Production Economics"
+    },
+    {
+     "issue": "3",
+     "key": "10.1016/j.jbusres.2021.04.070_b0350",
+     "doi-asserted-by": "crossref",
+     "first-page": "429",
+     "DOI": "10.1177/1094428114562629",
+     "article-title": "Bibliometric methods in management and organization",
+     "volume": "18",
+     "author": "Zupic",
+     "year": "2015",
+     "journal-title": "Organizational Research Methods"
+    }
+   ],
+   "container-title": [
+    "Journal of Business Research"
+   ],
+   "original-title": [],
+   "language": "en",
+   "link": [
+    {
+     "URL": "https://api.elsevier.com/content/article/PII:S0148296321003155?httpAccept=text/xml",
+     "content-type": "text/xml",
+     "content-version": "vor",
+     "intended-application": "text-mining"
+    },
+    {
+     "URL": "https://api.elsevier.com/content/article/PII:S0148296321003155?httpAccept=text/plain",
+     "content-type": "text/plain",
+     "content-version": "vor",
+     "intended-application": "text-mining"
+    }
+   ],
+   "deposited": {
+    "date-parts": [
+     [
+      2025,
+      9,
+      27
+     ]
+    ],
+    "date-time": "2025-09-27T07:33:30Z",
+    "timestamp": 1758958410000
+   },
+   "score": 1,
+   "resource": {
+    "primary": {
+     "URL": "https://linkinghub.elsevier.com/retrieve/pii/S0148296321003155"
+    }
+   },
+   "subtitle": [],
+   "short-title": [],
+   "issued": {
+    "date-parts": [
+     [
+      2021,
+      9
+     ]
+    ]
+   },
+   "references-count": 69,
+   "alternative-id": [
+    "S0148296321003155"
+   ],
+   "URL": "https://doi.org/10.1016/j.jbusres.2021.04.070",
+   "relation": {},
+   "ISSN": [
+    "0148-2963"
+   ],
+   "issn-type": [
+    {
+     "value": "0148-2963",
+     "type": "print"
+    }
+   ],
+   "subject": [],
+   "published": {
+    "date-parts": [
+     [
+      2021,
+      9
+     ]
+    ]
+   },
+   "assertion": [
+    {
+     "value": "Elsevier",
+     "name": "publisher",
+     "label": "This article is maintained by"
+    },
+    {
+     "value": "How to conduct a bibliometric analysis: An overview and guidelines",
+     "name": "articletitle",
+     "label": "Article Title"
+    },
+    {
+     "value": "Journal of Business Research",
+     "name": "journaltitle",
+     "label": "Journal Title"
+    },
+    {
+     "value": "https://doi.org/10.1016/j.jbusres.2021.04.070",
+     "name": "articlelink",
+     "label": "CrossRef DOI link to publisher maintained version"
+    },
+    {
+     "value": "article",
+     "name": "content_type",
+     "label": "Content Type"
+    },
+    {
+     "value": "© 2021 Elsevier Inc. All rights reserved.",
+     "name": "copyright",
+     "label": "Copyright"
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,206 @@
+{
+ "request": {
+  "url": "https://api.crossref.org/works/10.1002/%28SICI%291097-0266%28199708%2918%3A7%3C509%3A%3AAID-SMJ882%3E3.0.CO%3B2-Z",
+  "params": {},
+  "retrieved_at": "2026-12-11T00:37:16+00:00"
+ },
+ "status": 200,
+ "body": {
+  "status": "ok",
+  "message-type": "work",
+  "message-version": "1.0.0",
+  "message": {
+   "indexed": {
+    "date-parts": [
+     [
+      2026,
+      12,
+      10
+     ]
+    ],
+    "date-time": "2026-12-10T11:54:24Z",
+    "timestamp": 1796903664701,
+    "version": "4.11.3"
+   },
+   "reference-count": 0,
+   "publisher": "Wiley",
+   "issue": "7",
+   "license": [
+    {
+     "start": {
+      "date-parts": [
+       [
+        2015,
+        9,
+        1
+       ]
+      ],
+      "date-time": "2015-09-01T00:00:00Z",
+      "timestamp": 1441065600000
+     },
+     "content-version": "tdm",
+     "delay-in-days": 6605,
+     "URL": "http://doi.wiley.com/10.1002/tdm_license_1.1"
+    }
+   ],
+   "content-domain": {
+    "domain": [],
+    "crossmark-restriction": false
+   },
+   "short-container-title": [
+    "Strat. Mgmt. J."
+   ],
+   "published-print": {
+    "date-parts": [
+     [
+      1997,
+      8
+     ]
+    ]
+   },
+   "DOI": "10.1002/(sici)1097-0266(199708)18:7<509::aid-smj882>3.0.co;2-z",
+   "type": "journal-article",
+   "created": {
+    "date-parts": [
+     [
+      2002,
+      8,
+      25
+     ]
+    ],
+    "date-time": "2002-08-25T21:05:33Z",
+    "timestamp": 1030309533000
+   },
+   "page": "509-533",
+   "source": "Crossref",
+   "is-referenced-by-count": 19798,
+   "title": [
+    "Dynamic capabilities and strategic management"
+   ],
+   "prefix": "10.1002",
+   "volume": "18",
+   "author": [
+    {
+     "given": "David J.",
+     "family": "Teece",
+     "sequence": "first",
+     "affiliation": [],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "given": "Gary",
+     "family": "Pisano",
+     "sequence": "additional",
+     "affiliation": [],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "given": "Amy",
+     "family": "Shuen",
+     "sequence": "additional",
+     "affiliation": [],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    }
+   ],
+   "member": "311",
+   "container-title": [
+    "Strategic Management Journal"
+   ],
+   "original-title": [],
+   "language": "en",
+   "link": [
+    {
+     "URL": "https://api.wiley.com/onlinelibrary/tdm/v1/articles/10.1002%2F(SICI)1097-0266(199708)18:7%3C509::AID-SMJ882%3E3.0.CO;2-Z",
+     "content-type": "unspecified",
+     "content-version": "vor",
+     "intended-application": "text-mining"
+    },
+    {
+     "URL": "https://onlinelibrary.wiley.com/doi/full/10.1002/(SICI)1097-0266(199708)18:7%3C509::AID-SMJ882%3E3.0.CO;2-Z",
+     "content-type": "unspecified",
+     "content-version": "vor",
+     "intended-application": "similarity-checking"
+    }
+   ],
+   "deposited": {
+    "date-parts": [
+     [
+      2021,
+      7,
+      1
+     ]
+    ],
+    "date-time": "2021-07-01T08:35:35Z",
+    "timestamp": 1625128535000
+   },
+   "score": 1,
+   "resource": {
+    "primary": {
+     "URL": "https://onlinelibrary.wiley.com/doi/10.1002/(SICI)1097-0266(199708)18:7<509::AID-SMJ882>3.0.CO;2-Z"
+    }
+   },
+   "subtitle": [],
+   "short-title": [],
+   "issued": {
+    "date-parts": [
+     [
+      1997,
+      8
+     ]
+    ]
+   },
+   "references-count": 0,
+   "journal-issue": {
+    "issue": "7",
+    "published-print": {
+     "date-parts": [
+      [
+       1997,
+       8
+      ]
+     ]
+    }
+   },
+   "URL": "https://doi.org/10.1002/(sici)1097-0266(199708)18:7<509::aid-smj882>3.0.co;2-z",
+   "relation": {},
+   "ISSN": [
+    "0143-2095",
+    "1097-0266"
+   ],
+   "issn-type": [
+    {
+     "value": "0143-2095",
+     "type": "print"
+    },
+    {
+     "value": "1097-0266",
+     "type": "electronic"
+    }
+   ],
+   "subject": [],
+   "published": {
+    "date-parts": [
+     [
+      1997,
+      8
+     ]
+    ]
+   }
+  }
+ }
+}

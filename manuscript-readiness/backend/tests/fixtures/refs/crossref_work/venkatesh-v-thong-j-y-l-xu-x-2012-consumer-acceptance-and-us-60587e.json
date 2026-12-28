@@ -1,0 +1,1259 @@
+{
+ "request": {
+  "url": "https://api.crossref.org/works/10.2307/41410412",
+  "params": {},
+  "retrieved_at": "2026-12-11T00:33:45+00:00"
+ },
+ "status": 200,
+ "body": {
+  "status": "ok",
+  "message-type": "work",
+  "message-version": "1.0.0",
+  "message": {
+   "indexed": {
+    "date-parts": [
+     [
+      2026,
+      12,
+      11
+     ]
+    ],
+    "date-time": "2026-12-11T00:29:42Z",
+    "timestamp": 1796948982632,
+    "version": "4.11.3"
+   },
+   "reference-count": 96,
+   "publisher": "MIS Quarterly",
+   "issue": "1",
+   "content-domain": {
+    "domain": [],
+    "crossmark-restriction": false
+   },
+   "short-container-title": [],
+   "published-print": {
+    "date-parts": [
+     [
+      2012,
+      3,
+      1
+     ]
+    ]
+   },
+   "abstract": "<jats:p>This paper extends the unified theory of acceptance and use of technology (UTAUT) to study acceptance and use of technology in a consumer context. Our proposed UTAUT2 incorporates three constructs into UTAUT: hedonic motivation, price value, and habit. Individual differences—namely, age, gender, and experience—are hypothesized to moderate the effects of these constructs on behavioral intention and technology use. Results from a two-stage online survey, with technology use data collected four months after the first survey, of 1,512 mobile Internet consumers supported our model. Compared to UTAUT, the extensions proposed in UTAUT2 produced a substantial improvement in the variance explained in behavioral intention (56 percent to 74 percent) and technology use (40 percent to 52 percent). The theoretical and managerial implications of these results are discussed.</jats:p>",
+   "DOI": "10.2307/41410412",
+   "type": "journal-article",
+   "created": {
+    "date-parts": [
+     [
+      2018,
+      10,
+      15
+     ]
+    ],
+    "date-time": "2018-10-15T16:46:22Z",
+    "timestamp": 1539621982000
+   },
+   "page": "157-178",
+   "source": "Crossref",
+   "is-referenced-by-count": 13393,
+   "title": [
+    "Consumer Acceptance and Use of Information Technology: Extending the Unified Theory of Acceptance and Use of Technology1"
+   ],
+   "prefix": "10.25300",
+   "volume": "36",
+   "author": [
+    {
+     "given": "Viswanath",
+     "family": "Venkatesh",
+     "sequence": "first",
+     "affiliation": [
+      {
+       "name": "Sam M. Walton College of Business, University of Arkansas, Fayetteville, AR 72701 U.S.A."
+      }
+     ],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "given": "James Y. L.",
+     "family": "Thong",
+     "sequence": "additional",
+     "affiliation": [
+      {
+       "name": "Department of ISOM, Hong Kong University of Science and Technology, Clear Water Bay, Kowloon, Hong Kong"
+      }
+     ],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "given": "Xin",
+     "family": "Xu",
+     "sequence": "additional",
+     "affiliation": [
+      {
+       "name": "Department of Management and Marketing, Hong Kong Polytechnic University, Hung Hom, Kowloon, Hong Kong"
+      }
+     ],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    }
+   ],
+   "member": "10933",
+   "published-online": {
+    "date-parts": [
+     [
+      2012,
+      3,
+      1
+     ]
+    ]
+   },
+   "reference": [
+    {
+     "issue": "1",
+     "key": "2025111913552915400_b1-10_venkateshthongxu",
+     "doi-asserted-by": "crossref",
+     "first-page": "53",
+     "DOI": "10.1037/0022-3514.78.1.53",
+     "article-title": "Habits as Knowledge Structures: Automaticity in Goal-Directed Behavior",
+     "volume": "78",
+     "author": "Aarts",
+     "year": "2000",
+     "journal-title": "Journal of Personality and Social Psychology"
+    },
+    {
+     "issue": "4",
+     "key": "2025111913552915400_b2-10_venkateshthongxu",
+     "doi-asserted-by": "crossref",
+     "first-page": "665",
+     "DOI": "10.2307/3250951",
+     "article-title": "Time Flies When You’re Having Fun: Cognitive Absorption and Beliefs about Information Technology Usage",
+     "volume": "24",
+     "author": "Agarwal",
+     "year": "2000",
+     "journal-title": "MIS Quarterly"
+    },
+    {
+     "issue": "2",
+     "key": "2025111913552915400_b3-10_venkateshthongxu",
+     "doi-asserted-by": "crossref",
+     "first-page": "179",
+     "DOI": "10.1016/0749-5978(91)90020-T",
+     "article-title": "The Theory of Planned Behavior",
+     "volume": "50",
+     "author": "Ajzen",
+     "year": "1991",
+     "journal-title": "Organizational Behavior and Human Decision Processes"
+    },
+    {
+     "issue": "2",
+     "key": "2025111913552915400_b4-10_venkateshthongxu",
+     "doi-asserted-by": "crossref",
+     "first-page": "107",
+     "DOI": "10.1207/S15327957PSPR0602_02",
+     "article-title": "Residual Effects of Past on Later Behavior: Habituation and Reasoned Action Perspectives",
+     "volume": "6",
+     "author": "Ajzen",
+     "year": "2002",
+     "journal-title": "Personality & Social Psychology Review"
+    },
+    {
+     "issue": "1",
+     "key": "2025111913552915400_b5-10_venkateshthongxu",
+     "doi-asserted-by": "crossref",
+     "first-page": "1",
+     "DOI": "10.1080/14792779943000116",
+     "article-title": "Attitudes and the Attitude-Behavior Relation: Reasoned and Automatic Processes",
+     "volume": "11",
+     "author": "Ajzen",
+     "year": "2000",
+     "journal-title": "Euro-pean Review of Social Psychology"
+    },
+    {
+     "key": "2025111913552915400_b6-10_venkateshthongxu",
+     "first-page": "173",
+     "article-title": "The Influence of Attitudes on Behavior",
+     "volume-title": "The Handbook of Attitudes",
+     "author": "Ajzen",
+     "year": "2005"
+    },
+    {
+     "issue": "4",
+     "key": "2025111913552915400_b7-10_venkateshthongxu",
+     "doi-asserted-by": "crossref",
+     "first-page": "411",
+     "DOI": "10.1086/209080",
+     "article-title": "Dimensions of Consumer Expertise",
+     "volume": "13",
+     "author": "Alba",
+     "year": "1987",
+     "journal-title": "Journal of Consumer Research"
+    },
+    {
+     "issue": "4",
+     "key": "2025111913552915400_b8-10_venkateshthongxu",
+     "doi-asserted-by": "crossref",
+     "first-page": "681",
+     "DOI": "10.1016/j.im.2007.09.002",
+     "article-title": "Information Technology (IT) in Saudi Arabia: Culture and the Acceptance and Use of IT",
+     "volume": "44",
+     "author": "Al-Gahtani",
+     "year": "2007",
+     "journal-title": "Information & Management"
+    },
+    {
+     "issue": "4",
+     "key": "2025111913552915400_b9-10_venkateshthongxu",
+     "doi-asserted-by": "crossref",
+     "first-page": "1265",
+     "DOI": "10.5465/amr.2007.26586822",
+     "article-title": "Constructing Mystery: Empirical Matters in Theory Development",
+     "volume": "32",
+     "author": "Alvesson",
+     "year": "2007",
+     "journal-title": "Academy of Management Review"
+    },
+    {
+     "key": "2025111913552915400_b10-10_venkateshthongxu",
+     "unstructured": "Armida, E.\n           2008. Adoption Process for VOIP: The Influence of Trust in the UTAUT Model, Unpublished Ph.D. Dissertation, Purdue University."
+    },
+    {
+     "issue": "4",
+     "key": "2025111913552915400_b11-10_venkateshthongxu",
+     "first-page": "244",
+     "article-title": "The Legacy of the Technology Acceptance Model and a Proposal for a Paradigm Shift",
+     "volume": "8",
+     "author": "Bagozzi",
+     "year": "2007",
+     "journal-title": "Journal of the AIS"
+    },
+    {
+     "key": "2025111913552915400_b12-10_venkateshthongxu",
+     "volume-title": "The Duality of Human Existence",
+     "author": "Bakan",
+     "year": "1966"
+    },
+    {
+     "issue": "4",
+     "key": "2025111913552915400_b13-10_venkateshthongxu",
+     "first-page": "212",
+     "article-title": "Quo Vadis, TAM?",
+     "volume": "8",
+     "author": "Benbasat",
+     "year": "2007",
+     "journal-title": "Journal of the AIS"
+    },
+    {
+     "issue": "3",
+     "key": "2025111913552915400_b14-10_venkateshthongxu",
+     "doi-asserted-by": "crossref",
+     "first-page": "351",
+     "DOI": "10.2307/3250921",
+     "article-title": "Understanding Information Systems Continuance: An Expectation–Confirmation Model",
+     "volume": "25",
+     "author": "Bhattacherjee",
+     "year": "2001",
+     "journal-title": "MIS Quarterly"
+    },
+    {
+     "issue": "3",
+     "key": "2025111913552915400_b15-10_venkateshthongxu",
+     "doi-asserted-by": "crossref",
+     "first-page": "185",
+     "DOI": "10.1177/135910457000100301",
+     "article-title": "Back Translation for Cross-Cultural Research",
+     "volume": "1",
+     "author": "Brislin",
+     "year": "1970",
+     "journal-title": "Journal of Cross-Cultural Psychology"
+    },
+    {
+     "issue": "4",
+     "key": "2025111913552915400_b16-10_venkateshthongxu",
+     "doi-asserted-by": "crossref",
+     "first-page": "399",
+     "DOI": "10.2307/25148690",
+     "article-title": "Model of Adoption of Technology in the Household: A Baseline Model Test and Extension Incorporating Household Life Cycle",
+     "volume": "29",
+     "author": "Brown",
+     "year": "2005",
+     "journal-title": "MIS Quarterly"
+    },
+    {
+     "issue": "3",
+     "key": "2025111913552915400_b17-10_venkateshthongxu",
+     "doi-asserted-by": "crossref",
+     "first-page": "228",
+     "DOI": "10.1287/isre.1060.0096",
+     "article-title": "Reconceptualizing System Usage: An Approach and Empirical Test",
+     "volume": "17",
+     "author": "Burton-Jones",
+     "year": "2006",
+     "journal-title": "Information Systems Research"
+    },
+    {
+     "key": "2025111913552915400_b18-10_venkateshthongxu",
+     "article-title": "Examining User Acceptance of SMS: An Empirical Study in China and Hong Kong",
+     "author": "Chan",
+     "year": "2008"
+    },
+    {
+     "issue": "2",
+     "key": "2025111913552915400_b19-10_venkateshthongxu",
+     "doi-asserted-by": "crossref",
+     "first-page": "296",
+     "DOI": "10.1016/j.eswa.2006.05.001",
+     "article-title": "Physicians’ Acceptance of Pharmacokinetics-Based Clinical Decision Support Systems",
+     "volume": "33",
+     "author": "Chang",
+     "year": "2007",
+     "journal-title": "Expert Systems with Applications"
+    },
+    {
+     "issue": "5",
+     "key": "2025111913552915400_b20-10_venkateshthongxu",
+     "doi-asserted-by": "crossref",
+     "first-page": "225",
+     "DOI": "10.1016/S0378-7206(98)00031-7",
+     "article-title": "Identifying Early Adopters of New IT Products: A Case of Windows 95",
+     "volume": "33",
+     "author": "Chau",
+     "year": "1998",
+     "journal-title": "Information & Management"
+    },
+    {
+     "issue": "4",
+     "key": "2025111913552915400_b21-10_venkateshthongxu",
+     "doi-asserted-by": "crossref",
+     "first-page": "511",
+     "DOI": "10.1016/S0022-4359(01)00056-2",
+     "article-title": "Hedonic and Utilitarian Motivations for Online Retail Shopping Behavior",
+     "volume": "77",
+     "author": "Childers",
+     "year": "2001",
+     "journal-title": "Journal of Retailing"
+    },
+    {
+     "issue": "2",
+     "key": "2025111913552915400_b22-10_venkateshthongxu",
+     "doi-asserted-by": "crossref",
+     "first-page": "189",
+     "DOI": "10.1287/isre.14.2.189.16018",
+     "article-title": "A Partial Least Squares Latent Variable Modeling Approach for Measuring Interaction Effects: Results from a Monte Carlo Simulation Study and an Electronic-Mail Emotion/Adoption Study",
+     "volume": "14",
+     "author": "Chin",
+     "year": "2003",
+     "journal-title": "Information Systems Research"
+    },
+    {
+     "key": "2025111913552915400_b23-10_venkateshthongxu",
+     "volume-title": "Statistical Power Analysis for the Behavioral Sciences",
+     "author": "Cohen",
+     "year": "1988",
+     "edition": "2nd"
+    },
+    {
+     "issue": "2",
+     "key": "2025111913552915400_b24-10_venkateshthongxu",
+     "doi-asserted-by": "crossref",
+     "first-page": "162",
+     "DOI": "10.1086/518526",
+     "article-title": "Distortion of Price Discount Perceptions: The Right Digit Effect",
+     "volume": "34",
+     "author": "Coulter",
+     "year": "2007",
+     "journal-title": "Journal of Consumer Research"
+    },
+    {
+     "issue": "1",
+     "key": "2025111913552915400_b25-10_venkateshthongxu",
+     "doi-asserted-by": "crossref",
+     "first-page": "41",
+     "DOI": "10.1080/00913367.1995.10673467",
+     "article-title": "Gender Differences in Information Processing Strategies: An Empirical Test of the Selectivity Model in Advertising Response",
+     "volume": "24",
+     "author": "Darley",
+     "year": "1995",
+     "journal-title": "Journal of Advertising"
+    },
+    {
+     "issue": "1",
+     "key": "2025111913552915400_b26-10_venkateshthongxu",
+     "doi-asserted-by": "crossref",
+     "first-page": "31",
+     "DOI": "10.1109/TEM.2003.822468",
+     "article-title": "Toward Preprototype User Acceptance Testing of New Information Systems: Implications for Software Project Management",
+     "volume": "51",
+     "author": "Davis",
+     "year": "2004",
+     "journal-title": "IEEE Transactions on Engineering Management"
+    },
+    {
+     "key": "2025111913552915400_b27-10_venkateshthongxu",
+     "first-page": "92",
+     "article-title": "Thinking about Gender",
+     "volume-title": "Analyzing Gender: A Handbook of Social Science Research",
+     "author": "Deaux",
+     "year": "1987"
+    },
+    {
+     "issue": "5",
+     "key": "2025111913552915400_b28-10_venkateshthongxu",
+     "doi-asserted-by": "crossref",
+     "first-page": "991",
+     "DOI": "10.1037/0022-3514.46.5.991",
+     "article-title": "Structure of Gender Stereotypes: Interrelationships among Components and Gender Label",
+     "volume": "46",
+     "author": "Deaux",
+     "year": "1984",
+     "journal-title": "Journal of Personality and Social Psychology"
+    },
+    {
+     "issue": "3",
+     "key": "2025111913552915400_b29-10_venkateshthongxu",
+     "first-page": "307",
+     "article-title": "Effects of Price, Brand, and Store Information on Buyers",
+     "volume": "28",
+     "author": "Dodds",
+     "year": "1991",
+     "journal-title": "Journal of Marketing Research"
+    },
+    {
+     "key": "2025111913552915400_b30-10_venkateshthongxu",
+     "first-page": "305",
+     "article-title": "The Stigma of Mental Disorders",
+     "volume-title": "the Eye of the Beholder: Contemporary Issues in Stereotyping",
+     "author": "Farina",
+     "year": "1982"
+    },
+    {
+     "issue": "1",
+     "key": "2025111913552915400_b31-10_venkateshthongxu",
+     "doi-asserted-by": "crossref",
+     "first-page": "75",
+     "DOI": "10.1016/S0065-2601(08)60318-4",
+     "article-title": "Multiple Processes by Which Attitudes Guide Behavior: The Mode Model as an Integrative Framework",
+     "volume": "23",
+     "author": "Fazio",
+     "year": "1990",
+     "journal-title": "Advances in Experimental Social Psychology"
+    },
+    {
+     "key": "2025111913552915400_b32-10_venkateshthongxu",
+     "volume-title": "In a Different Voice: Psychological Theory and Women’s Development",
+     "author": "Gilligan",
+     "year": "1982"
+    },
+    {
+     "issue": "4",
+     "key": "2025111913552915400_b33-10_venkateshthongxu",
+     "doi-asserted-by": "crossref",
+     "first-page": "584",
+     "DOI": "10.2307/258683",
+     "article-title": "Multiparadigm Perspectives on Theory Building",
+     "volume": "15",
+     "author": "Gioia",
+     "year": "1990",
+     "journal-title": "Academy of Management Review"
+    },
+    {
+     "issue": "4",
+     "key": "2025111913552915400_b34-10_venkateshthongxu",
+     "first-page": "219",
+     "article-title": "Comment on Benbasat and Barki’s ‘Quo Vadis TAM’ Article",
+     "volume": "8",
+     "author": "Goodhue",
+     "year": "2007",
+     "journal-title": "Journal of the AIS"
+    },
+    {
+     "issue": "3",
+     "key": "2025111913552915400_b35-10_venkateshthongxu",
+     "doi-asserted-by": "crossref",
+     "first-page": "503",
+     "DOI": "10.2307/254653",
+     "article-title": "Future Management Theory: A ‘Comparative’ Evolution to a General Theory",
+     "volume": "17",
+     "author": "Greenwood",
+     "year": "1974",
+     "journal-title": "Academy of Management Journal"
+    },
+    {
+     "issue": "2",
+     "key": "2025111913552915400_b36-10_venkateshthongxu",
+     "doi-asserted-by": "crossref",
+     "first-page": "140",
+     "DOI": "10.1016/j.jsis.2007.12.004",
+     "article-title": "Adoption of ICT in a Government Organization in a Developing Country: An Empirical Study",
+     "volume": "17",
+     "author": "Gupta",
+     "year": "2008",
+     "journal-title": "Journal of Strategic Information Systems"
+    },
+    {
+     "issue": "3",
+     "key": "2025111913552915400_b37-10_venkateshthongxu",
+     "doi-asserted-by": "crossref",
+     "first-page": "201",
+     "DOI": "10.1037/h0076549",
+     "article-title": "Relationships of Age and Seniority with Career Variables of Engineers and Scientists",
+     "volume": "60",
+     "author": "Hall",
+     "year": "1975",
+     "journal-title": "Journal of Applied Psychology"
+    },
+    {
+     "issue": "3",
+     "key": "2025111913552915400_b38-10_venkateshthongxu",
+     "doi-asserted-by": "crossref",
+     "first-page": "356",
+     "DOI": "10.1037/0096-3445.108.3.356",
+     "article-title": "Automatic and Effortful Processes in Memory",
+     "volume": "108",
+     "author": "Hasher",
+     "year": "1979",
+     "journal-title": "Journal of Experimental Psychology: General"
+    },
+    {
+     "key": "2025111913552915400_b39-10_venkateshthongxu",
+     "volume-title": "The Managerial Woman",
+     "author": "Henning",
+     "year": "1977"
+    },
+    {
+     "issue": "3",
+     "key": "2025111913552915400_b40-10_venkateshthongxu",
+     "doi-asserted-by": "crossref",
+     "first-page": "283",
+     "DOI": "10.1086/208816",
+     "article-title": "Innovativeness, Novelty Seeking, and Consumer Creativity",
+     "volume": "7",
+     "author": "Hirschman",
+     "year": "1980",
+     "journal-title": "Journal of Consumer Research"
+    },
+    {
+     "issue": "10",
+     "key": "2025111913552915400_b41-10_venkateshthongxu",
+     "doi-asserted-by": "crossref",
+     "first-page": "1481",
+     "DOI": "10.1287/mnsc.1050.0403",
+     "article-title": "Bundling with Customer Self-Selection: A Simple Approach to Bundling Low-Marginal-Cost Goods",
+     "volume": "51",
+     "author": "Hitt",
+     "year": "2005",
+     "journal-title": "Management Science"
+    },
+    {
+     "issue": "2",
+     "key": "2025111913552915400_b42-10_venkateshthongxu",
+     "doi-asserted-by": "crossref",
+     "first-page": "132",
+     "DOI": "10.1086/208906",
+     "article-title": "The Experiential Aspects of Consumption: Consumer Fantasies, Feelings, and Fun",
+     "volume": "9",
+     "author": "Holbrook",
+     "year": "1982",
+     "journal-title": "Journal of Consumer Research"
+    },
+    {
+     "issue": "3",
+     "key": "2025111913552915400_b43-10_venkateshthongxu",
+     "doi-asserted-by": "crossref",
+     "first-page": "1819",
+     "DOI": "10.1016/j.dss.2006.03.009",
+     "article-title": "Understanding Continued Information Technology Usage Behavior: A Comparison of Three Models in the Context of Mobile Internet",
+     "volume": "42",
+     "author": "Hong",
+     "year": "2006",
+     "journal-title": "Decision Support Systems"
+    },
+    {
+     "issue": "3",
+     "key": "2025111913552915400_b44-10_venkateshthongxu",
+     "doi-asserted-by": "crossref",
+     "first-page": "279",
+     "DOI": "10.2307/249498",
+     "article-title": "Personal Computing Acceptance Factors in Small Firms: A Structural Equation Model",
+     "volume": "21",
+     "author": "Igbaria",
+     "year": "1997",
+     "journal-title": "MIS Quarterly"
+    },
+    {
+     "key": "2025111913552915400_b45-10_venkateshthongxu",
+     "volume-title": "Interaction Effects in Multiple Regression",
+     "author": "Jaccard",
+     "year": "1990"
+    },
+    {
+     "issue": "3",
+     "key": "2025111913552915400_b46-10_venkateshthongxu",
+     "doi-asserted-by": "crossref",
+     "first-page": "525",
+     "DOI": "10.2307/25148694",
+     "article-title": "A Comprehensive Conceptualization of the Post-Adoptive Behaviors Associated with IT-Enabled Work Systems",
+     "volume": "29",
+     "author": "Jasperson",
+     "year": "2005",
+     "journal-title": "MIS Quarterly"
+    },
+    {
+     "issue": "2",
+     "key": "2025111913552915400_b47-10_venkateshthongxu",
+     "doi-asserted-by": "crossref",
+     "first-page": "283",
+     "DOI": "10.1037/0882-7974.8.2.283",
+     "article-title": "Automatic Versus Intentional Uses of Memory: Aging, Attention, and Control",
+     "volume": "8",
+     "author": "Jennings",
+     "year": "1993",
+     "journal-title": "Psychology and Aging"
+    },
+    {
+     "issue": "2",
+     "key": "2025111913552915400_b48-10_venkateshthongxu",
+     "doi-asserted-by": "crossref",
+     "first-page": "386",
+     "DOI": "10.5465/amr.2006.20208687",
+     "article-title": "The Essential Impact of Context on Organizational Behavior",
+     "volume": "31",
+     "author": "Johns",
+     "year": "2006",
+     "journal-title": "Academy of Management Review"
+    },
+    {
+     "issue": "1",
+     "key": "2025111913552915400_b49-10_venkateshthongxu",
+     "doi-asserted-by": "crossref",
+     "first-page": "111",
+     "DOI": "10.1016/j.dss.2005.05.009",
+     "article-title": "Value-Based Adoption of Mobile Internet: An Empirical Investigation",
+     "volume": "43",
+     "author": "Kim",
+     "year": "2007",
+     "journal-title": "Decision Support Systems"
+    },
+    {
+     "issue": "5",
+     "key": "2025111913552915400_b50-10_venkateshthongxu",
+     "doi-asserted-by": "crossref",
+     "first-page": "741",
+     "DOI": "10.1287/mnsc.1040.0326",
+     "article-title": "A Longitudinal Model of Continued IS Use: An Integrative View of Four Mechanisms Underlying Post-Adoption Phenomena",
+     "volume": "51",
+     "author": "Kim",
+     "year": "2005",
+     "journal-title": "Management Science"
+    },
+    {
+     "issue": "4",
+     "key": "2025111913552915400_b51-10_venkateshthongxu",
+     "doi-asserted-by": "crossref",
+     "first-page": "418",
+     "DOI": "10.1287/isre.1050.0070",
+     "article-title": "Two Competing Perspectives on Automatic Use: A Theoretical and Empirical Comparison",
+     "volume": "16",
+     "author": "Kim",
+     "year": "2005",
+     "journal-title": "Information Systems Research"
+    },
+    {
+     "issue": "4",
+     "key": "2025111913552915400_b52-10_venkateshthongxu",
+     "doi-asserted-by": "crossref",
+     "first-page": "583",
+     "DOI": "10.1086/267457",
+     "article-title": "The Measurement of Advertising Involvement",
+     "volume": "30",
+     "author": "Krugman",
+     "year": "1966",
+     "journal-title": "Public Opinion Quarterly"
+    },
+    {
+     "issue": "1",
+     "key": "2025111913552915400_b53-10_venkateshthongxu",
+     "doi-asserted-by": "crossref",
+     "first-page": "46",
+     "DOI": "10.1108/02634501011014606",
+     "article-title": "The Influence of Consumer Traits and Demographics on Intention to Use Retail Self-Service Checkouts",
+     "volume": "28",
+     "author": "Lee",
+     "year": "2010",
+     "journal-title": "Marketing Intelligence & Planning"
+    },
+    {
+     "issue": "1",
+     "key": "2025111913552915400_b54-10_venkateshthongxu",
+     "doi-asserted-by": "crossref",
+     "first-page": "59",
+     "DOI": "10.2307/25148781",
+     "article-title": "Assimilation of Enterprise Systems: The Effect of Institutional Pressures and the Mediating Role of Top Management",
+     "volume": "31",
+     "author": "Liang",
+     "year": "2007",
+     "journal-title": "MIS Quarterly"
+    },
+    {
+     "issue": "1",
+     "key": "2025111913552915400_b55-10_venkateshthongxu",
+     "first-page": "65",
+     "article-title": "Force of Habit and Information Systems Usage: Theory and Initial Validation",
+     "volume": "4",
+     "author": "Limayem",
+     "year": "2003",
+     "journal-title": "Journal of the AIS"
+    },
+    {
+     "issue": "4",
+     "key": "2025111913552915400_b56-10_venkateshthongxu",
+     "doi-asserted-by": "crossref",
+     "first-page": "705",
+     "DOI": "10.2307/25148817",
+     "article-title": "How Habit Limits the Predictive Power of Intentions: The Case of IS Continuance",
+     "volume": "31",
+     "author": "Limayem",
+     "year": "2007",
+     "journal-title": "MIS Quarterly"
+    },
+    {
+     "issue": "1",
+     "key": "2025111913552915400_b57-10_venkateshthongxu",
+     "doi-asserted-by": "crossref",
+     "first-page": "114",
+     "DOI": "10.1037/0021-9010.86.1.114",
+     "article-title": "Accounting for Common Method Variance in Cross-Sectional Research Designs",
+     "volume": "86",
+     "author": "Lindell",
+     "year": "2001",
+     "journal-title": "Journal of Applied Psychology"
+    },
+    {
+     "issue": "11",
+     "key": "2025111913552915400_b58-10_venkateshthongxu",
+     "doi-asserted-by": "crossref",
+     "first-page": "729",
+     "DOI": "10.1111/j.0956-7976.2004.00749.x",
+     "article-title": "Which Route to Recovery?",
+     "volume": "15",
+     "author": "Lustig",
+     "year": "2004",
+     "journal-title": "Psychological Science"
+    },
+    {
+     "issue": "2",
+     "key": "2025111913552915400_b59-10_venkateshthongxu",
+     "doi-asserted-by": "crossref",
+     "first-page": "5",
+     "DOI": "10.1300/J074v12n01_02",
+     "article-title": "The Impact of Age vs. Life Experience on the Gender Role Attitudes of Women in Different Cohorts",
+     "volume": "12",
+     "author": "Lynott",
+     "year": "2000",
+     "journal-title": "Journal of Women and Aging"
+    },
+    {
+     "issue": "12",
+     "key": "2025111913552915400_b60-10_venkateshthongxu",
+     "doi-asserted-by": "crossref",
+     "first-page": "1865",
+     "DOI": "10.1287/mnsc.1060.0597",
+     "article-title": "Common Method Variance in IS Research: A Comparison of Alternative Approaches and a Reanalysis of Past Research",
+     "volume": "52",
+     "author": "Malhotra",
+     "year": "2006",
+     "journal-title": "Management Science"
+    },
+    {
+     "key": "2025111913552915400_b61-10_venkateshthongxu",
+     "unstructured": "Mehrmann, J.\n           2007. “The Rapid Pace of Evolution in Consumer Electronics,” Ezine@rticles (https://ezinearticles.com/?The-Rapid-Pace-of-Evolution-in-Consumer-Electronics&id=424542)."
+    },
+    {
+     "issue": "1",
+     "key": "2025111913552915400_b62-10_venkateshthongxu",
+     "doi-asserted-by": "crossref",
+     "first-page": "63",
+     "DOI": "10.1086/209241",
+     "article-title": "Exploring Differences in Males’ and Females’ Processing Strategy",
+     "volume": "18",
+     "author": "Meyers-Levy",
+     "year": "1991",
+     "journal-title": "Journal of Consumer Research"
+    },
+    {
+     "issue": "1",
+     "key": "2025111913552915400_b63-10_venkateshthongxu",
+     "doi-asserted-by": "crossref",
+     "first-page": "39",
+     "DOI": "10.1086/209192",
+     "article-title": "Schema Congruity as a Basis for Product Evaluation",
+     "volume": "16",
+     "author": "Meyers-Levy",
+     "year": "1989",
+     "journal-title": "Journal of Consumer Research"
+    },
+    {
+     "issue": "2",
+     "key": "2025111913552915400_b64-10_venkateshthongxu",
+     "doi-asserted-by": "crossref",
+     "first-page": "229",
+     "DOI": "10.1086/208701",
+     "article-title": "Innovativeness: The Concept and its Measurement",
+     "volume": "4",
+     "author": "Midgley",
+     "year": "1978",
+     "journal-title": "Journal of Consumer Research"
+    },
+    {
+     "issue": "1",
+     "key": "2025111913552915400_b65-10_venkateshthongxu",
+     "doi-asserted-by": "crossref",
+     "first-page": "69",
+     "DOI": "10.1109/TEM.2004.839967",
+     "article-title": "Gender and Age Differences in Employee Decisions about New Technology: An Extension to the Theory of Planned Behavior",
+     "volume": "52",
+     "author": "Morris",
+     "year": "2005",
+     "journal-title": "IEEE Transactions on Engineering Management"
+    },
+    {
+     "issue": "1",
+     "key": "2025111913552915400_b66-10_venkateshthongxu",
+     "doi-asserted-by": "crossref",
+     "first-page": "77",
+     "DOI": "10.1086/513048",
+     "article-title": "Explaining Cognitive Lock-In: The Role of Skill-Based Habits of Use in Consumer Choice",
+     "volume": "34",
+     "author": "Murray",
+     "year": "2007",
+     "journal-title": "Journal of Consumer Research"
+    },
+    {
+     "issue": "4",
+     "key": "2025111913552915400_b67-10_venkateshthongxu",
+     "doi-asserted-by": "crossref",
+     "first-page": "494",
+     "DOI": "10.1057/palgrave.ejis.3000682",
+     "article-title": "Charismatic Leadership and User Acceptance of Information Technology",
+     "volume": "16",
+     "author": "Neufeld",
+     "year": "2007",
+     "journal-title": "European Journal of Information Systems"
+    },
+    {
+     "key": "2025111913552915400_b68-10_venkateshthongxu",
+     "first-page": "1",
+     "article-title": "Mechanisms of Skill Acquisition and the Power Law of Practice",
+     "volume-title": "Cognitive Skills and Their Acquisition",
+     "author": "Newell",
+     "year": "1981"
+    },
+    {
+     "issue": "3",
+     "key": "2025111913552915400_b69-10_venkateshthongxu",
+     "doi-asserted-by": "crossref",
+     "first-page": "247",
+     "DOI": "10.1207/s15327663jcp0703_02",
+     "article-title": "Moderators of Perceived Behavioral Control’s Predictiveness in the Theory of Planned Behavior: A Meta-Analysis",
+     "volume": "7",
+     "author": "Notani",
+     "year": "1998",
+     "journal-title": "Journal of Consumer Psychology"
+    },
+    {
+     "issue": "3",
+     "key": "2025111913552915400_b70-10_venkateshthongxu",
+     "doi-asserted-by": "crossref",
+     "first-page": "330",
+     "DOI": "10.1177/0092070305276149",
+     "article-title": "Intentions to Use Mobile Services: Antecedents and Cross-Service Comparisons",
+     "volume": "33",
+     "author": "Nysveen",
+     "year": "2005",
+     "journal-title": "Journal of the Academy of Marketing Science"
+    },
+    {
+     "key": "2025111913552915400_b71-10_venkateshthongxu",
+     "unstructured": "OFTA (Office of the Telecommunications Authority) Hong Kong\n          . 2011. “Key Telecommunication Statistics,” (https://www.ofta.gov.hk/en/datastat/key_stat.html; accessed October 5, 2011)."
+    },
+    {
+     "issue": "1",
+     "key": "2025111913552915400_b72-10_venkateshthongxu",
+     "doi-asserted-by": "crossref",
+     "first-page": "54",
+     "DOI": "10.1037/0033-2909.124.1.54",
+     "article-title": "Habit and Intention in Everyday Life: The Multiple Processes by Which Past Behavior Predicts Future Behavior",
+     "volume": "124",
+     "author": "Ouellette",
+     "year": "1998",
+     "journal-title": "Psychological Bulletin"
+    },
+    {
+     "key": "2025111913552915400_b73-10_venkateshthongxu",
+     "first-page": "47",
+     "article-title": "Attention and Performance: Identifying and Localizing Age Deficits",
+     "volume-title": "Aging and Human Performance",
+     "author": "Plude",
+     "year": "1985"
+    },
+    {
+     "key": "2025111913552915400_b74-10_venkateshthongxu",
+     "volume-title": "Aging and Old Age",
+     "author": "Posner",
+     "year": "1996"
+    },
+    {
+     "issue": "4",
+     "key": "2025111913552915400_b75-10_venkateshthongxu",
+     "doi-asserted-by": "crossref",
+     "first-page": "762",
+     "DOI": "10.1177/1094428109332834",
+     "article-title": "A Tale of Three Perspectives: Examining Post Hoc Statistical Techniques for Detection and Correction of Common Method Variance",
+     "volume": "12",
+     "author": "Richardson",
+     "year": "2009",
+     "journal-title": "Organizational Research Methods"
+    },
+    {
+     "key": "2025111913552915400_b76-10_venkateshthongxu",
+     "first-page": "213",
+     "article-title": "Attitudes, Decisions, and Habits as Determinants of Repeated Behavior",
+     "volume-title": "Attitude Structure and Function",
+     "author": "Ronis",
+     "year": "1989"
+    },
+    {
+     "issue": "4",
+     "key": "2025111913552915400_b77-10_venkateshthongxu",
+     "doi-asserted-by": "crossref",
+     "first-page": "338",
+     "DOI": "10.1037/h0027771",
+     "article-title": "Group and Individual Effects in Problem Solving",
+     "volume": "53",
+     "author": "Rotter",
+     "year": "1969",
+     "journal-title": "Journal of Applied Psychology"
+    },
+    {
+     "key": "2025111913552915400_b78-10_venkateshthongxu",
+     "first-page": "67",
+     "article-title": "The Nature and Determinants of IT Acceptance, Routinization, and Infusion",
+     "volume-title": "Diffusion, Transfer and Implementation of Information Technology",
+     "author": "Saga",
+     "year": "1994"
+    },
+    {
+     "issue": "3",
+     "key": "2025111913552915400_b79-10_venkateshthongxu",
+     "doi-asserted-by": "crossref",
+     "first-page": "473",
+     "DOI": "10.2307/20650305",
+     "article-title": "Estimating the Effect of Common Method Variance: The Method–Method Pair Technique with an Illustration from TAM Research",
+     "volume": "33",
+     "author": "Sharma",
+     "year": "2009",
+     "journal-title": "MIS Quarterly"
+    },
+    {
+     "issue": "1",
+     "key": "2025111913552915400_b80-10_venkateshthongxu",
+     "doi-asserted-by": "crossref",
+     "first-page": "72",
+     "DOI": "10.1177/002224298504900107",
+     "article-title": "Selected Socioeconomic and Demographic Characteristics Associated with Purchasing Involvement",
+     "volume": "49",
+     "author": "Slama",
+     "year": "1985",
+     "journal-title": "Journal of Marketing"
+    },
+    {
+     "issue": "4",
+     "key": "2025111913552915400_b81-10_venkateshthongxu",
+     "first-page": "223",
+     "article-title": "Veni, Vidi, Vici: Breaking the TAM Logjam",
+     "volume": "8",
+     "author": "Straub",
+     "year": "2007",
+     "journal-title": "Journal of the AIS"
+    },
+    {
+     "key": "2025111913552915400_b82-10_venkateshthongxu",
+     "article-title": "Worldwide Mobile Phone 2009-2013 Forecast Update",
+     "volume-title": "IDC Document Number 217209",
+     "author": "Stofega",
+     "year": "2009"
+    },
+    {
+     "issue": "4",
+     "key": "2025111913552915400_b83-10_venkateshthongxu",
+     "doi-asserted-by": "crossref",
+     "first-page": "351",
+     "DOI": "10.1016/j.im.2009.06.003",
+     "article-title": "Extending Technology Usage to Work Settings: The Role of Perceived Work Compatibility in ERP Implementation",
+     "volume": "46",
+     "author": "Sun",
+     "year": "2009",
+     "journal-title": "Information & Management"
+    },
+    {
+     "issue": "4",
+     "key": "2025111913552915400_b84-10_venkateshthongxu",
+     "doi-asserted-by": "crossref",
+     "first-page": "187",
+     "DOI": "10.1080/07421222.1999.11518227",
+     "article-title": "An Integrated Model of Information Systems Adoption in Small Businesses",
+     "volume": "15",
+     "author": "Thong",
+     "year": "1999",
+     "journal-title": "Journal of Management Information Systems"
+    },
+    {
+     "issue": "9",
+     "key": "2025111913552915400_b85-10_venkateshthongxu",
+     "doi-asserted-by": "crossref",
+     "first-page": "799",
+     "DOI": "10.1016/j.ijhcs.2006.05.001",
+     "article-title": "The Effects of Post-Adoption Beliefs on the Expectation–Confirmation Model for Information Technology Continuance",
+     "volume": "64",
+     "author": "Thong",
+     "year": "2006",
+     "journal-title": "International Journal of Human-Computer Studies"
+    },
+    {
+     "key": "2025111913552915400_b86-10_venkateshthongxu",
+     "first-page": "271",
+     "article-title": "Toward a Hierarchical Model of Intrinsic and Extrinsic Motivation",
+     "volume-title": "Advances in Experimental Social Psychology",
+     "author": "Vallerand",
+     "year": "1997"
+    },
+    {
+     "issue": "4",
+     "key": "2025111913552915400_b87-10_venkateshthongxu",
+     "doi-asserted-by": "crossref",
+     "first-page": "695",
+     "DOI": "10.2307/25148660",
+     "article-title": "User Acceptance of Hedonic Information Systems",
+     "volume": "28",
+     "author": "van der Heijden",
+     "year": "2004",
+     "journal-title": "MIS Quarterly"
+    },
+    {
+     "issue": "2",
+     "key": "2025111913552915400_b88-10_venkateshthongxu",
+     "doi-asserted-by": "crossref",
+     "first-page": "186",
+     "DOI": "10.1287/mnsc.46.2.186.11926",
+     "article-title": "A Theoretical Extension of the Technology Acceptance Model: Four Longitudinal Field Studies",
+     "volume": "46",
+     "author": "Venkatesh",
+     "year": "2000",
+     "journal-title": "Management Science"
+    },
+    {
+     "issue": "1",
+     "key": "2025111913552915400_b89-10_venkateshthongxu",
+     "doi-asserted-by": "crossref",
+     "first-page": "115",
+     "DOI": "10.2307/3250981",
+     "article-title": "Why Don’t Men Ever Stop to Ask for Directions? Gender, Social Influence, and Their Role in Technology Acceptance and Usage Behavior",
+     "volume": "24",
+     "author": "Venkatesh",
+     "year": "2000",
+     "journal-title": "MIS Quarterly"
+    },
+    {
+     "issue": "4",
+     "key": "2025111913552915400_b90-10_venkateshthongxu",
+     "first-page": "268",
+     "article-title": "Dead or Alive? The Development, Trajectory and Future of Technology Adoption Research",
+     "volume": "8",
+     "author": "Venkatesh",
+     "year": "2007",
+     "journal-title": "Journal of the AIS"
+    },
+    {
+     "issue": "3",
+     "key": "2025111913552915400_b91-10_venkateshthongxu",
+     "doi-asserted-by": "crossref",
+     "first-page": "425",
+     "DOI": "10.2307/30036540",
+     "article-title": "User Acceptance of Information Technology: Toward a Unified View",
+     "volume": "27",
+     "author": "Venkatesh",
+     "year": "2003",
+     "journal-title": "MIS Quarterly"
+    },
+    {
+     "issue": "2",
+     "key": "2025111913552915400_b92-10_venkateshthongxu",
+     "doi-asserted-by": "crossref",
+     "first-page": "111",
+     "DOI": "10.1111/j.2044-8309.1998.tb01160.x",
+     "article-title": "Habit Versus Planned Behaviour: A Field Experiment",
+     "volume": "37",
+     "author": "Verplanken",
+     "year": "1998",
+     "journal-title": "British Journal of Social Psychology"
+    },
+    {
+     "issue": "1",
+     "key": "2025111913552915400_b93-10_venkateshthongxu",
+     "doi-asserted-by": "crossref",
+     "first-page": "90",
+     "DOI": "10.1509/jppm.25.1.90",
+     "article-title": "Interventions to Break and Create Consumer Habits",
+     "volume": "25",
+     "author": "Verplanken",
+     "year": "2006",
+     "journal-title": "Journal of Public Policy & Marketing"
+    },
+    {
+     "issue": "3",
+     "key": "2025111913552915400_b94-10_venkateshthongxu",
+     "doi-asserted-by": "crossref",
+     "first-page": "311",
+     "DOI": "10.1007/s10796-008-9139-7",
+     "article-title": "Will Mobile Video Become the Killer Application for 3G Mobile Internet? A Model of Media Convergence Acceptance",
+     "volume": "12",
+     "author": "Xu",
+     "year": "2010",
+     "journal-title": "Information Systems Frontiers"
+    },
+    {
+     "issue": "3",
+     "key": "2025111913552915400_b95-10_venkateshthongxu",
+     "doi-asserted-by": "crossref",
+     "first-page": "350",
+     "DOI": "10.1016/j.im.2005.08.006",
+     "article-title": "Understanding Information Technology Acceptance by Individual Professionals: Toward an Integrative View",
+     "volume": "43",
+     "author": "Yi",
+     "year": "2006",
+     "journal-title": "Information & Management"
+    },
+    {
+     "issue": "3",
+     "key": "2025111913552915400_b96-10_venkateshthongxu",
+     "doi-asserted-by": "crossref",
+     "first-page": "2",
+     "DOI": "10.1177/002224298805200302",
+     "article-title": "Consumer Perceptions of Price, Quality, and Value: A Means–End Model and Synthesis of Evidence",
+     "volume": "52",
+     "author": "Zeithaml",
+     "year": "1988",
+     "journal-title": "Journal of Marketing"
+    }
+   ],
+   "container-title": [
+    "MIS Quarterly"
+   ],
+   "original-title": [],
+   "language": "en",
+   "link": [
+    {
+     "URL": "https://misq.umn.edu/misq/article-pdf/36/1/157/5396/10_venkateshthongxu.pdf",
+     "content-type": "application/pdf",
+     "content-version": "vor",
+     "intended-application": "syndication"
+    },
+    {
+     "URL": "https://misq.umn.edu/misq/article-pdf/36/1/157/5396/10_venkateshthongxu.pdf",
+     "content-type": "unspecified",
+     "content-version": "vor",
+     "intended-application": "similarity-checking"
+    }
+   ],
+   "deposited": {
+    "date-parts": [
+     [
+      2025,
+      11,
+      19
+     ]
+    ],
+    "date-time": "2025-11-19T18:55:42Z",
+    "timestamp": 1763578542000
+   },
+   "score": 1,
+   "resource": {
+    "primary": {
+     "URL": "https://misq.umn.edu/misq/article/36/1/157/1470/Consumer-Acceptance-and-Use-of-Information"
+    }
+   },
+   "subtitle": [],
+   "short-title": [],
+   "issued": {
+    "date-parts": [
+     [
+      2012,
+      3,
+      1
+     ]
+    ]
+   },
+   "references-count": 96,
+   "journal-issue": {
+    "issue": "1",
+    "published-online": {
+     "date-parts": [
+      [
+       2012,
+       3,
+       1
+      ]
+     ]
+    },
+    "published-print": {
+     "date-parts": [
+      [
+       2012,
+       3,
+       1
+      ]
+     ]
+    }
+   },
+   "URL": "https://doi.org/10.2307/41410412",
+   "relation": {},
+   "ISSN": [
+    "0276-7783",
+    "2162-9730"
+   ],
+   "issn-type": [
+    {
+     "value": "0276-7783",
+     "type": "print"
+    },
+    {
+     "value": "2162-9730",
+     "type": "electronic"
+    }
+   ],
+   "subject": [],
+   "published": {
+    "date-parts": [
+     [
+      2012,
+      3,
+      1
+     ]
+    ]
+   }
+  }
+ }
+}

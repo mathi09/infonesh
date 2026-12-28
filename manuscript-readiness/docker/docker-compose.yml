@@ -1,0 +1,144 @@
+# Production stack: nginx (HTTPS) -> web (Next.js) and api (FastAPI); worker and beat (Celery); db (PostgreSQL);
+# redis (job queue and rate limits); optional grobid. Step-by-step instructions: docs/deployment.md.
+#
+#   cd docker
+#   cp .env.example .env              # DOMAIN, LETSENCRYPT_EMAIL, POSTGRES_PASSWORD
+#   cp ../backend/.env.example ../backend/.env   # ENCRYPTION_KEY, CONTACT_EMAIL, SMTP, API keys
+#   docker compose up -d --build
+#
+# Only nginx publishes ports. The other services are reachable only inside the Compose network.
+name: manuscript-readiness
+
+x-backend: &backend
+  build:
+    context: ../backend
+    args:
+      INSTALL_CHROMIUM: ${INSTALL_CHROMIUM:-true}
+  image: manuscript-readiness-backend:${APP_TAG:-latest}
+  env_file: ../backend/.env
+  # These override backend/.env so the containers always use the Compose services.
+  environment:
+    APP_ENV: production
+    DEV_USER_LOGIN: "false"
+    DATABASE_URL: postgresql+psycopg://readiness:${POSTGRES_PASSWORD:?Set POSTGRES_PASSWORD in docker/.env}@db:5432/readiness
+    REDIS_URL: redis://redis:6379/0
+    JOB_BACKEND: celery
+    RATE_LIMIT_BACKEND: redis
+    STORAGE_DIR: /data/storage
+    CONFIG_DIR: /app/config
+    PUBLIC_BASE_URL: https://${DOMAIN:?Set DOMAIN in docker/.env}
+    CORS_ORIGINS: '["https://${DOMAIN}"]'
+  volumes:
+    - storage:/data/storage
+    - config:/app/config
+  depends_on:
+    db:
+      condition: service_healthy
+    redis:
+      condition: service_started
+  restart: unless-stopped
+
+services:
+  api:
+    <<: *backend
+    # Migrations run here, once, before the API starts. nginx is the only client and it replaces
+    # X-Forwarded-For with the real address, so trusting forwarded headers from any peer is safe here.
+    command: >-
+      sh -c "alembic upgrade head &&
+      exec uvicorn app.main:app --host 0.0.0.0 --port 8000 --workers 2 --proxy-headers --forwarded-allow-ips='*'"
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8000/api/health', timeout=5)"]
+      interval: 15s
+      timeout: 6s
+      retries: 5
+      start_period: 40s
+
+  worker:
+    <<: *backend
+    command: celery -A app.workers.celery_app worker --loglevel=INFO --concurrency=2
+    # Headless Chromium needs more shared memory than Docker's 64 MB default.
+    shm_size: 1gb
+    depends_on:
+      api:
+        condition: service_healthy
+
+  beat:
+    <<: *backend
+    command: celery -A app.workers.celery_app beat --loglevel=INFO --schedule /tmp/celerybeat-schedule
+    depends_on:
+      api:
+        condition: service_healthy
+
+  web:
+    build:
+      context: ../frontend
+    image: manuscript-readiness-web:${APP_TAG:-latest}
+    restart: unless-stopped
+
+  db:
+    image: postgres:16
+    environment:
+      POSTGRES_USER: readiness
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?Set POSTGRES_PASSWORD in docker/.env}
+      POSTGRES_DB: readiness
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U readiness"]
+      interval: 5s
+      retries: 10
+    restart: unless-stopped
+
+  redis:
+    image: redis:7
+    # Append-only file so queued reviews survive a restart.
+    command: redis-server --appendonly yes
+    volumes:
+      - redisdata:/data
+    restart: unless-stopped
+
+  nginx:
+    image: nginx:stable
+    environment:
+      DOMAIN: ${DOMAIN:?Set DOMAIN in docker/.env}
+    entrypoint: ["/bin/sh", "/etc/nginx/mr/entrypoint.sh"]
+    ports:
+      - "80:80"
+      - "443:443"
+    volumes:
+      - ./nginx:/etc/nginx/mr:ro
+      - letsencrypt:/etc/letsencrypt:ro
+      - certbot-www:/var/www/certbot:ro
+    depends_on:
+      api:
+        condition: service_healthy
+      web:
+        condition: service_started
+    restart: unless-stopped
+
+  # Run on demand only (docs/deployment.md): issues and renews the Let's Encrypt certificate.
+  certbot:
+    image: certbot/certbot
+    profiles: ["certbot"]
+    volumes:
+      - letsencrypt:/etc/letsencrypt
+      - certbot-www:/var/www/certbot
+
+  # Optional: GROBID helps read reference lists in PDF manuscripts. Start with --profile grobid and set
+  # GROBID_URL=http://grobid:8070 in backend/.env. Only reference entries are sent to it, inside this network.
+  # Image tag from https://grobid.readthedocs.io/en/latest/Grobid-docker/ (read 11 December 2026). VERIFY before deploying.
+  grobid:
+    image: grobid/grobid:0.9.1-crf
+    profiles: ["grobid"]
+    init: true
+    ulimits:
+      core: 0
+    restart: unless-stopped
+
+volumes:
+  pgdata:
+  redisdata:
+  storage:
+  config:
+  letsencrypt:
+  certbot-www:

@@ -1,0 +1,424 @@
+{
+ "request": {
+  "url": "https://api.crossref.org/works",
+  "params": {
+   "query.bibliographic": "Tranfield 2003 Towards a methodology for developing evidence-informed management knowledge by means of systematic review British Journal of Management",
+   "rows": "5",
+   "select": "DOI,title,author,issued,published-print,published-online,container-title,type,volume,issue,page,publisher,updated-by,score"
+  },
+  "retrieved_at": "2026-12-11T00:44:31+00:00"
+ },
+ "status": 200,
+ "body": {
+  "status": "ok",
+  "message-type": "work-list",
+  "message-version": "1.0.0",
+  "message": {
+   "facets": {},
+   "total-results": 5375586,
+   "items": [
+    {
+     "publisher": "Wiley",
+     "issue": "3",
+     "published-print": {
+      "date-parts": [
+       [
+        2003,
+        9
+       ]
+      ]
+     },
+     "DOI": "10.1111/1467-8551.00375",
+     "type": "journal-article",
+     "page": "207-222",
+     "title": [
+      "Towards a Methodology for Developing Evidence‐Informed Management Knowledge by Means of Systematic Review"
+     ],
+     "volume": "14",
+     "author": [
+      {
+       "given": "David",
+       "family": "Tranfield",
+       "sequence": "first",
+       "affiliation": [],
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "David",
+       "family": "Denyer",
+       "sequence": "additional",
+       "affiliation": [],
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Palminder",
+       "family": "Smart",
+       "sequence": "additional",
+       "affiliation": [],
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "published-online": {
+      "date-parts": [
+       [
+        2003,
+        9,
+        16
+       ]
+      ]
+     },
+     "container-title": [
+      "British Journal of Management"
+     ],
+     "score": 83.95559,
+     "issued": {
+      "date-parts": [
+       [
+        2003,
+        9
+       ]
+      ]
+     }
+    },
+    {
+     "publisher": "Wiley",
+     "issue": "4",
+     "published-print": {
+      "date-parts": [
+       [
+        1998,
+        12
+       ]
+      ]
+     },
+     "DOI": "10.1111/1467-8551.00103",
+     "type": "journal-article",
+     "page": "341-353",
+     "title": [
+      "The Nature, Social Organization and Promotion of Management Research: Towards Policy"
+     ],
+     "volume": "9",
+     "author": [
+      {
+       "given": "David",
+       "family": "Tranfield",
+       "sequence": "first",
+       "affiliation": [],
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Ken",
+       "family": "Starkey",
+       "sequence": "additional",
+       "affiliation": [],
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "published-online": {
+      "date-parts": [
+       [
+        2002,
+        12,
+        16
+       ]
+      ]
+     },
+     "container-title": [
+      "British Journal of Management"
+     ],
+     "score": 37.87825,
+     "issued": {
+      "date-parts": [
+       [
+        1998,
+        12
+       ]
+      ]
+     }
+    },
+    {
+     "publisher": "World Scientific Pub Co Pte Lt",
+     "issue": "01",
+     "published-print": {
+      "date-parts": [
+       [
+        2003,
+        3
+       ]
+      ]
+     },
+     "DOI": "10.1142/s1363919603000726",
+     "type": "journal-article",
+     "page": "27-49",
+     "title": [
+      "KNOWLEDGE MANAGEMENT ROUTINES FOR INNOVATION PROJECTS: DEVELOPING A HIERARCHICAL PROCESS MODEL"
+     ],
+     "volume": "07",
+     "author": [
+      {
+       "given": "DAVID",
+       "family": "TRANFIELD",
+       "sequence": "first",
+       "affiliation": [
+        {
+         "name": "Cranfield School of Management,   Cranfield, Bedfordshire MK43 0AL, UK"
+        }
+       ],
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "MALCOLM",
+       "family": "YOUNG",
+       "sequence": "additional",
+       "affiliation": [
+        {
+         "name": "Cranfield School of Management,   Cranfield, Bedfordshire MK43 0AL, UK"
+        }
+       ],
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "DAVID",
+       "family": "PARTINGTON",
+       "sequence": "additional",
+       "affiliation": [
+        {
+         "name": "Cranfield School of Management,   Cranfield, Bedfordshire MK43 0AL, UK"
+        }
+       ],
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "JOHN",
+       "family": "BESSANT",
+       "sequence": "additional",
+       "affiliation": [
+        {
+         "name": "CENTRIM, University of Brighton, Mithras House, Lewes Road, Brighton BN2 4AT, UK"
+        }
+       ],
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "JONATHAN",
+       "family": "SAPSED",
+       "sequence": "additional",
+       "affiliation": [
+        {
+         "name": "CENTRIM, University of Brighton, Mithras House, Lewes Road, Brighton BN2 4AT, UK"
+        }
+       ],
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "published-online": {
+      "date-parts": [
+       [
+        2011,
+        11,
+        20
+       ]
+      ]
+     },
+     "container-title": [
+      "International Journal of Innovation Management"
+     ],
+     "score": 37.716267,
+     "issued": {
+      "date-parts": [
+       [
+        2003,
+        3
+       ]
+      ]
+     }
+    },
+    {
+     "publisher": "SAGE Publications, Ltd",
+     "published-print": {
+      "date-parts": [
+       [
+        2003
+       ]
+      ]
+     },
+     "DOI": "10.4135/9780857024381.d10",
+     "type": "book-chapter",
+     "page": "55-83",
+     "title": [
+      "Developing Evidence-Informed Policy and Practice in Educational\n                    Leadership and Management: A Way Forward1"
+     ],
+     "author": [
+      {
+       "given": "Rosalind",
+       "family": "Levaĉić",
+       "sequence": "first",
+       "affiliation": [],
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Ron",
+       "family": "Glatter",
+       "sequence": "additional",
+       "affiliation": [],
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "container-title": [
+      "Developing Educational Leadership"
+     ],
+     "score": 35.307053,
+     "issued": {
+      "date-parts": [
+       [
+        2003
+       ]
+      ]
+     }
+    },
+    {
+     "publisher": "Wiley",
+     "issue": "s1",
+     "published-print": {
+      "date-parts": [
+       [
+        1996,
+        12
+       ]
+      ]
+     },
+     "DOI": "10.1111/j.1467-8551.1996.tb00143.x",
+     "type": "journal-article",
+     "title": [
+      "Editorial"
+     ],
+     "volume": "7",
+     "author": [
+      {
+       "given": "Roy",
+       "family": "Payne",
+       "sequence": "first",
+       "affiliation": [],
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      },
+      {
+       "given": "Stuart",
+       "family": "Smith",
+       "sequence": "additional",
+       "affiliation": [],
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      },
+      {
+       "given": "David",
+       "family": "Tranfield",
+       "sequence": "additional",
+       "affiliation": [],
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      }
+     ],
+     "published-online": {
+      "date-parts": [
+       [
+        2005,
+        3,
+        21
+       ]
+      ]
+     },
+     "container-title": [
+      "British Journal of Management"
+     ],
+     "score": 34.183716,
+     "issued": {
+      "date-parts": [
+       [
+        1996,
+        12
+       ]
+      ]
+     }
+    }
+   ],
+   "items-per-page": 5,
+   "query": {
+    "start-index": 0,
+    "search-terms": null
+   }
+  }
+ }
+}

@@ -1,0 +1,244 @@
+{
+ "request": {
+  "url": "https://api.crossref.org/works",
+  "params": {
+   "query.bibliographic": "Expression of concern target https://doi.org/10.1159/000494475",
+   "rows": "5",
+   "select": "DOI,title,author,issued,published-print,published-online,container-title,type,volume,issue,page,publisher,updated-by,score"
+  },
+  "retrieved_at": "2026-12-11T00:46:22+00:00"
+ },
+ "status": 200,
+ "body": {
+  "status": "ok",
+  "message-type": "work-list",
+  "message-version": "1.0.0",
+  "message": {
+   "facets": {},
+   "total-results": 8458604,
+   "items": [
+    {
+     "publisher": "Wiley",
+     "issue": "7",
+     "published-print": {
+      "date-parts": [
+       [
+        2024,
+        7
+       ]
+      ]
+     },
+     "DOI": "10.1002/2211-5463.13838",
+     "type": "journal-article",
+     "page": "1218-1218",
+     "title": [
+      "Corrigendum to: A Hill type equation can predict target gene expression driven by p53 pulsing. https://febs.onlinelibrary.wiley.com/doi/full/10.1002/2211‐5463.13179"
+     ],
+     "volume": "14",
+     "published-online": {
+      "date-parts": [
+       [
+        2024,
+        5,
+        30
+       ]
+      ]
+     },
+     "container-title": [
+      "FEBS Open Bio"
+     ],
+     "score": 25.12385,
+     "issued": {
+      "date-parts": [
+       [
+        2024,
+        5,
+        30
+       ]
+      ]
+     }
+    },
+    {
+     "publisher": "Canadian Science Publishing",
+     "issue": "6",
+     "published-print": {
+      "date-parts": [
+       [
+        2003,
+        12,
+        1
+       ]
+      ]
+     },
+     "DOI": "10.1139/l03-103",
+     "type": "journal-article",
+     "page": "1159-1159",
+     "title": [
+      "Expression of concern: Form drag resistance of two-dimensional stepped steep open channels"
+     ],
+     "volume": "30",
+     "author": [
+      {
+       "given": "Ahmed M. El",
+       "family": "Khashab",
+       "sequence": "first",
+       "affiliation": [],
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      }
+     ],
+     "container-title": [
+      "Canadian Journal of Civil Engineering"
+     ],
+     "score": 24.35132,
+     "issued": {
+      "date-parts": [
+       [
+        2003,
+        12,
+        1
+       ]
+      ]
+     }
+    },
+    {
+     "publisher": "Public Library of Science (PLoS)",
+     "issue": "10",
+     "DOI": "10.1371/journal.pone.0360882",
+     "type": "journal-article",
+     "page": "e0360882",
+     "title": [
+      "Expression of Concern: The agricultural carbon reduction effect of digital rural construction under the dual carbon target"
+     ],
+     "volume": "21",
+     "author": [
+      {
+       "name": "The PLOS One Editors",
+       "sequence": "first",
+       "affiliation": [],
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "published-online": {
+      "date-parts": [
+       [
+        2026,
+        10,
+        22
+       ]
+      ]
+     },
+     "container-title": [
+      "PLOS One"
+     ],
+     "score": 23.855194,
+     "issued": {
+      "date-parts": [
+       [
+        2026,
+        10,
+        22
+       ]
+      ]
+     }
+    },
+    {
+     "publisher": "Alfa BK Univerzitet, Beograd",
+     "published-print": {
+      "date-parts": [
+       [
+        2025
+       ]
+      ]
+     },
+     "DOI": "10.46793/lle25.048jc",
+     "type": "proceedings-article",
+     "page": "48-59",
+     "title": [
+      "https://doi.ub.kg.ac.rs/doi/10-46793-lle25-035v/"
+     ],
+     "author": [
+      {
+       "ORCID": "https://orcid.org/0000-0002-3503-0627",
+       "authenticated-orcid": false,
+       "given": "Rafael",
+       "family": "Jiménez Cataño",
+       "sequence": "first",
+       "affiliation": [],
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "published-online": {
+      "date-parts": [
+       [
+        2025
+       ]
+      ]
+     },
+     "container-title": [
+      "JEZIK, KNJIŽEVNOST I EMPATIJA"
+     ],
+     "score": 22.817787,
+     "issued": {
+      "date-parts": [
+       [
+        2025
+       ]
+      ]
+     }
+    },
+    {
+     "publisher": "Ovid Technologies (Wolters Kluwer Health)",
+     "issue": "10",
+     "published-print": {
+      "date-parts": [
+       [
+        2009,
+        3,
+        17
+       ]
+      ]
+     },
+     "DOI": "10.1161/circulationaha.109.192170",
+     "type": "journal-article",
+     "title": [
+      "Expression of Concern"
+     ],
+     "volume": "119",
+     "container-title": [
+      "Circulation"
+     ],
+     "score": 22.769033,
+     "issued": {
+      "date-parts": [
+       [
+        2009,
+        3,
+        17
+       ]
+      ]
+     }
+    }
+   ],
+   "items-per-page": 5,
+   "query": {
+    "start-index": 0,
+    "search-terms": null
+   }
+  }
+ }
+}

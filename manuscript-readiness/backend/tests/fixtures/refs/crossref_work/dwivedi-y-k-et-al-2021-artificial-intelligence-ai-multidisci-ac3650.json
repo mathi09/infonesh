@@ -1,0 +1,3729 @@
+{
+ "request": {
+  "url": "https://api.crossref.org/works/10.1016/j.ijinfomgt.2019.08.002",
+  "params": {},
+  "retrieved_at": "2026-12-11T00:35:33+00:00"
+ },
+ "status": 200,
+ "body": {
+  "status": "ok",
+  "message-type": "work",
+  "message-version": "1.0.0",
+  "message": {
+   "indexed": {
+    "date-parts": [
+     [
+      2026,
+      12,
+      10
+     ]
+    ],
+    "date-time": "2026-12-10T10:24:39Z",
+    "timestamp": 1796898279411,
+    "version": "4.11.3"
+   },
+   "reference-count": 331,
+   "publisher": "Elsevier BV",
+   "license": [
+    {
+     "start": {
+      "date-parts": [
+       [
+        2021,
+        4,
+        1
+       ]
+      ],
+      "date-time": "2021-04-01T00:00:00Z",
+      "timestamp": 1617235200000
+     },
+     "content-version": "tdm",
+     "delay-in-days": 0,
+     "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+    },
+    {
+     "start": {
+      "date-parts": [
+       [
+        2021,
+        4,
+        1
+       ]
+      ],
+      "date-time": "2021-04-01T00:00:00Z",
+      "timestamp": 1617235200000
+     },
+     "content-version": "tdm",
+     "delay-in-days": 0,
+     "URL": "https://www.elsevier.com/legal/tdmrep-license"
+    }
+   ],
+   "funder": [
+    {
+     "DOI": "10.13039/501100000271",
+     "name": "Science and Technology Facilities Council",
+     "doi-asserted-by": "publisher",
+     "award": [
+      "ST/P00055X/1"
+     ],
+     "award-info": [
+      {
+       "award-number": [
+        "ST/P00055X/1"
+       ]
+      }
+     ],
+     "id": [
+      {
+       "id": "10.13039/501100000271",
+       "id-type": "DOI",
+       "asserted-by": "publisher"
+      }
+     ]
+    },
+    {
+     "DOI": "10.13039/501100000288",
+     "name": "Royal Society",
+     "doi-asserted-by": "publisher",
+     "award": [
+      "ST/P00055X/1"
+     ],
+     "award-info": [
+      {
+       "award-number": [
+        "ST/P00055X/1"
+       ]
+      }
+     ],
+     "id": [
+      {
+       "id": "10.13039/501100000288",
+       "id-type": "DOI",
+       "asserted-by": "publisher"
+      }
+     ]
+    }
+   ],
+   "content-domain": {
+    "domain": [
+     "elsevier.com",
+     "sciencedirect.com"
+    ],
+    "crossmark-restriction": true
+   },
+   "short-container-title": [
+    "International Journal of Information Management"
+   ],
+   "published-print": {
+    "date-parts": [
+     [
+      2021,
+      4
+     ]
+    ]
+   },
+   "DOI": "10.1016/j.ijinfomgt.2019.08.002",
+   "type": "journal-article",
+   "created": {
+    "date-parts": [
+     [
+      2019,
+      8,
+      27
+     ]
+    ],
+    "date-time": "2019-08-27T17:36:47Z",
+    "timestamp": 1566927407000
+   },
+   "page": "101994",
+   "update-policy": "https://doi.org/10.1016/elsevier_cm_policy",
+   "source": "Crossref",
+   "is-referenced-by-count": 3858,
+   "special_numbering": "C",
+   "title": [
+    "Artificial Intelligence (AI): Multidisciplinary perspectives on emerging challenges, opportunities, and agenda for research, practice and policy"
+   ],
+   "prefix": "10.1016",
+   "volume": "57",
+   "author": [
+    {
+     "given": "Yogesh K.",
+     "family": "Dwivedi",
+     "sequence": "first",
+     "affiliation": [],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "given": "Laurie",
+     "family": "Hughes",
+     "sequence": "additional",
+     "affiliation": [],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "given": "Elvira",
+     "family": "Ismagilova",
+     "sequence": "additional",
+     "affiliation": [],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "given": "Gert",
+     "family": "Aarts",
+     "sequence": "additional",
+     "affiliation": [],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "given": "Crispin",
+     "family": "Coombs",
+     "sequence": "additional",
+     "affiliation": [],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "given": "Tom",
+     "family": "Crick",
+     "sequence": "additional",
+     "affiliation": [],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "given": "Yanqing",
+     "family": "Duan",
+     "sequence": "additional",
+     "affiliation": [],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "given": "Rohita",
+     "family": "Dwivedi",
+     "sequence": "additional",
+     "affiliation": [],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "given": "John",
+     "family": "Edwards",
+     "sequence": "additional",
+     "affiliation": [],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "given": "Aled",
+     "family": "Eirug",
+     "sequence": "additional",
+     "affiliation": [],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "given": "Vassilis",
+     "family": "Galanos",
+     "sequence": "additional",
+     "affiliation": [],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "given": "P. Vigneswara",
+     "family": "Ilavarasan",
+     "sequence": "additional",
+     "affiliation": [],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "given": "Marijn",
+     "family": "Janssen",
+     "sequence": "additional",
+     "affiliation": [],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "given": "Paul",
+     "family": "Jones",
+     "sequence": "additional",
+     "affiliation": [],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "given": "Arpan Kumar",
+     "family": "Kar",
+     "sequence": "additional",
+     "affiliation": [],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "given": "Hatice",
+     "family": "Kizgin",
+     "sequence": "additional",
+     "affiliation": [],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "given": "Bianca",
+     "family": "Kronemann",
+     "sequence": "additional",
+     "affiliation": [],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "given": "Banita",
+     "family": "Lal",
+     "sequence": "additional",
+     "affiliation": [],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "given": "Biagio",
+     "family": "Lucini",
+     "sequence": "additional",
+     "affiliation": [],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "given": "Rony",
+     "family": "Medaglia",
+     "sequence": "additional",
+     "affiliation": [],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "given": "Kenneth",
+     "family": "Le Meunier-FitzHugh",
+     "sequence": "additional",
+     "affiliation": [],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "given": "Leslie Caroline",
+     "family": "Le Meunier-FitzHugh",
+     "sequence": "additional",
+     "affiliation": [],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "given": "Santosh",
+     "family": "Misra",
+     "sequence": "additional",
+     "affiliation": [],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "given": "Emmanuel",
+     "family": "Mogaji",
+     "sequence": "additional",
+     "affiliation": [],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "given": "Sujeet Kumar",
+     "family": "Sharma",
+     "sequence": "additional",
+     "affiliation": [],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "given": "Jang Bahadur",
+     "family": "Singh",
+     "sequence": "additional",
+     "affiliation": [],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "given": "Vishnupriya",
+     "family": "Raghavan",
+     "sequence": "additional",
+     "affiliation": [],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "given": "Ramakrishnan",
+     "family": "Raman",
+     "sequence": "additional",
+     "affiliation": [],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "given": "Nripendra P.",
+     "family": "Rana",
+     "sequence": "additional",
+     "affiliation": [],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "given": "Spyridon",
+     "family": "Samothrakis",
+     "sequence": "additional",
+     "affiliation": [],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "given": "Jak",
+     "family": "Spencer",
+     "sequence": "additional",
+     "affiliation": [],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "given": "Kuttimani",
+     "family": "Tamilmani",
+     "sequence": "additional",
+     "affiliation": [],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "given": "Annie",
+     "family": "Tubadji",
+     "sequence": "additional",
+     "affiliation": [],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "given": "Paul",
+     "family": "Walton",
+     "sequence": "additional",
+     "affiliation": [],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    },
+    {
+     "given": "Michael D.",
+     "family": "Williams",
+     "sequence": "additional",
+     "affiliation": [],
+     "role": [
+      {
+       "vocabulary": "crossref",
+       "role": "author"
+      }
+     ]
+    }
+   ],
+   "member": "78",
+   "reference": [
+    {
+     "issue": "7",
+     "key": "10.1016/j.ijinfomgt.2019.08.002_bib0005",
+     "doi-asserted-by": "crossref",
+     "first-page": "941",
+     "DOI": "10.2495/SDP-V13-N7-941-953",
+     "article-title": "Demographic and dwelling models by artificial intelligence: Urban renewal opportunities in spanish coast",
+     "volume": "13",
+     "author": "Abarca-Alvarez",
+     "year": "2018",
+     "journal-title": "International Journal of Sustainable Development and Planning"
+    },
+    {
+     "key": "10.1016/j.ijinfomgt.2019.08.002_bib0010",
+     "doi-asserted-by": "crossref",
+     "first-page": "287",
+     "DOI": "10.2495/WRM130261",
+     "article-title": "The potential benefits of using artificial intelligence for monthly rainfall forecasting for the Bowen Basin, Queensland, Australia",
+     "volume": "171",
+     "author": "Abbot",
+     "year": "2013",
+     "journal-title": "WIT Transactions on Ecology and the Environment"
+    },
+    {
+     "issue": "5",
+     "key": "10.1016/j.ijinfomgt.2019.08.002_bib0015",
+     "doi-asserted-by": "crossref",
+     "first-page": "394",
+     "DOI": "10.1257/aer.104.5.394",
+     "article-title": "Return of the Solow Paradox? IT, productivity, and employment in US manufacturing",
+     "volume": "104",
+     "author": "Acemoglu",
+     "year": "2014",
+     "journal-title": "American Economic Review"
+    },
+    {
+     "key": "10.1016/j.ijinfomgt.2019.08.002_bib0020",
+     "doi-asserted-by": "crossref",
+     "first-page": "52138",
+     "DOI": "10.1109/ACCESS.2018.2870052",
+     "article-title": "Peeking inside the black-box: A survey on explainable artificial intelligence (XAI)",
+     "volume": "6",
+     "author": "Adadi",
+     "year": "2018",
+     "journal-title": "IEEE Access"
+    },
+    {
+     "key": "10.1016/j.ijinfomgt.2019.08.002_bib0025",
+     "series-title": "Artificial intelligence and public policy",
+     "author": "Adam",
+     "year": "2017"
+    },
+    {
+     "issue": "3",
+     "key": "10.1016/j.ijinfomgt.2019.08.002_bib0030",
+     "first-page": "22",
+     "article-title": "What to expect from artificial intelligence",
+     "volume": "58",
+     "author": "Agrawal",
+     "year": "2017",
+     "journal-title": "MIT Sloan Management Review"
+    },
+    {
+     "issue": "1",
+     "key": "10.1016/j.ijinfomgt.2019.08.002_bib0035",
+     "doi-asserted-by": "crossref",
+     "first-page": "34",
+     "DOI": "10.1016/j.jretai.2014.09.005",
+     "article-title": "Unraveling the personalization paradox: The effect of information collection and trust-building strategies on online advertisement effectiveness",
+     "volume": "91",
+     "author": "Aguirre",
+     "year": "2015",
+     "journal-title": "Journal of Retailing"
+    },
+    {
+     "key": "10.1016/j.ijinfomgt.2019.08.002_bib0040",
+     "doi-asserted-by": "crossref",
+     "first-page": "173",
+     "DOI": "10.1016/j.ijinfomgt.2018.08.001",
+     "article-title": "The impact of knowledge management processes on information systems: A systematic review",
+     "volume": "43",
+     "author": "Al-Emran",
+     "year": "2018",
+     "journal-title": "International Journal of Information Management"
+    },
+    {
+     "key": "10.1016/j.ijinfomgt.2019.08.002_bib0045",
+     "doi-asserted-by": "crossref",
+     "DOI": "10.1111/jce.13891",
+     "article-title": "Artificial intelligence-augmented ECG assessment: The promise and the challenge",
+     "author": "Anderson",
+     "year": "2019",
+     "journal-title": "Journal of Cardiovascular Electrophysiology"
+    },
+    {
+     "issue": "4",
+     "key": "10.1016/j.ijinfomgt.2019.08.002_bib0050",
+     "article-title": "Machine ethics: Creating an ethical intelligent agent",
+     "volume": "28",
+     "author": "Anderson",
+     "year": "2007",
+     "journal-title": "AI Magazine"
+    },
+    {
+     "key": "10.1016/j.ijinfomgt.2019.08.002_bib0055",
+     "series-title": "Department of Health & Social Care (ed) Published online 5 September 2018 ed.",
+     "article-title": "Initial code of conduct for data-driven health and care technology",
+     "author": "Anonymous",
+     "year": "2018"
+    },
+    {
+     "key": "10.1016/j.ijinfomgt.2019.08.002_bib0060",
+     "series-title": "How AI is changing sales",
+     "author": "Antonio",
+     "year": "2018"
+    },
+    {
+     "issue": "7",
+     "key": "10.1016/j.ijinfomgt.2019.08.002_bib0065",
+     "doi-asserted-by": "crossref",
+     "first-page": "789",
+     "DOI": "10.1080/01930826.2017.1362912",
+     "article-title": "Thriving in the age of accelerations: A brief look at the societal effects of artificial intelligence and the opportunities for libraries",
+     "volume": "57",
+     "author": "Arlitsch",
+     "year": "2017",
+     "journal-title": "Journal of Library Administration"
+    },
+    {
+     "issue": "3",
+     "key": "10.1016/j.ijinfomgt.2019.08.002_bib0070",
+     "doi-asserted-by": "crossref",
+     "first-page": "185",
+     "DOI": "10.1007/s12651-013-0128-z",
+     "article-title": "The ‘Task Approach’ to Labor Markets – An Overview",
+     "volume": "46",
+     "author": "Autor",
+     "year": "2013",
+     "journal-title": "Journal for Labour Market Research"
+    },
+    {
+     "issue": "7729",
+     "key": "10.1016/j.ijinfomgt.2019.08.002_bib0075",
+     "doi-asserted-by": "crossref",
+     "first-page": "59",
+     "DOI": "10.1038/s41586-018-0637-6",
+     "article-title": "The moral machine experiment",
+     "volume": "563",
+     "author": "Awad",
+     "year": "2018",
+     "journal-title": "Nature"
+    },
+    {
+     "issue": "5",
+     "key": "10.1016/j.ijinfomgt.2019.08.002_bib0080",
+     "doi-asserted-by": "crossref",
+     "first-page": "266",
+     "DOI": "10.1016/0950-5849(88)90019-5",
+     "article-title": "Practical engineering of knowledge-based systems",
+     "volume": "30",
+     "author": "Bader",
+     "year": "1988",
+     "journal-title": "Information and Software Technology"
+    },
+    {
+     "issue": "1",
+     "key": "10.1016/j.ijinfomgt.2019.08.002_bib0085",
+     "doi-asserted-by": "crossref",
+     "first-page": "59",
+     "DOI": "10.2753/JOA0091-3367410105",
+     "article-title": "Stay away from me: Examining the determinants of consumer avoidance of personalized advertising",
+     "volume": "41",
+     "author": "Baek",
+     "year": "2012",
+     "journal-title": "Journal of Advertising"
+    },
+    {
+     "key": "10.1016/j.ijinfomgt.2019.08.002_bib0090",
+     "doi-asserted-by": "crossref",
+     "first-page": "e254",
+     "DOI": "10.1017/S0140525X17000036",
+     "article-title": "The architecture challenge: Future artificial-intelligence systems will require sophisticated architectures, and knowledge of the brain might guide their construction",
+     "volume": "40",
+     "author": "Baldassarre",
+     "year": "2017",
+     "journal-title": "The Behavioral and Brain Sciences"
+    },
+    {
+     "key": "10.1016/j.ijinfomgt.2019.08.002_bib0095",
+     "series-title": "The global information technology report 2016. Geneva",
+     "author": "Baller",
+     "year": "2016"
+    },
+    {
+     "issue": "2",
+     "key": "10.1016/j.ijinfomgt.2019.08.002_bib0100",
+     "doi-asserted-by": "crossref",
+     "first-page": "209",
+     "DOI": "10.2307/249802",
+     "article-title": "A keyword classification scheme for IS research literature: An update",
+     "volume": "17",
+     "author": "Barki",
+     "year": "1993",
+     "journal-title": "MIS Quarterly"
+    },
+    {
+     "key": "10.1016/j.ijinfomgt.2019.08.002_bib0105",
+     "first-page": "671",
+     "article-title": "Big data's disparate impact by Solon Barocas, Andrew D. Selbst: SSRN",
+     "volume": "104",
+     "author": "Barocas",
+     "year": "2016",
+     "journal-title": "California Law Review"
+    },
+    {
+     "issue": "10",
+     "key": "10.1016/j.ijinfomgt.2019.08.002_bib0110",
+     "first-page": "78",
+     "article-title": "Making advanced analytics work for you",
+     "volume": "90",
+     "author": "Barton",
+     "year": "2012",
+     "journal-title": "Harvard Business Review"
+    },
+    {
+     "key": "10.1016/j.ijinfomgt.2019.08.002_bib0115",
+     "series-title": "Will AI kill developing world growth",
+     "author": "BBC",
+     "year": "2019"
+    },
+    {
+     "key": "10.1016/j.ijinfomgt.2019.08.002_bib0120",
+     "series-title": "Accounting for tastes",
+     "author": "Becker",
+     "year": "1996"
+    },
+    {
+     "key": "10.1016/j.ijinfomgt.2019.08.002_bib0125",
+     "series-title": "Waiting on hold will soon become a thing of the past",
+     "author": "Bell",
+     "year": "2019"
+    },
+    {
+     "issue": "11",
+     "key": "10.1016/j.ijinfomgt.2019.08.002_bib0130",
+     "doi-asserted-by": "crossref",
+     "first-page": "677",
+     "DOI": "10.1016/j.diii.2018.11.002",
+     "article-title": "Radiology and artificial intelligence: An opportunity for our specialty",
+     "volume": "99",
+     "author": "Beregi",
+     "year": "2018",
+     "journal-title": "Diagnostic and Interventional Imaging"
+    },
+    {
+     "key": "10.1016/j.ijinfomgt.2019.08.002_bib0135",
+     "unstructured": "Bernard Marr. (2018). Retrieved from https://www.forbes.com/sites/bernardmarr/2018/06/25/the-ai-skills-crisis-and-how-to-close-the-gap/#5365a24c31f3."
+    },
+    {
+     "issue": "3",
+     "key": "10.1016/j.ijinfomgt.2019.08.002_bib0140",
+     "doi-asserted-by": "crossref",
+     "first-page": "264",
+     "DOI": "10.1016/j.giq.2010.03.001",
+     "article-title": "Using ICTs to create a culture of transparency: E-government and social media as openness and anti-corruption tools for societies",
+     "volume": "27",
+     "author": "Bertot",
+     "year": "2010",
+     "journal-title": "Government Information Quarterly"
+    },
+    {
+     "key": "10.1016/j.ijinfomgt.2019.08.002_bib0145",
+     "series-title": "2012 proceedings IEEE INFOCOM workshops",
+     "first-page": "13",
+     "article-title": "The growth of diaspora – A decentralized online social network in the wild",
+     "author": "Bielenberg",
+     "year": "2012"
+    },
+    {
+     "key": "10.1016/j.ijinfomgt.2019.08.002_bib0150",
+     "series-title": "Nixon Foresees 4-Day Work Week; Says G.O.P. Policies Assure Fuller Life for Family. New York Times, Sep",
+     "author": "Blair",
+     "year": "1956"
+    },
+    {
+     "key": "10.1016/j.ijinfomgt.2019.08.002_bib0155",
+     "series-title": "Demystifying the black box that is AI",
+     "author": "Bleicher",
+     "year": "2017"
+    },
+    {
+     "issue": "3",
+     "key": "10.1016/j.ijinfomgt.2019.08.002_bib0160",
+     "doi-asserted-by": "crossref",
+     "first-page": "390",
+     "DOI": "10.1016/j.jretai.2015.04.001",
+     "article-title": "The importance of trust for personalized online advertising",
+     "volume": "91",
+     "author": "Bleier",
+     "year": "2015",
+     "journal-title": "Journal of Retailing"
+    },
+    {
+     "issue": "6",
+     "key": "10.1016/j.ijinfomgt.2019.08.002_bib0165",
+     "doi-asserted-by": "crossref",
+     "first-page": "439",
+     "DOI": "10.1016/0268-4012(93)90060-H",
+     "article-title": "Information technology: Threats and opportunities for small and medium-sized enterprises",
+     "volume": "13",
+     "author": "Blili",
+     "year": "1993",
+     "journal-title": "International Journal of Information Management"
+    },
+    {
+     "issue": "3",
+     "key": "10.1016/j.ijinfomgt.2019.08.002_bib0170",
+     "doi-asserted-by": "crossref",
+     "first-page": "363",
+     "DOI": "10.1080/00913367.2017.1339368",
+     "article-title": "Online behavioral advertising: A literature review and research agenda",
+     "volume": "46",
+     "author": "Boerman",
+     "year": "2017",
+     "journal-title": "Journal of Advertising"
+    },
+    {
+     "issue": "2",
+     "key": "10.1016/j.ijinfomgt.2019.08.002_bib0175",
+     "doi-asserted-by": "crossref",
+     "first-page": "253",
+     "DOI": "10.1016/j.ijinfomgt.2014.12.001",
+     "article-title": "A case analysis of embryonic data mining success",
+     "volume": "35",
+     "author": "Bole",
+     "year": "2015",
+     "journal-title": "International Journal of Information Management"
+    },
+    {
+     "issue": "6",
+     "key": "10.1016/j.ijinfomgt.2019.08.002_bib0180",
+     "doi-asserted-by": "crossref",
+     "first-page": "8",
+     "DOI": "10.1109/MS.2015.134",
+     "article-title": "I, for one, welcome our new computer overlords",
+     "volume": "32",
+     "author": "Booch",
+     "year": "2015",
+     "journal-title": "IEEE Software"
+    },
+    {
+     "key": "10.1016/j.ijinfomgt.2019.08.002_bib0185",
+     "series-title": "Cambridge handbook of artificial intelligence",
+     "article-title": "The ethics of Artificial Intelligence",
+     "author": "Bostrom",
+     "year": "2011"
+    },
+    {
+     "key": "10.1016/j.ijinfomgt.2019.08.002_bib0190",
+     "series-title": "Superintelligence: Paths, dangers, strategies",
+     "author": "Bostrom",
+     "year": "2014"
+    },
+    {
+     "key": "10.1016/j.ijinfomgt.2019.08.002_bib0195",
+     "series-title": "Does your company need an AI council?",
+     "author": "Bradbury",
+     "year": "2018"
+    },
+    {
+     "key": "10.1016/j.ijinfomgt.2019.08.002_bib0200",
+     "series-title": "Great Bubbles: Reactions to the South Sea Bubble the Mississippi Scheme and the Tulip Mania Affair.",
+     "author": "Breuninger",
+     "year": "2001"
+    },
+    {
+     "key": "10.1016/j.ijinfomgt.2019.08.002_bib0205",
+     "series-title": "How artificial intelligence will affect the future of energy and climate",
+     "author": "Brookings Institute",
+     "year": "2019"
+    },
+    {
+     "key": "10.1016/j.ijinfomgt.2019.08.002_bib0210",
+     "series-title": "Robot: The future of flesh and machines",
+     "author": "Brooks",
+     "year": "2002"
+    },
+    {
+     "key": "10.1016/j.ijinfomgt.2019.08.002_bib0215",
+     "series-title": "AGI has been delayed",
+     "author": "Brooks",
+     "year": "2019"
+    },
+    {
+     "issue": "5",
+     "key": "10.1016/j.ijinfomgt.2019.08.002_bib0220",
+     "doi-asserted-by": "crossref",
+     "first-page": "565",
+     "DOI": "10.1177/0275074014523102",
+     "article-title": "Revisiting the IT productivity paradox",
+     "volume": "45",
+     "author": "Brown",
+     "year": "2015",
+     "journal-title": "The American Review of Public Administration"
+    },
+    {
+     "issue": "3",
+     "key": "10.1016/j.ijinfomgt.2019.08.002_bib0225",
+     "doi-asserted-by": "crossref",
+     "first-page": "207",
+     "DOI": "10.1080/1369857042000275632",
+     "article-title": "Risky creatures: Institutional species boundary change in biotechnology regulation",
+     "volume": "6",
+     "author": "Brown",
+     "year": "2004",
+     "journal-title": "Health, Risk & Society"
+    },
+    {
+     "issue": "4",
+     "key": "10.1016/j.ijinfomgt.2019.08.002_bib0230",
+     "doi-asserted-by": "crossref",
+     "first-page": "23",
+     "DOI": "10.1257/jep.14.4.23",
+     "article-title": "Beyond computation: Information technology, organizational transformation and business performance",
+     "volume": "14",
+     "author": "Brynjolfsson",
+     "year": "2000",
+     "journal-title": "The Journal of Economic Perspectives"
+    },
+    {
+     "key": "10.1016/j.ijinfomgt.2019.08.002_bib0235",
+     "series-title": "Notes from the AI frontier: Modeling the global economic impact of AI",
+     "first-page": "1",
+     "author": "Bughin",
+     "year": "2018"
+    },
+    {
+     "key": "10.1016/j.ijinfomgt.2019.08.002_bib0240",
+     "first-page": "77",
+     "article-title": "Gender shades: Intersectional accuracy disparities in commercial gender classification",
+     "author": "Buolamwini",
+     "year": "2018",
+     "journal-title": "Conference on fairness, accountability and transparency"
+    },
+    {
+     "key": "10.1016/j.ijinfomgt.2019.08.002_bib0245",
+     "series-title": "Extreme working hours in western Europe and North America: A new aspect of polarization",
+     "author": "Burger",
+     "year": "2015"
+    },
+    {
+     "issue": "1",
+     "key": "10.1016/j.ijinfomgt.2019.08.002_bib0250",
+     "doi-asserted-by": "crossref",
+     "first-page": "3",
+     "DOI": "10.3233/IP-170050",
+     "article-title": "Digital discretion: A systematic literature review of ICT and street-level discretion",
+     "volume": "23",
+     "author": "Busch",
+     "year": "2018",
+     "journal-title": "Information Polity"
+    },
+    {
+     "key": "10.1016/j.ijinfomgt.2019.08.002_bib0255",
+     "unstructured": "BSI, (2019) SO/IEC JTC 1/SC 42 N 222, ISO/IEC NP 23894 Information Technology -- Artificial Intelligence -- Risk Management https://standardsdevelopment.bsigroup.com/projects/9018-02222 accessed on 02.06.2019."
+    },
+    {
+     "key": "10.1016/j.ijinfomgt.2019.08.002_bib0260",
+     "first-page": "1",
+     "article-title": "Artificial Intelligence policy: A roadmap",
+     "author": "Calo",
+     "year": "2017",
+     "journal-title": "SSRN Electronic Journal"
+    },
+    {
+     "key": "10.1016/j.ijinfomgt.2019.08.002_bib0265",
+     "series-title": "Understanding digital mastery today",
+     "author": "Capgemini Report",
+     "year": "2018"
+    },
+    {
+     "key": "10.1016/j.ijinfomgt.2019.08.002_bib0270",
+     "series-title": "TechnoVision 2018: The impact of AI",
+     "author": "Capgemini Report",
+     "year": "2018"
+    },
+    {
+     "key": "10.1016/j.ijinfomgt.2019.08.002_bib0275",
+     "series-title": "Machine learning and the physical sciences",
+     "author": "Carleo",
+     "year": "2019"
+    },
+    {
+     "key": "10.1016/j.ijinfomgt.2019.08.002_bib0280",
+     "doi-asserted-by": "crossref",
+     "first-page": "431",
+     "DOI": "10.1038/nphys4035",
+     "article-title": "Machine learning phases of matter",
+     "volume": "13",
+     "author": "Carrasquilla",
+     "year": "2017",
+     "journal-title": "Nature Physics"
+    },
+    {
+     "key": "10.1016/j.ijinfomgt.2019.08.002_bib0285",
+     "series-title": "Exploring neural networks with activation atlases",
+     "author": "Carter",
+     "year": "2019"
+    },
+    {
+     "key": "10.1016/j.ijinfomgt.2019.08.002_bib0290",
+     "series-title": "Proceedings of the international conference on signal, networks, computing, and systems",
+     "first-page": "155",
+     "article-title": "A review of bio-inspired computing methods and potential applications",
+     "author": "Chakraborty",
+     "year": "2016"
+    },
+    {
+     "key": "10.1016/j.ijinfomgt.2019.08.002_bib0295",
+     "series-title": "Nature-inspired computing and optimization",
+     "first-page": "475",
+     "article-title": "Swarm intelligence: A review of algorithms",
+     "author": "Chakraborty",
+     "year": "2017"
+    },
+    {
+     "issue": "3",
+     "key": "10.1016/j.ijinfomgt.2019.08.002_bib0300",
+     "doi-asserted-by": "crossref",
+     "first-page": "288",
+     "DOI": "10.1257/aer.101.3.288",
+     "article-title": "Predicting and preventing shootings among at-risk youth",
+     "volume": "101",
+     "author": "Chandler",
+     "year": "2011",
+     "journal-title": "The American Economic Review"
+    },
+    {
+     "issue": "34",
+     "key": "10.1016/j.ijinfomgt.2019.08.002_bib0305",
+     "first-page": "4",
+     "article-title": "Applications of artificial intelligence to contemporary and emerging educational challenges",
+     "volume": "2",
+     "author": "Chaudhri",
+     "year": "2013",
+     "journal-title": "Artificial Intelligence Magazine, Intelligent Learning Technologies: Part"
+    },
+    {
+     "issue": "2",
+     "key": "10.1016/j.ijinfomgt.2019.08.002_bib0310",
+     "doi-asserted-by": "crossref",
+     "first-page": "2472",
+     "DOI": "10.1016/j.asoc.2010.10.003",
+     "article-title": "Fuzzy support vector machine for bankruptcy prediction",
+     "volume": "11",
+     "author": "Chaudhuri",
+     "year": "2011",
+     "journal-title": "Applied Soft Computing Journal"
+    },
+    {
+     "issue": "2",
+     "key": "10.1016/j.ijinfomgt.2019.08.002_bib0315",
+     "doi-asserted-by": "crossref",
+     "first-page": "429",
+     "DOI": "10.25300/MISQ/2014/38.2.05",
+     "article-title": "An economic analysis of online advertising using behavioral targeting",
+     "volume": "38",
+     "author": "Chen",
+     "year": "2014",
+     "journal-title": "MIS Quarterly"
+    },
+    {
+     "issue": "1",
+     "key": "10.1016/j.ijinfomgt.2019.08.002_bib0320",
+     "first-page": "7",
+     "article-title": "Loopthink: A limitation of medical artificial intelligence",
+     "volume": "33",
+     "author": "Cheshire",
+     "year": "2017",
+     "journal-title": "Ethics and Medicine"
+    },
+    {
+     "key": "10.1016/j.ijinfomgt.2019.08.002_bib0325",
+     "series-title": "Inclusive design – Design for the whole population",
+     "year": "2003"
+    },
+    {
+     "issue": "2",
+     "key": "10.1016/j.ijinfomgt.2019.08.002_bib0330",
+     "doi-asserted-by": "crossref",
+     "first-page": "159",
+     "DOI": "10.1515/CCLM.2010.045",
+     "article-title": "Artificial intelligence for diagnostic purposes: Principles, procedures and limitations",
+     "volume": "48",
+     "author": "Cleophas",
+     "year": "2010",
+     "journal-title": "Clinical Chemistry and Laboratory Medicine"
+    },
+    {
+     "key": "10.1016/j.ijinfomgt.2019.08.002_bib0335",
+     "series-title": "Using big data and artificial intelligence to accelerate global development",
+     "author": "Cohen",
+     "year": "2018"
+    },
+    {
+     "key": "10.1016/j.ijinfomgt.2019.08.002_bib0340",
+     "series-title": "The social control of technology",
+     "author": "Collingridge",
+     "year": "1980"
+    },
+    {
+     "key": "10.1016/j.ijinfomgt.2019.08.002_bib0345",
+     "series-title": "Artificial intelligence: Against humanity's surrender to computers",
+     "author": "Collins",
+     "year": "2018"
+    },
+    {
+     "key": "10.1016/j.ijinfomgt.2019.08.002_bib0350",
+     "series-title": "Ten ways big data is revolutionizing marketing and sales",
+     "author": "Columbus",
+     "year": "2016"
+    },
+    {
+     "key": "10.1016/j.ijinfomgt.2019.08.002_bib0355",
+     "doi-asserted-by": "crossref",
+     "first-page": "37",
+     "DOI": "10.1016/j.artmed.2017.01.003",
+     "article-title": "Editorial from the new editor-in-chief: Artificial intelligence in medicine and the forthcoming challenges",
+     "volume": "76",
+     "author": "Combi",
+     "year": "2017",
+     "journal-title": "Artificial Intelligence in Medicine"
+    },
+    {
+     "key": "10.1016/j.ijinfomgt.2019.08.002_bib0360",
+     "series-title": "AI: The tumultuous history of the search for artificial intelligence",
+     "author": "Crevier",
+     "year": "1993"
+    },
+    {
+     "key": "10.1016/j.ijinfomgt.2019.08.002_bib0365",
+     "series-title": "Estimated number of enterprises in different states/UTs",
+     "author": "Data Gov",
+     "year": "2018"
+    },
+    {
+     "key": "10.1016/j.ijinfomgt.2019.08.002_bib0370",
+     "series-title": "Human+Machine: Reimagining work in the age of AI",
+     "author": "Daugherty",
+     "year": "2018"
+    },
+    {
+     "key": "10.1016/j.ijinfomgt.2019.08.002_bib0375",
+     "series-title": "Only humans need apply: Winners and losers in the age of smart machines",
+     "author": "Davenport",
+     "year": "2016"
+    },
+    {
+     "issue": "5",
+     "key": "10.1016/j.ijinfomgt.2019.08.002_bib0380",
+     "first-page": "70",
+     "article-title": "Data scientist",
+     "volume": "90",
+     "author": "Davenport",
+     "year": "2012",
+     "journal-title": "Harvard Business Review"
+    },
+    {
+     "issue": "1",
+     "key": "10.1016/j.ijinfomgt.2019.08.002_bib0385",
+     "first-page": "108",
+     "article-title": "Artificial intelligence for the real world",
+     "volume": "96",
+     "author": "Davenport",
+     "year": "2018",
+     "journal-title": "Harvard business review"
+    },
+    {
+     "issue": "3",
+     "key": "10.1016/j.ijinfomgt.2019.08.002_bib0390",
+     "doi-asserted-by": "crossref",
+     "first-page": "3",
+     "DOI": "10.1257/jep.29.3.3",
+     "article-title": "Why are there still so many jobs? The history and future of workplace automation",
+     "volume": "29",
+     "author": "Autor",
+     "year": "2015",
+     "journal-title": "Journal of Economic Perspectives"
+    },
+    {
+     "key": "10.1016/j.ijinfomgt.2019.08.002_bib0395",
+     "series-title": "‘Negotiating the Algorithm’: Automation, artificial intelligence and labour protection",
+     "author": "De Stefano",
+     "year": "2018"
+    },
+    {
+     "key": "10.1016/j.ijinfomgt.2019.08.002_bib0400",
+     "series-title": "The risk of machine-learning bias (and how to prevent it)",
+     "author": "DeBrusk",
+     "year": "2018"
+    },
+    {
+     "key": "10.1016/j.ijinfomgt.2019.08.002_bib0405",
+     "series-title": "Delivering artificial intelligence in government: Challenges and opportunities",
+     "author": "Desouza",
+     "year": "2018"
+    },
+    {
+     "issue": "12",
+     "key": "10.1016/j.ijinfomgt.2019.08.002_bib0410",
+     "doi-asserted-by": "crossref",
+     "first-page": "2316",
+     "DOI": "10.1287/mnsc.1100.1261",
+     "article-title": "Reassessing data quality for information products",
+     "volume": "56",
+     "author": "Dey",
+     "year": "2010",
+     "journal-title": "Management Science"
+    },
+    {
+     "key": "10.1016/j.ijinfomgt.2019.08.002_bib0415",
+     "series-title": "Explainable AI: Viewing the world through the eyes of neural networks",
+     "author": "Dickson",
+     "year": "2019"
+    },
+    {
+     "key": "10.1016/j.ijinfomgt.2019.08.002_bib0420",
+     "series-title": "German standardization roadmap industrie 4.0. V3",
+     "author": "DIN & DKE",
+     "year": "2018"
+    },
+    {
+     "issue": "4",
+     "key": "10.1016/j.ijinfomgt.2019.08.002_bib0425",
+     "doi-asserted-by": "crossref",
+     "first-page": "655",
+     "DOI": "10.1016/j.jacr.2018.01.010",
+     "article-title": "Artificial intelligence in health care: Brave new world or golden opportunity?",
+     "volume": "15",
+     "author": "Dreyer",
+     "year": "2018",
+     "journal-title": "Journal of the American College of Radiology"
+    },
+    {
+     "key": "10.1016/j.ijinfomgt.2019.08.002_bib0430",
+     "doi-asserted-by": "crossref",
+     "first-page": "63",
+     "DOI": "10.1016/j.ijinfomgt.2019.01.021",
+     "article-title": "Artificial intelligence for decision making in the era of big data – Evolution, challenges and research agenda",
+     "volume": "48",
+     "author": "Duan",
+     "year": "2019",
+     "journal-title": "International Journal of Information Management"
+    },
+    {
+     "key": "10.1016/j.ijinfomgt.2019.08.002_bib0435",
+     "series-title": "An overview of national AI strategies",
+     "author": "Dutton",
+     "year": "2018"
+    },
+    {
+     "issue": "3",
+     "key": "10.1016/j.ijinfomgt.2019.08.002_bib0440",
+     "doi-asserted-by": "crossref",
+     "first-page": "719",
+     "DOI": "10.1007/s10796-017-9774-y",
+     "article-title": "Re-examining the unified theory of acceptance and use of technology (UTAUT): Towards a revised theoretical model",
+     "volume": "21",
+     "author": "Dwivedi",
+     "year": "2019",
+     "journal-title": "Information Systems Frontiers"
+    },
+    {
+     "issue": "2",
+     "key": "10.1016/j.ijinfomgt.2019.08.002_bib0445",
+     "doi-asserted-by": "crossref",
+     "first-page": "211",
+     "DOI": "10.1016/j.giq.2017.03.001",
+     "article-title": "An empirical validation of a unified model of electronic government adoption (UMEGA)",
+     "volume": "34",
+     "author": "Dwivedi",
+     "year": "2017",
+     "journal-title": "Government Information Quarterly"
+    },
+    {
+     "issue": "3",
+     "key": "10.1016/j.ijinfomgt.2019.08.002_bib0450",
+     "doi-asserted-by": "crossref",
+     "first-page": "289",
+     "DOI": "10.1362/146934715X14441363377999",
+     "article-title": "Social media marketing and advertising",
+     "volume": "15",
+     "author": "Dwivedi",
+     "year": "2015",
+     "journal-title": "The Marketing Review"
+    },
+    {
+     "issue": "1",
+     "key": "10.1016/j.ijinfomgt.2019.08.002_bib0455",
+     "doi-asserted-by": "crossref",
+     "first-page": "143",
+     "DOI": "10.1007/s10796-014-9500-y",
+     "article-title": "Research on information systems failures and successes: Status update and future directions",
+     "volume": "17",
+     "author": "Dwivedi",
+     "year": "2015",
+     "journal-title": "Information Systems Frontiers"
+    },
+    {
+     "issue": "6",
+     "key": "10.1016/j.ijinfomgt.2019.08.002_bib0460",
+     "doi-asserted-by": "crossref",
+     "first-page": "678",
+     "DOI": "10.1057/ejis.2008.57",
+     "article-title": "Profile of IS research published in the European Journal of Information Systems",
+     "volume": "17",
+     "author": "Dwivedi",
+     "year": "2008",
+     "journal-title": "European Journal of Information Systems"
+    },
+    {
+     "key": "10.1016/j.ijinfomgt.2019.08.002_bib0465",
+     "series-title": "Singularity hypotheses",
+     "first-page": "1",
+     "article-title": "Singularity hypotheses: An overview",
+     "author": "Eden",
+     "year": "2012"
+    },
+    {
+     "issue": "1",
+     "key": "10.1016/j.ijinfomgt.2019.08.002_bib0470",
+     "doi-asserted-by": "crossref",
+     "first-page": "36",
+     "DOI": "10.1057/palgrave.ejis.3000344",
+     "article-title": "An analysis of expert systems for business decision making at different levels and in different roles",
+     "volume": "9",
+     "author": "Edwards",
+     "year": "2000",
+     "journal-title": "European Journal of Information Systems"
+    },
+    {
+     "key": "10.1016/j.ijinfomgt.2019.08.002_bib0475",
+     "first-page": "1",
+     "article-title": "The HeartMath coherence model: Implications and challenges for artificial intelligence and robotics",
+     "author": "Edwards",
+     "year": "2018",
+     "journal-title": "AI and Society"
+    },
+    {
+     "key": "10.1016/j.ijinfomgt.2019.08.002_bib0480",
+     "article-title": "AI augmented government: using cognitive technologies to redesign public sector work",
+     "author": "Eggers",
+     "year": "2017",
+     "journal-title": "Deloitte Center for Government Insights"
+    },
+    {
+     "key": "10.1016/j.ijinfomgt.2019.08.002_bib0485",
+     "series-title": "Great bubbles: Reactions to the South Sea Bubble, the Mississippi scheme and the tulip mania affair",
+     "author": "Emmett",
+     "year": "2000"
+    },
+    {
+     "issue": "3",
+     "key": "10.1016/j.ijinfomgt.2019.08.002_bib0490",
+     "doi-asserted-by": "crossref",
+     "DOI": "10.7812/TPP/15-243",
+     "article-title": "Future challenges of robotics and artificial intelligence in nursing: What can we learn from monsters in popular culture?",
+     "volume": "20",
+     "author": "Erikson",
+     "year": "2016",
+     "journal-title": "The Permanente Journal"
+    },
+    {
+     "key": "10.1016/j.ijinfomgt.2019.08.002_bib0495",
+     "series-title": "Automating inequality",
+     "author": "Eubanks",
+     "year": "2018"
+    },
+    {
+     "key": "10.1016/j.ijinfomgt.2019.08.002_bib0500",
+     "series-title": "Robots and artificial intelligence: MEPs call for EU-wide liability rules [Plenary session. Press release]",
+     "author": "European Parliament",
+     "year": "2017"
+    },
+    {
+     "key": "10.1016/j.ijinfomgt.2019.08.002_bib0505",
+     "series-title": "We tested bots like Siri and Alexa to see who would stand up to sexual harassment",
+     "author": "Fessler",
+     "year": "2017"
+    },
+    {
+     "key": "10.1016/j.ijinfomgt.2019.08.002_bib0510",
+     "series-title": "Scientific establishments and hierarchies",
+     "first-page": "169",
+     "article-title": "Development and establishment in artificial intelligence",
+     "author": "Fleck",
+     "year": "1982"
+    },
+    {
+     "key": "10.1016/j.ijinfomgt.2019.08.002_bib0515",
+     "series-title": "Walmart unveils a new lab store that uses AI",
+     "author": "Forbes",
+     "year": "2019"
+    },
+    {
+     "key": "10.1016/j.ijinfomgt.2019.08.002_bib0520",
+     "series-title": "Artificial intelligence, China and the U.S. – How the U.S. is losing the technology war",
+     "author": "Forbes",
+     "year": "2019"
+    },
+    {
+     "key": "10.1016/j.ijinfomgt.2019.08.002_bib0525",
+     "series-title": "Artificial intelligence system uses transparent, human-like reasoning to solve problems",
+     "author": "Foy",
+     "year": "2018"
+    },
+    {
+     "key": "10.1016/j.ijinfomgt.2019.08.002_bib0530",
+     "series-title": "Four futures: Life after capitalism. Verso books",
+     "author": "Frase",
+     "year": "2016"
+    },
+    {
+     "key": "10.1016/j.ijinfomgt.2019.08.002_bib0535",
+     "doi-asserted-by": "crossref",
+     "first-page": "254",
+     "DOI": "10.1016/j.techfore.2016.08.019",
+     "article-title": "The future of employment: How susceptible are jobs to computerisation?",
+     "volume": "114",
+     "author": "Frey",
+     "year": "2017",
+     "journal-title": "Technological Forecasting and Social Change"
+    },
+    {
+     "key": "10.1016/j.ijinfomgt.2019.08.002_bib0540",
+     "series-title": "Hello world: How to be human in the age of the machine",
+     "author": "Fry",
+     "year": "2018"
+    },
+    {
+     "key": "10.1016/j.ijinfomgt.2019.08.002_bib0545",
+     "unstructured": "Special Report - AI & Robotics Accessed, 20th June 2019. https://www.ft.com/reports/ai-robotics."
+    },
+    {
+     "key": "10.1016/j.ijinfomgt.2019.08.002_bib0550",
+     "series-title": "Asilomar AI principles",
+     "author": "Future of Life Institute",
+     "year": "2017"
+    },
+    {
+     "key": "10.1016/j.ijinfomgt.2019.08.002_bib0555",
+     "series-title": "13th IFIP TC 9 International Conference on Human Choice and Computers, HCC13 2018",
+     "article-title": "Artificial intelligence does not exist: Lessons from shared cognition and the opposition to the nature/nurture divide",
+     "author": "Galanos",
+     "year": "2018"
+    },
+    {
+     "issue": "4",
+     "key": "10.1016/j.ijinfomgt.2019.08.002_bib0560",
+     "doi-asserted-by": "crossref",
+     "first-page": "421",
+     "DOI": "10.1080/09537325.2018.1518521",
+     "article-title": "Exploring expanding expertise: Artificial intelligence as an existential threat and the role of prestigious commentators, 2014–2018",
+     "volume": "31",
+     "author": "Galanos",
+     "year": "2019",
+     "journal-title": "Technology Analysis & Strategic Management"
+    },
+    {
+     "issue": "4",
+     "key": "10.1016/j.ijinfomgt.2019.08.002_bib0565",
+     "article-title": "A call to action: Moving forward with the governance of artificial intelligence in Canada",
+     "volume": "56",
+     "author": "Gaon",
+     "year": "2019",
+     "journal-title": "Alberta Law Review"
+    },
+    {
+     "key": "10.1016/j.ijinfomgt.2019.08.002_bib0570",
+     "series-title": "Famous first bubbles: The fundamentals of early manias",
+     "author": "Garber",
+     "year": "2000"
+    },
+    {
+     "key": "10.1016/j.ijinfomgt.2019.08.002_bib0575",
+     "article-title": "The impact of investments in new digital technologies on wages – Worker-level evidence from Germany?",
+     "author": "Genz",
+     "year": "2018",
+     "journal-title": "Manuscript presented at SES"
+    },
+    {
+     "key": "10.1016/j.ijinfomgt.2019.08.002_bib0580",
+     "article-title": "Global competition with AI in business: How China differs",
+     "author": "Gerbert",
+     "year": "2018",
+     "journal-title": "MIT Sloan Management Review"
+    },
+    {
+     "key": "10.1016/j.ijinfomgt.2019.08.002_bib0585",
+     "series-title": "Machine learning as a universal tool for quantitative investigations of phase transitions",
+     "author": "Giannetti",
+     "year": "2018"
+    },
+    {
+     "issue": "1",
+     "key": "10.1016/j.ijinfomgt.2019.08.002_bib0590",
+     "doi-asserted-by": "crossref",
+     "first-page": "760",
+     "DOI": "10.2991/ijcis.2017.10.1.51",
+     "article-title": "The challenge of non-technical loss detection using artificial intelligence: A survey",
+     "volume": "10",
+     "author": "Glauner",
+     "year": "2017",
+     "journal-title": "International Journal of Computational Intelligence Systems"
+    },
+    {
+     "key": "10.1016/j.ijinfomgt.2019.08.002_bib0595",
+     "series-title": "The responsive city: Engaging communities through data-smart governance",
+     "author": "Goldsmith",
+     "year": "2014"
+    },
+    {
+     "key": "10.1016/j.ijinfomgt.2019.08.002_bib0600",
+     "series-title": "Facebook's artificial intelligence robots shut down after they start talking to each other in their own language. The independent",
+     "author": "Griffin",
+     "year": "2017"
+    },
+    {
+     "issue": "3",
+     "key": "10.1016/j.ijinfomgt.2019.08.002_bib0605",
+     "doi-asserted-by": "crossref",
+     "first-page": "203",
+     "DOI": "10.1007/s40171-017-0159-3",
+     "article-title": "Big data analytics: A review on theoretical contributions and tools used in literature",
+     "volume": "18",
+     "author": "Grover",
+     "year": "2017",
+     "journal-title": "Global Journal of Flexible Systems Management"
+    },
+    {
+     "key": "10.1016/j.ijinfomgt.2019.08.002_bib0610",
+     "doi-asserted-by": "crossref",
+     "first-page": "161",
+     "DOI": "10.1146/annurev-nucl-101917-021019",
+     "article-title": "Deep learning and its application to LHC physics",
+     "volume": "68",
+     "author": "Guest",
+     "year": "2018",
+     "journal-title": "Annual Review of Nuclear and Particle Science"
+    },
+    {
+     "issue": "4",
+     "key": "10.1016/j.ijinfomgt.2019.08.002_bib0615",
+     "first-page": "191",
+     "article-title": "Artificial intelligence in public health: Opportunities and challenges",
+     "volume": "19",
+     "author": "Gupta",
+     "year": "2017",
+     "journal-title": "JK Science"
+    },
+    {
+     "key": "10.1016/j.ijinfomgt.2019.08.002_bib0620",
+     "doi-asserted-by": "crossref",
+     "first-page": "295",
+     "DOI": "10.1016/j.chb.2018.09.015",
+     "article-title": "Using privacy calculus theory to explore entrepreneurial directions in mobile location-based advertising: Identifying intrusiveness as the critical risk factor",
+     "volume": "95",
+     "author": "Gutierrez",
+     "year": "2019",
+     "journal-title": "Computers in Human Behavior"
+    },
+    {
+     "issue": "1",
+     "key": "10.1016/j.ijinfomgt.2019.08.002_bib0625",
+     "doi-asserted-by": "crossref",
+     "first-page": "3",
+     "DOI": "10.1080/14636770903561182",
+     "article-title": "Not “human” enough to be human but not “animal” enough to be animal – The case of the HFEA, cybrids and xenotransplantation in the UK",
+     "volume": "29",
+     "author": "Haddow",
+     "year": "2010",
+     "journal-title": "New Genetics Society"
+    },
+    {
+     "key": "10.1016/j.ijinfomgt.2019.08.002_bib0630",
+     "series-title": "International conference on engineering, project, and product management",
+     "first-page": "199",
+     "article-title": "Perceived Impacts of Industry 4.0 on Manufacturing Industry and Its Workforce: Case of Germany",
+     "author": "Haeffner",
+     "year": "2017"
+    },
+    {
+     "key": "10.1016/j.ijinfomgt.2019.08.002_bib0635",
+     "series-title": "Regional employment and artificial intelligence in Japan",
+     "author": "Hamaguchi",
+     "year": "2018"
+    },
+    {
+     "issue": "2",
+     "key": "10.1016/j.ijinfomgt.2019.08.002_bib0640",
+     "doi-asserted-by": "crossref",
+     "first-page": "9",
+     "DOI": "10.1177/1064804613477099",
+     "article-title": "Human-automation interaction research: Past, present, and future",
+     "volume": "21",
+     "author": "Hancock",
+     "year": "2013",
+     "journal-title": "Ergonomics in Design"
+    },
+    {
+     "key": "10.1016/j.ijinfomgt.2019.08.002_bib0645",
+     "doi-asserted-by": "crossref",
+     "unstructured": "Harhoff, Dietmar, Heumann, Stefan, Jentzsch, Nicola, Lorenz, Philippe Outline for a German Strategy for Artificial Intelligence (July 25, 2018). Available at SSRN: https://ssrn.com.",
+     "DOI": "10.2139/ssrn.3222566"
+    },
+    {
+     "issue": "3",
+     "key": "10.1016/j.ijinfomgt.2019.08.002_bib0650",
+     "doi-asserted-by": "crossref",
+     "first-page": "4",
+     "DOI": "10.1145/1276377.1276382",
+     "article-title": "Scene completion using millions of photographs",
+     "volume": "26",
+     "author": "Hays",
+     "year": "2007",
+     "journal-title": "ACM Transactions on Graphics (TOG)"
+    },
+    {
+     "key": "10.1016/j.ijinfomgt.2019.08.002_bib0655",
+     "doi-asserted-by": "crossref",
+     "first-page": "72",
+     "DOI": "10.1016/j.ijpe.2014.04.018",
+     "article-title": "Data quality for data science, predictive analytics, and big data in supply chain management: An introduction to the problem and suggestions for research and applications",
+     "volume": "154",
+     "author": "Hazen",
+     "year": "2014",
+     "journal-title": "International Journal of Production Economics"
+    },
+    {
+     "key": "10.1016/j.ijinfomgt.2019.08.002_bib0660",
+     "first-page": "62",
+     "article-title": "Application of artificial intelligence and data mining techniques to financial markets",
+     "volume": "6",
+     "author": "Hilovská",
+     "year": "2012",
+     "journal-title": "ACTA VSFS"
+    },
+    {
+     "key": "10.1016/j.ijinfomgt.2019.08.002_bib0665",
+     "unstructured": "HLSCAI (House of Lords. Select Committee on Artificial Intelligence). (2018). AI in the UK: Ready, willing, and able? Report of session 2017–19. April 16. The Authority of the House of Lords. Accessed 16.04.18. https://publications.parliament.uk/pa/ld201719/ldselect/ldai/100/100.pdf."
+    },
+    {
+     "key": "10.1016/j.ijinfomgt.2019.08.002_bib0670",
+     "series-title": "Forrester 5 AI predictions for 2019: Pragmatic AI takes hold",
+     "author": "Holak",
+     "year": "2018"
+    },
+    {
+     "key": "10.1016/j.ijinfomgt.2019.08.002_bib0675",
+     "doi-asserted-by": "crossref",
+     "first-page": "31",
+     "DOI": "10.1016/j.breast.2017.09.003",
+     "article-title": "Artificial intelligence for breast cancer screening: Opportunity or hype?",
+     "volume": "36",
+     "author": "Houssami",
+     "year": "2017",
+     "journal-title": "Breast"
+    },
+    {
+     "issue": "2",
+     "key": "10.1016/j.ijinfomgt.2019.08.002_bib0680",
+     "doi-asserted-by": "crossref",
+     "first-page": "155",
+     "DOI": "10.1177/1094670517752459",
+     "article-title": "Artificial intelligence in service",
+     "volume": "21",
+     "author": "Huang",
+     "year": "2018",
+     "journal-title": "Journal of Service Research"
+    },
+    {
+     "issue": "4",
+     "key": "10.1016/j.ijinfomgt.2019.08.002_bib0685",
+     "first-page": "50",
+     "article-title": "The Transforming power of complementary assets",
+     "volume": "47",
+     "author": "Hughes",
+     "year": "2006",
+     "journal-title": "MIT Sloan Management Review"
+    },
+    {
+     "key": "10.1016/j.ijinfomgt.2019.08.002_bib0690",
+     "doi-asserted-by": "crossref",
+     "first-page": "114",
+     "DOI": "10.1016/j.ijinfomgt.2019.02.005",
+     "article-title": "Blockchain research, practice and policy: Applications, benefits, limitations, emerging research themes and research agenda",
+     "volume": "49",
+     "author": "Hughes",
+     "year": "2019",
+     "journal-title": "International Journal of Information Management"
+    },
+    {
+     "issue": "9",
+     "key": "10.1016/j.ijinfomgt.2019.08.002_bib0695",
+     "doi-asserted-by": "crossref",
+     "first-page": "776",
+     "DOI": "10.1080/09537287.2017.1311431",
+     "article-title": "Mapping IS failure factors on PRINCE2® stages: An application of interpretive ranking process (IRP)",
+     "volume": "28",
+     "author": "Hughes",
+     "year": "2017",
+     "journal-title": "Production Planning & Control"
+    },
+    {
+     "issue": "16",
+     "key": "10.1016/j.ijinfomgt.2019.08.002_bib0700",
+     "doi-asserted-by": "crossref",
+     "first-page": "1313",
+     "DOI": "10.1080/09537287.2016.1217571",
+     "article-title": "Information systems project failure – Analysis of causal links using interpretive structural modelling",
+     "volume": "27",
+     "author": "Hughes",
+     "year": "2016",
+     "journal-title": "Production Planning & Control"
+    },
+    {
+     "issue": "11",
+     "key": "10.1016/j.ijinfomgt.2019.08.002_bib0705",
+     "doi-asserted-by": "crossref",
+     "first-page": "14730",
+     "DOI": "10.3390/s121114730",
+     "article-title": "A review of protocol implementations and energy efficient cross-layer design for wireless body area networks",
+     "volume": "12",
+     "author": "Hughes",
+     "year": "2012",
+     "journal-title": "Sensors"
+    },
+    {
+     "key": "10.1016/j.ijinfomgt.2019.08.002_bib0710",
+     "series-title": "11 artificial intelligence tools, transforming the B2B sales world",
+     "author": "Hurley",
+     "year": "2017"
+    },
+    {
+     "key": "10.1016/j.ijinfomgt.2019.08.002_bib0715",
+     "series-title": "Automation and Customer Experience Needs Will Drive AI Investment to $5 Billion by 2019 Across European Industries",
+     "author": "IDC",
+     "year": "2019"
+    },
+    {
+     "key": "10.1016/j.ijinfomgt.2019.08.002_bib0720",
+     "series-title": "The future of work in the global south",
+     "first-page": "16",
+     "article-title": "Automation and workforce in India: Terrible consequences or impossible?",
+     "author": "Ilavarasan",
+     "year": "2018"
+    },
+    {
+     "key": "10.1016/j.ijinfomgt.2019.08.002_bib0725",
+     "unstructured": "Artificial Intelligence: The Public Policy Opportunity. Accessed on July 25th 2019. https://www.intel.ai/solutions/artificial-intelligence-the-public-policy-opportunity/#gs.wu66jy."
+    },
+    {
+     "key": "10.1016/j.ijinfomgt.2019.08.002_bib0730",
+     "doi-asserted-by": "crossref",
+     "first-page": "88",
+     "DOI": "10.1016/j.ijinfomgt.2019.01.004",
+     "article-title": "Smart cities: Advances in research—An information systems perspective",
+     "volume": "47",
+     "author": "Ismagilova",
+     "year": "2019",
+     "journal-title": "International Journal of Information Management"
+    },
+    {
+     "key": "10.1016/j.ijinfomgt.2019.08.002_bib0735",
+     "series-title": "Measuring the information society report 2017: Volume 1. Geneva",
+     "author": "ITU",
+     "year": "2017"
+    },
+    {
+     "issue": "3",
+     "key": "10.1016/j.ijinfomgt.2019.08.002_bib0740",
+     "doi-asserted-by": "crossref",
+     "first-page": "901",
+     "DOI": "10.1016/j.chb.2012.12.021",
+     "article-title": "The effect of behavioral tracking practices on consumers’ shopping evaluations and repurchase intention toward trusted online retailers",
+     "volume": "29",
+     "author": "Jai",
+     "year": "2013",
+     "journal-title": "Computers in Human Behavior"
+    },
+    {
+     "issue": "6",
+     "key": "10.1016/j.ijinfomgt.2019.08.002_bib0745",
+     "doi-asserted-by": "crossref",
+     "first-page": "378",
+     "DOI": "10.1080/09511929208944545",
+     "article-title": "Artificial intelligence in flexible manufacturing systems",
+     "volume": "5",
+     "author": "Jain",
+     "year": "1992",
+     "journal-title": "International Journal of Computer Integrated Manufacturing"
+    },
+    {
+     "issue": "1–2",
+     "key": "10.1016/j.ijinfomgt.2019.08.002_bib0750",
+     "doi-asserted-by": "crossref",
+     "first-page": "3",
+     "DOI": "10.1080/10919392.2015.1124005",
+     "article-title": "Big and Open Linked Data (BOLD) in research, policy and practice",
+     "volume": "26",
+     "author": "Janssen",
+     "year": "2016",
+     "journal-title": "Journal of Organizational Computing and Electronic Commerce"
+    },
+    {
+     "issue": "3",
+     "key": "10.1016/j.ijinfomgt.2019.08.002_bib0755",
+     "doi-asserted-by": "crossref",
+     "first-page": "371",
+     "DOI": "10.1016/j.giq.2016.08.011",
+     "article-title": "The challenges and limits of big data algorithms in technocratic governance",
+     "volume": "33",
+     "author": "Janssen",
+     "year": "2016",
+     "journal-title": "Government Information Quarterly"
+    },
+    {
+     "key": "10.1016/j.ijinfomgt.2019.08.002_bib0760",
+     "series-title": "Paper presented at the Proceedings of the 14th IFIP Electronic Government (EGOV) conferences",
+     "article-title": "Big and Open Linked Data (BOLD) to create smart cities and citizens: Insights from smart energy and mobility cases",
+     "author": "Janssen",
+     "year": "2015"
+    },
+    {
+     "issue": "1",
+     "key": "10.1016/j.ijinfomgt.2019.08.002_bib0765",
+     "doi-asserted-by": "crossref",
+     "first-page": "338",
+     "DOI": "10.1016/j.jbusres.2016.08.007",
+     "article-title": "Factors influencing big data decision-making quality",
+     "volume": "70",
+     "author": "Janssen",
+     "year": "2017",
+     "journal-title": "Journal of Business Research"
+    },
+    {
+     "issue": "4",
+     "key": "10.1016/j.ijinfomgt.2019.08.002_bib0770",
+     "doi-asserted-by": "crossref",
+     "first-page": "577",
+     "DOI": "10.1016/j.bushor.2018.03.007",
+     "article-title": "Artificial intelligence and the future of work: Human-AI symbiosis in organizational decision making",
+     "volume": "61",
+     "author": "Jarrahi",
+     "year": "2018",
+     "journal-title": "Business Horizons"
+    },
+    {
+     "key": "10.1016/j.ijinfomgt.2019.08.002_bib0775",
+     "series-title": "Systematic lead time analysis",
+     "author": "Jonsson",
+     "year": "2016"
+    },
+    {
+     "issue": "4",
+     "key": "10.1016/j.ijinfomgt.2019.08.002_bib0780",
+     "first-page": "238",
+     "article-title": "Why the future doesn’t need us",
+     "volume": "8",
+     "author": "Joy",
+     "year": "2000",
+     "journal-title": "Wired Magazine"
+    },
+    {
+     "key": "10.1016/j.ijinfomgt.2019.08.002_bib0785",
+     "series-title": "AI in retail. segment analysis, vendor positioning & market forecasts 2019–2023",
+     "author": "Juniper Research",
+     "year": "2018"
+    },
+    {
+     "issue": "3",
+     "key": "10.1016/j.ijinfomgt.2019.08.002_bib0790",
+     "doi-asserted-by": "crossref",
+     "first-page": "719",
+     "DOI": "10.1148/radiol.2017171734",
+     "article-title": "From images to actions: Opportunities for artificial intelligence in radiology",
+     "volume": "285",
+     "author": "Kahn",
+     "year": "2017",
+     "journal-title": "Radiology"
+    },
+    {
+     "key": "10.1016/j.ijinfomgt.2019.08.002_bib0795",
+     "series-title": "Thinking, fast and slow",
+     "author": "Kahneman",
+     "year": "2011"
+    },
+    {
+     "issue": "2",
+     "key": "10.1016/j.ijinfomgt.2019.08.002_bib0800",
+     "doi-asserted-by": "crossref",
+     "first-page": "263",
+     "DOI": "10.2307/1914185",
+     "article-title": "Prospect theory: An analysis of decision under risk",
+     "volume": "47",
+     "author": "Kahneman",
+     "year": "1979",
+     "journal-title": "Econometrica"
+    },
+    {
+     "key": "10.1016/j.ijinfomgt.2019.08.002_bib0805",
+     "doi-asserted-by": "crossref",
+     "first-page": "1443",
+     "DOI": "10.18653/v1/D13-1150",
+     "article-title": "Where not to eat? Improving public policy by predicting hygiene inspections using online reviews",
+     "author": "Kang",
+     "year": "2013",
+     "journal-title": "Proceedings of the 2013 conference on empirical methods in natural language processing"
+    },
+    {
+     "issue": "1",
+     "key": "10.1016/j.ijinfomgt.2019.08.002_bib0810",
+     "doi-asserted-by": "crossref",
+     "first-page": "15",
+     "DOI": "10.1016/j.bushor.2018.08.004",
+     "article-title": "Siri, Siri, in my hand: Who's the fairest in the land? On the interpretations, illustrations, and implications of artificial intelligence",
+     "volume": "62",
+     "author": "Kaplan",
+     "year": "2019",
+     "journal-title": "Business Horizons"
+    },
+    {
+     "issue": "3",
+     "key": "10.1016/j.ijinfomgt.2019.08.002_bib0815",
+     "doi-asserted-by": "crossref",
+     "first-page": "531",
+     "DOI": "10.1007/s10796-017-9810-y",
+     "article-title": "Advances in social media research: Past, present and future",
+     "volume": "20",
+     "author": "Kapoor",
+     "year": "2018",
+     "journal-title": "Information Systems Frontiers"
+    },
+    {
+     "key": "10.1016/j.ijinfomgt.2019.08.002_bib0820",
+     "doi-asserted-by": "crossref",
+     "first-page": "20",
+     "DOI": "10.1016/j.eswa.2016.04.018",
+     "article-title": "Bio inspired computing – A review of algorithms and scope of applications",
+     "volume": "59",
+     "author": "Kar",
+     "year": "2016",
+     "journal-title": "Expert Systems with Applications"
+    },
+    {
+     "key": "10.1016/j.ijinfomgt.2019.08.002_bib0825",
+     "series-title": "Technical change and the relative demand for skilled labor: The United States in historical perspective",
+     "author": "Katz",
+     "year": "2013"
+    },
+    {
+     "key": "10.1016/j.ijinfomgt.2019.08.002_bib0830",
+     "series-title": "Manufacturing an artificial intelligence revolution",
+     "author": "Katz",
+     "year": "2017"
+    },
+    {
+     "key": "10.1016/j.ijinfomgt.2019.08.002_bib0835",
+     "series-title": "Essays in persuasion",
+     "first-page": "321",
+     "article-title": "Economic possibilities for our grandchildren",
+     "author": "Keynes",
+     "year": "2010"
+    },
+    {
+     "issue": "5",
+     "key": "10.1016/j.ijinfomgt.2019.08.002_bib0840",
+     "doi-asserted-by": "crossref",
+     "first-page": "315",
+     "DOI": "10.4066/AMJ.2013.1758",
+     "article-title": "Artificial intelligence in health – The three big challenges",
+     "volume": "6",
+     "author": "Khanna",
+     "year": "2013",
+     "journal-title": "Australasian Medical Journal"
+    },
+    {
+     "key": "10.1016/j.ijinfomgt.2019.08.002_bib0845",
+     "series-title": "The fourth industrial revolution",
+     "author": "Klaus Schwab",
+     "year": "2016"
+    },
+    {
+     "issue": "3",
+     "key": "10.1016/j.ijinfomgt.2019.08.002_bib0850",
+     "doi-asserted-by": "crossref",
+     "first-page": "342",
+     "DOI": "10.1177/016224399101600304",
+     "article-title": "Computerization and social transformations",
+     "volume": "16",
+     "author": "Kling",
+     "year": "1991",
+     "journal-title": "Science, Technology, & Human Values"
+    },
+    {
+     "key": "10.1016/j.ijinfomgt.2019.08.002_bib0855",
+     "series-title": "“The dark secret at the heart of AI.” Intelligent Machines",
+     "author": "Knight",
+     "year": "2017"
+    },
+    {
+     "key": "10.1016/j.ijinfomgt.2019.08.002_bib0860",
+     "doi-asserted-by": "crossref",
+     "first-page": "191",
+     "DOI": "10.1016/j.ijinfomgt.2018.10.013",
+     "article-title": "The rise of motivational information systems: A review of gamification research",
+     "volume": "45",
+     "author": "Koivisto",
+     "year": "2019",
+     "journal-title": "International Journal of Information Management"
+    },
+    {
+     "key": "10.1016/j.ijinfomgt.2019.08.002_bib0865",
+     "doi-asserted-by": "crossref",
+     "first-page": "20",
+     "DOI": "10.1016/j.jbusres.2016.12.002",
+     "article-title": "A power-responsibility equilibrium framework for fairness: Understanding consumers’ implicit privacy concerns for location-based services",
+     "volume": "73",
+     "author": "Krishen",
+     "year": "2017",
+     "journal-title": "Journal of Business Research"
+    },
+    {
+     "key": "10.1016/j.ijinfomgt.2019.08.002_bib0870",
+     "doi-asserted-by": "crossref",
+     "first-page": "294",
+     "DOI": "10.1016/j.engappai.2017.08.005",
+     "article-title": "State of the art-intense review on artificial intelligence systems application in process planning and manufacturing",
+     "volume": "65",
+     "author": "Kumar",
+     "year": "2017",
+     "journal-title": "Engineering Applications of Artificial Intelligence"
+    },
+    {
+     "issue": "3",
+     "key": "10.1016/j.ijinfomgt.2019.08.002_bib0875",
+     "doi-asserted-by": "crossref",
+     "first-page": "302",
+     "DOI": "10.1080/00913367.2016.1199335",
+     "article-title": "Conceptualizing the evolution and future of advertising",
+     "volume": "45",
+     "author": "Kumar",
+     "year": "2016",
+     "journal-title": "Journal of Advertising"
+    },
+    {
+     "issue": "1",
+     "key": "10.1016/j.ijinfomgt.2019.08.002_bib0880",
+     "first-page": "2",
+     "article-title": "Artificial intelligence and operations research in flexible manufacturing systems",
+     "volume": "25",
+     "author": "Kusiak",
+     "year": "1987",
+     "journal-title": "INFOR: Information Systems and Operational Research"
+    },
+    {
+     "key": "10.1016/j.ijinfomgt.2019.08.002_bib0885",
+     "doi-asserted-by": "crossref",
+     "first-page": "49",
+     "DOI": "10.1016/j.engappai.2015.04.001",
+     "article-title": "AI-based methodology of integrating affective design, engineering, and marketing for defining design specifications of new products",
+     "volume": "47",
+     "author": "Kwong",
+     "year": "2016",
+     "journal-title": "Engineering Applications of Artificial Intelligence"
+    },
+    {
+     "issue": "2",
+     "key": "10.1016/j.ijinfomgt.2019.08.002_bib0890",
+     "doi-asserted-by": "crossref",
+     "first-page": "145",
+     "DOI": "10.2307/622166",
+     "article-title": "The industrial revolution and the regional geography of England",
+     "volume": "9",
+     "author": "Langton",
+     "year": "1984",
+     "journal-title": "Transactions of the Institute of British Geographers"
+    },
+    {
+     "issue": "4",
+     "key": "10.1016/j.ijinfomgt.2019.08.002_bib0895",
+     "doi-asserted-by": "crossref",
+     "first-page": "199",
+     "DOI": "10.1016/j.diii.2019.02.001",
+     "article-title": "Five simultaneous artificial intelligence data challenges on ultrasound, CT, and MRI",
+     "volume": "100",
+     "author": "Lassau",
+     "year": "2019",
+     "journal-title": "Diagnostic and Interventional Imaging"
+    },
+    {
+     "key": "10.1016/j.ijinfomgt.2019.08.002_bib0900",
+     "series-title": "Management information systems: Managing the digital firm",
+     "author": "Laudon",
+     "year": "2017"
+    },
+    {
+     "issue": "3",
+     "key": "10.1016/j.ijinfomgt.2019.08.002_bib0905",
+     "doi-asserted-by": "crossref",
+     "first-page": "293",
+     "DOI": "10.1016/j.bushor.2017.01.004",
+     "article-title": "Big data: Dimensions, evolution, impacts, and challenges",
+     "volume": "60",
+     "author": "Lee",
+     "year": "2017",
+     "journal-title": "Business Horizons"
+    },
+    {
+     "issue": "4",
+     "key": "10.1016/j.ijinfomgt.2019.08.002_bib0910",
+     "doi-asserted-by": "crossref",
+     "first-page": "431",
+     "DOI": "10.1016/j.bushor.2015.03.008",
+     "article-title": "The Internet of Things (IoT): Applications, investments, and challenges for enterprises",
+     "volume": "58",
+     "author": "Lee",
+     "year": "2015",
+     "journal-title": "Business Horizons"
+    },
+    {
+     "issue": "2",
+     "key": "10.1016/j.ijinfomgt.2019.08.002_bib0915",
+     "doi-asserted-by": "crossref",
+     "first-page": "117",
+     "DOI": "10.1016/S0957-4174(01)00049-5",
+     "article-title": "Artificial intelligence-based sampling planning system for dynamic manufacturing process",
+     "volume": "22",
+     "author": "Lee",
+     "year": "2002",
+     "journal-title": "Expert Systems with Applications"
+    },
+    {
+     "issue": "1",
+     "key": "10.1016/j.ijinfomgt.2019.08.002_bib0920",
+     "doi-asserted-by": "crossref",
+     "first-page": "86",
+     "DOI": "10.1631/FITEE.1601885",
+     "article-title": "Applications of artificial intelligence in intelligent manufacturing: A review",
+     "volume": "18",
+     "author": "Li",
+     "year": "2017",
+     "journal-title": "Frontiers of Information Technology & Electronic Engineering"
+    },
+    {
+     "key": "10.1016/j.ijinfomgt.2019.08.002_bib0925",
+     "series-title": "Understanding Gartner's hype cycles. Strategic Analysis Report N° R-20-1971",
+     "author": "Linden",
+     "year": "2003"
+    },
+    {
+     "issue": "3",
+     "key": "10.1016/j.ijinfomgt.2019.08.002_bib0930",
+     "doi-asserted-by": "crossref",
+     "first-page": "1452",
+     "DOI": "10.1016/j.dss.2012.12.016",
+     "article-title": "The impact of IT capabilities on firm performance: The mediating roles of absorptive capacity and supply chain agility",
+     "volume": "54",
+     "author": "Liu",
+     "year": "2013",
+     "journal-title": "Decision Support Systems"
+    },
+    {
+     "key": "10.1016/j.ijinfomgt.2019.08.002_bib0935",
+     "doi-asserted-by": "crossref",
+     "DOI": "10.1103/PhysRevB.95.241104",
+     "article-title": "Self-learning Monte Carlo method",
+     "volume": "95",
+     "author": "Liu",
+     "year": "2017",
+     "journal-title": "Physical Review B"
+    },
+    {
+     "key": "10.1016/j.ijinfomgt.2019.08.002_bib0940",
+     "doi-asserted-by": "crossref",
+     "unstructured": "Liu, Y., Chan, C., Zhao, C., & Liu, C. (published online 2018). Unpacking knowledge management practices in China: Do institution, national and organizational culture matter? Journal of Knowledge Management. https://doi.org/10.1108/JKM-07-2017-0260.",
+     "DOI": "10.1108/JKM-07-2017-0260"
+    },
+    {
+     "key": "10.1016/j.ijinfomgt.2019.08.002_bib0945",
+     "series-title": "The Internet of things and the future of manufacturing",
+     "author": "Löffler",
+     "year": "2013"
+    },
+    {
+     "key": "10.1016/j.ijinfomgt.2019.08.002_bib0950",
+     "doi-asserted-by": "crossref",
+     "first-page": "15",
+     "DOI": "10.1002/hast.973",
+     "article-title": "Artificial intelligence and black-box medical decisions: Accuracy versus explainability",
+     "volume": "49",
+     "author": "London",
+     "year": "2019",
+     "journal-title": "Hastings Center Report"
+    },
+    {
+     "key": "10.1016/j.ijinfomgt.2019.08.002_bib0955",
+     "series-title": "How AI will help sales representatives",
+     "author": "Loring",
+     "year": "2018"
+    },
+    {
+     "key": "10.1016/j.ijinfomgt.2019.08.002_bib0960",
+     "series-title": "AI to drive job growth by 2020: Gartner",
+     "author": "Loten",
+     "year": "2017"
+    },
+    {
+     "key": "10.1016/j.ijinfomgt.2019.08.002_bib0965",
+     "article-title": "A psychological ailment called ‘hikikomori’ is imprisoning 500,000 Japanese people in their homes — and it's more of a threat than ever",
+     "author": "Ma",
+     "year": "2018",
+     "journal-title": "Business Insider"
+    },
+    {
+     "key": "10.1016/j.ijinfomgt.2019.08.002_bib0970",
+     "series-title": "Exploring expertise: Issues and perspectives",
+     "article-title": "The certainty trough",
+     "author": "MacKenzie",
+     "year": "1999"
+    },
+    {
+     "key": "10.1016/j.ijinfomgt.2019.08.002_bib0975",
+     "series-title": "Sleights of mind",
+     "author": "Macknik",
+     "year": "2011"
+    },
+    {
+     "key": "10.1016/j.ijinfomgt.2019.08.002_bib0980",
+     "doi-asserted-by": "crossref",
+     "first-page": "176",
+     "DOI": "10.1016/j.ijinfomgt.2018.11.008",
+     "article-title": "A human-centric perspective exploring the readiness towards smart warehousing: The case of a large retail distribution warehouse",
+     "volume": "45",
+     "author": "Mahroof",
+     "year": "2019",
+     "journal-title": "International Journal of Information Management"
+    },
+    {
+     "issue": "49",
+     "key": "10.1016/j.ijinfomgt.2019.08.002_bib0985",
+     "first-page": "18",
+     "article-title": "Forecasting the impact of artificial intelligence, Part 3 of 4: The potential effects of AI on businesses, manufacturing, and commerce",
+     "author": "Makridakis",
+     "year": "2018",
+     "journal-title": "Foresight: The International Journal of Applied Forecasting"
+    },
+    {
+     "key": "10.1016/j.ijinfomgt.2019.08.002_bib0990",
+     "series-title": "Jobs lost, jobs gained: Workforce transitions in a time of automation",
+     "author": "Manyika",
+     "year": "2017"
+    },
+    {
+     "key": "10.1016/j.ijinfomgt.2019.08.002_bib0995",
+     "doi-asserted-by": "crossref",
+     "first-page": "233",
+     "DOI": "10.1016/j.jsis.2017.08.003",
+     "article-title": "Datification, organizational strategy, and IS research: What's the score?",
+     "volume": "26",
+     "author": "Markus",
+     "year": "2017",
+     "journal-title": "Journal of Strategic Information Systems"
+    },
+    {
+     "issue": "6",
+     "key": "10.1016/j.ijinfomgt.2019.08.002_bib1000",
+     "doi-asserted-by": "crossref",
+     "first-page": "545",
+     "DOI": "10.1080/1463922X.2013.817625",
+     "article-title": "Understanding human management of automation errors",
+     "volume": "15",
+     "author": "McBride",
+     "year": "2014",
+     "journal-title": "Theoretical Issues in Ergonomics Science"
+    },
+    {
+     "key": "10.1016/j.ijinfomgt.2019.08.002_bib1005",
+     "series-title": "Future that works: Automation, employment, and productivity",
+     "author": "McKinsey Global Institute",
+     "year": "2017"
+    },
+    {
+     "key": "10.1016/j.ijinfomgt.2019.08.002_bib1010",
+     "doi-asserted-by": "crossref",
+     "first-page": "415",
+     "DOI": "10.1146/annurev.soc.27.1.415",
+     "article-title": "Birds of a feather: Homophily in social networks",
+     "volume": "27",
+     "author": "McPherson",
+     "year": "2001",
+     "journal-title": "Annual Review of Sociology"
+    },
+    {
+     "issue": "3",
+     "key": "10.1016/j.ijinfomgt.2019.08.002_bib1015",
+     "doi-asserted-by": "crossref",
+     "first-page": "533",
+     "DOI": "10.1016/j.giq.2017.05.003",
+     "article-title": "Public deliberation on government-managed social media: A study on Weibo users in China",
+     "volume": "34",
+     "author": "Medaglia",
+     "year": "2017",
+     "journal-title": "Government Information Quarterly"
+    },
+    {
+     "key": "10.1016/j.ijinfomgt.2019.08.002_bib1020",
+     "series-title": "The Enigma of Reason",
+     "author": "Mercier",
+     "year": "2017"
+    },
+    {
+     "key": "10.1016/j.ijinfomgt.2019.08.002_bib1025",
+     "series-title": "Vision of new industrial structure – Japan's strategies for taking the lead in the fourth industrial revolution – Interim Report by New Industrial Structure Committee",
+     "author": "METI – Ministry of Economy, T. and I",
+     "year": "2016"
+    },
+    {
+     "issue": "2128",
+     "key": "10.1016/j.ijinfomgt.2019.08.002_bib1030",
+     "article-title": "Artificial intelligence for the public sector: Opportunities and challenges of cross-sector collaboration",
+     "volume": "376",
+     "author": "Mikhaylov",
+     "year": "2018",
+     "journal-title": "Philosophical Transactions of the Royal Society A: Mathematical, Physical and Engineering Sciences"
+    },
+    {
+     "issue": "3",
+     "key": "10.1016/j.ijinfomgt.2019.08.002_bib1035",
+     "doi-asserted-by": "crossref",
+     "first-page": "22",
+     "DOI": "10.1609/aimag.v35i3.2534",
+     "article-title": "Sustainable policy making: A strategic challenge for artificial intelligence",
+     "volume": "35",
+     "author": "Milano",
+     "year": "2014",
+     "journal-title": "AI Magazine"
+    },
+    {
+     "issue": "1",
+     "key": "10.1016/j.ijinfomgt.2019.08.002_bib1040",
+     "first-page": "1",
+     "article-title": "AI: Augmentation, more so than automation",
+     "volume": "5",
+     "author": "Miller",
+     "year": "2018",
+     "journal-title": "Asian Management Insights"
+    },
+    {
+     "key": "10.1016/j.ijinfomgt.2019.08.002_bib1045",
+     "doi-asserted-by": "crossref",
+     "first-page": "1",
+     "DOI": "10.1016/j.artint.2018.07.007",
+     "article-title": "Explanation in artificial intelligence: Insights from the social sciences",
+     "volume": "267",
+     "author": "Miller",
+     "year": "2019",
+     "journal-title": "Artificial Intelligence"
+    },
+    {
+     "issue": "2",
+     "key": "10.1016/j.ijinfomgt.2019.08.002_bib1050",
+     "article-title": "Artificial intelligence hits the barrier of meaning",
+     "volume": "10",
+     "author": "Mitchell",
+     "year": "2019",
+     "journal-title": "Information (Switzerland)"
+    },
+    {
+     "key": "10.1016/j.ijinfomgt.2019.08.002_bib1055",
+     "series-title": "Using AI to personalise emotionally appealing advertisement. Swansea, Wales",
+     "author": "Mogaji",
+     "year": "2018"
+    },
+    {
+     "issue": "2",
+     "key": "10.1016/j.ijinfomgt.2019.08.002_bib1060",
+     "doi-asserted-by": "crossref",
+     "first-page": "20",
+     "DOI": "10.1145/2408776.2408784",
+     "article-title": "Privacy and security the tangled web we have woven",
+     "volume": "56",
+     "author": "Moglen",
+     "year": "2013",
+     "journal-title": "Communications of the ACM"
+    },
+    {
+     "key": "10.1016/j.ijinfomgt.2019.08.002_bib1065",
+     "series-title": "Robots and humans as co-workers?",
+     "author": "Moniz",
+     "year": "2013"
+    },
+    {
+     "issue": "1",
+     "key": "10.1016/j.ijinfomgt.2019.08.002_bib1070",
+     "doi-asserted-by": "crossref",
+     "first-page": "102",
+     "DOI": "10.1109/MNET.2018.1700175",
+     "article-title": "Consolidate IoT edge computing with lightweight virtualization",
+     "volume": "32",
+     "author": "Morabito",
+     "year": "2018",
+     "journal-title": "IEEE Network"
+    },
+    {
+     "key": "10.1016/j.ijinfomgt.2019.08.002_bib1075",
+     "series-title": "Who are afraid of losing their jobs to artificial intelligence and robots? Evidence from a survey, GLO Discussion Paper, No. 71",
+     "author": "Morikawa",
+     "year": "2017"
+    },
+    {
+     "key": "10.1016/j.ijinfomgt.2019.08.002_bib1080",
+     "series-title": "Automation and human performance: Theory and application",
+     "first-page": "201",
+     "article-title": "Human decision makers and automated decision aids: Made for each other?",
+     "author": "Mosier",
+     "year": "1996"
+    },
+    {
+     "key": "10.1016/j.ijinfomgt.2019.08.002_bib1085",
+     "doi-asserted-by": "crossref",
+     "first-page": "218",
+     "DOI": "10.1016/j.engappai.2018.11.007",
+     "article-title": "Industry 4.0: A bibliometric analysis and detailed overview",
+     "volume": "78",
+     "author": "Muhuri",
+     "year": "2019",
+     "journal-title": "Engineering Applications of Artificial Intelligence"
+    },
+    {
+     "issue": "2",
+     "key": "10.1016/j.ijinfomgt.2019.08.002_bib1090",
+     "doi-asserted-by": "crossref",
+     "first-page": "87",
+     "DOI": "10.1257/jep.31.2.87",
+     "article-title": "Machine learning: An applied econometric approach",
+     "volume": "31",
+     "author": "Mullainathan",
+     "year": "2017",
+     "journal-title": "Journal of Economic Perspectives"
+    },
+    {
+     "key": "10.1016/j.ijinfomgt.2019.08.002_bib1095",
+     "series-title": "Fundamental issues of artificial intelligence",
+     "first-page": "555",
+     "article-title": "Future progress in artificial intelligence: A survey of expert opinion",
+     "author": "Müller",
+     "year": "2016"
+    },
+    {
+     "issue": "4",
+     "key": "10.1016/j.ijinfomgt.2019.08.002_bib1100",
+     "doi-asserted-by": "crossref",
+     "first-page": "483",
+     "DOI": "10.1007/s00146-015-0628-1",
+     "article-title": "Legal regulations and public policies for next-generation robots in Japan",
+     "volume": "31",
+     "author": "Nambu",
+     "year": "2016",
+     "journal-title": "AI and Society"
+    },
+    {
+     "issue": "1",
+     "key": "10.1016/j.ijinfomgt.2019.08.002_bib1105",
+     "doi-asserted-by": "crossref",
+     "first-page": "87",
+     "DOI": "10.1007/s00146-012-0401-7",
+     "article-title": "Society under threat .. but not from AI",
+     "volume": "28",
+     "author": "Narayanan",
+     "year": "2013",
+     "journal-title": "AI and Society"
+    },
+    {
+     "key": "10.1016/j.ijinfomgt.2019.08.002_bib1110",
+     "series-title": "Artificial intelligence – A guide to intelligent systems. Book",
+     "author": "Negnevitsky",
+     "year": "2011"
+    },
+    {
+     "issue": "9",
+     "key": "10.1016/j.ijinfomgt.2019.08.002_bib1115",
+     "doi-asserted-by": "crossref",
+     "first-page": "1320",
+     "DOI": "10.1016/j.jacr.2018.05.024",
+     "article-title": "Artificial intelligence and machine learning: Opportunities for radiologists in training",
+     "volume": "15",
+     "author": "Nguyen",
+     "year": "2018",
+     "journal-title": "Journal of the American College of Radiology"
+    },
+    {
+     "key": "10.1016/j.ijinfomgt.2019.08.002_bib1120",
+     "doi-asserted-by": "crossref",
+     "DOI": "10.2507/28th.daaam.proceedings.112",
+     "article-title": "Predictive manufacturing systems in industry 4.0: Trends, benefits and challenges",
+     "volume": "28",
+     "author": "Nikolic",
+     "year": "2017",
+     "journal-title": "Annals of DAAAM & Proceedings"
+    },
+    {
+     "key": "10.1016/j.ijinfomgt.2019.08.002_bib1125",
+     "series-title": "National strategy for artifical intelligence",
+     "author": "Niti Aayog",
+     "year": "2018"
+    },
+    {
+     "key": "10.1016/j.ijinfomgt.2019.08.002_bib1130",
+     "series-title": "Weapons of math destructions",
+     "author": "O’Neil",
+     "year": "2016"
+    },
+    {
+     "key": "10.1016/j.ijinfomgt.2019.08.002_bib1135",
+     "doi-asserted-by": "crossref",
+     "first-page": "90",
+     "DOI": "10.1016/j.ijinfomgt.2019.05.011",
+     "article-title": "Social media and entrepreneurship research: A literature review",
+     "volume": "50",
+     "author": "Olanrewaju",
+     "year": "2020",
+     "journal-title": "International Journal of Information Management"
+    },
+    {
+     "issue": "1",
+     "key": "10.1016/j.ijinfomgt.2019.08.002_bib1140",
+     "doi-asserted-by": "crossref",
+     "DOI": "10.1186/s40537-015-0031-2",
+     "article-title": "Visualizing big data with augmented and virtual reality: Challenges and research agenda",
+     "volume": "2",
+     "author": "Olshannikova",
+     "year": "2015",
+     "journal-title": "Journal of Big Data"
+    },
+    {
+     "issue": "3",
+     "key": "10.1016/j.ijinfomgt.2019.08.002_bib1145",
+     "doi-asserted-by": "crossref",
+     "first-page": "476",
+     "DOI": "10.1177/0018720813501549",
+     "article-title": "Human performance consequences of stages and levels of automation",
+     "volume": "56",
+     "author": "Onnasch",
+     "year": "2014",
+     "journal-title": "Human Factors"
+    },
+    {
+     "issue": "3",
+     "key": "10.1016/j.ijinfomgt.2019.08.002_bib1150",
+     "doi-asserted-by": "crossref",
+     "first-page": "479",
+     "DOI": "10.1007/s10257-018-0377-z",
+     "article-title": "Big data and business analytics ecosystems: Paving the way towards digital transformation and sustainable societies",
+     "volume": "16",
+     "author": "Pappas",
+     "year": "2018",
+     "journal-title": "Information Systems and e-Business Management"
+    },
+    {
+     "issue": "2",
+     "key": "10.1016/j.ijinfomgt.2019.08.002_bib1155",
+     "doi-asserted-by": "crossref",
+     "first-page": "230",
+     "DOI": "10.1518/001872097778543886",
+     "article-title": "Humans and automation: Use, misuse, disuse, abuse",
+     "volume": "39",
+     "author": "Parasuraman",
+     "year": "1997",
+     "journal-title": "Human Factors"
+    },
+    {
+     "issue": "7",
+     "key": "10.1016/j.ijinfomgt.2019.08.002_bib1160",
+     "doi-asserted-by": "crossref",
+     "first-page": "931",
+     "DOI": "10.1080/001401300409125",
+     "article-title": "Designing automation for human use: Empirical studies and quantitative models",
+     "volume": "43",
+     "author": "Parasuraman",
+     "year": "2000",
+     "journal-title": "Ergonomics"
+    },
+    {
+     "issue": "3",
+     "key": "10.1016/j.ijinfomgt.2019.08.002_bib1165",
+     "doi-asserted-by": "crossref",
+     "first-page": "381",
+     "DOI": "10.1177/0018720810376055",
+     "article-title": "Complacency and bias in human use of automation: An attentional integration",
+     "volume": "52",
+     "author": "Parasuraman",
+     "year": "2010",
+     "journal-title": "Human Factors"
+    },
+    {
+     "issue": "3",
+     "key": "10.1016/j.ijinfomgt.2019.08.002_bib1170",
+     "doi-asserted-by": "crossref",
+     "first-page": "511",
+     "DOI": "10.1518/001872008X312198",
+     "article-title": "Humans: Still vital after all these years of automation",
+     "volume": "50",
+     "author": "Parasuraman",
+     "year": "2008",
+     "journal-title": "Human Factors"
+    },
+    {
+     "issue": "3",
+     "key": "10.1016/j.ijinfomgt.2019.08.002_bib1175",
+     "doi-asserted-by": "crossref",
+     "first-page": "286",
+     "DOI": "10.1109/3468.844354",
+     "article-title": "A model for types and levels of human interaction with automation",
+     "volume": "30",
+     "author": "Parasuraman",
+     "year": "2000",
+     "journal-title": "IEEE Transactions on Systems, Man, and Cybernetics – Part A: Systems and Humans"
+    },
+    {
+     "issue": "13",
+     "key": "10.1016/j.ijinfomgt.2019.08.002_bib1180",
+     "first-page": "957",
+     "article-title": "Artificial intelligence in construction industry: Legal issues and regulatory challenges",
+     "volume": "9",
+     "author": "Parveen",
+     "year": "2018",
+     "journal-title": "International Journal of Civil Engineering and Technology"
+    },
+    {
+     "key": "10.1016/j.ijinfomgt.2019.08.002_bib1185",
+     "series-title": "The Black Box Society: The secret algorithms that control money and information",
+     "author": "Pasquale",
+     "year": "2015"
+    },
+    {
+     "issue": "1",
+     "key": "10.1016/j.ijinfomgt.2019.08.002_bib1190",
+     "doi-asserted-by": "crossref",
+     "first-page": "20",
+     "DOI": "10.1108/02652321211195686",
+     "article-title": "Adopters and non-adopters of Internet banking: A segmentation study",
+     "volume": "30",
+     "author": "Patsiotis",
+     "year": "2012",
+     "journal-title": "International Journal of Bank Marketing"
+    },
+    {
+     "key": "10.1016/j.ijinfomgt.2019.08.002_bib1195",
+     "series-title": "The book of why: The new science of cause and effect",
+     "author": "Pearl",
+     "year": "2018"
+    },
+    {
+     "key": "10.1016/j.ijinfomgt.2019.08.002_bib1200",
+     "first-page": "155",
+     "article-title": "Cybernetics as nomad science. Deleuzian intersections in science",
+     "author": "Pickering",
+     "year": "2009",
+     "journal-title": "Technology and Anthropology"
+    },
+    {
+     "issue": "1",
+     "key": "10.1016/j.ijinfomgt.2019.08.002_bib1205",
+     "doi-asserted-by": "crossref",
+     "DOI": "10.1177/2053951719829773",
+     "article-title": "Logged out: Ownership, exclusion and public value in the digital data and information commons",
+     "volume": "6",
+     "author": "Prainsack",
+     "year": "2019",
+     "journal-title": "Big Data & Society"
+    },
+    {
+     "key": "10.1016/j.ijinfomgt.2019.08.002_bib1210",
+     "series-title": "Financing of smart cities",
+     "author": "Pratap",
+     "year": "2015"
+    },
+    {
+     "key": "10.1016/j.ijinfomgt.2019.08.002_bib1215",
+     "doi-asserted-by": "crossref",
+     "first-page": "63",
+     "DOI": "10.1002/isaf.1422",
+     "article-title": "Asking ‘why’ in AI: Explainability of intelligent systems – Perspectives and challenges",
+     "volume": "25",
+     "author": "Preece",
+     "year": "2018",
+     "journal-title": "Intelligent Systems in Accounting, Finance and Management"
+    },
+    {
+     "issue": "1",
+     "key": "10.1016/j.ijinfomgt.2019.08.002_bib1220",
+     "article-title": "Reshaping business with artificial intelligence: Closing the gap between ambition and action",
+     "volume": "59",
+     "author": "Ransbotham",
+     "year": "2017",
+     "journal-title": "MIT Sloan Management Review"
+    },
+    {
+     "key": "10.1016/j.ijinfomgt.2019.08.002_bib1225",
+     "article-title": "AI, IoT, blockchain enhance efficiency of Akshaya Patra's Mid-Day Meal Program",
+     "author": "Raval",
+     "year": "2018",
+     "journal-title": "Express Computer"
+    },
+    {
+     "issue": "1",
+     "key": "10.1016/j.ijinfomgt.2019.08.002_bib1230",
+     "article-title": "Artificial intelligence and digital pathology: Challenges and opportunities",
+     "volume": "9",
+     "author": "Reza Tizhoosh",
+     "year": "2018",
+     "journal-title": "Journal of Pathology Informatics"
+    },
+    {
+     "issue": "1",
+     "key": "10.1016/j.ijinfomgt.2019.08.002_bib1235",
+     "doi-asserted-by": "crossref",
+     "first-page": "1",
+     "DOI": "10.1353/hrq.2019.0000",
+     "article-title": "Human rights and artificial intelligence: An urgently needed agenda",
+     "volume": "41",
+     "author": "Risse",
+     "year": "2019",
+     "journal-title": "Human Rights Quarterly"
+    },
+    {
+     "issue": "2",
+     "key": "10.1016/j.ijinfomgt.2019.08.002_bib1240",
+     "doi-asserted-by": "crossref",
+     "first-page": "625",
+     "DOI": "10.2307/41703470",
+     "article-title": "Absorptive capacity and information systems research: Review, synthesis, and directions for future research",
+     "volume": "36",
+     "author": "Roberts",
+     "year": "2012",
+     "journal-title": "MIS Quarterly"
+    },
+    {
+     "key": "10.1016/j.ijinfomgt.2019.08.002_bib1245",
+     "series-title": "Welsh police used face scanning software that incorrectly flagged thousands",
+     "author": "Robitzski",
+     "year": "2018"
+    },
+    {
+     "issue": "1",
+     "key": "10.1016/j.ijinfomgt.2019.08.002_bib1250",
+     "first-page": "153",
+     "article-title": "Artificial intelligence and the human biofield: New opportunities and challenges",
+     "volume": "14",
+     "author": "Rubik",
+     "year": "2018",
+     "journal-title": "Cosmos and History"
+    },
+    {
+     "key": "10.1016/j.ijinfomgt.2019.08.002_bib1255",
+     "series-title": "Artificial intelligence: A modern approach",
+     "author": "Russell",
+     "year": "2016"
+    },
+    {
+     "issue": "4",
+     "key": "10.1016/j.ijinfomgt.2019.08.002_bib1260",
+     "doi-asserted-by": "crossref",
+     "first-page": "355",
+     "DOI": "10.1080/08109020802459348",
+     "article-title": "Data wealth, data poverty, science and cyberinfrastructure",
+     "volume": "26",
+     "author": "Sawyer",
+     "year": "2008",
+     "journal-title": "Prometheus"
+    },
+    {
+     "issue": "2",
+     "key": "10.1016/j.ijinfomgt.2019.08.002_bib1265",
+     "first-page": "353",
+     "article-title": "Regulating artificial intelligence systems",
+     "volume": "29",
+     "author": "Scherer",
+     "year": "2016",
+     "journal-title": "Harvard Journal of Law and Technology"
+    },
+    {
+     "issue": "2",
+     "key": "10.1016/j.ijinfomgt.2019.08.002_bib1270",
+     "doi-asserted-by": "crossref",
+     "first-page": "223",
+     "DOI": "10.1016/j.pec.2013.05.002",
+     "article-title": "Patient behavior and the benefits of artificial intelligence: The perils of “dangerous” literacy and illusory patient empowerment",
+     "volume": "92",
+     "author": "Schulz",
+     "year": "2013",
+     "journal-title": "Patient Education and Counseling"
+    },
+    {
+     "key": "10.1016/j.ijinfomgt.2019.08.002_bib1275",
+     "series-title": "The joyless economy: An inquiry into human satisfaction and consumer dissatisfaction Oxford",
+     "author": "Scitovsky",
+     "year": "1976"
+    },
+    {
+     "issue": "3",
+     "key": "10.1016/j.ijinfomgt.2019.08.002_bib1280",
+     "doi-asserted-by": "crossref",
+     "first-page": "417",
+     "DOI": "10.1017/S0140525X00005756",
+     "article-title": "Minds, brains, and programs",
+     "volume": "3",
+     "author": "Searle",
+     "year": "1980",
+     "journal-title": "Behavioral and Brain Sciences"
+    },
+    {
+     "issue": "2",
+     "key": "10.1016/j.ijinfomgt.2019.08.002_bib1285",
+     "doi-asserted-by": "crossref",
+     "first-page": "189",
+     "DOI": "10.1177/0018720816665201",
+     "article-title": "Implementing lumberjacks and black swans into model-based tools to support human – Automation interaction",
+     "volume": "59",
+     "author": "Sebok",
+     "year": "2017",
+     "journal-title": "Human Factors"
+    },
+    {
+     "key": "10.1016/j.ijinfomgt.2019.08.002_bib1290",
+     "doi-asserted-by": "crossref",
+     "first-page": "52",
+     "DOI": "10.1016/j.ijinfomgt.2019.01.002",
+     "article-title": "Digital business ecosystem: Literature review and a framework for future research",
+     "volume": "47",
+     "author": "Senyo",
+     "year": "2019",
+     "journal-title": "International Journal of Information Management"
+    },
+    {
+     "key": "10.1016/j.ijinfomgt.2019.08.002_bib1295",
+     "unstructured": "Shackle, G. (1949 [1952]). Expectation in economics. Cambridge: Cambridge University Press."
+    },
+    {
+     "key": "10.1016/j.ijinfomgt.2019.08.002_bib1300",
+     "doi-asserted-by": "crossref",
+     "DOI": "10.1103/PhysRevD.97.094506",
+     "article-title": "Machine learning action parameters in lattice quantum chromodynamics",
+     "volume": "97",
+     "author": "Shanahan",
+     "year": "2018",
+     "journal-title": "Physical Review D"
+    },
+    {
+     "issue": "1",
+     "key": "10.1016/j.ijinfomgt.2019.08.002_bib1305",
+     "doi-asserted-by": "crossref",
+     "first-page": "89",
+     "DOI": "10.1518/155723405783703082",
+     "article-title": "Human-automation interaction",
+     "volume": "1",
+     "author": "Sheridan",
+     "year": "2005",
+     "journal-title": "Reviews of Human Factors and Ergonomics"
+    },
+    {
+     "issue": "48",
+     "key": "10.1016/j.ijinfomgt.2019.08.002_bib1310",
+     "doi-asserted-by": "crossref",
+     "first-page": "13538",
+     "DOI": "10.1073/pnas.1618211113",
+     "article-title": "Opinion: The dangers of faulty, biased, or malicious algorithms requires independent oversight",
+     "volume": "113",
+     "author": "Shneiderman",
+     "year": "2016",
+     "journal-title": "Proceedings of the National Academy of Sciences"
+    },
+    {
+     "key": "10.1016/j.ijinfomgt.2019.08.002_bib1315",
+     "series-title": "The AI index 2018 annual report. AI Index Steering Committee, human-centered AI initiative",
+     "author": "Shoham",
+     "year": "2018"
+    },
+    {
+     "key": "10.1016/j.ijinfomgt.2019.08.002_bib1320",
+     "doi-asserted-by": "crossref",
+     "first-page": "905",
+     "DOI": "10.1016/j.cie.2018.12.026",
+     "article-title": "Next generation smart manufacturing and service systems using big data analytics",
+     "volume": "128",
+     "author": "Shukla",
+     "year": "2018",
+     "journal-title": "Computers & Industrial Engineering"
+    },
+    {
+     "issue": "2",
+     "key": "10.1016/j.ijinfomgt.2019.08.002_bib1325",
+     "first-page": "47",
+     "article-title": "Building trust in artificial intelligence, machine learning, and robotics",
+     "volume": "31",
+     "author": "Siau",
+     "year": "2018",
+     "journal-title": "Cutter Business Technology Journal"
+    },
+    {
+     "key": "10.1016/j.ijinfomgt.2019.08.002_bib1330",
+     "doi-asserted-by": "crossref",
+     "first-page": "15",
+     "DOI": "10.1016/j.chb.2013.11.008",
+     "article-title": "Understanding online behavioural advertising: User knowledge, privacy concerns, and online coping behaviour in Europe",
+     "volume": "32",
+     "author": "Smit",
+     "year": "2014",
+     "journal-title": "Computers in Human Behavior"
+    },
+    {
+     "key": "10.1016/j.ijinfomgt.2019.08.002_bib1335",
+     "unstructured": "Smith, A. (1759 [1976]). The theory of moral sentiments. In D.D. Raphael, & A. L. Mactie (Eds.), Liberty classics. Indianapolis: Liberty Press."
+    },
+    {
+     "key": "10.1016/j.ijinfomgt.2019.08.002_bib1340",
+     "article-title": "We’re in a diversity crisis”: Cofounder of Black in AI on what's poisoning algorithms in our lives",
+     "author": "Snow",
+     "year": "2018",
+     "journal-title": "MIT Technology Review"
+    },
+    {
+     "issue": "13",
+     "key": "10.1016/j.ijinfomgt.2019.08.002_bib1345",
+     "doi-asserted-by": "crossref",
+     "first-page": "4447",
+     "DOI": "10.1080/00207543.2017.1399222",
+     "article-title": "Data supply chain (DSC): Research synthesis and future directions",
+     "volume": "56",
+     "author": "Spanaki",
+     "year": "2018",
+     "journal-title": "International Journal of Production Research"
+    },
+    {
+     "key": "10.1016/j.ijinfomgt.2019.08.002_bib1350",
+     "doi-asserted-by": "crossref",
+     "first-page": "130",
+     "DOI": "10.1145/3284869.3284897",
+     "article-title": "Designing out stereotypes in artificial intelligence: Involving users in the personality design of a digital assistant",
+     "author": "Spencer",
+     "year": "2018",
+     "journal-title": "Proceedings of the 4th EAI international conference on smart objects and technologies for social good"
+    },
+    {
+     "key": "10.1016/j.ijinfomgt.2019.08.002_bib1355",
+     "series-title": "Economic problems of socialism in the USSR",
+     "first-page": "36",
+     "author": "Stalin",
+     "year": "1952"
+    },
+    {
+     "issue": "11",
+     "key": "10.1016/j.ijinfomgt.2019.08.002_bib1360",
+     "doi-asserted-by": "crossref",
+     "first-page": "1107",
+     "DOI": "10.1001/jama.2018.11029",
+     "article-title": "Clinical implications and challenges of artificial intelligence and deep learning",
+     "volume": "320",
+     "author": "Stead",
+     "year": "2018",
+     "journal-title": "JAMA – Journal of the American Medical Association"
+    },
+    {
+     "issue": "2",
+     "key": "10.1016/j.ijinfomgt.2019.08.002_bib1365",
+     "doi-asserted-by": "crossref",
+     "first-page": "193",
+     "DOI": "10.1111/j.1564-913X.2001.tb00220.x",
+     "article-title": "ICTs and the possibilities for leapfrogging by developing countries",
+     "volume": "140",
+     "author": "Steinmueller",
+     "year": "2001",
+     "journal-title": "International Labour Review"
+    },
+    {
+     "key": "10.1016/j.ijinfomgt.2019.08.002_bib1370",
+     "series-title": "Artificial intelligence and life in 2030",
+     "author": "Stone",
+     "year": "2016"
+    },
+    {
+     "issue": "2",
+     "key": "10.1016/j.ijinfomgt.2019.08.002_bib1375",
+     "doi-asserted-by": "crossref",
+     "first-page": "368",
+     "DOI": "10.1016/j.giq.2018.09.008",
+     "article-title": "Mapping the challenges of artificial intelligence in the public sector: Evidence from public healthcare",
+     "volume": "36",
+     "author": "Sun",
+     "year": "2019",
+     "journal-title": "Government Information Quarterly"
+    },
+    {
+     "key": "10.1016/j.ijinfomgt.2019.08.002_bib1380",
+     "series-title": "Republic: Divided democracy in the age of social media",
+     "author": "Sunstein",
+     "year": "2017"
+    },
+    {
+     "key": "10.1016/j.ijinfomgt.2019.08.002_bib1385",
+     "doi-asserted-by": "crossref",
+     "first-page": "433",
+     "DOI": "10.1007/s00146-016-0654-7",
+     "article-title": "Freud, Frankenstein and our fear of robots: Projection in our cultural perception of technology",
+     "volume": "32",
+     "author": "Szollosy",
+     "year": "2016",
+     "journal-title": "AI & Society"
+    },
+    {
+     "issue": "2",
+     "key": "10.1016/j.ijinfomgt.2019.08.002_bib1390",
+     "doi-asserted-by": "crossref",
+     "first-page": "147",
+     "DOI": "10.1080/13504850701719983",
+     "article-title": "Cultural distance as a determinant of bilateral trade flows: Do immigrants counter the effect of cultural differences?",
+     "volume": "17",
+     "author": "Tadesse",
+     "year": "2010",
+     "journal-title": "Applied Economics Letters"
+    },
+    {
+     "key": "10.1016/j.ijinfomgt.2019.08.002_bib1395",
+     "doi-asserted-by": "crossref",
+     "first-page": "222",
+     "DOI": "10.1016/j.ijinfomgt.2019.01.008",
+     "article-title": "The battle of brain vs. heart: A literature review and meta-analysis of “hedonic motivation” use in UTAUT2",
+     "volume": "46",
+     "author": "Tamilmani",
+     "year": "2019",
+     "journal-title": "International Journal of Information Management"
+    },
+    {
+     "key": "10.1016/j.ijinfomgt.2019.08.002_bib1400",
+     "series-title": "Criminals are now using swarms of small drones to befuddle law enforcement",
+     "author": "Tangermann",
+     "year": "2018"
+    },
+    {
+     "issue": "4",
+     "key": "10.1016/j.ijinfomgt.2019.08.002_bib1405",
+     "doi-asserted-by": "crossref",
+     "first-page": "21",
+     "DOI": "10.1109/MITP.2017.3051321",
+     "article-title": "Enterprise cognitive computing applications – Opportunities and challenges",
+     "volume": "19",
+     "author": "Tarafdar",
+     "year": "2017",
+     "journal-title": "IT Professional"
+    },
+    {
+     "key": "10.1016/j.ijinfomgt.2019.08.002_bib1410",
+     "series-title": "Intelligent economies: AI's transformation of industries and society",
+     "author": "The Economist Intelligence Unit",
+     "year": "2018"
+    },
+    {
+     "key": "10.1016/j.ijinfomgt.2019.08.002_bib1415",
+     "series-title": "Advanced science and the future of government: Robots and artificial intelligence, genomic medicine, biometrics",
+     "author": "The Economist Intelligence Unit",
+     "year": "2016"
+    },
+    {
+     "key": "10.1016/j.ijinfomgt.2019.08.002_bib1420",
+     "doi-asserted-by": "crossref",
+     "DOI": "10.1007/s40273-019-00777-6",
+     "article-title": "Combining the power of artificial intelligence with the richness of healthcare claims data: Opportunities and challenges",
+     "author": "Thesmar",
+     "year": "2019",
+     "journal-title": "PharmacoEconomics"
+    },
+    {
+     "issue": "3",
+     "key": "10.1016/j.ijinfomgt.2019.08.002_bib1425",
+     "doi-asserted-by": "crossref",
+     "first-page": "504",
+     "DOI": "10.1016/j.jacr.2017.12.026",
+     "article-title": "Artificial intelligence and machine learning in radiology: Opportunities, challenges, pitfalls, and criteria for success",
+     "volume": "15",
+     "author": "Thrall",
+     "year": "2018",
+     "journal-title": "Journal of the American College of Radiology"
+    },
+    {
+     "issue": "6",
+     "key": "10.1016/j.ijinfomgt.2019.08.002_bib1430",
+     "doi-asserted-by": "crossref",
+     "first-page": "869",
+     "DOI": "10.1080/00343400801922814",
+     "article-title": "On the role played by temporary geographical proximity in knowledge transmission",
+     "volume": "42",
+     "author": "Torre",
+     "year": "2008",
+     "journal-title": "Regional Studies"
+    },
+    {
+     "issue": "3",
+     "key": "10.1016/j.ijinfomgt.2019.08.002_bib1435",
+     "doi-asserted-by": "crossref",
+     "first-page": "247",
+     "DOI": "10.1007/s12076-015-0155-1",
+     "article-title": "Six degrees of cultural diversity and R&D output efficiency: Cultural percolation of new ideas – An illustrative analysis of Europe",
+     "volume": "9",
+     "author": "Tubadji",
+     "year": "2016",
+     "journal-title": "Letters in Spatial and Resource Sciences"
+    },
+    {
+     "issue": "3",
+     "key": "10.1016/j.ijinfomgt.2019.08.002_bib1440",
+     "doi-asserted-by": "crossref",
+     "first-page": "344",
+     "DOI": "10.1111/ecge.12088",
+     "article-title": "Cultural Gravity effects among migrants: A comparative analysis of the EU15",
+     "volume": "91",
+     "author": "Tubadji",
+     "year": "2015",
+     "journal-title": "Economic Geography"
+    },
+    {
+     "issue": "1",
+     "key": "10.1016/j.ijinfomgt.2019.08.002_bib1445",
+     "first-page": "103",
+     "article-title": "Cultural hysteresis, entrepreneurship and economic crisis: An analysis of buffers to unemployment after economic shocks. cambridge journal of regions",
+     "volume": "9",
+     "author": "Tubadji",
+     "year": "2016",
+     "journal-title": "Economy and Society"
+    },
+    {
+     "key": "10.1016/j.ijinfomgt.2019.08.002_bib1450",
+     "series-title": "Cultural relativity and AI adoption: Robo-advisory in retail banking",
+     "author": "Tubadji",
+     "year": "2019"
+    },
+    {
+     "key": "10.1016/j.ijinfomgt.2019.08.002_bib1455",
+     "series-title": "Is the computer a tool?",
+     "first-page": "81",
+     "article-title": "Computers as rohrschach: Subjectivity and social responsibility",
+     "author": "Turkle",
+     "year": "1981"
+    },
+    {
+     "key": "10.1016/j.ijinfomgt.2019.08.002_bib1460",
+     "doi-asserted-by": "crossref",
+     "first-page": "293",
+     "DOI": "10.1037/0033-295X.90.4.293",
+     "article-title": "Extensional versus intuitive reasoning: The conjunction fallacy in probability judgment",
+     "volume": "90",
+     "author": "Tversky",
+     "year": "1983",
+     "journal-title": "Psychological Review"
+    },
+    {
+     "key": "10.1016/j.ijinfomgt.2019.08.002_bib1465",
+     "unstructured": "UKRI (2018). epsrc.ukri.org/funding/calls/aicdts2018full/."
+    },
+    {
+     "key": "10.1016/j.ijinfomgt.2019.08.002_bib1470",
+     "unstructured": "UKRI. (2019). www.ukri.org/news/200m-to-create-a-new-generation-of-artificial-intelligence-leaders/."
+    },
+    {
+     "key": "10.1016/j.ijinfomgt.2019.08.002_bib1475",
+     "series-title": "E-government survey 2018",
+     "author": "United Nations",
+     "year": "2018"
+    },
+    {
+     "key": "10.1016/j.ijinfomgt.2019.08.002_bib1480",
+     "doi-asserted-by": "crossref",
+     "first-page": "190",
+     "DOI": "10.1016/j.apergo.2015.09.013",
+     "article-title": "A literature review on the levels of automation during the years. What are the different taxonomies that have been proposed?",
+     "volume": "53",
+     "author": "Vagia",
+     "year": "2016",
+     "journal-title": "Applied Ergonomics"
+    },
+    {
+     "issue": "4",
+     "key": "10.1016/j.ijinfomgt.2019.08.002_bib1485",
+     "doi-asserted-by": "crossref",
+     "first-page": "339",
+     "DOI": "10.1007/s11002-012-9222-1",
+     "article-title": "Customization of online advertising: The role of intrusiveness",
+     "volume": "24",
+     "author": "Van Doorn",
+     "year": "2013",
+     "journal-title": "Marketing Letters"
+    },
+    {
+     "key": "10.1016/j.ijinfomgt.2019.08.002_bib1490",
+     "author": "Van Est",
+     "year": "2017"
+    },
+    {
+     "issue": "8",
+     "key": "10.1016/j.ijinfomgt.2019.08.002_bib1495",
+     "doi-asserted-by": "crossref",
+     "first-page": "769",
+     "DOI": "10.1080/09537325.2012.715478",
+     "article-title": "Navigating foresight in a sea of expectations: Lessons from the sociology of expectations",
+     "volume": "24",
+     "author": "Van Lente",
+     "year": "2012",
+     "journal-title": "Technology Analysis & Strategic Management"
+    },
+    {
+     "issue": "3",
+     "key": "10.1016/j.ijinfomgt.2019.08.002_bib1500",
+     "doi-asserted-by": "crossref",
+     "first-page": "202",
+     "DOI": "10.1016/j.jcct.2018.05.007",
+     "article-title": "The power and limitations of machine learning and artificial intelligence in cardiac CT",
+     "volume": "12",
+     "author": "Varga-Szemes",
+     "year": "2018",
+     "journal-title": "Journal of Cardiovascular Computed Tomography"
+    },
+    {
+     "key": "10.1016/j.ijinfomgt.2019.08.002_bib1505",
+     "series-title": "Futurescape: Worldwide big data and analytics 2016 predictions",
+     "author": "Vesset",
+     "year": "2015"
+    },
+    {
+     "key": "10.1016/j.ijinfomgt.2019.08.002_bib1510",
+     "series-title": "Twitter taught Microsoft's AI chatbot to be a racist asshole in less than a day",
+     "author": "Vincent",
+     "year": "2016"
+    },
+    {
+     "key": "10.1016/j.ijinfomgt.2019.08.002_bib1515",
+     "series-title": "The state of AI in 2019",
+     "author": "Vincent",
+     "year": "2019"
+    },
+    {
+     "issue": "4",
+     "key": "10.1016/j.ijinfomgt.2019.08.002_bib1520",
+     "doi-asserted-by": "crossref",
+     "first-page": "404",
+     "DOI": "10.5465/amd.2018.0084",
+     "article-title": "Artificial intelligence in organizations: New opportunities for phenomenon-based theorizing",
+     "volume": "4",
+     "author": "von Krogh",
+     "year": "2018",
+     "journal-title": "Academy of Management Discoveries"
+    },
+    {
+     "issue": "5",
+     "key": "10.1016/j.ijinfomgt.2019.08.002_bib1525",
+     "doi-asserted-by": "crossref",
+     "first-page": "637",
+     "DOI": "10.1007/s11633-018-1127-x",
+     "article-title": "Expert and non-expert opinion about technological unemployment",
+     "volume": "15",
+     "author": "Walsh",
+     "year": "2018",
+     "journal-title": "International Journal of Automation and Computing"
+    },
+    {
+     "issue": "3",
+     "key": "10.1016/j.ijinfomgt.2019.08.002_bib1530",
+     "doi-asserted-by": "crossref",
+     "first-page": "479",
+     "DOI": "10.3390/info5030479",
+     "article-title": "A model for information",
+     "volume": "5",
+     "author": "Walton",
+     "year": "2014",
+     "journal-title": "Information"
+    },
+    {
+     "issue": "1",
+     "key": "10.1016/j.ijinfomgt.2019.08.002_bib1535",
+     "doi-asserted-by": "crossref",
+     "first-page": "23",
+     "DOI": "10.3390/info6010023",
+     "article-title": "Measures of information",
+     "volume": "6",
+     "author": "Walton",
+     "year": "2015",
+     "journal-title": "Information"
+    },
+    {
+     "issue": "4",
+     "key": "10.1016/j.ijinfomgt.2019.08.002_bib1540",
+     "doi-asserted-by": "crossref",
+     "first-page": "733",
+     "DOI": "10.3390/info6040733",
+     "article-title": "Digital information and value",
+     "volume": "6",
+     "author": "Walton",
+     "year": "2015",
+     "journal-title": "Information"
+    },
+    {
+     "issue": "2",
+     "key": "10.1016/j.ijinfomgt.2019.08.002_bib1545",
+     "doi-asserted-by": "crossref",
+     "first-page": "61",
+     "DOI": "10.3390/info8020061",
+     "article-title": "Information and Inference",
+     "volume": "8",
+     "author": "Walton",
+     "year": "2017",
+     "journal-title": "Information"
+    },
+    {
+     "issue": "12",
+     "key": "10.1016/j.ijinfomgt.2019.08.002_bib1550",
+     "article-title": "Artificial intelligence and the limitations of information",
+     "volume": "9",
+     "author": "Walton",
+     "year": "2018",
+     "journal-title": "Information (Switzerland)"
+    },
+    {
+     "issue": "12",
+     "key": "10.1016/j.ijinfomgt.2019.08.002_bib1555",
+     "doi-asserted-by": "crossref",
+     "first-page": "332",
+     "DOI": "10.3390/info9120332",
+     "article-title": "Artificial Intelligence and the Limitations of Information",
+     "volume": "9",
+     "author": "Walton",
+     "year": "2018",
+     "journal-title": "Information"
+    },
+    {
+     "key": "10.1016/j.ijinfomgt.2019.08.002_bib1560",
+     "doi-asserted-by": "crossref",
+     "first-page": "195105",
+     "DOI": "10.1103/PhysRevB.94.195105",
+     "article-title": "Discovering phase transitions with unsupervised learning",
+     "volume": "94",
+     "author": "Wang",
+     "year": "2016",
+     "journal-title": "Physical Review B"
+    },
+    {
+     "key": "10.1016/j.ijinfomgt.2019.08.002_bib1565",
+     "series-title": "Cloud-based cyber-physical systems in manufacturing",
+     "first-page": "377",
+     "article-title": "Outlook of cloud, CPS and IoT in manufacturing",
+     "author": "Wang",
+     "year": "2016"
+    },
+    {
+     "key": "10.1016/j.ijinfomgt.2019.08.002_bib1570",
+     "doi-asserted-by": "crossref",
+     "first-page": "517",
+     "DOI": "10.1016/j.jmsy.2015.04.008",
+     "article-title": "Current status and advancement of cyber-physical systems in manufacturing",
+     "volume": "37",
+     "author": "Wang",
+     "year": "2015",
+     "journal-title": "Journal of Manufacturing Systems"
+    },
+    {
+     "key": "10.1016/j.ijinfomgt.2019.08.002_bib1575",
+     "doi-asserted-by": "crossref",
+     "first-page": "1379",
+     "DOI": "10.1109/ACCESS.2015.2467174",
+     "article-title": "Artificial intelligence-based techniques for emerging heterogeneous network: State of the arts, opportunities, and challenges",
+     "volume": "3",
+     "author": "Wang",
+     "year": "2015",
+     "journal-title": "IEEE Access"
+    },
+    {
+     "issue": "1",
+     "key": "10.1016/j.ijinfomgt.2019.08.002_bib1580",
+     "first-page": "1",
+     "article-title": "Domain-oriented analysis of the impact of machine learning—The case of retailing",
+     "volume": "3",
+     "author": "Weber",
+     "year": "2019",
+     "journal-title": "Big Data Cognition Computation"
+    },
+    {
+     "key": "10.1016/j.ijinfomgt.2019.08.002_bib1585",
+     "series-title": "Leading digital: Turning technology into business transformation",
+     "author": "Westerman",
+     "year": "2014"
+    },
+    {
+     "key": "10.1016/j.ijinfomgt.2019.08.002_bib1590",
+     "doi-asserted-by": "crossref",
+     "first-page": "2903",
+     "DOI": "10.1109/HICSS.2016.364",
+     "article-title": "“The computer says no!” – A case study on automated decision-making in public authorities",
+     "author": "Wihlborg",
+     "year": "2016",
+     "journal-title": "2016 49th Hawaii International Conference on System Sciences (HICSS)"
+    },
+    {
+     "issue": "4",
+     "key": "10.1016/j.ijinfomgt.2019.08.002_bib1595",
+     "first-page": "115",
+     "article-title": "Collaborative intelligence humans and Al are joining forces",
+     "volume": "96",
+     "author": "Wilson",
+     "year": "2018",
+     "journal-title": "Harvard Business Review"
+    },
+    {
+     "issue": "5",
+     "key": "10.1016/j.ijinfomgt.2019.08.002_bib1600",
+     "doi-asserted-by": "crossref",
+     "first-page": "435",
+     "DOI": "10.1177/1470785318776841",
+     "article-title": "Hello marketing, what can artificial intelligence help you with?",
+     "volume": "60",
+     "author": "Wirth",
+     "year": "2018",
+     "journal-title": "International Journal of Market Research"
+    },
+    {
+     "issue": "7",
+     "key": "10.1016/j.ijinfomgt.2019.08.002_bib1605",
+     "doi-asserted-by": "crossref",
+     "first-page": "596",
+     "DOI": "10.1080/01900692.2018.1498103",
+     "article-title": "Artificial intelligence and the public Sector—Applications and challenges",
+     "volume": "42",
+     "author": "Wirtz",
+     "year": "2019",
+     "journal-title": "International Journal of Public Administration"
+    },
+    {
+     "key": "10.1016/j.ijinfomgt.2019.08.002_bib1610",
+     "doi-asserted-by": "crossref",
+     "DOI": "10.1007/s00439-019-01970-5",
+     "article-title": "Translating cancer genomics into precision medicine with artificial intelligence: Applications, challenges and future perspectives",
+     "author": "Xu",
+     "year": "2019",
+     "journal-title": "Human Genetics"
+    },
+    {
+     "key": "10.1016/j.ijinfomgt.2019.08.002_bib1615",
+     "series-title": "2017 23rd International Conference on Automation and Computing (ICAC)",
+     "first-page": "1",
+     "article-title": "Survey on artificial intelligence for additive manufacturing",
+     "author": "Yang",
+     "year": "2017"
+    },
+    {
+     "key": "10.1016/j.ijinfomgt.2019.08.002_bib1620",
+     "series-title": "2016 Portland International Conference on Management of Engineering and Technology (PICMET)",
+     "first-page": "176",
+     "article-title": "The strategy of technology park for the development of IT industry in Pakistan",
+     "author": "Yim",
+     "year": "2016"
+    },
+    {
+     "issue": "11",
+     "key": "10.1016/j.ijinfomgt.2019.08.002_bib1625",
+     "doi-asserted-by": "crossref",
+     "first-page": "309",
+     "DOI": "10.14257/ijmue.2016.11.11.27",
+     "article-title": "Paideia education for learners’ competencies in the age of artificial intelligence – The google DeepMind challenge match",
+     "volume": "11",
+     "author": "Yoon",
+     "year": "2016",
+     "journal-title": "International Journal of Multimedia and Ubiquitous Engineering"
+    },
+    {
+     "issue": "1",
+     "key": "10.1016/j.ijinfomgt.2019.08.002_bib1630",
+     "doi-asserted-by": "crossref",
+     "first-page": "2",
+     "DOI": "10.2471/BLT.18.227686",
+     "article-title": "New ethical challenges of digital technologies, machine learning and artificial intelligence in public health: A call for papers",
+     "volume": "97",
+     "author": "Zandi",
+     "year": "2019",
+     "journal-title": "Bulletin of the World Health Organization"
+    },
+    {
+     "issue": "1",
+     "key": "10.1016/j.ijinfomgt.2019.08.002_bib1635",
+     "doi-asserted-by": "crossref",
+     "first-page": "91",
+     "DOI": "10.1080/13600869.2017.1275273",
+     "article-title": "The role of automated technology in the creation of copyright works: The challenges of artificial intelligence",
+     "volume": "31",
+     "author": "Zatarain",
+     "year": "2017",
+     "journal-title": "International Review of Law, Computers and Technology"
+    },
+    {
+     "issue": "3",
+     "key": "10.1016/j.ijinfomgt.2019.08.002_bib1640",
+     "doi-asserted-by": "crossref",
+     "first-page": "276",
+     "DOI": "10.1109/TBDATA.2016.2586447",
+     "article-title": "Visual analytics in urban computing: An overview",
+     "volume": "2",
+     "author": "Zheng",
+     "year": "2016",
+     "journal-title": "IEEE Transactions on Big Data"
+    },
+    {
+     "issue": "9",
+     "key": "10.1016/j.ijinfomgt.2019.08.002_bib1645",
+     "doi-asserted-by": "crossref",
+     "first-page": "2610",
+     "DOI": "10.1080/00207543.2015.1086037",
+     "article-title": "Big data analytics for physical internet-based intelligent manufacturing shop floors",
+     "volume": "55",
+     "author": "Zhong",
+     "year": "2017",
+     "journal-title": "International Journal of Production Research"
+    },
+    {
+     "issue": "5",
+     "key": "10.1016/j.ijinfomgt.2019.08.002_bib1650",
+     "doi-asserted-by": "crossref",
+     "first-page": "616",
+     "DOI": "10.1016/J.ENG.2017.05.015",
+     "article-title": "Intelligent manufacturing in the context of industry 4.0: A review",
+     "volume": "3",
+     "author": "Zhong",
+     "year": "2017",
+     "journal-title": "Engineering"
+    },
+    {
+     "key": "10.1016/j.ijinfomgt.2019.08.002_bib1655",
+     "doi-asserted-by": "crossref",
+     "first-page": "48",
+     "DOI": "10.1016/j.ijhcs.2016.12.008",
+     "article-title": "Can we control it? Autonomous robots threaten human identity, uniqueness, safety, and resources",
+     "volume": "100",
+     "author": "Złotowski",
+     "year": "2017",
+     "journal-title": "International Journal of Human-Computer Studies"
+    }
+   ],
+   "container-title": [
+    "International Journal of Information Management"
+   ],
+   "original-title": [],
+   "language": "en",
+   "link": [
+    {
+     "URL": "https://api.elsevier.com/content/article/PII:S026840121930917X?httpAccept=text/xml",
+     "content-type": "text/xml",
+     "content-version": "vor",
+     "intended-application": "text-mining"
+    },
+    {
+     "URL": "https://api.elsevier.com/content/article/PII:S026840121930917X?httpAccept=text/plain",
+     "content-type": "text/plain",
+     "content-version": "vor",
+     "intended-application": "text-mining"
+    }
+   ],
+   "deposited": {
+    "date-parts": [
+     [
+      2025,
+      10,
+      2
+     ]
+    ],
+    "date-time": "2025-10-02T20:16:14Z",
+    "timestamp": 1759436174000
+   },
+   "score": 1,
+   "resource": {
+    "primary": {
+     "URL": "https://linkinghub.elsevier.com/retrieve/pii/S026840121930917X"
+    }
+   },
+   "subtitle": [],
+   "short-title": [],
+   "issued": {
+    "date-parts": [
+     [
+      2021,
+      4
+     ]
+    ]
+   },
+   "references-count": 331,
+   "alternative-id": [
+    "S026840121930917X"
+   ],
+   "URL": "https://doi.org/10.1016/j.ijinfomgt.2019.08.002",
+   "relation": {},
+   "ISSN": [
+    "0268-4012"
+   ],
+   "issn-type": [
+    {
+     "value": "0268-4012",
+     "type": "print"
+    }
+   ],
+   "subject": [],
+   "published": {
+    "date-parts": [
+     [
+      2021,
+      4
+     ]
+    ]
+   },
+   "assertion": [
+    {
+     "value": "Elsevier",
+     "name": "publisher",
+     "label": "This article is maintained by"
+    },
+    {
+     "value": "Artificial Intelligence (AI): Multidisciplinary perspectives on emerging challenges, opportunities, and agenda for research, practice and policy",
+     "name": "articletitle",
+     "label": "Article Title"
+    },
+    {
+     "value": "International Journal of Information Management",
+     "name": "journaltitle",
+     "label": "Journal Title"
+    },
+    {
+     "value": "https://doi.org/10.1016/j.ijinfomgt.2019.08.002",
+     "name": "articlelink",
+     "label": "CrossRef DOI link to publisher maintained version"
+    },
+    {
+     "value": "article",
+     "name": "content_type",
+     "label": "Content Type"
+    },
+    {
+     "value": "© 2019 Elsevier Ltd. All rights reserved.",
+     "name": "copyright",
+     "label": "Copyright"
+    }
+   ],
+   "article-number": "101994"
+  }
+ }
+}

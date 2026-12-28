@@ -1,0 +1,60 @@
+{
+ "id": "https://openalex.org/S130699561",
+ "issn_l": "0953-7325",
+ "issn": [
+  "0953-7325",
+  "1465-3990"
+ ],
+ "display_name": "Technology Analysis and Strategic Management",
+ "host_organization": "https://openalex.org/P4310320547",
+ "host_organization_name": "Taylor & Francis",
+ "works_count": 3103,
+ "oa_works_count": 448,
+ "cited_by_count": 113037,
+ "is_oa": false,
+ "is_in_doaj": false,
+ "is_in_doaj_since_year": null,
+ "is_high_oa_rate": false,
+ "is_high_oa_rate_since_year": null,
+ "is_in_scielo": false,
+ "is_ojs": false,
+ "is_preprint_repository": false,
+ "is_core": true,
+ "is_suspected_hijacked": false,
+ "listed_in": [
+  "abdc-b",
+  "anvur-class-a",
+  "anvur-scientific",
+  "cwts-core",
+  "fnege-3",
+  "jufo-1",
+  "norway-1",
+  "poland-70",
+  "russia-white-list-1",
+  "vabb-shw"
+ ],
+ "oa_flip_year": null,
+ "first_publication_year": 1989,
+ "last_publication_year": 2026,
+ "ids": {
+  "openalex": "https://openalex.org/S130699561",
+  "issn_l": "0953-7325",
+  "issn": [
+   "0953-7325",
+   "1465-3990"
+  ],
+  "mag": "130699561",
+  "wikidata": "https://www.wikidata.org/entity/Q15758623"
+ },
+ "homepage_url": "https://www.tandfonline.com/toc/ctas20/current",
+ "apc_prices": [],
+ "apc_usd": null,
+ "country_code": "GB",
+ "societies": [],
+ "alternate_titles": [
+  "Technology analysis and strategic management"
+ ],
+ "type": "journal",
+ "updated_date": "2026-12-10T14:59:42",
+ "created_date": "2016-06-24T00:00:00"
+}

@@ -1,0 +1,129 @@
+# Heading dictionary for structure detection (A1). Editable by the Master Admin.
+# Matching ignores case, numbering ("2.1", "IV.") and punctuation.
+# Exact matches are trusted; a heading that only starts with a variant
+# (e.g. "Literature Review and Hypotheses") is accepted at the top heading level only.
+kinds:
+  abstract:
+    en: [abstract, summary]
+    ms: [abstrak]
+  keywords:
+    en: [keywords, key words, keyword]
+    ms: [kata kunci, kata-kata kunci]
+  highlights:
+    en: [highlights]
+    ms: [sorotan utama, intipati utama]
+  introduction:
+    en: [introduction, background, background of the study]
+    ms: [pengenalan, pendahuluan, latar belakang, latar belakang kajian]
+  literature_review:
+    en: [literature review, review of literature, review of the literature, theoretical background,
+         theoretical framework, theoretical foundation, related work, hypothesis development,
+         hypotheses development, theory and hypotheses, conceptual framework, conceptual background,
+         research model, research model and hypotheses]
+    ms: [sorotan literatur, kajian literatur, tinjauan literatur, sorotan kajian lepas, kajian lepas,
+         kerangka teori, kerangka konseptual, pembangunan hipotesis, model kajian]
+  methodology:
+    en: [methodology, methods, method, research methodology, research method, research methods,
+         research design, materials and methods, data and methods, review methodology, review protocol]
+    ms: [metodologi, metodologi kajian, kaedah, kaedah kajian, reka bentuk kajian, kaedah penyelidikan]
+  results:
+    en: [results, findings, analysis and results, data analysis, data analysis and results, analysis,
+         results of the review, review findings]
+    ms: [dapatan, dapatan kajian, keputusan, keputusan kajian, analisis data, hasil kajian]
+  discussion:
+    en: [discussion, discussion of findings, general discussion]
+    ms: [perbincangan, perbincangan dapatan]
+  implications:
+    en: [implications, theoretical implications, practical implications, managerial implications,
+         policy implications, theoretical and practical implications]
+    ms: [implikasi, implikasi kajian, implikasi teori, implikasi praktikal]
+  limitations:
+    en: [limitations, limitations and future research, limitations and future research directions,
+         future research, future research directions]
+    ms: [batasan kajian, limitasi kajian, cadangan kajian lanjutan, kajian masa hadapan]
+  conclusion:
+    en: [conclusion, conclusions, concluding remarks, conclusion and implications]
+    ms: [kesimpulan, rumusan, penutup]
+  references:
+    en: [references, reference list, bibliography, works cited]
+    ms: [rujukan, bibliografi, senarai rujukan]
+  appendix:
+    en: [appendix, appendices]
+    ms: [lampiran]
+  declarations:
+    en: [declarations, statements and declarations, compliance with ethical standards]
+    ms: [pengisytiharan, akuan]
+  funding:
+    en: [funding, funding statement, funding information, financial support]
+    ms: [pembiayaan, dana, penajaan, maklumat pembiayaan]
+  conflict_of_interest:
+    en: [conflict of interest, conflicts of interest, declaration of competing interest, competing interests,
+         declaration of interest, disclosure statement]
+    ms: [konflik kepentingan, percanggahan kepentingan]
+  data_availability:
+    en: [data availability, data availability statement, availability of data and materials]
+    ms: [ketersediaan data, pernyataan ketersediaan data]
+  ethics_approval:
+    en: [ethics approval, ethics statement, ethical approval, ethical considerations, ethics declaration]
+    ms: [kelulusan etika, pernyataan etika, pertimbangan etika]
+  informed_consent:
+    en: [informed consent, consent to participate, informed consent statement]
+    ms: [persetujuan termaklum, keizinan peserta]
+  author_contributions:
+    en: [author contributions, authors contributions, credit authorship contribution statement, contributions]
+    ms: [sumbangan penulis]
+  acknowledgements:
+    en: [acknowledgements, acknowledgments, acknowledgement, acknowledgment]
+    ms: [penghargaan]
+  ai_use:
+    en: [declaration of generative ai, generative ai declaration, declaration of generative ai and ai-assisted
+         technologies in the writing process, use of generative ai, ai use declaration, ai disclosure]
+    ms: [pengisytiharan penggunaan ai, penggunaan ai generatif, pendedahan penggunaan ai]
+
+# One heading that covers two kinds
+combined:
+  results and discussion: [results, discussion]
+  findings and discussion: [results, discussion]
+  dapatan dan perbincangan: [results, discussion]
+  keputusan dan perbincangan: [results, discussion]
+  discussion and conclusion: [discussion, conclusion]
+  discussion and conclusions: [discussion, conclusion]
+  perbincangan dan kesimpulan: [discussion, conclusion]
+  conclusion and recommendations: [conclusion]
+
+# Labels that start a paragraph followed by ":" "." or a dash (e.g. "Keywords: ...")
+inline_labels:
+  abstract:
+    en: [abstract]
+    ms: [abstrak]
+  keywords:
+    en: [keywords, key words, keyword]
+    ms: [kata kunci, kata-kata kunci]
+  funding:
+    en: [funding, funding statement, financial support]
+    ms: [pembiayaan, penajaan]
+  conflict_of_interest:
+    en: [conflict of interest, conflicts of interest, declaration of competing interest, competing interests,
+         declaration of interest]
+    ms: [konflik kepentingan]
+  data_availability:
+    en: [data availability statement, data availability]
+    ms: [ketersediaan data, pernyataan ketersediaan data]
+  ethics_approval:
+    en: [ethics approval, ethical approval, ethics statement]
+    ms: [kelulusan etika, pernyataan etika]
+  informed_consent:
+    en: [informed consent, consent to participate]
+    ms: [persetujuan termaklum]
+  author_contributions:
+    en: [author contributions, credit authorship contribution statement]
+    ms: [sumbangan penulis]
+  acknowledgements:
+    en: [acknowledgements, acknowledgments]
+    ms: [penghargaan]
+  ai_use:
+    en: [declaration of generative ai, generative ai declaration, use of generative ai, ai use declaration]
+    ms: [pengisytiharan penggunaan ai, penggunaan ai generatif]
+
+declaration_kinds: [funding, conflict_of_interest, data_availability, ethics_approval, informed_consent,
+                    author_contributions, acknowledgements, ai_use, declarations]

@@ -1,0 +1,298 @@
+{
+ "request": {
+  "url": "https://api.crossref.org/works",
+  "params": {
+   "query.bibliographic": "Kock 2015 Common method bias in PLS-SEM: A full collinearity assessment approach International Journal of e-Collaboration",
+   "rows": "5",
+   "select": "DOI,title,author,issued,published-print,published-online,container-title,type,volume,issue,page,publisher,updated-by,score"
+  },
+  "retrieved_at": "2026-12-11T00:42:23+00:00"
+ },
+ "status": 200,
+ "body": {
+  "status": "ok",
+  "message-type": "work-list",
+  "message-version": "1.0.0",
+  "message": {
+   "facets": {},
+   "total-results": 1688579,
+   "items": [
+    {
+     "publisher": "IGI Global Scientific Publishing",
+     "issue": "4",
+     "published-print": {
+      "date-parts": [
+       [
+        2015,
+        10,
+        1
+       ]
+      ]
+     },
+     "DOI": "10.4018/ijec.2015100101",
+     "type": "journal-article",
+     "page": "1-10",
+     "title": [
+      "Common Method Bias in PLS-SEM"
+     ],
+     "volume": "11",
+     "author": [
+      {
+       "given": "Ned",
+       "family": "Kock",
+       "sequence": "first",
+       "affiliation": [
+        {
+         "name": "Department of International Business and Technology Studies, Texas A&M International University, Laredo, TX, USA"
+        }
+       ],
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "container-title": [
+      "International Journal of e-Collaboration"
+     ],
+     "score": 92.483444,
+     "issued": {
+      "date-parts": [
+       [
+        2015,
+        10,
+        1
+       ]
+      ]
+     }
+    },
+    {
+     "publisher": "Springer International Publishing",
+     "published-print": {
+      "date-parts": [
+       [
+        2017
+       ]
+      ]
+     },
+     "DOI": "10.1007/978-3-319-64069-3_11",
+     "type": "book-chapter",
+     "page": "245-257",
+     "title": [
+      "Common Method Bias: A Full Collinearity Assessment Method for PLS-SEM"
+     ],
+     "author": [
+      {
+       "given": "Ned",
+       "family": "Kock",
+       "sequence": "first",
+       "affiliation": [],
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "published-online": {
+      "date-parts": [
+       [
+        2017,
+        8,
+        21
+       ]
+      ]
+     },
+     "container-title": [
+      "Partial Least Squares Path Modeling"
+     ],
+     "score": 78.75412,
+     "issued": {
+      "date-parts": [
+       [
+        2017
+       ]
+      ]
+     }
+    },
+    {
+     "publisher": "AMH International Conferences and Seminars Organizing LLC",
+     "issue": "2",
+     "DOI": "10.22610/imbr.v7i2.1146",
+     "type": "journal-article",
+     "page": "113-130",
+     "title": [
+      "PLS-based SEM Algorithms: The Good Neighbor Assumption, Collinearity, and Nonlinearity"
+     ],
+     "volume": "7",
+     "author": [
+      {
+       "given": "Ned",
+       "family": "Kock",
+       "sequence": "first",
+       "affiliation": [
+        {
+         "name": "Texas A&M International University, USA"
+        }
+       ],
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Milton",
+       "family": "Mayfield",
+       "sequence": "additional",
+       "affiliation": [
+        {
+         "name": "Texas A&M International University, USA"
+        }
+       ],
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "published-online": {
+      "date-parts": [
+       [
+        2015,
+        4,
+        30
+       ]
+      ]
+     },
+     "container-title": [
+      "Information Management and Business Review"
+     ],
+     "score": 45.212776,
+     "issued": {
+      "date-parts": [
+       [
+        2015,
+        4,
+        30
+       ]
+      ]
+     }
+    },
+    {
+     "publisher": "IGI Global Scientific Publishing",
+     "issue": "2",
+     "published-print": {
+      "date-parts": [
+       [
+        2015,
+        4,
+        1
+       ]
+      ]
+     },
+     "DOI": "10.4018/ijec.2015040101",
+     "type": "journal-article",
+     "page": "1-7",
+     "title": [
+      "One-Tailed or Two-Tailed P Values in PLS-SEM?"
+     ],
+     "volume": "11",
+     "author": [
+      {
+       "given": "Ned",
+       "family": "Kock",
+       "sequence": "first",
+       "affiliation": [
+        {
+         "name": "Division of International Business and Technology Studies, Texas A&M International University, Laredo, TX, USA"
+        }
+       ],
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "container-title": [
+      "International Journal of e-Collaboration"
+     ],
+     "score": 44.668625,
+     "issued": {
+      "date-parts": [
+       [
+        2015,
+        4,
+        1
+       ]
+      ]
+     }
+    },
+    {
+     "publisher": "IGI Global Scientific Publishing",
+     "issue": "3",
+     "published-print": {
+      "date-parts": [
+       [
+        2015,
+        7,
+        1
+       ]
+      ]
+     },
+     "DOI": "10.4018/ijec.2015070101",
+     "type": "journal-article",
+     "page": "1-9",
+     "title": [
+      "A Note on How to Conduct a Factor-Based PLS-SEM Analysis"
+     ],
+     "volume": "11",
+     "author": [
+      {
+       "given": "Ned",
+       "family": "Kock",
+       "sequence": "first",
+       "affiliation": [
+        {
+         "name": "Division of International Business and Technology Studies, Texas A&M International University, Laredo, TX, USA"
+        }
+       ],
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "container-title": [
+      "International Journal of e-Collaboration"
+     ],
+     "score": 43.489826,
+     "issued": {
+      "date-parts": [
+       [
+        2015,
+        7,
+        1
+       ]
+      ]
+     }
+    }
+   ],
+   "items-per-page": 5,
+   "query": {
+    "start-index": 0,
+    "search-terms": null
+   }
+  }
+ }
+}

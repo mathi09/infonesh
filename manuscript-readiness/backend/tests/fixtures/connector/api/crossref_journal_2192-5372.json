@@ -1,0 +1,25 @@
+{
+ "status": "ok",
+ "message-type": "journal",
+ "message-version": "1.0.0",
+ "message": {
+  "last-status-check-time": 1791249738790,
+  "publisher": "Springer (Biomed Central Ltd.)",
+  "title": "Journal of Innovation and Entrepreneurship",
+  "subjects": [],
+  "ISSN": [
+   "2192-5372",
+   "2192-5372"
+  ],
+  "issn-type": [
+   {
+    "type": "print",
+    "value": "2192-5372"
+   },
+   {
+    "type": "electronic",
+    "value": "2192-5372"
+   }
+  ]
+ }
+}

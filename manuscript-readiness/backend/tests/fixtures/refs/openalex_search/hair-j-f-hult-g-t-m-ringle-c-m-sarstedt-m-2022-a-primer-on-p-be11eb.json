@@ -1,0 +1,790 @@
+{
+ "request": {
+  "url": "https://api.openalex.org/works",
+  "params": {
+   "filter": "title.search:A primer on partial least squares structural equation modeling PLS-SEM",
+   "per_page": "5",
+   "select": "id,doi,title,publication_year,authorships,primary_location,type,biblio,is_retracted"
+  },
+  "retrieved_at": "2026-12-11T00:42:02+00:00"
+ },
+ "status": 200,
+ "body": {
+  "meta": {
+   "count": 6,
+   "db_response_time_ms": 349,
+   "page": 1,
+   "per_page": 5,
+   "groups_count": null,
+   "x_query": {
+    "oql": "get works with (A primer on partial least squares structural equation modeling PLS-SEM) in the title",
+    "x_new_oql": "get works with (A primer on partial least squares structural equation modeling PLS-SEM) in the title",
+    "oqo": {
+     "get_rows": "works",
+     "filter_rows": [
+      {
+       "column_id": "display_name.search",
+       "value": "A primer on partial least squares structural equation modeling PLS-SEM",
+       "operator": "has"
+      }
+     ]
+    },
+    "url": "/works?filter=display_name.search:A primer on partial least squares structural equation modeling PLS-SEM&per_page=5",
+    "order": "best matches first",
+    "order_default": true
+   },
+   "cost_usd": 0.001
+  },
+  "results": [
+   {
+    "id": "https://openalex.org/W2958020364",
+    "doi": "https://doi.org/10.3926/oss.37",
+    "title": "Manual de Partial Least Squares Structural Equation Modeling (PLS-SEM) (Segunda Edición)",
+    "publication_year": 2019,
+    "authorships": [
+     {
+      "author_position": "first",
+      "author": {
+       "id": "https://openalex.org/A5021051472",
+       "display_name": "Joseph F. Hair",
+       "type": null,
+       "orcid": "https://orcid.org/0000-0002-9226-9693",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-9226-9693"
+       ]
+      },
+      "acted_on_behalf_of": [],
+      "institutions": [],
+      "countries": [],
+      "is_corresponding": false,
+      "contributor_roles": [],
+      "raw_author_name": "Joseph F. Hair Jr.",
+      "raw_affiliation_strings": [],
+      "raw_orcid": null,
+      "affiliations": []
+     },
+     {
+      "author_position": "middle",
+      "author": {
+       "id": "https://openalex.org/A5043993835",
+       "display_name": "G. Tomas M. Hult",
+       "type": null,
+       "orcid": "https://orcid.org/0000-0003-1728-7856",
+       "observed_orcids": [
+        "https://orcid.org/0000-0003-1728-7856"
+       ]
+      },
+      "acted_on_behalf_of": [],
+      "institutions": [],
+      "countries": [],
+      "is_corresponding": false,
+      "contributor_roles": [],
+      "raw_author_name": "G. Tomas M. Hult",
+      "raw_affiliation_strings": [],
+      "raw_orcid": "https://orcid.org/0000-0003-1728-7856",
+      "affiliations": []
+     },
+     {
+      "author_position": "middle",
+      "author": {
+       "id": "https://openalex.org/A5087109003",
+       "display_name": "Christian M. Ringle",
+       "type": null,
+       "orcid": "https://orcid.org/0000-0002-7027-8804",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-7027-8804"
+       ]
+      },
+      "acted_on_behalf_of": [],
+      "institutions": [],
+      "countries": [],
+      "is_corresponding": false,
+      "contributor_roles": [],
+      "raw_author_name": "Christian M. Ringle",
+      "raw_affiliation_strings": [],
+      "raw_orcid": "https://orcid.org/0000-0002-7027-8804",
+      "affiliations": []
+     },
+     {
+      "author_position": "middle",
+      "author": {
+       "id": "https://openalex.org/A5053369574",
+       "display_name": "Marko Sarstedt",
+       "type": null,
+       "orcid": "https://orcid.org/0000-0002-5424-4268",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-5424-4268"
+       ]
+      },
+      "acted_on_behalf_of": [],
+      "institutions": [],
+      "countries": [],
+      "is_corresponding": false,
+      "contributor_roles": [],
+      "raw_author_name": "Marko Sarstedt",
+      "raw_affiliation_strings": [],
+      "raw_orcid": "https://orcid.org/0000-0002-5424-4268",
+      "affiliations": []
+     },
+     {
+      "author_position": "middle",
+      "author": {
+       "id": "https://openalex.org/A5060244452",
+       "display_name": "Julen Castillo‐Apraiz",
+       "type": null,
+       "orcid": "https://orcid.org/0000-0002-8362-4163",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-8362-4163"
+       ]
+      },
+      "acted_on_behalf_of": [],
+      "institutions": [],
+      "countries": [],
+      "is_corresponding": false,
+      "contributor_roles": [],
+      "raw_author_name": "Julen Castillo Apraiz",
+      "raw_affiliation_strings": [],
+      "raw_orcid": "https://orcid.org/0000-0002-8362-4163",
+      "affiliations": []
+     },
+     {
+      "author_position": "middle",
+      "author": {
+       "id": "https://openalex.org/A5080376504",
+       "display_name": "Gabriel Cepeda‐Carrión",
+       "type": null,
+       "orcid": "https://orcid.org/0000-0003-3839-2006",
+       "observed_orcids": [
+        "https://orcid.org/0000-0003-3839-2006"
+       ]
+      },
+      "acted_on_behalf_of": [],
+      "institutions": [],
+      "countries": [],
+      "is_corresponding": false,
+      "contributor_roles": [],
+      "raw_author_name": "Gabriel A. Cepeda Carrión",
+      "raw_affiliation_strings": [],
+      "raw_orcid": "https://orcid.org/0000-0003-3839-2006",
+      "affiliations": []
+     },
+     {
+      "author_position": "last",
+      "author": {
+       "id": "https://openalex.org/A5028360723",
+       "display_name": "José Luis Roldán",
+       "type": null,
+       "orcid": "https://orcid.org/0000-0003-4053-7526",
+       "observed_orcids": [
+        "https://orcid.org/0000-0003-4053-7526"
+       ]
+      },
+      "acted_on_behalf_of": [],
+      "institutions": [],
+      "countries": [],
+      "is_corresponding": false,
+      "contributor_roles": [],
+      "raw_author_name": "José Luis Roldán",
+      "raw_affiliation_strings": [],
+      "raw_orcid": "https://orcid.org/0000-0003-4053-7526",
+      "affiliations": []
+     }
+    ],
+    "primary_location": {
+     "id": "doi:10.3926/oss.37",
+     "doi": "https://doi.org/10.3926/oss.37",
+     "is_oa": false,
+     "landing_page_url": "https://doi.org/10.3926/oss.37",
+     "pdf_url": null,
+     "source": null,
+     "license": null,
+     "license_id": null,
+     "version": "publishedVersion",
+     "is_accepted": true,
+     "is_published": true,
+     "raw_source_name": null,
+     "raw_type": "edited-book"
+    },
+    "type": "book",
+    "biblio": {
+     "volume": null,
+     "issue": null,
+     "first_page": null,
+     "last_page": null
+    },
+    "is_retracted": false
+   },
+   {
+    "id": "https://openalex.org/W1545460766",
+    "doi": null,
+    "title": "A primer on partial least squares structural equation modeling (PLS-SEM)",
+    "publication_year": 2014,
+    "authorships": [
+     {
+      "author_position": "first",
+      "author": {
+       "id": "https://openalex.org/A5021051472",
+       "display_name": "Joseph F. Hair",
+       "type": null,
+       "orcid": "https://orcid.org/0000-0002-9226-9693",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-9226-9693"
+       ]
+      },
+      "acted_on_behalf_of": [],
+      "institutions": [
+       {
+        "id": "https://openalex.org/I172980758",
+        "display_name": "Kennesaw State University",
+        "ror": "https://ror.org/00jeqjx33",
+        "country_code": "US",
+        "type": "education",
+        "lineage": [
+         "https://openalex.org/I172980758"
+        ]
+       }
+      ],
+      "countries": [
+       "US"
+      ],
+      "is_corresponding": false,
+      "contributor_roles": [],
+      "raw_author_name": "Joseph F. Hair",
+      "raw_affiliation_strings": [
+       "Kennesaw State University"
+      ],
+      "raw_orcid": null,
+      "affiliations": [
+       {
+        "raw_affiliation_string": "Kennesaw State University",
+        "institution_ids": [
+         "https://openalex.org/I172980758"
+        ]
+       }
+      ]
+     },
+     {
+      "author_position": "middle",
+      "author": {
+       "id": "https://openalex.org/A5043993835",
+       "display_name": "G. Tomas M. Hult",
+       "type": null,
+       "orcid": "https://orcid.org/0000-0003-1728-7856",
+       "observed_orcids": [
+        "https://orcid.org/0000-0003-1728-7856"
+       ]
+      },
+      "acted_on_behalf_of": [],
+      "institutions": [
+       {
+        "id": "https://openalex.org/I87216513",
+        "display_name": "Michigan State University",
+        "ror": "https://ror.org/05hs6h993",
+        "country_code": "US",
+        "type": "education",
+        "lineage": [
+         "https://openalex.org/I87216513"
+        ]
+       }
+      ],
+      "countries": [
+       "US"
+      ],
+      "is_corresponding": false,
+      "contributor_roles": [],
+      "raw_author_name": "G. Tomas M. Hult",
+      "raw_affiliation_strings": [
+       "Michigan State University"
+      ],
+      "raw_orcid": null,
+      "affiliations": [
+       {
+        "raw_affiliation_string": "Michigan State University",
+        "institution_ids": [
+         "https://openalex.org/I87216513"
+        ]
+       }
+      ]
+     },
+     {
+      "author_position": "middle",
+      "author": {
+       "id": "https://openalex.org/A5087109003",
+       "display_name": "Christian M. Ringle",
+       "type": null,
+       "orcid": "https://orcid.org/0000-0002-7027-8804",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-7027-8804"
+       ]
+      },
+      "acted_on_behalf_of": [],
+      "institutions": [
+       {
+        "id": "https://openalex.org/I884043246",
+        "display_name": "Hamburg University of Technology",
+        "ror": "https://ror.org/04bs1pb34",
+        "country_code": "DE",
+        "type": "education",
+        "lineage": [
+         "https://openalex.org/I884043246"
+        ]
+       }
+      ],
+      "countries": [
+       "DE"
+      ],
+      "is_corresponding": false,
+      "contributor_roles": [],
+      "raw_author_name": "Christian M. Ringle",
+      "raw_affiliation_strings": [
+       "Hamburg University of Technology"
+      ],
+      "raw_orcid": null,
+      "affiliations": [
+       {
+        "raw_affiliation_string": "Hamburg University of Technology",
+        "institution_ids": [
+         "https://openalex.org/I884043246"
+        ]
+       }
+      ]
+     },
+     {
+      "author_position": "last",
+      "author": {
+       "id": "https://openalex.org/A5053369574",
+       "display_name": "Marko Sarstedt",
+       "type": null,
+       "orcid": "https://orcid.org/0000-0002-5424-4268",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-5424-4268"
+       ]
+      },
+      "acted_on_behalf_of": [],
+      "institutions": [
+       {
+        "id": "https://openalex.org/I95793202",
+        "display_name": "Otto-von-Guericke-Universität Magdeburg",
+        "ror": "https://ror.org/00ggpsq73",
+        "country_code": "DE",
+        "type": "education",
+        "lineage": [
+         "https://openalex.org/I95793202"
+        ]
+       }
+      ],
+      "countries": [
+       "DE"
+      ],
+      "is_corresponding": false,
+      "contributor_roles": [],
+      "raw_author_name": "Marko Sarstedt",
+      "raw_affiliation_strings": [
+       "Otto von Guericke Universitat, Magdeburg"
+      ],
+      "raw_orcid": null,
+      "affiliations": [
+       {
+        "raw_affiliation_string": "Otto von Guericke Universitat, Magdeburg",
+        "institution_ids": [
+         "https://openalex.org/I95793202"
+        ]
+       }
+      ]
+     }
+    ],
+    "primary_location": {
+     "id": "pmh:oai:digitalcommons.kennesaw.edu:facbooks2014-1038",
+     "doi": null,
+     "is_oa": false,
+     "landing_page_url": "https://digitalcommons.kennesaw.edu/facbooks2014/39",
+     "pdf_url": null,
+     "source": {
+      "id": "https://openalex.org/S4377196456",
+      "display_name": "DigitalCommons - Kennesaw State University (Kennesaw State University)",
+      "issn_l": null,
+      "issn": null,
+      "is_oa": false,
+      "is_in_doaj": false,
+      "is_core": false,
+      "is_suspected_hijacked": false,
+      "listed_in": [],
+      "host_organization": "https://openalex.org/I172980758",
+      "host_organization_name": "Kennesaw State University",
+      "host_organization_lineage": [
+       "https://openalex.org/I172980758"
+      ],
+      "host_organization_lineage_names": [],
+      "type": "repository"
+     },
+     "license": null,
+     "license_id": null,
+     "version": "submittedVersion",
+     "is_accepted": false,
+     "is_published": false,
+     "raw_source_name": "2014 Faculty Bookshelf",
+     "raw_type": "text"
+    },
+    "type": "book-review",
+    "biblio": {
+     "volume": null,
+     "issue": null,
+     "first_page": null,
+     "last_page": null
+    },
+    "is_retracted": false
+   },
+   {
+    "id": "https://openalex.org/W2000380427",
+    "doi": "https://doi.org/10.1080/1743727x.2015.1005806",
+    "title": "A primer on partial least squares structural equation modeling (PLS-SEM)",
+    "publication_year": 2015,
+    "authorships": [
+     {
+      "author_position": "first",
+      "author": {
+       "id": "https://openalex.org/A5060754876",
+       "display_name": "Adrián Leguina",
+       "type": null,
+       "orcid": "https://orcid.org/0000-0002-9229-2033",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-9229-2033"
+       ]
+      },
+      "acted_on_behalf_of": [],
+      "institutions": [
+       {
+        "id": "https://openalex.org/I28407311",
+        "display_name": "University of Manchester",
+        "ror": "https://ror.org/027m9bs27",
+        "country_code": "GB",
+        "type": "education",
+        "lineage": [
+         "https://openalex.org/I28407311"
+        ]
+       }
+      ],
+      "countries": [
+       "GB"
+      ],
+      "is_corresponding": true,
+      "contributor_roles": [],
+      "raw_author_name": "Adrian Leguina",
+      "raw_affiliation_strings": [
+       "Cathie Marsh Institute for Social Research (CMIST), The University of Manchester, Manchester, UK"
+      ],
+      "raw_orcid": null,
+      "affiliations": [
+       {
+        "raw_affiliation_string": "Cathie Marsh Institute for Social Research (CMIST), The University of Manchester, Manchester, UK",
+        "institution_ids": [
+         "https://openalex.org/I28407311"
+        ]
+       }
+      ]
+     }
+    ],
+    "primary_location": {
+     "id": "doi:10.1080/1743727x.2015.1005806",
+     "doi": "https://doi.org/10.1080/1743727x.2015.1005806",
+     "is_oa": false,
+     "landing_page_url": "https://doi.org/10.1080/1743727x.2015.1005806",
+     "pdf_url": null,
+     "source": {
+      "id": "https://openalex.org/S114106686",
+      "display_name": "International Journal of Research & Method in Education",
+      "issn_l": "1743-727X",
+      "issn": [
+       "1743-727X",
+       "1743-7288"
+      ],
+      "is_oa": false,
+      "is_in_doaj": false,
+      "is_core": true,
+      "is_suspected_hijacked": false,
+      "listed_in": [
+       "cwts-core",
+       "erih-plus",
+       "jufo-1",
+       "norway-1",
+       "poland-100",
+       "russia-white-list-1",
+       "vabb-shw"
+      ],
+      "host_organization": "https://openalex.org/P4310319847",
+      "host_organization_name": "Routledge",
+      "host_organization_lineage": [
+       "https://openalex.org/P4310319847",
+       "https://openalex.org/P4310320547",
+       "https://openalex.org/P4310320449"
+      ],
+      "host_organization_lineage_names": [
+       "Routledge",
+       "Taylor & Francis",
+       "Informa"
+      ],
+      "type": "journal"
+     },
+     "license": null,
+     "license_id": null,
+     "version": "publishedVersion",
+     "is_accepted": true,
+     "is_published": true,
+     "raw_source_name": "International Journal of Research &amp; Method in Education",
+     "raw_type": "journal-article"
+    },
+    "type": "book-review",
+    "biblio": {
+     "volume": "38",
+     "issue": "2",
+     "first_page": "220",
+     "last_page": "221"
+    },
+    "is_retracted": false
+   },
+   {
+    "id": "https://openalex.org/W7219199966",
+    "doi": null,
+    "title": "A Primer on Partial Least Squares Structural Equation Modeling (PLS-SEM)",
+    "publication_year": 2025,
+    "authorships": [
+     {
+      "author_position": "first",
+      "author": {
+       "id": "https://openalex.org/A5041054593",
+       "display_name": "Amarjeet Singh Mastana",
+       "type": null,
+       "orcid": "https://orcid.org/0000-0002-1777-6492",
+       "observed_orcids": [
+        "https://orcid.org/0000-0002-1777-6492"
+       ]
+      },
+      "acted_on_behalf_of": [],
+      "institutions": [],
+      "countries": [
+       "TH"
+      ],
+      "is_corresponding": true,
+      "contributor_roles": [],
+      "raw_author_name": "Mastana, Amarjeet S.",
+      "raw_affiliation_strings": [
+       "Lecturer, FBA , St. Teresa International University , Thailand"
+      ],
+      "raw_orcid": null,
+      "affiliations": [
+       {
+        "raw_affiliation_string": "Lecturer, FBA , St. Teresa International University , Thailand",
+        "institution_ids": []
+       }
+      ]
+     }
+    ],
+    "primary_location": {
+     "id": "pmh:oai:so19.tci-thaijo.org:article/1373",
+     "doi": null,
+     "is_oa": true,
+     "landing_page_url": "https://so19.tci-thaijo.org/index.php/WJHS/article/view/1373",
+     "pdf_url": "https://so19.tci-thaijo.org/index.php/WJHS/article/download/1373/923",
+     "source": {
+      "id": "https://openalex.org/S7407067846",
+      "display_name": "Wisdom Journal of Humanities and Social Sciences",
+      "issn_l": "3056-9923",
+      "issn": [
+       "3056-9923"
+      ],
+      "is_oa": true,
+      "is_in_doaj": false,
+      "is_core": false,
+      "is_suspected_hijacked": false,
+      "listed_in": [],
+      "host_organization": null,
+      "host_organization_name": null,
+      "host_organization_lineage": [],
+      "host_organization_lineage_names": [],
+      "type": "journal"
+     },
+     "license": null,
+     "license_id": null,
+     "version": "publishedVersion",
+     "is_accepted": true,
+     "is_published": true,
+     "raw_source_name": "3056-9923",
+     "raw_type": "info:eu-repo/semantics/article"
+    },
+    "type": "book-review",
+    "biblio": {
+     "volume": "2",
+     "issue": null,
+     "first_page": null,
+     "last_page": null
+    },
+    "is_retracted": false
+   },
+   {
+    "id": "https://openalex.org/W832156046",
+    "doi": "https://doi.org/10.54055/ejtr.v6i2.134",
+    "title": "Hair, J. F. Jr., Hult, G. T. M., Ringle, C. M., Sarstedt, M. (2014). A Primer on Partial Least Squares Structural Equation Modeling (PLS-SEM). Sage Publications. ISBN: 978-1-4522-1744-4. 307 pp.",
+    "publication_year": 2013,
+    "authorships": [
+     {
+      "author_position": "first",
+      "author": {
+       "id": "https://openalex.org/A5007329580",
+       "display_name": "Lawrence Hoc Nang Fong",
+       "type": null,
+       "orcid": "https://orcid.org/0000-0001-7107-3360",
+       "observed_orcids": [
+        "https://orcid.org/0000-0001-7107-3360"
+       ]
+      },
+      "acted_on_behalf_of": [],
+      "institutions": [
+       {
+        "id": "https://openalex.org/I14243506",
+        "display_name": "Hong Kong Polytechnic University",
+        "ror": "https://ror.org/0030zas98",
+        "country_code": "HK",
+        "type": "education",
+        "lineage": [
+         "https://openalex.org/I14243506"
+        ]
+       }
+      ],
+      "countries": [
+       "HK"
+      ],
+      "is_corresponding": false,
+      "contributor_roles": [],
+      "raw_author_name": "Lawrence Fong",
+      "raw_affiliation_strings": [
+       "School of Hotel and Tourism Management, The Hong Kong Polytechnic University, 17 Science Museum Road, TST East, Kowloon, Hong Kong; e-mails: lawrence.fong@connect.polyu.hk; rob.law@polyu.edu.hk",
+       "School of Hotel and Tourism Management, The Hong Kong Polytechnic University, 17 Science Museum Road, TST East, Kowloon, Hong Kong"
+      ],
+      "raw_orcid": null,
+      "affiliations": [
+       {
+        "raw_affiliation_string": "School of Hotel and Tourism Management, The Hong Kong Polytechnic University, 17 Science Museum Road, TST East, Kowloon, Hong Kong; e-mails: lawrence.fong@connect.polyu.hk; rob.law@polyu.edu.hk",
+        "institution_ids": [
+         "https://openalex.org/I14243506"
+        ]
+       },
+       {
+        "raw_affiliation_string": "School of Hotel and Tourism Management, The Hong Kong Polytechnic University, 17 Science Museum Road, TST East, Kowloon, Hong Kong",
+        "institution_ids": [
+         "https://openalex.org/I14243506"
+        ]
+       }
+      ]
+     },
+     {
+      "author_position": "last",
+      "author": {
+       "id": "https://openalex.org/A5005460332",
+       "display_name": "Rob Law",
+       "type": null,
+       "orcid": "https://orcid.org/0000-0001-7199-3757",
+       "observed_orcids": [
+        "https://orcid.org/0000-0001-7199-3757"
+       ]
+      },
+      "acted_on_behalf_of": [],
+      "institutions": [
+       {
+        "id": "https://openalex.org/I14243506",
+        "display_name": "Hong Kong Polytechnic University",
+        "ror": "https://ror.org/0030zas98",
+        "country_code": "HK",
+        "type": "education",
+        "lineage": [
+         "https://openalex.org/I14243506"
+        ]
+       }
+      ],
+      "countries": [
+       "HK"
+      ],
+      "is_corresponding": false,
+      "contributor_roles": [],
+      "raw_author_name": "Rob Law",
+      "raw_affiliation_strings": [
+       "School of Hotel and Tourism Management, The Hong Kong Polytechnic University, 17 Science Museum Road, TST East, Kowloon, Hong Kong; e-mails: lawrence.fong@connect.polyu.hk; rob.law@polyu.edu.hk",
+       "School of Hotel and Tourism Management, The Hong Kong Polytechnic University, 17 Science Museum Road, TST East, Kowloon, Hong Kong"
+      ],
+      "raw_orcid": null,
+      "affiliations": [
+       {
+        "raw_affiliation_string": "School of Hotel and Tourism Management, The Hong Kong Polytechnic University, 17 Science Museum Road, TST East, Kowloon, Hong Kong; e-mails: lawrence.fong@connect.polyu.hk; rob.law@polyu.edu.hk",
+        "institution_ids": [
+         "https://openalex.org/I14243506"
+        ]
+       },
+       {
+        "raw_affiliation_string": "School of Hotel and Tourism Management, The Hong Kong Polytechnic University, 17 Science Museum Road, TST East, Kowloon, Hong Kong",
+        "institution_ids": [
+         "https://openalex.org/I14243506"
+        ]
+       }
+      ]
+     }
+    ],
+    "primary_location": {
+     "id": "doi:10.54055/ejtr.v6i2.134",
+     "doi": "https://doi.org/10.54055/ejtr.v6i2.134",
+     "is_oa": true,
+     "landing_page_url": "https://doi.org/10.54055/ejtr.v6i2.134",
+     "pdf_url": "https://ejtr.vumk.eu/index.php/about/article/download/134/133",
+     "source": {
+      "id": "https://openalex.org/S2764366940",
+      "display_name": "European Journal of Tourism Research",
+      "issn_l": "1994-7658",
+      "issn": [
+       "1994-7658",
+       "1314-0817"
+      ],
+      "is_oa": true,
+      "is_in_doaj": true,
+      "is_core": true,
+      "is_suspected_hijacked": false,
+      "listed_in": [
+       "abdc-c",
+       "anvur-scientific",
+       "cwts-core",
+       "doaj",
+       "erih-plus",
+       "fnege-4",
+       "jufo-1",
+       "norway-1",
+       "poland-40",
+       "russia-white-list-2"
+      ],
+      "host_organization": "https://openalex.org/P4310314744",
+      "host_organization_name": "Varna University of Management",
+      "host_organization_lineage": [
+       "https://openalex.org/P4310314744"
+      ],
+      "host_organization_lineage_names": [
+       "Varna University of Management"
+      ],
+      "type": "journal"
+     },
+     "license": "cc-by",
+     "license_id": "https://openalex.org/licenses/cc-by",
+     "version": "publishedVersion",
+     "is_accepted": true,
+     "is_published": true,
+     "raw_source_name": "European Journal of Tourism Research",
+     "raw_type": "journal-article"
+    },
+    "type": "book-review",
+    "biblio": {
+     "volume": "6",
+     "issue": "2",
+     "first_page": "211",
+     "last_page": "213"
+    },
+    "is_retracted": false
+   }
+  ],
+  "group_by": []
+ }
+}

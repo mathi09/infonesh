@@ -1,0 +1,60 @@
+{
+ "id": "https://openalex.org/S3354691",
+ "issn_l": "1462-6004",
+ "issn": [
+  "1462-6004",
+  "1758-7840"
+ ],
+ "display_name": "Journal of Small Business and Enterprise Development",
+ "host_organization": "https://openalex.org/P4310319811",
+ "host_organization_name": "Emerald Publishing Limited",
+ "works_count": 1523,
+ "oa_works_count": 344,
+ "cited_by_count": 99969,
+ "is_oa": false,
+ "is_in_doaj": false,
+ "is_in_doaj_since_year": null,
+ "is_high_oa_rate": false,
+ "is_high_oa_rate_since_year": null,
+ "is_in_scielo": false,
+ "is_ojs": false,
+ "is_preprint_repository": false,
+ "is_core": true,
+ "is_suspected_hijacked": false,
+ "listed_in": [
+  "abdc-c",
+  "anvur-class-a",
+  "anvur-scientific",
+  "cwts-core",
+  "fnege-4",
+  "jufo-1",
+  "norway-1",
+  "poland-70",
+  "russia-white-list-1",
+  "vabb-shw"
+ ],
+ "oa_flip_year": null,
+ "first_publication_year": 1994,
+ "last_publication_year": 2026,
+ "ids": {
+  "openalex": "https://openalex.org/S3354691",
+  "issn_l": "1462-6004",
+  "issn": [
+   "1462-6004",
+   "1758-7840"
+  ],
+  "mag": "3354691",
+  "wikidata": "https://www.wikidata.org/entity/Q15750115"
+ },
+ "homepage_url": "http://www.emeraldinsight.com/1462-6004.htm",
+ "apc_prices": [],
+ "apc_usd": null,
+ "country_code": "GB",
+ "societies": [],
+ "alternate_titles": [
+  "Small business and enterprise development"
+ ],
+ "type": "journal",
+ "updated_date": "2026-12-10T14:59:42",
+ "created_date": "2016-06-24T00:00:00"
+}

@@ -1,0 +1,344 @@
+{
+ "request": {
+  "url": "https://api.crossref.org/works",
+  "params": {
+   "query.bibliographic": "Braun 2006 Using thematic analysis in psychology Qual Res Psychol",
+   "rows": "5",
+   "select": "DOI,title,author,issued,published-print,published-online,container-title,type,volume,issue,page,publisher,updated-by,score"
+  },
+  "retrieved_at": "2026-12-11T00:43:46+00:00"
+ },
+ "status": 200,
+ "body": {
+  "status": "ok",
+  "message-type": "work-list",
+  "message-version": "1.0.0",
+  "message": {
+   "facets": {},
+   "total-results": 17322913,
+   "items": [
+    {
+     "publisher": "Informa UK Limited",
+     "issue": "2",
+     "published-print": {
+      "date-parts": [
+       [
+        2006,
+        1
+       ]
+      ]
+     },
+     "DOI": "10.1191/1478088706qp063oa",
+     "type": "journal-article",
+     "page": "77-101",
+     "title": [
+      "Using thematic analysis in psychology"
+     ],
+     "volume": "3",
+     "author": [
+      {
+       "given": "Virginia",
+       "family": "Braun",
+       "sequence": "first",
+       "affiliation": [
+        {
+         "name": "University of Auckland"
+        }
+       ],
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Victoria",
+       "family": "Clarke",
+       "sequence": "additional",
+       "affiliation": [
+        {
+         "name": "University of the West of England"
+        }
+       ],
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "published-online": {
+      "date-parts": [
+       [
+        2008,
+        7,
+        21
+       ]
+      ]
+     },
+     "container-title": [
+      "Qualitative Research in Psychology"
+     ],
+     "score": 38.920147,
+     "issued": {
+      "date-parts": [
+       [
+        2006,
+        1
+       ]
+      ]
+     }
+    },
+    {
+     "publisher": "SAGE Publications Ltd",
+     "published-print": {
+      "date-parts": [
+       [
+        2021
+       ]
+      ]
+     },
+     "DOI": "10.4135/9781036232078.n9",
+     "type": "book-chapter",
+     "title": [
+      "Thematic Analysis"
+     ],
+     "author": [
+      {
+       "given": "Virginia",
+       "family": "Braun",
+       "sequence": "first",
+       "affiliation": [],
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Victoria",
+       "family": "Clarke",
+       "sequence": "additional",
+       "affiliation": [],
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "container-title": [
+      "Analysing Qualitative Data in Psychology"
+     ],
+     "score": 32.35342,
+     "issued": {
+      "date-parts": [
+       [
+        2021
+       ]
+      ]
+     }
+    },
+    {
+     "publisher": "Springer New York",
+     "published-print": {
+      "date-parts": [
+       [
+        2014
+       ]
+      ]
+     },
+     "DOI": "10.1007/978-1-4614-5583-7_311",
+     "type": "book-chapter",
+     "page": "1947-1952",
+     "title": [
+      "Thematic Analysis"
+     ],
+     "author": [
+      {
+       "given": "Victoria",
+       "family": "Clarke",
+       "sequence": "first",
+       "affiliation": [],
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Virginia",
+       "family": "Braun",
+       "sequence": "additional",
+       "affiliation": [],
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "container-title": [
+      "Encyclopedia of Critical Psychology"
+     ],
+     "score": 30.946026,
+     "issued": {
+      "date-parts": [
+       [
+        2014
+       ]
+      ]
+     }
+    },
+    {
+     "publisher": "American Psychological Association (APA)",
+     "issue": "1",
+     "DOI": "10.1037/qup0000196",
+     "type": "journal-article",
+     "page": "3-26",
+     "title": [
+      "Conceptual and design thinking for thematic analysis."
+     ],
+     "volume": "9",
+     "author": [
+      {
+       "ORCID": "https://orcid.org/0000-0002-3435-091X",
+       "authenticated-orcid": false,
+       "given": "Virginia",
+       "family": "Braun",
+       "sequence": "first",
+       "affiliation": [],
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "ORCID": "https://orcid.org/0000-0001-9405-7363",
+       "authenticated-orcid": false,
+       "given": "Victoria",
+       "family": "Clarke",
+       "sequence": "additional",
+       "affiliation": [],
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "published-online": {
+      "date-parts": [
+       [
+        2022,
+        2
+       ]
+      ]
+     },
+     "container-title": [
+      "Qualitative Psychology"
+     ],
+     "score": 29.310293,
+     "issued": {
+      "date-parts": [
+       [
+        2022,
+        2
+       ]
+      ]
+     }
+    },
+    {
+     "publisher": "SAGE Publications, Inc.",
+     "published-print": {
+      "date-parts": [
+       [
+        2025
+       ]
+      ]
+     },
+     "DOI": "10.4135/9781529674750.n35",
+     "type": "book-chapter",
+     "title": [
+      "Thematic Analysis"
+     ],
+     "author": [
+      {
+       "given": "Virginia",
+       "family": "Braun",
+       "sequence": "first",
+       "affiliation": [],
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Victoria",
+       "family": "Clarke",
+       "sequence": "additional",
+       "affiliation": [],
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Gareth",
+       "family": "Terry",
+       "sequence": "additional",
+       "affiliation": [],
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Lucie",
+       "family": "Wheeler",
+       "sequence": "additional",
+       "affiliation": [],
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "container-title": [
+      "The Sage Handbook of Health Psychology: Contexts, Theory and Methods in Health Psychology"
+     ],
+     "score": 28.862307,
+     "issued": {
+      "date-parts": [
+       [
+        2025
+       ]
+      ]
+     }
+    }
+   ],
+   "items-per-page": 5,
+   "query": {
+    "start-index": 0,
+    "search-terms": null
+   }
+  }
+ }
+}

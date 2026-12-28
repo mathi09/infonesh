@@ -1,0 +1,384 @@
+{
+ "request": {
+  "url": "https://api.crossref.org/works",
+  "params": {
+   "query.bibliographic": "Rahim 2020 Cloud readiness of village enterprises Journal of Rural Commerce",
+   "rows": "5",
+   "select": "DOI,title,author,issued,published-print,published-online,container-title,type,volume,issue,page,publisher,updated-by,score"
+  },
+  "retrieved_at": "2026-12-11T00:44:52+00:00"
+ },
+ "status": 200,
+ "body": {
+  "status": "ok",
+  "message-type": "work-list",
+  "message-version": "1.0.0",
+  "message": {
+   "facets": {},
+   "total-results": 9242316,
+   "items": [
+    {
+     "publisher": "Centro Latino Americano de Estudios en Informatica",
+     "issue": "2",
+     "DOI": "10.19153/cleiej.25.2.11",
+     "type": "journal-article",
+     "title": [
+      "Designing a Diagnosis Instrument to Determine e-Commerce Readiness for Micro and Small Enterprises in Rural Areas"
+     ],
+     "volume": "25",
+     "author": [
+      {
+       "given": "Michael",
+       "family": "Barquero",
+       "sequence": "first",
+       "affiliation": [],
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Gabriela",
+       "family": "Marín-Raventós",
+       "sequence": "additional",
+       "affiliation": [],
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Gustavo",
+       "family": "López",
+       "sequence": "additional",
+       "affiliation": [],
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "published-online": {
+      "date-parts": [
+       [
+        2022,
+        5,
+        24
+       ]
+      ]
+     },
+     "container-title": [
+      "CLEI Electronic Journal"
+     ],
+     "score": 28.281618,
+     "issued": {
+      "date-parts": [
+       [
+        2022,
+        5,
+        24
+       ]
+      ]
+     }
+    },
+    {
+     "publisher": "Routledge",
+     "published-print": {
+      "date-parts": [
+       [
+        2026,
+        8,
+        20
+       ]
+      ]
+     },
+     "DOI": "10.4324/9781003431602-6",
+     "type": "book-chapter",
+     "page": "103-122",
+     "title": [
+      "E-Commerce"
+     ],
+     "author": [
+      {
+       "ORCID": "https://orcid.org/0000-0001-6860-3447",
+       "authenticated-orcid": false,
+       "given": "Heather E.",
+       "family": "Hudson",
+       "sequence": "first",
+       "affiliation": [],
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "container-title": [
+      "From Rural Village to Smart Village"
+     ],
+     "score": 27.528395,
+     "issued": {
+      "date-parts": [
+       [
+        2026,
+        8,
+        20
+       ]
+      ]
+     }
+    },
+    {
+     "DOI": "10.21203/rs.3.rs-7064214/v1",
+     "title": [
+      "Reimagining Rural Innovation in India – RuTAGe Smart Village Centers and the Village Readiness Level (VRL) Framework"
+     ],
+     "author": [
+      {
+       "ORCID": "https://orcid.org/0009-0009-0210-6064",
+       "authenticated-orcid": false,
+       "given": "Krishnan",
+       "family": "Narayanan",
+       "sequence": "first",
+       "affiliation": [
+        {
+         "name": "Indian Institute of Technology Madras"
+        }
+       ],
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      },
+      {
+       "given": "Sapna",
+       "family": "Poti",
+       "sequence": "additional",
+       "affiliation": [
+        {
+         "name": "Office of the Principal Scientific Adviser, Govt. of India"
+        }
+       ],
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      }
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2025,
+        7,
+        8
+       ]
+      ]
+     },
+     "type": "posted-content",
+     "publisher": "Springer Science and Business Media LLC",
+     "score": 27.316193
+    },
+    {
+     "publisher": "Institute of Research and Community Services Diponegoro University (LPPM UNDIP)",
+     "issue": "1",
+     "published-print": {
+      "date-parts": [
+       [
+        2020,
+        8,
+        24
+       ]
+      ]
+     },
+     "DOI": "10.14710/jis.1.1.2020.58-91",
+     "type": "journal-article",
+     "page": "58-91",
+     "title": [
+      "Village Community Readiness In Estabilishing A Global Village"
+     ],
+     "volume": "1",
+     "author": [
+      {
+       "given": "Eny Boedi",
+       "family": "Orbawati",
+       "sequence": "first",
+       "affiliation": [
+        {
+         "name": "Department of Public Administration, Faculty of Social and Political Sciences,  Universitas Tidar"
+        }
+       ],
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      },
+      {
+       "given": "Sujatmiko",
+       "family": "Sujatmiko",
+       "sequence": "additional",
+       "affiliation": [
+        {
+         "name": "Department of Public Administration, Faculty of Social and Political Sciences,  Universitas Tidar"
+        }
+       ],
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      },
+      {
+       "given": "Fadlurrahman",
+       "family": "Fadlurrahman",
+       "sequence": "additional",
+       "affiliation": [
+        {
+         "name": "Department of Public Administration, Faculty of Social and Political Sciences,  Universitas Tidar"
+        }
+       ],
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      },
+      {
+       "given": "Nike Mutiara",
+       "family": "Fauziah",
+       "sequence": "additional",
+       "affiliation": [
+        {
+         "name": "Department of Public Administration, Faculty of Social and Political Sciences,  Universitas Tidar"
+        }
+       ],
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      }
+     ],
+     "published-online": {
+      "date-parts": [
+       [
+        2020,
+        8,
+        24
+       ]
+      ]
+     },
+     "container-title": [
+      "JURNAL ILMU SOSIAL"
+     ],
+     "score": 26.371887,
+     "issued": {
+      "date-parts": [
+       [
+        2020,
+        8,
+        24
+       ]
+      ]
+     }
+    },
+    {
+     "publisher": "SCITEPRESS - Science and Technology Publications",
+     "published-print": {
+      "date-parts": [
+       [
+        2018
+       ]
+      ]
+     },
+     "DOI": "10.5220/0006883907810788",
+     "type": "proceedings-article",
+     "page": "781-788",
+     "title": [
+      "Cloud Adoption Readiness Assessment Framework for Small and Medium Enterprises in Developing Economies - Evidential Reasoning Approach"
+     ],
+     "author": [
+      {
+       "given": "Mesfin",
+       "family": "Workineh",
+       "sequence": "first",
+       "affiliation": [
+        {
+         "name": "IT Doctorial Program Software Engineering track, Addis Ababa University, Addis Ababa and Ethiopia, --- Select a Country ---"
+        }
+       ],
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Nuno M.",
+       "family": "Garcia",
+       "sequence": "first",
+       "affiliation": [
+        {
+         "name": "Lusophone University of Humanities and Technologies, Lisbon and Portugal, --- Select a Country ---"
+        }
+       ],
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Dida",
+       "family": "Midekso",
+       "sequence": "first",
+       "affiliation": [
+        {
+         "name": "IT Doctorial Program Software Engineering track, Addis Ababa University, Addis Ababa and Ethiopia, --- Select a Country ---"
+        }
+       ],
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "container-title": [
+      "Proceedings of the 13th International Conference on Software Technologies"
+     ],
+     "score": 26.038536,
+     "issued": {
+      "date-parts": [
+       [
+        2018
+       ]
+      ]
+     }
+    }
+   ],
+   "items-per-page": 5,
+   "query": {
+    "start-index": 0,
+    "search-terms": null
+   }
+  }
+ }
+}

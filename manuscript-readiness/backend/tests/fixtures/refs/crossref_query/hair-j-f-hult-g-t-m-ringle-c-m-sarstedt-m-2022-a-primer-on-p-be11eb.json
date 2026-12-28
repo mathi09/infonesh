@@ -1,0 +1,453 @@
+{
+ "request": {
+  "url": "https://api.crossref.org/works",
+  "params": {
+   "query.bibliographic": "Hair 2022 A primer on partial least squares structural equation modeling (PLS-SEM) Sage",
+   "rows": "5",
+   "select": "DOI,title,author,issued,published-print,published-online,container-title,type,volume,issue,page,publisher,updated-by,score"
+  },
+  "retrieved_at": "2026-12-11T00:42:01+00:00"
+ },
+ "status": 200,
+ "body": {
+  "status": "ok",
+  "message-type": "work-list",
+  "message-version": "1.0.0",
+  "message": {
+   "facets": {},
+   "total-results": 248860,
+   "items": [
+    {
+     "DOI": "10.3390/books978-3-0365-2621-8",
+     "title": [
+      "Partial Least Squares Structural Equation Modeling (PLS-SEM) Applications in Economics and Finance"
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2021,
+        12,
+        10
+       ]
+      ]
+     },
+     "published-print": {
+      "date-parts": [
+       [
+        2021,
+        12,
+        10
+       ]
+      ]
+     },
+     "type": "edited-book",
+     "publisher": "MDPI",
+     "score": 71.61032
+    },
+    {
+     "publisher": "Springer Berlin Heidelberg",
+     "published-print": {
+      "date-parts": [
+       [
+        2025
+       ]
+      ]
+     },
+     "DOI": "10.1007/978-3-662-69359-9_466",
+     "type": "book-chapter",
+     "page": "1880-1882",
+     "title": [
+      "Partial Least Squares Structural Equation Modeling (PLS-SEM): A Rapidly Emerging SEM Alternative"
+     ],
+     "author": [
+      {
+       "given": "Joseph F.",
+       "family": "Hair",
+       "sequence": "first",
+       "affiliation": [],
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Misty A.",
+       "family": "Sabol",
+       "sequence": "additional",
+       "affiliation": [],
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "published-online": {
+      "date-parts": [
+       [
+        2025,
+        6,
+        20
+       ]
+      ]
+     },
+     "container-title": [
+      "International Encyclopedia of Statistical Science"
+     ],
+     "score": 69.65352,
+     "issued": {
+      "date-parts": [
+       [
+        2025
+       ]
+      ]
+     }
+    },
+    {
+     "DOI": "10.22541/au.171030806.63706625/v1",
+     "title": [
+      "Determination of Factors Affecting Loyalty through Partial Least Squares Structural Equation Modeling (PLS-SEM)"
+     ],
+     "author": [
+      {
+       "ORCID": "https://orcid.org/0000-0002-2528-9029",
+       "authenticated-orcid": false,
+       "given": "SABAHATTİN",
+       "family": "TEKİNGÜNDÜZ",
+       "sequence": "first",
+       "affiliation": [
+        {
+         "name": "no affiliation"
+        }
+       ],
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      },
+      {
+       "given": "Melis",
+       "family": "Gün",
+       "sequence": "additional",
+       "affiliation": [
+        {
+         "name": "no affiliation"
+        }
+       ],
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      }
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2024,
+        3,
+        13
+       ]
+      ]
+     },
+     "type": "posted-content",
+     "publisher": "Wiley",
+     "score": 68.39334
+    },
+    {
+     "publisher": "Emerald",
+     "issue": "3",
+     "published-print": {
+      "date-parts": [
+       [
+        2019,
+        6,
+        3
+       ]
+      ]
+     },
+     "DOI": "10.1108/intr-10-2018-0447",
+     "type": "journal-article",
+     "page": "398-406",
+     "title": [
+      "Internet research using partial least squares structural equation modeling (PLS-SEM)"
+     ],
+     "volume": "29",
+     "author": [
+      {
+       "given": "Wen-Lung",
+       "family": "Shiau",
+       "sequence": "first",
+       "affiliation": [],
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Marko",
+       "family": "Sarstedt",
+       "sequence": "additional",
+       "affiliation": [],
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Joseph F.",
+       "family": "Hair",
+       "sequence": "additional",
+       "affiliation": [],
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "container-title": [
+      "Internet Research"
+     ],
+     "score": 66.65197,
+     "issued": {
+      "date-parts": [
+       [
+        2019,
+        6,
+        3
+       ]
+      ]
+     }
+    },
+    {
+     "publisher": "OmniaScience",
+     "published-print": {
+      "date-parts": [
+       [
+        2019,
+        7,
+        9
+       ]
+      ]
+     },
+     "DOI": "10.3926/oss.37",
+     "type": "edited-book",
+     "title": [
+      "Manual de Partial Least Squares Structural Equation Modeling (PLS-SEM) (Segunda Edición)"
+     ],
+     "author": [
+      {
+       "given": "Joseph F.",
+       "family": "Hair Jr.",
+       "sequence": "first",
+       "affiliation": [],
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "name": "University of South Alabama",
+       "sequence": "additional",
+       "affiliation": [],
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "ORCID": "https://orcid.org/0000-0003-1728-7856",
+       "authenticated-orcid": false,
+       "given": "G. Tomas",
+       "family": "M. Hult",
+       "sequence": "additional",
+       "affiliation": [],
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "name": "Michigan State University",
+       "sequence": "additional",
+       "affiliation": [],
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "ORCID": "https://orcid.org/0000-0002-7027-8804",
+       "authenticated-orcid": false,
+       "given": "Christian",
+       "family": "M. Ringle",
+       "sequence": "additional",
+       "affiliation": [],
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "name": "Hamburg University of Technology",
+       "sequence": "additional",
+       "affiliation": [],
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "ORCID": "https://orcid.org/0000-0002-5424-4268",
+       "authenticated-orcid": false,
+       "given": "Marko",
+       "family": "Sarstedt",
+       "sequence": "additional",
+       "affiliation": [],
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "name": "Otto-von-Guericke-University Magdeburg",
+       "sequence": "additional",
+       "affiliation": [],
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "ORCID": "https://orcid.org/0000-0002-8362-4163",
+       "authenticated-orcid": false,
+       "given": "Julen",
+       "family": "Castillo Apraiz",
+       "sequence": "additional",
+       "affiliation": [],
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "name": "Universidad del País Vasco / Euskal Herriko Unibertsitatea UPV/EHU",
+       "sequence": "additional",
+       "affiliation": [],
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "ORCID": "https://orcid.org/0000-0003-3839-2006",
+       "authenticated-orcid": false,
+       "given": "Gabriel A.",
+       "family": "Cepeda Carrión",
+       "sequence": "additional",
+       "affiliation": [],
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "name": "Universidad de Sevilla",
+       "sequence": "additional",
+       "affiliation": [],
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "ORCID": "https://orcid.org/0000-0003-4053-7526",
+       "authenticated-orcid": false,
+       "given": "José Luis",
+       "family": "Roldán",
+       "sequence": "additional",
+       "affiliation": [],
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "name": "Universidad de Sevilla",
+       "sequence": "additional",
+       "affiliation": [],
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "published-online": {
+      "date-parts": [
+       [
+        2019,
+        7,
+        9
+       ]
+      ]
+     },
+     "score": 65.179855,
+     "issued": {
+      "date-parts": [
+       [
+        2019,
+        7,
+        9
+       ]
+      ]
+     }
+    }
+   ],
+   "items-per-page": 5,
+   "query": {
+    "start-index": 0,
+    "search-terms": null
+   }
+  }
+ }
+}

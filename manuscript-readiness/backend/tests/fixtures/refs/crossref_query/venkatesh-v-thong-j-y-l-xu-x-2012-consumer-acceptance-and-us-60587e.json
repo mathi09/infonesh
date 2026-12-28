@@ -1,0 +1,380 @@
+{
+ "request": {
+  "url": "https://api.crossref.org/works",
+  "params": {
+   "query.bibliographic": "Venkatesh 2012 Consumer acceptance and use of information technology: Extending the unified theory of acceptance and use of technology MIS Quarterly",
+   "rows": "5",
+   "select": "DOI,title,author,issued,published-print,published-online,container-title,type,volume,issue,page,publisher,updated-by,score"
+  },
+  "retrieved_at": "2026-12-11T00:42:52+00:00"
+ },
+ "status": 200,
+ "body": {
+  "status": "ok",
+  "message-type": "work-list",
+  "message-version": "1.0.0",
+  "message": {
+   "facets": {},
+   "total-results": 860990,
+   "items": [
+    {
+     "publisher": "MIS Quarterly",
+     "issue": "1",
+     "published-print": {
+      "date-parts": [
+       [
+        2012,
+        3,
+        1
+       ]
+      ]
+     },
+     "DOI": "10.2307/41410412",
+     "type": "journal-article",
+     "page": "157-178",
+     "title": [
+      "Consumer Acceptance and Use of Information Technology: Extending the Unified Theory of Acceptance and Use of Technology1"
+     ],
+     "volume": "36",
+     "author": [
+      {
+       "given": "Viswanath",
+       "family": "Venkatesh",
+       "sequence": "first",
+       "affiliation": [
+        {
+         "name": "Sam M. Walton College of Business, University of Arkansas, Fayetteville, AR 72701 U.S.A."
+        }
+       ],
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "James Y. L.",
+       "family": "Thong",
+       "sequence": "additional",
+       "affiliation": [
+        {
+         "name": "Department of ISOM, Hong Kong University of Science and Technology, Clear Water Bay, Kowloon, Hong Kong"
+        }
+       ],
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Xin",
+       "family": "Xu",
+       "sequence": "additional",
+       "affiliation": [
+        {
+         "name": "Department of Management and Marketing, Hong Kong Polytechnic University, Hung Hom, Kowloon, Hong Kong"
+        }
+       ],
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "published-online": {
+      "date-parts": [
+       [
+        2012,
+        3,
+        1
+       ]
+      ]
+     },
+     "container-title": [
+      "MIS Quarterly"
+     ],
+     "score": 95.98837,
+     "issued": {
+      "date-parts": [
+       [
+        2012,
+        3,
+        1
+       ]
+      ]
+     }
+    },
+    {
+     "publisher": "Wiley",
+     "DOI": "10.1002/9781118785317.weom070047",
+     "type": "other",
+     "page": "1-9",
+     "title": [
+      "Technology Acceptance Model And The Unified Theory Of Acceptance And Use Of Technology"
+     ],
+     "author": [
+      {
+       "given": "Viswanath",
+       "family": "Venkatesh",
+       "sequence": "first",
+       "affiliation": [],
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "published-online": {
+      "date-parts": [
+       [
+        2015,
+        1,
+        21
+       ]
+      ]
+     },
+     "container-title": [
+      "Wiley Encyclopedia of Management"
+     ],
+     "score": 67.579285,
+     "issued": {
+      "date-parts": [
+       [
+        2015,
+        1,
+        21
+       ]
+      ]
+     }
+    },
+    {
+     "publisher": "American Psychological Association (APA)",
+     "published-print": {
+      "date-parts": [
+       [
+        2018,
+        9,
+        10
+       ]
+      ]
+     },
+     "DOI": "10.1037/t57179-000",
+     "type": "dataset",
+     "title": [
+      "Unified Theory of Acceptance and Use of Technology--Revised"
+     ],
+     "author": [
+      {
+       "given": "Viswanath",
+       "family": "Venkatesh",
+       "sequence": "first",
+       "affiliation": [],
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "James Y. L.",
+       "family": "Thong",
+       "sequence": "additional",
+       "affiliation": [],
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Xin",
+       "family": "Xu",
+       "sequence": "additional",
+       "affiliation": [],
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "container-title": [
+      "PsycTESTS Dataset"
+     ],
+     "score": 67.22848,
+     "issued": {
+      "date-parts": [
+       [
+        2012
+       ]
+      ]
+     }
+    },
+    {
+     "publisher": "Elsevier BV",
+     "issue": "4",
+     "published-print": {
+      "date-parts": [
+       [
+        2015,
+        10
+       ]
+      ]
+     },
+     "DOI": "10.1016/j.giq.2015.09.005",
+     "type": "journal-article",
+     "page": "429-440",
+     "title": [
+      "Acceptance and use predictors of open data technologies: Drawing upon the unified theory of acceptance and use of technology"
+     ],
+     "volume": "32",
+     "author": [
+      {
+       "given": "Anneke",
+       "family": "Zuiderwijk",
+       "sequence": "first",
+       "affiliation": [],
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Marijn",
+       "family": "Janssen",
+       "sequence": "additional",
+       "affiliation": [],
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Yogesh K.",
+       "family": "Dwivedi",
+       "sequence": "additional",
+       "affiliation": [],
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "container-title": [
+      "Government Information Quarterly"
+     ],
+     "score": 62.3062,
+     "issued": {
+      "date-parts": [
+       [
+        2015,
+        10
+       ]
+      ]
+     }
+    },
+    {
+     "publisher": "Elsevier BV",
+     "published-print": {
+      "date-parts": [
+       [
+        2025,
+        2
+       ]
+      ]
+     },
+     "DOI": "10.1016/j.ijinfomgt.2024.102838",
+     "type": "journal-article",
+     "page": "102838",
+     "title": [
+      "Extending the unified theory of acceptance and use of technology for sustainable technologies context"
+     ],
+     "volume": "80",
+     "author": [
+      {
+       "given": "Catarina",
+       "family": "Neves",
+       "sequence": "first",
+       "affiliation": [],
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Tiago",
+       "family": "Oliveira",
+       "sequence": "additional",
+       "affiliation": [],
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Frederico",
+       "family": "Cruz-Jesus",
+       "sequence": "additional",
+       "affiliation": [],
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Viswanath",
+       "family": "Venkatesh",
+       "sequence": "additional",
+       "affiliation": [],
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "container-title": [
+      "International Journal of Information Management"
+     ],
+     "score": 62.180943,
+     "issued": {
+      "date-parts": [
+       [
+        2025,
+        2
+       ]
+      ]
+     }
+    }
+   ],
+   "items-per-page": 5,
+   "query": {
+    "start-index": 0,
+    "search-terms": null
+   }
+  }
+ }
+}

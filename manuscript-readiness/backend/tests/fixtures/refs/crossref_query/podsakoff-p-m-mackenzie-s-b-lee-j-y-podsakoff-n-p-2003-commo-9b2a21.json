@@ -1,0 +1,393 @@
+{
+ "request": {
+  "url": "https://api.crossref.org/works",
+  "params": {
+   "query.bibliographic": "Podsakoff 2003 Common method biases in behavioral research: A critical review of the literature and recommended remedies Journal of Applied Psychology",
+   "rows": "5",
+   "select": "DOI,title,author,issued,published-print,published-online,container-title,type,volume,issue,page,publisher,updated-by,score"
+  },
+  "retrieved_at": "2026-12-11T00:42:34+00:00"
+ },
+ "status": 200,
+ "body": {
+  "status": "ok",
+  "message-type": "work-list",
+  "message-version": "1.0.0",
+  "message": {
+   "facets": {},
+   "total-results": 2438092,
+   "items": [
+    {
+     "publisher": "American Psychological Association (APA)",
+     "issue": "5",
+     "DOI": "10.1037/0021-9010.88.5.879",
+     "type": "journal-article",
+     "page": "879-903",
+     "title": [
+      "Common method biases in behavioral research: A critical review of the literature and recommended remedies."
+     ],
+     "volume": "88",
+     "author": [
+      {
+       "given": "Philip M.",
+       "family": "Podsakoff",
+       "sequence": "first",
+       "affiliation": [],
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Scott B.",
+       "family": "MacKenzie",
+       "sequence": "additional",
+       "affiliation": [],
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "ORCID": "https://orcid.org/0000-0002-2622-7831",
+       "authenticated-orcid": false,
+       "given": "Jeong-Yeon",
+       "family": "Lee",
+       "sequence": "additional",
+       "affiliation": [],
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Nathan P.",
+       "family": "Podsakoff",
+       "sequence": "additional",
+       "affiliation": [],
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "published-online": {
+      "date-parts": [
+       [
+        2003
+       ]
+      ]
+     },
+     "container-title": [
+      "Journal of Applied Psychology"
+     ],
+     "score": 83.28199,
+     "issued": {
+      "date-parts": [
+       [
+        2003
+       ]
+      ]
+     }
+    },
+    {
+     "publisher": "American Psychological Association (APA)",
+     "issue": "4",
+     "DOI": "10.1037/0021-9010.90.4.710",
+     "type": "journal-article",
+     "page": "710-730",
+     "title": [
+      "The Problem of Measurement Model Misspecification in Behavioral and Organizational Research and Some Recommended Solutions."
+     ],
+     "volume": "90",
+     "author": [
+      {
+       "given": "Scott B.",
+       "family": "MacKenzie",
+       "sequence": "first",
+       "affiliation": [],
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Philip M.",
+       "family": "Podsakoff",
+       "sequence": "additional",
+       "affiliation": [],
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Cheryl Burke",
+       "family": "Jarvis",
+       "sequence": "additional",
+       "affiliation": [],
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "published-online": {
+      "date-parts": [
+       [
+        2005,
+        7
+       ]
+      ]
+     },
+     "container-title": [
+      "Journal of Applied Psychology"
+     ],
+     "score": 39.71713,
+     "issued": {
+      "date-parts": [
+       [
+        2005,
+        7
+       ]
+      ]
+     }
+    },
+    {
+     "publisher": "Elsevier BV",
+     "issue": "4",
+     "published-print": {
+      "date-parts": [
+       [
+        2012,
+        12
+       ]
+      ]
+     },
+     "DOI": "10.1016/j.jretai.2012.08.001",
+     "type": "journal-article",
+     "page": "542-555",
+     "title": [
+      "Common Method Bias in Marketing: Causes, Mechanisms, and Procedural Remedies"
+     ],
+     "volume": "88",
+     "author": [
+      {
+       "given": "Scott B.",
+       "family": "MacKenzie",
+       "sequence": "first",
+       "affiliation": [],
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Philip M.",
+       "family": "Podsakoff",
+       "sequence": "additional",
+       "affiliation": [],
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "container-title": [
+      "Journal of Retailing"
+     ],
+     "score": 33.257767,
+     "issued": {
+      "date-parts": [
+       [
+        2012,
+        12
+       ]
+      ]
+     }
+    },
+    {
+     "publisher": "Springer Science and Business Media LLC",
+     "issue": "1",
+     "published-print": {
+      "date-parts": [
+       [
+        2026,
+        2
+       ]
+      ]
+     },
+     "DOI": "10.1007/s10869-025-10089-6",
+     "type": "journal-article",
+     "page": "1-26",
+     "title": [
+      "Experimental Approaches for Testing Mediation Effects Models: A Review, Assessment, and Recommended Practices"
+     ],
+     "volume": "41",
+     "author": [
+      {
+       "ORCID": "https://orcid.org/0000-0002-8997-8974",
+       "authenticated-orcid": false,
+       "given": "Philip M.",
+       "family": "Podsakoff",
+       "sequence": "first",
+       "affiliation": [],
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "ORCID": "https://orcid.org/0009-0004-2664-2076",
+       "authenticated-orcid": false,
+       "given": "Nathan P.",
+       "family": "Podsakoff",
+       "sequence": "additional",
+       "affiliation": [],
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "ORCID": "https://orcid.org/0000-0001-8614-2023",
+       "authenticated-orcid": false,
+       "given": "Yiduo",
+       "family": "Shao",
+       "sequence": "additional",
+       "affiliation": [],
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "published-online": {
+      "date-parts": [
+       [
+        2026,
+        1,
+        5
+       ]
+      ]
+     },
+     "container-title": [
+      "Journal of Business and Psychology"
+     ],
+     "score": 32.629383,
+     "issued": {
+      "date-parts": [
+       [
+        2026,
+        1,
+        5
+       ]
+      ]
+     }
+    },
+    {
+     "publisher": "American Psychological Association (APA)",
+     "issue": "4",
+     "DOI": "10.1037/xap0000571",
+     "type": "journal-article",
+     "page": "533-545",
+     "title": [
+      "Critical thinking classes can reduce common biases: Results from a field experiment."
+     ],
+     "volume": "32",
+     "author": [
+      {
+       "given": "Michael",
+       "family": "Bishop",
+       "sequence": "first",
+       "affiliation": [],
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "ORCID": "https://orcid.org/0000-0003-4188-0617",
+       "authenticated-orcid": false,
+       "given": "Adam",
+       "family": "Feltz",
+       "sequence": "additional",
+       "affiliation": [],
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "ORCID": "https://orcid.org/0000-0003-4649-6008",
+       "authenticated-orcid": false,
+       "given": "Paul",
+       "family": "Conway",
+       "sequence": "additional",
+       "affiliation": [],
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "published-online": {
+      "date-parts": [
+       [
+        2026,
+        12
+       ]
+      ]
+     },
+     "container-title": [
+      "Journal of Experimental Psychology: Applied"
+     ],
+     "score": 31.048573,
+     "issued": {
+      "date-parts": [
+       [
+        2026,
+        12
+       ]
+      ]
+     }
+    }
+   ],
+   "items-per-page": 5,
+   "query": {
+    "start-index": 0,
+    "search-terms": null
+   }
+  }
+ }
+}

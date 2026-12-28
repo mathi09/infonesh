@@ -1,0 +1,265 @@
+{
+ "request": {
+  "url": "https://api.crossref.org/works",
+  "params": {
+   "query.bibliographic": "Tornatzky 1990 The processes of technological innovation",
+   "rows": "5",
+   "select": "DOI,title,author,issued,published-print,published-online,container-title,type,volume,issue,page,publisher,updated-by,score"
+  },
+  "retrieved_at": "2026-12-11T00:42:42+00:00"
+ },
+ "status": 200,
+ "body": {
+  "status": "ok",
+  "message-type": "work-list",
+  "message-version": "1.0.0",
+  "message": {
+   "facets": {},
+   "total-results": 2989588,
+   "items": [
+    {
+     "publisher": "Springer Science and Business Media LLC",
+     "issue": "1",
+     "published-print": {
+      "date-parts": [
+       [
+        1991,
+        3
+       ]
+      ]
+     },
+     "DOI": "10.1007/bf02371446",
+     "type": "journal-article",
+     "page": "45-46",
+     "title": [
+      "The processes of technological innovation"
+     ],
+     "volume": "16",
+     "author": [
+      {
+       "given": "Robert",
+       "family": "Drazin",
+       "sequence": "first",
+       "affiliation": [],
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "container-title": [
+      "The Journal of Technology Transfer"
+     ],
+     "score": 31.29397,
+     "issued": {
+      "date-parts": [
+       [
+        1991,
+        3
+       ]
+      ]
+     }
+    },
+    {
+     "publisher": "Elsevier",
+     "published-print": {
+      "date-parts": [
+       [
+        1980
+       ]
+      ]
+     },
+     "DOI": "10.1016/b978-0-08-026303-8.50052-6",
+     "type": "book-chapter",
+     "page": "164-185",
+     "title": [
+      "Site Visits and Innovation Processes: An Experiment"
+     ],
+     "author": [
+      {
+       "given": "Louis G.",
+       "family": "Tornatzky",
+       "sequence": "first",
+       "affiliation": [],
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Esther O.",
+       "family": "Fergus",
+       "sequence": "additional",
+       "affiliation": [],
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Joseph W.",
+       "family": "Avellar",
+       "sequence": "additional",
+       "affiliation": [],
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "George W.",
+       "family": "Fairweather",
+       "sequence": "additional",
+       "affiliation": [],
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Michael",
+       "family": "Fleischer",
+       "sequence": "additional",
+       "affiliation": [],
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "container-title": [
+      "Innovation and Social Process"
+     ],
+     "score": 27.038258,
+     "issued": {
+      "date-parts": [
+       [
+        1980
+       ]
+      ]
+     }
+    },
+    {
+     "publisher": "WORLD SCIENTIFIC",
+     "published-print": {
+      "date-parts": [
+       [
+        2020,
+        3
+       ]
+      ]
+     },
+     "DOI": "10.1142/9789811211461_0007",
+     "type": "book-chapter",
+     "page": "207-243",
+     "title": [
+      "INNOVATION IN PROCESSES"
+     ],
+     "published-online": {
+      "date-parts": [
+       [
+        2020,
+        3,
+        18
+       ]
+      ]
+     },
+     "container-title": [
+      "Technological Innovation"
+     ],
+     "score": 24.903067,
+     "issued": {
+      "date-parts": [
+       [
+        2020,
+        3
+       ]
+      ]
+     }
+    },
+    {
+     "publisher": "American Psychological Association",
+     "DOI": "10.1037/10055-002",
+     "type": "book-chapter",
+     "page": "57-83",
+     "title": [
+      "Technological change and the structure of work."
+     ],
+     "author": [
+      {
+       "given": "Louis G.",
+       "family": "Tornatzky",
+       "sequence": "first",
+       "affiliation": [],
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "container-title": [
+      "Psychology and work: Productivity, change, and employment."
+     ],
+     "score": 24.296,
+     "issued": {
+      "date-parts": [
+       [
+        null
+       ]
+      ]
+     }
+    },
+    {
+     "publisher": "Routledge",
+     "published-print": {
+      "date-parts": [
+       [
+        2002,
+        9,
+        11
+       ]
+      ]
+     },
+     "DOI": "10.4324/9780203020722-22",
+     "type": "book-chapter",
+     "page": "224-239",
+     "title": [
+      "Human resources constraints in technological innovation processes"
+     ],
+     "container-title": [
+      "Economics of Structural and Technological Change"
+     ],
+     "score": 24.286583,
+     "issued": {
+      "date-parts": [
+       [
+        2002,
+        9,
+        11
+       ]
+      ]
+     }
+    }
+   ],
+   "items-per-page": 5,
+   "query": {
+    "start-index": 0,
+    "search-terms": null
+   }
+  }
+ }
+}

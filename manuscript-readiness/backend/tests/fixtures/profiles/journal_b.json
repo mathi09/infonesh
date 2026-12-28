@@ -1,0 +1,21 @@
+{
+  "journal_name": "Asian Journal of Test Digital Entrepreneurship (fictional test journal)",
+  "publisher": "Fictional Test Press",
+  "peer_review_type": "double-blind",
+  "article_types_accepted": ["Original article", "Conceptual paper"],
+  "word_limit": {"min": null, "max": 8000, "counts_references": true, "counts_tables": true, "counts_abstract": true,
+                 "counts_appendices": true, "counts_captions": true, "counts_footnotes": true, "counts_declarations": true},
+  "title": {"max_words": null, "max_characters": 150},
+  "abstract": {"max_words": 200, "structured": false, "required_headings": []},
+  "keywords": {"min": 3, "max": 6},
+  "highlights": {"required": false},
+  "graphical_abstract_required": false,
+  "required_sections": [],
+  "required_declarations": ["Funding", "Conflict of interest", "Data availability", "Author contributions",
+                            "AI use declaration"],
+  "reference_style": "Vancouver",
+  "citation_type": "numeric",
+  "spelling": "US",
+  "last_verified_date": "2026-01-15",
+  "verified_by": "Test fixture (fictional journal, not a real journal's requirements)"
+}

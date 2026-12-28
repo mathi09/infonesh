@@ -1,0 +1,251 @@
+{
+ "request": {
+  "url": "https://api.crossref.org/works",
+  "params": {
+   "query.bibliographic": "Ries 2011 The lean startup",
+   "rows": "5",
+   "select": "DOI,title,author,issued,published-print,published-online,container-title,type,volume,issue,page,publisher,updated-by,score"
+  },
+  "retrieved_at": "2026-12-11T00:43:34+00:00"
+ },
+ "status": 200,
+ "body": {
+  "status": "ok",
+  "message-type": "work-list",
+  "message-version": "1.0.0",
+  "message": {
+   "facets": {},
+   "total-results": 4383923,
+   "items": [
+    {
+     "DOI": "10.2139/ssrn.3217403",
+     "title": [
+      "A Brief Overview of the Lean Startup by Eric Ries (2011)"
+     ],
+     "author": [
+      {
+       "given": "Geoffrey Russell",
+       "family": "Archer, PhD",
+       "sequence": "first",
+       "affiliation": [],
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2018
+       ]
+      ]
+     },
+     "type": "posted-content",
+     "publisher": "Elsevier BV",
+     "score": 38.035492
+    },
+    {
+     "publisher": "ResearchHub Technologies, Inc.",
+     "DOI": "10.55277/researchhub.8gxudc4m.1",
+     "type": "report",
+     "title": [
+      "(A Story by) The Lean Startup by Eric Ries"
+     ],
+     "author": [
+      {
+       "given": "lawinm",
+       "family": "cizoleran",
+       "sequence": "first",
+       "affiliation": [],
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      }
+     ],
+     "published-online": {
+      "date-parts": [
+       [
+        2026,
+        4,
+        17
+       ]
+      ]
+     },
+     "score": 36.190426,
+     "issued": {
+      "date-parts": [
+       [
+        2026,
+        4,
+        17
+       ]
+      ]
+     }
+    },
+    {
+     "publisher": "Universidad Privada SISE",
+     "issue": "1",
+     "DOI": "10.33829//emprendeytransforma-0101-2019-83-88",
+     "type": "journal-article",
+     "page": "83-88",
+     "title": [
+      "El método Lean Startup. Cómo crear empresas de éxito utilizando la innovación continua de Eric Ries"
+     ],
+     "volume": "1",
+     "author": [
+      {
+       "ORCID": "https://orcid.org/0000-0002-9059-5401",
+       "authenticated-orcid": false,
+       "given": "Ysmael Jesús",
+       "family": "Ayala Colqui",
+       "sequence": "first",
+       "affiliation": [
+        {
+         "name": "Universidad SISE"
+        }
+       ],
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      }
+     ],
+     "published-online": {
+      "date-parts": [
+       [
+        2019,
+        5,
+        30
+       ]
+      ]
+     },
+     "container-title": [
+      "Emprende y Transforma"
+     ],
+     "score": 28.242264,
+     "issued": {
+      "date-parts": [
+       [
+        2019,
+        5,
+        30
+       ]
+      ]
+     }
+    },
+    {
+     "publisher": "Productivity Press",
+     "published-print": {
+      "date-parts": [
+       [
+        2021,
+        12,
+        30
+       ]
+      ]
+     },
+     "DOI": "10.4324/9780429433887-2",
+     "type": "book-chapter",
+     "page": "7-26",
+     "title": [
+      "Lean Startup in a Nutshell: What Every Executive Should Know about Lean Startup"
+     ],
+     "author": [
+      {
+       "given": "James A.",
+       "family": "Euchner",
+       "sequence": "first",
+       "affiliation": [],
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "container-title": [
+      "Lean Startup in Large Organizations"
+     ],
+     "score": 27.899147,
+     "issued": {
+      "date-parts": [
+       [
+        2021,
+        12,
+        30
+       ]
+      ]
+     }
+    },
+    {
+     "DOI": "10.2139/ssrn.5762204",
+     "title": [
+      "Lean and Flat Work Together: Lean Startup Method, Organizational Hierarchy, and Startup Success"
+     ],
+     "author": [
+      {
+       "given": "Xiaoning",
+       "family": "Wang",
+       "sequence": "first",
+       "affiliation": [],
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      },
+      {
+       "given": "Can",
+       "family": "Hu",
+       "sequence": "additional",
+       "affiliation": [],
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      },
+      {
+       "given": "Tianshu",
+       "family": "Sun",
+       "sequence": "additional",
+       "affiliation": [],
+       "role": [
+        {
+         "role": "author",
+         "vocabulary": "crossref"
+        }
+       ]
+      }
+     ],
+     "issued": {
+      "date-parts": [
+       [
+        2025
+       ]
+      ]
+     },
+     "type": "posted-content",
+     "publisher": "Elsevier BV",
+     "score": 26.827274
+    }
+   ],
+   "items-per-page": 5,
+   "query": {
+    "start-index": 0,
+    "search-terms": null
+   }
+  }
+ }
+}

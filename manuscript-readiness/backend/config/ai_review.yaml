@@ -1,0 +1,24 @@
+# AI-assisted content review (Section 5 C). Starting values for the owner to adjust.
+# Rubrics are in rubrics.yaml, method checklists in method_checklists.yaml, prompts in /prompts.
+
+# Integrity rule 2: every AI finding quotes the manuscript. The quote is searched for in the manuscript text
+# (fuzzy match, 0-100). A finding whose quote is not found is either dropped ("discard") or kept with the label
+# "Unverified" ("unverified"). Unverified findings never lower the score. Both kinds are logged (metadata only).
+quote_match_threshold: 90
+unlocated_quote: unverified        # unverified | discard
+min_quote_characters: 12           # shorter quotes cannot be located reliably and count as not found
+
+max_findings_per_module: 8         # the model is asked for at most this many findings per module
+severity_ceiling: Major            # AI findings are never Critical; Critical is kept for rule-based desk-reject checks
+max_rewrite_words: 80              # a suggested rewrite longer than this is dropped (rule 6: no whole sections)
+
+parallel_requests: 4               # AI requests sent at the same time within one run
+max_text_words: 60000              # manuscript text longer than this is cut for AI review (the cut is reported)
+
+# Order in which the modules run. The first one runs alone so the shared manuscript text is cached by the
+# provider before the others start (Claude prompt caching); the rest run in parallel.
+order: [C9, C1, C2, C3, C4, C5, C6, C7, C8, C11, C12, C10, C13]
+
+# Golden Thread (C9): the stages of the matrix, left to right.
+golden_thread:
+  stages: [problem, gap, research_question, objective, hypothesis, method, result, discussion, conclusion]

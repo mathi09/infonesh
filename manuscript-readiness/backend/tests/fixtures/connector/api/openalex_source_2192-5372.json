@@ -1,0 +1,67 @@
+{
+ "id": "https://openalex.org/S2764797014",
+ "issn_l": "2192-5372",
+ "issn": [
+  "2192-5372"
+ ],
+ "display_name": "Journal of Innovation and Entrepreneurship",
+ "host_organization": "https://openalex.org/P4310319965",
+ "host_organization_name": "Springer Nature",
+ "works_count": 717,
+ "oa_works_count": 717,
+ "cited_by_count": 36781,
+ "is_oa": true,
+ "is_in_doaj": true,
+ "is_in_doaj_since_year": 2012,
+ "is_high_oa_rate": false,
+ "is_high_oa_rate_since_year": null,
+ "is_in_scielo": false,
+ "is_ojs": false,
+ "is_preprint_repository": false,
+ "is_core": true,
+ "is_suspected_hijacked": false,
+ "listed_in": [
+  "anvur-scientific",
+  "cwts-core",
+  "doaj",
+  "jufo-1",
+  "norway-1",
+  "poland-20",
+  "russia-white-list-1",
+  "vabb-shw"
+ ],
+ "oa_flip_year": null,
+ "first_publication_year": 2012,
+ "last_publication_year": 2026,
+ "ids": {
+  "openalex": "https://openalex.org/S2764797014",
+  "issn_l": "2192-5372",
+  "issn": [
+   "2192-5372"
+  ],
+  "mag": "2764797014",
+  "wikidata": "https://www.wikidata.org/entity/Q50816101"
+ },
+ "homepage_url": "https://innovation-entrepreneurship.springeropen.com",
+ "apc_prices": [
+  {
+   "price": 1890,
+   "currency": "USD"
+  },
+  {
+   "price": 1590,
+   "currency": "EUR"
+  },
+  {
+   "price": 1240,
+   "currency": "GBP"
+  }
+ ],
+ "apc_usd": 1890,
+ "country_code": "DE",
+ "societies": [],
+ "alternate_titles": [],
+ "type": "journal",
+ "updated_date": "2026-12-10T14:59:42",
+ "created_date": "2016-06-24T00:00:00"
+}

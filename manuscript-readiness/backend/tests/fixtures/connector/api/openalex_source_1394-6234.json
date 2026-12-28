@@ -1,0 +1,51 @@
+{
+ "id": "https://openalex.org/S157989772",
+ "issn_l": "1394-6234",
+ "issn": [
+  "1394-6234"
+ ],
+ "display_name": "Malaysian Journal of Library & Information Science",
+ "host_organization": "https://openalex.org/P4310321684",
+ "host_organization_name": "University of Malaya",
+ "works_count": 437,
+ "oa_works_count": 427,
+ "cited_by_count": 5637,
+ "is_oa": true,
+ "is_in_doaj": false,
+ "is_in_doaj_since_year": null,
+ "is_high_oa_rate": true,
+ "is_high_oa_rate_since_year": null,
+ "is_in_scielo": false,
+ "is_ojs": true,
+ "is_preprint_repository": false,
+ "is_core": true,
+ "is_suspected_hijacked": false,
+ "listed_in": [
+  "cwts-core",
+  "jufo-1",
+  "poland-40",
+  "russia-white-list-2",
+  "vabb-shw"
+ ],
+ "oa_flip_year": null,
+ "first_publication_year": 1970,
+ "last_publication_year": 2026,
+ "ids": {
+  "openalex": "https://openalex.org/S157989772",
+  "issn_l": "1394-6234",
+  "issn": [
+   "1394-6234"
+  ],
+  "mag": "157989772",
+  "wikidata": "https://www.wikidata.org/entity/Q15758064"
+ },
+ "homepage_url": "http://mjlis.um.edu.my",
+ "apc_prices": [],
+ "apc_usd": null,
+ "country_code": "MY",
+ "societies": [],
+ "alternate_titles": [],
+ "type": "journal",
+ "updated_date": "2026-12-10T14:59:42",
+ "created_date": "2016-06-24T00:00:00"
+}

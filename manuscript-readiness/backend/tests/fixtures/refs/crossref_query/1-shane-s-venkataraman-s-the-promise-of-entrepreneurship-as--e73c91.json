@@ -1,0 +1,305 @@
+{
+ "request": {
+  "url": "https://api.crossref.org/works",
+  "params": {
+   "query.bibliographic": "Shane 2000 The promise of entrepreneurship as a field of research Acad Manage Rev",
+   "rows": "5",
+   "select": "DOI,title,author,issued,published-print,published-online,container-title,type,volume,issue,page,publisher,updated-by,score"
+  },
+  "retrieved_at": "2026-12-11T00:43:06+00:00"
+ },
+ "status": 200,
+ "body": {
+  "status": "ok",
+  "message-type": "work-list",
+  "message-version": "1.0.0",
+  "message": {
+   "facets": {},
+   "total-results": 15917011,
+   "items": [
+    {
+     "publisher": "Springer Berlin Heidelberg",
+     "published-print": {
+      "date-parts": [
+       [
+        2007
+       ]
+      ]
+     },
+     "DOI": "10.1007/978-3-540-48543-8_8",
+     "type": "book-chapter",
+     "page": "171-184",
+     "title": [
+      "The Promise of Entrepreneurship as a Field of Research*"
+     ],
+     "author": [
+      {
+       "given": "Scott",
+       "family": "Shane",
+       "sequence": "first",
+       "affiliation": [],
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Sankaran",
+       "family": "Venkataraman",
+       "sequence": "additional",
+       "affiliation": [],
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "container-title": [
+      "Entrepreneurship"
+     ],
+     "score": 42.080357,
+     "issued": {
+      "date-parts": [
+       [
+        2007
+       ]
+      ]
+     }
+    },
+    {
+     "publisher": "Springer Berlin Heidelberg",
+     "published-print": {
+      "date-parts": [
+       [
+        2007
+       ]
+      ]
+     },
+     "DOI": "10.1007/3-540-48543-0_8",
+     "type": "book-chapter",
+     "page": "171-184",
+     "title": [
+      "The Promise of Entrepreneurship as a Field of Research"
+     ],
+     "author": [
+      {
+       "given": "Scott",
+       "family": "Shane",
+       "sequence": "first",
+       "affiliation": [],
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "Sankaran",
+       "family": "Venkataraman",
+       "sequence": "additional",
+       "affiliation": [],
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "container-title": [
+      "Entrepreneurship"
+     ],
+     "score": 41.986763,
+     "issued": {
+      "date-parts": [
+       [
+        2007
+       ]
+      ]
+     }
+    },
+    {
+     "publisher": "Academy of Management",
+     "issue": "1",
+     "published-print": {
+      "date-parts": [
+       [
+        2000,
+        1
+       ]
+      ]
+     },
+     "DOI": "10.5465/amr.2000.2791611",
+     "type": "journal-article",
+     "page": "217-226",
+     "title": [
+      "The Promise of Entrepreneurship as a Field of Research"
+     ],
+     "volume": "25",
+     "author": [
+      {
+       "given": "SCOTT",
+       "family": "Shane",
+       "sequence": "first",
+       "affiliation": [
+        {
+         "name": "University of Maryland"
+        }
+       ],
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "S.",
+       "family": "Venkataraman",
+       "sequence": "additional",
+       "affiliation": [
+        {
+         "name": "University of Virginia"
+        }
+       ],
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "container-title": [
+      "Academy of Management Review"
+     ],
+     "score": 41.55989,
+     "issued": {
+      "date-parts": [
+       [
+        2000,
+        1
+       ]
+      ]
+     }
+    },
+    {
+     "publisher": "Academy of Management",
+     "issue": "1",
+     "published-print": {
+      "date-parts": [
+       [
+        2000,
+        1
+       ]
+      ]
+     },
+     "DOI": "10.2307/259271",
+     "type": "journal-article",
+     "page": "217",
+     "title": [
+      "The Promise of Enterpreneurship as a Field of Research"
+     ],
+     "volume": "25",
+     "author": [
+      {
+       "given": "Scott",
+       "family": "Shane",
+       "sequence": "first",
+       "affiliation": [],
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      },
+      {
+       "given": "S.",
+       "family": "Venkataraman",
+       "sequence": "additional",
+       "affiliation": [],
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "container-title": [
+      "The Academy of Management Review"
+     ],
+     "score": 33.423134,
+     "issued": {
+      "date-parts": [
+       [
+        2000,
+        1
+       ]
+      ]
+     }
+    },
+    {
+     "publisher": "Academy of Management",
+     "issue": "1",
+     "published-print": {
+      "date-parts": [
+       [
+        2012,
+        1
+       ]
+      ]
+     },
+     "DOI": "10.5465/amr.2011.0078",
+     "type": "journal-article",
+     "page": "10-20",
+     "title": [
+      "Reflections on the 2010 <i>AMR</i> Decade Award: Delivering on the Promise of Entrepreneurship As a Field of Research"
+     ],
+     "volume": "37",
+     "author": [
+      {
+       "given": "Scott",
+       "family": "Shane",
+       "sequence": "first",
+       "affiliation": [
+        {
+         "name": "Case Western Reserve University"
+        }
+       ],
+       "role": [
+        {
+         "vocabulary": "crossref",
+         "role": "author"
+        }
+       ]
+      }
+     ],
+     "container-title": [
+      "Academy of Management Review"
+     ],
+     "score": 31.586721,
+     "issued": {
+      "date-parts": [
+       [
+        2012,
+        1
+       ]
+      ]
+     }
+    }
+   ],
+   "items-per-page": 5,
+   "query": {
+    "start-index": 0,
+    "search-terms": null
+   }
+  }
+ }
+}

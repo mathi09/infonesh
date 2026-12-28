@@ -1,0 +1,38 @@
+# Pre-submission checklist (Section 8). Item texts are in app/i18n/<lang>.json under "checklist".
+# Starting values for the owner to adjust.
+
+# Order of the items in the report.
+items:
+  - cover_letter
+  - suggested_reviewers
+  - orcid
+  - credit
+  - data_availability
+  - ai_disclosure
+  - figure_permissions
+
+# Items that match a declaration of A4 (config/declarations.yaml): found in the manuscript or not, and whether the
+# journal profile lists it under required_declarations.
+declarations:
+  credit: author_contributions
+  data_availability: data_availability
+  ai_disclosure: ai_use
+
+# ORCID iD: a link to orcid.org or the 16-digit iD pattern.
+orcid_patterns:
+  - "orcid\\.org/\\d{4}-\\d{4}-\\d{4}-\\d{3}[\\dX]"
+  - "\\b\\d{4}-\\d{4}-\\d{4}-\\d{3}[\\dX]\\b"
+
+# Figure and table captions that suggest the item was taken or adapted from another work, so permission may be
+# needed. Case-insensitive regular expressions, searched in captions and in the paragraph after each caption.
+reuse_patterns:
+  - "\\badapted (?:from|with permission)"
+  - "\\breproduced (?:from|with permission)"
+  - "\\breprinted (?:from|with permission)"
+  - "\\bsource\\s*:"
+  - "©|\\(c\\)\\s*\\d{4}|\\bcopyright\\b"
+  - "\\bsumber\\s*:"
+  - "\\bdiadaptasi (?:daripada|dari)"
+  - "\\bdipetik (?:daripada|dari)"
+  - "\\bdiubah suai (?:daripada|dari)"
+max_reuse_listed: 10
