@@ -14,7 +14,7 @@ from urllib.parse import urlparse
 from sqlalchemy.orm import Session
 
 from app.connectors.adapters.engine import JournalIdentity, find_adapter, load_adapters
-from app.connectors.apis import scopus
+from app.connectors.apis import clarivate, scopus
 from app.connectors.http import PoliteClient
 from app.connectors.lists import lookup
 from app.core.config import Settings
@@ -71,6 +71,48 @@ def _now() -> str:
     return datetime.now(UTC).isoformat()
 
 
+def _web_of_science(db: Session, client: PoliteClient | None, settings: Settings, issns: list[str]) -> dict[str, Any]:
+    """Web of Science coverage: the Clarivate API when a key is set, else the Master Journal List file.
+
+    When the API answers with an error and a list file is loaded, the file is used and the API's reason is
+    kept, so the user sees why the file was used.
+    """
+    wos: dict[str, Any] = {"index": "wos", "label": "Web of Science"}
+    api_error: str | None = None
+    if clarivate.configured(settings) and client is not None and issns:
+        res: dict[str, Any] = {"status": "not_listed"}
+        for issn in issns:
+            res = clarivate.journal_coverage(client, settings, issn)
+            if res["status"] in ("listed", "error"):
+                break
+        if res["status"] != "error":
+            found = res.get("editions") or []
+            return wos | {
+                "status": res["status"],
+                "source": f"{clarivate.SOURCE}: {', '.join(found)}" if found else clarivate.SOURCE,
+                "retrieved_at": res.get("retrieved_at"),
+                "editions": found,
+                "details": {k: res.get(k) for k in ("journal_id", "title", "publisher", "matched_issn")}
+                if res["status"] == "listed"
+                else None,
+            }
+        api_error = res.get("reason") or "error"
+    lst, entry = lookup(db, "wos_mjl", issns)
+    if lst is None:
+        if api_error:
+            return wos | {"status": "error", "reason": api_error, "source": clarivate.SOURCE,
+                          "retrieved_at": _now()}  # fmt: skip
+        return wos | {"status": "not_checked", "reason": "no_list_file"}
+    return wos | {
+        "status": "listed" if entry else "not_listed",
+        "reason": "clarivate_api_failed" if api_error else None,
+        "api_reason": api_error,
+        "source": f"Master Journal List file {lst.file_name}",
+        "retrieved_at": (lst.file_date.isoformat() if lst.file_date else lst.loaded_at.isoformat()),
+        "details": entry.data if entry else None,
+    }
+
+
 def run_indexing_checks(
     db: Session,
     client: PoliteClient | None,
@@ -119,21 +161,7 @@ def run_indexing_checks(
         if sc.get("homepage_url"):
             rep.official_homepages["scopus"] = sc["homepage_url"]
 
-    # Web of Science: Clarivate API is not connected yet; the Master Journal List file is used when loaded.
-    lst, entry = lookup(db, "wos_mjl", issns)
-    wos: dict[str, Any] = {"index": "wos", "label": "Web of Science"}
-    if lst is None:
-        wos |= {"status": "not_checked", "reason": "no_list_file"}
-    else:
-        wos |= {
-            "status": "listed" if entry else "not_listed",
-            "source": f"Master Journal List file {lst.file_name}",
-            "retrieved_at": (lst.file_date.isoformat() if lst.file_date else lst.loaded_at.isoformat()),
-            "details": entry.data if entry else None,
-        }
-    if settings.clarivate_api_key and lst is None:
-        wos["reason"] = "clarivate_api_not_available"
-    rep.checks.append(wos)
+    rep.checks.append(_web_of_science(db, client, settings, issns))
 
     # SJR quartile (SCImago file)
     lst, entry = lookup(db, "sjr", issns)

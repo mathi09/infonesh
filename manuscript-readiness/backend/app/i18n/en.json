@@ -950,9 +950,12 @@
       "no_api_key": "No API key configured",
       "no_key": "No API key configured",
       "no_list_file": "List file not loaded",
-      "clarivate_api_not_available": "No Clarivate API is used yet. Load the Master Journal List file instead.",
       "not_connected": "This profile was not built from the journal's official sources",
-      "bad_json": "The source returned an unreadable answer"
+      "bad_json": "The source returned an unreadable answer",
+      "key_rejected": "The API key was refused. Check the key and the licence.",
+      "rate_limited": "The source asked the system to slow down. Try again later.",
+      "timeout": "The source did not answer in time",
+      "clarivate_api_failed": "The Clarivate API could not be used, so the Master Journal List file was used instead."
     }
   },
   "legit": {

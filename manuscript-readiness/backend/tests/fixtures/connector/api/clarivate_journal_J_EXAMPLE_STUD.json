@@ -1,0 +1,32 @@
+{
+  "_note": "Synthetic sample built from the published Clarivate Web of Science Journals API schema (developer.clarivate.com, Dec 2026). Not captured from the live API; the journal is made up.",
+  "id": "J_EXAMPLE_STUD",
+  "name": "JOURNAL OF EXAMPLE STUDIES",
+  "jcrTitle": "J EXAMPLE STUD",
+  "isoTitle": "J. Example Stud.",
+  "issn": "1234-5679",
+  "previousIssn": [],
+  "eIssn": "2049-3630",
+  "publisher": {
+    "id": "EXP",
+    "name": "EXAMPLE PRESS",
+    "address": "1 EXAMPLE ROAD",
+    "countryRegion": "MALAYSIA"
+  },
+  "frequency": 4,
+  "firstIssueYear": 2001,
+  "language": "English",
+  "categories": [
+    {
+      "url": "/categories/PC",
+      "name": "MANAGEMENT",
+      "edition": "SSCI"
+    },
+    {
+      "url": "/categories/AA",
+      "name": "INFORMATION SCIENCE",
+      "edition": "SCIE"
+    }
+  ],
+  "journalCitationReports": []
+}

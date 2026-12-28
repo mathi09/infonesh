@@ -1,0 +1,28 @@
+{
+  "_note": "Synthetic sample built from the published Clarivate Web of Science Journals API schema (developer.clarivate.com, Dec 2026). Not captured from the live API; the journal is made up.",
+  "metadata": {
+    "total": 1,
+    "page": 1,
+    "limit": 10
+  },
+  "hits": [
+    {
+      "id": "J_EXAMPLE_STUD_X",
+      "self": "/journals/J_EXAMPLE_STUD_X",
+      "name": "JOURNAL OF EXAMPLE STUDIES",
+      "matches": [
+        {
+          "field": "name",
+          "value": "Journal of Example Studies"
+        }
+      ],
+      "categories": [
+        {
+          "url": "/categories/XX",
+          "name": "MANAGEMENT",
+          "edition": "ESCI"
+        }
+      ]
+    }
+  ]
+}
