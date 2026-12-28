@@ -1,0 +1,86 @@
+@import "tailwindcss";
+
+:root {
+  --background: #f4f6f9;
+  --foreground: #101a2b;
+
+  --navy-950: #060c17;
+  --navy-900: #0b1b32;
+  --navy-800: #10233f;
+  --navy-700: #16304f;
+  --navy-600: #1e3a5f;
+  --royal-600: #2454a8;
+  --royal-500: #3568c4;
+  --royal-400: #5a86d6;
+  --gold-500: #c9a227;
+  --gold-400: #dcb94a;
+  --slate-50: #f7f8fa;
+  --slate-100: #eef1f5;
+  --slate-200: #dde3ea;
+  --slate-300: #c4cdd9;
+  --slate-500: #6b7789;
+  --slate-600: #4c586b;
+  --slate-700: #34404f;
+
+  --success-600: #1f8a5b;
+  --success-100: #e2f5ec;
+  --danger-600: #c0392b;
+  --danger-100: #fbe6e3;
+  --warning-600: #b8860b;
+  --warning-100: #fbf1da;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-inter);
+  --font-serif: var(--font-source-serif);
+
+  --color-navy-950: var(--navy-950);
+  --color-navy-900: var(--navy-900);
+  --color-navy-800: var(--navy-800);
+  --color-navy-700: var(--navy-700);
+  --color-navy-600: var(--navy-600);
+  --color-royal-600: var(--royal-600);
+  --color-royal-500: var(--royal-500);
+  --color-royal-400: var(--royal-400);
+  --color-gold-500: var(--gold-500);
+  --color-gold-400: var(--gold-400);
+  --color-slate-50: var(--slate-50);
+  --color-slate-100: var(--slate-100);
+  --color-slate-200: var(--slate-200);
+  --color-slate-300: var(--slate-300);
+  --color-slate-500: var(--slate-500);
+  --color-slate-600: var(--slate-600);
+  --color-slate-700: var(--slate-700);
+  --color-success-600: var(--success-600);
+  --color-success-100: var(--success-100);
+  --color-danger-600: var(--danger-600);
+  --color-danger-100: var(--danger-100);
+  --color-warning-600: var(--warning-600);
+  --color-warning-100: var(--warning-100);
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-inter), Arial, Helvetica, sans-serif;
+}
+
+.font-serif-heading {
+  font-family: var(--font-source-serif), Georgia, serif;
+}
+
+::selection {
+  background: var(--gold-400);
+  color: var(--navy-950);
+}
+
+.scrollbar-thin::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+.scrollbar-thin::-webkit-scrollbar-thumb {
+  background: var(--slate-300);
+  border-radius: 4px;
+}
