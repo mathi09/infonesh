@@ -69,7 +69,7 @@ For pages that need JavaScript, install the headless browser once:
 make browser
 ```
 
-Indexing list files (SCImago, Web of Science Master Journal List, Scopus discontinued titles, Retraction Watch hijacked journals) are uploaded on the Admin page (**Indexing lists**), or loaded from the command line:
+Web of Science coverage comes from the Clarivate Web of Science Journals API when a Clarivate key is set (it needs a paid licence), and otherwise from the Master Journal List file. Indexing list files (SCImago, Web of Science Master Journal List, Scopus discontinued titles, Retraction Watch hijacked journals) are uploaded on the Admin page (**Indexing lists**), or loaded from the command line:
 
 ```bash
 cd backend && .venv/bin/python -m app.cli load-index-file sjr /path/to/scimagojr.csv --file-date 2026-12-01

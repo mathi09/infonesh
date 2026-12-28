@@ -950,9 +950,12 @@
       "no_api_key": "Kunci API tidak dikonfigurasi",
       "no_key": "Kunci API tidak dikonfigurasi",
       "no_list_file": "Fail senarai belum dimuat naik",
-      "clarivate_api_not_available": "Tiada API Clarivate digunakan lagi. Muat naik fail Master Journal List sebagai ganti.",
       "not_connected": "Profil ini tidak dibina daripada sumber rasmi jurnal",
-      "bad_json": "Sumber memberikan jawapan yang tidak dapat dibaca"
+      "bad_json": "Sumber memberikan jawapan yang tidak dapat dibaca",
+      "key_rejected": "Kunci API ditolak. Semak kunci dan lesen.",
+      "rate_limited": "Sumber meminta sistem memperlahankan permintaan. Cuba lagi kemudian.",
+      "timeout": "Sumber tidak menjawab dalam masa yang ditetapkan",
+      "clarivate_api_failed": "API Clarivate tidak dapat digunakan, jadi fail Master Journal List digunakan sebagai ganti."
     }
   },
   "legit": {

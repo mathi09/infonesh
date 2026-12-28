@@ -34,7 +34,7 @@ Date: 11 December 2026. Scope from the master prompt: journal search and identif
 
 **Indexing and legitimacy (6.2)**. Each line shows its source and date, or "Not checked" when the source is not set up.
 - Scopus: through the Elsevier Serial Title API when `ELSEVIER_API_KEY` is set. No key here, so it shows "Not checked".
-- Web of Science: from the Master Journal List file once loaded. The Clarivate API is not connected (see "Not done").
+- Web of Science: from the Master Journal List file once loaded. The Clarivate API is not connected (see "Not done"). *Added after Phase 7: the Clarivate Web of Science Journals API, see `docs/after-phase-7.md`.*
 - SJR quartile: from the SCImago file once loaded.
 - Scopus discontinued titles: from Elsevier's list once loaded.
 - Retraction Watch hijacked-journal list: from its file once loaded.
@@ -109,7 +109,7 @@ In `docs/phase-2/screenshots/`:
 ## Not done in Phase 2
 
 - **No live run yet.** The connector needs `CONTACT_EMAIL` and live extraction needs `ANTHROPIC_API_KEY`; neither is set here. For that reason `check-adapters` has not been run against the live sites; the adapter notes in `config/publishers.yaml` come from the manual check on 10 December 2026.
-- **Clarivate API.** Web of Science uses the Master Journal List file only. If the university licenses a Clarivate journal API, it can be added later; until then a Clarivate key alone gives "Not checked".
+- **Clarivate API.** Web of Science uses the Master Journal List file only. If the university licenses a Clarivate journal API, it can be added later; until then a Clarivate key alone gives "Not checked". *Added after Phase 7, see `docs/after-phase-7.md`.*
 - **Shared profile library.** Profiles can be private or shared, and the monthly job refreshes shared ones, but the Master Admin page for publishing profiles comes in Phase 6, as does the page for uploading indexing files.
 - **Notices by email.** Change notices appear on the dashboard. Email needs the mail setup in Phase 6.
 - **Scope fit** in the comparison table (Phase 4).
